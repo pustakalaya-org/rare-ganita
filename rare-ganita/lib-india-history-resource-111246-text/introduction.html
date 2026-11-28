@@ -1,0 +1,534 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-india-history-resource-111246-text/introduction.html">
+<link rel="prev" href="abbreviations.html">
+<link rel="next" href="errata.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Introduction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Introduction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Calendar of Persian Corresepondence (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="calendar-of-persian-correspondence.html" class="md-nav__link">
+<span class="md-ellipsis">
+Calendar of Persian Correspondence
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extract-to-the-calendar-of-persian-correspondence-volume-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+Extract to the Calendar of Persian Correspondence, Volume V, 1776-80
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+Abbreviations
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Introduction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+Errata
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="persian-correspondence.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Persian Correspondence
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">Introduction<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>The fifth volume of the Calendar of Persian CoiTCspondence embraces theyears 177G-SO of the administration of Warren Hastings. This is a period of fateful crises which were either to make or unmake the fortunes of the English in India. They were the years of the Mahratta War, of Nizam 5A.li'’s confederacy of Indian princes against the English and, about the close, of the fierce onslaught of Haidar Mli on the Carnatic, Nor were the difficulties confined to foreign relations ; the blundering Presidency of Bombay, the imbecile and .corrupt Govern­ ment of ■Madras and, in a lesser degree, the pretensions of young Mubaraku’d-Haulah to rule as the Nawab Nazim of Bengal—all called fora vigorous policy and a firm hand. The present volume is the chronicle of stubborn, conflicts and of the triumph of the genius, the courage and the Avell-aimed diplomacy of Warren Hastings to whose care the entire management of the Company’s affairs irf India had at that time been committed.</p>
+<p>But in 1776, the opening year of this volume. Hastings, though he Haftings held the n.nk of Governor-General of Bengal, hardly possessed the and his necessary authority. He was constantly borne down by the majority Council, of his Councillors who had equal votes with him. .. He suffered the mortification of seeing all his cherished schemes ruthlessly turned dow'U and measures which he could never countenance being daily carried into effect. On the 35th September however, Col. Monson died and he was at once relieved from the tyranny of the majority. With the exercise of his casting vote he could now control the policy and direct the administratiop of his Government.</p>
+<p>When the majority headed by Philip Francis were in power, special Hastings, care was taken to reverse two of Hastings’ favourite measures. The first measures was the appointment of Mr Middleton as Resident at the Court of reversed. Oudh and the other that of Munni Begam and Raja Guru Has as Nawab Mnbaraku'd-Haulah’s gurdian and Diwan respectively. They had replaced Middleton by John Bristow, had divested Munni Begam of all her authority and had appointed Muhammad Riza Khan, JVa/5 Natim and Dail Diwan on'a salary of Rs 2,40,000 a .year. Hastings Hastings marked his accession to power by recalling Bristow and reinstating revokes (ho Middleton. He also removed the majority’s nominee from the Court ‘’jty'” of Chait Singh, the Raja of Benares, and appointed Thomas Graham ih his stead. He could not, however, with equal readiness undo the work in respect of the household and the administration of the Nawab as it had the support of the Court of Directors. There was however no cause for anxiety, for Mubaraku’d-Daulah was about to come of age and he was already showing impatience under Ri?a Khan’s tutleage (C21, 626, 653). In a letter received on the 12th of February 1778 he wrote to the Governor-General and Council requesting that as he had attained majority he might be allowed to dismiss his Muhammad Riza Khan, in order to take upon himself the duties of his office, Hastings circulated the letter among the Councillors, and ..on the 2nd of March, when Bar well, that faithful adherent of the .Governor-General, did not attend the council board owing to an indisposition, Francis movedi that the matter be referred to the Court of Directors and that no action be taken on the Nawab's letter by the Bengal Government. The naotion was carried. But on the 6th of March ® when BarwelVs vote was available Hastings moved that the previous resolution be rescinded and that th§ Nawab be permitted to</p>
+<p>Francis opposed on the ground assume the duties of ,the* that the motion was out of -order as it involved a complete reversal of a previous resolution; that it was Mra vires because the question was one that should be determined by theii* superiors, the Court of Directors, that the Nawab was not competent to discharge the responsibility ho .was now seeking- to invest himself with, this was conclusively proved by the fact that only three months ago he had written to the Boayd (725) requesting the appointment not of himself but of Munni Begam affairs. These" arguments however were of to take charge of' no avail, the casting vote of Hastings carried the day.</p>
+<p>On assuming authority Mubaraku’d-Daulah dismissed Mahammad Mubaraku’d- Biza Khan and appointed Baja Guru Das his J)iw(i,n and Sadrul paq Khan, the Darog^a-i-adalat, his Naib. He increased the annual Daulah assumes stipends of Munni Begam and Babbu Begam who had been receiving office. Rs 85,000 each (29) by Rs 72,000 and Rs 36,000 respectively (902, Olb).</p>
+<p>The Nawab soon proved an incompetent ruler. He was interfer­ ing constantly with the work of his Ndib, The administration of Disorder in the country. criminal ju.stice broke down under the baneful influence of intrigues, suspicion and je.alonsy (1066,1071). Robberies and other crimes were reperted from every quarter. Hastings addressed a strong letter to the Nawab (1132) and Munni Begam (1133) saying that the interference of their dependants had thrown the country into confusion, that this must (Case at once and that Sadrul Haq- KhUn. a man of their own choice, must be given a free hand in the management of the Faujddri, affaiis. This rebuke bore fruit and the administration began to run smoothly; but a set-back came unexpectedly from another direction. The Court of Directors on being informed of the changes effected strongly disapproved of them and peremptorily ordered^the Governor- General to restore Muhammad Riza Khan to the office„.from which he Muhammad had been removed. Thus “when Sadrul Haq Khan died on the 28th<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">2</a></sup><sup id="fnref:p14-3"><a class="footnote-ref" href="#fn:p14-3">3</a></sup> to the OU the “11th of April 1776. The Nawab of Arcot was Nawab of imprisoned Raja on his throne. . Raja Tuljaji was accordingly restored greatly disappointed at this and wrote to the' Governor-General requesting the annulment.of the measpre, or, if that was beyond his jjjg authority, its reference to 'the Coui’t of Directors for reconsidera- tion. tion. .But things had. advanced farther than he had dreamed of. The - Directors wrote a conciliatory letter to the Raja promising him. redress and thanking him •'for his offering some lands near Devikottai to the Company. The Nawab was .mortified beyond measure'and protested that such correspoudeuce wa^ of a highly unconstitutional nature. Could a foreign Power write to a subordinate Chief wnthqut reference to his Liege Lord? Was Tuljajr Icompetent to grant a piece of laud to any one without the NawaVs consent? Could-the‘‘•Baja of Burdwtin to ’ the French? If Jiot, why should such transfer’his procedure be deemed correct in the Nawab’s case . (878). Hastings of course could only reply that he would submit these points for the Director's reconsideration.</p>
+<p>The Nawab was at this time head over ears in debt (1139). His He justifies subsidy to the Company was in arrears^ He had many private claims h’s claims ca to satisfy. H e had given away his revenues in .assignments and yet the debts were far from liquidated. This circumstance gave him a plausible argument for the restoration to him of Taujore. He pro­ tested that his liabilities were the same although a rich portion of his assets had been cut off. He had laid out money on Taujore in making it.s settlement and in redeeming lands given away by Tuljaji to the Dutch and the French. He had made a.ssignments on the territory to his creditors. He must therefore be either exempted from further payments to the Company or be restored to Bovereignty_ over the country. Hastings directed 1 the Madras Government to collect from the Ra ja all the money that the Nawab had expended on Tanjore and to secure its revenue from dissipation. Tuljaji, it may be noted, conti­ nued to occupy the throne of Tanjore till his death in 1786.</p>
+<p>Another ally of the Company—Nawab Asafu’d-Daulah—was Succession of equally distressed on account of his financial enibarrassments. After Nawab the death of his father he had entered into a treaty with the Supreme Council agreeing to cede Benares to the Company, to discharge all the suras of money due to -the Company from Nawab Shuja^u'd-Daulah and to pay the princely sum of Rs 2,60,000 a month for the Company’s brigade in Oudh. Money was however difficult to find, as his mother, Bahu Begam and his grandmother, Sadru'n-Nisa Begam held between them the entire b'easure amassed by Shuja'u’d-Daulah. He accordingly' fell in arrears with respect to the Company’s subsidy. He obtained g® extorts 26 lakhs of rupees from his mother but only a few months later he money from applied to her again for money. His application w'as backed by the mother, recommendation of Mr Bristow, the Resident. This aroused the suspicion of Bahu Begam and she wrote to the Supreme Council for a guarantee that no further demands should be made on her. Accord­ ingly on the 16th of October 1775, a solemn compact was executed<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">4</a></sup></p>
+<p>between mother and .son by which the latter agreed on receiving pay­ ment of another 30 Idi/ts not to molest her again in order to gather money from her.</p>
+<p>On ascending ..the masnacl the Nawab had appointed Saiyid</p>
+<p>Murtaza Khan Mukhtaru’d-Daulah his Naib and had placed the entire management of the administration in his hands. - - - -</p>
+<p>Muklitaru’d-Daulah however made himself very jjnpopular by his arrogant demeanour,</p>
+<p>In December 1775 the Supreme Council induced the Nawab to place his troops under Engli.sh officers to be trained and disciplined after the</p>
+<p>European style. The Indian officers who were superseded naturally resented this and believing that the measure was sanctioned through the influence of'the Naib, he became » bitter enemy. At the head of Sa'adat‘All’s the malcontents was Khwaja Basant, a General in the Nawab’s army. conspiracy</p>
+<p>The Nawab’s brother Mirza Sa'adat 'Ali Khan was also dissatisfied against the with the new regime ('240). He opened communications with Khwaja ?s awab.</p>
+<p>Basant and after a great deal of negotiation it was settled that Basant should put Asafu’d-Daulah and AIukhtan?d-D»ulah out of the way, that Sa'adat should succeed his brother and Basant should become big</p>
+<p>Minister of war and finance.^</p>
+<p>In pursuance of this plan Khwaja Basant one day invited</p>
+<p>Mutttaru’d-Daulah to a banquet and had him assassinated. As soon Sa'adat flics from as the news reached Asafu’d-Daulah he ordered the Khwaja to be Lucknow.</p>
+<p>beheaded (143). The plot having failed Sa'adat fled for safety to</p>
+<p>Akbarabad and joined Najaf Khan who treated him with marked attention, reassured him and gave him the pargana of Bayana for his support, and incited him to seize the country on the other side of the</p>
+<p>Chambal. A large number of deserters from the Nawab’s army and others gathered round him and went to his pargana (177); but in a conflict with one of the ^aminddr’s of the pargana he sustained a re­ verse and returned to Akbarabad.The Nawab who was encamped at</p>
+<p>Etawah returned immediately to his capital, Lucknow; but he was very apprehensive on account of his brother’s designs and begged the Governor-General’s help in the matter. Sa'adat on his part did He is recon­ ciled to the not find any chance of success from an alliance withNajaf Khan and was anxious to be reconciled to his brother. At last through the good bi awab.</p>
+<p>offices of the Governor-General and the Resident he returned to</p>
+<p>Lucknow (656). He preferred however to live in the English territory and, with the consent of the Nawab, was permitted to reside iiTMonghyr</p>
+<p>(756).</p>
+<p>"When the Nawab precipitately returned to Lucknow his troops Mutiny in the mutinied against their English commanders and threw the whole of Nawab’s the Doab into utter confusion. They were however suppressed through troops.</p>
+<p>the help of the English brigade (211). In these occasional disturbances</p>
+<p>Hastings saw his chance of scoring a diplomatic.triumph. As stated before the Nawab had already given the command of his regular troops to English officers. Hastings now proposed to him to separate a brigade dongisting of nine battalions of sepoys, three companies of<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">5</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">6</a></sup> artillery and three regiments of horse from his army establishment and to transfer it to the service, discipline and subordination of the Company. The cost of their upkeep -was to be met by (he Nawab as before. But they were to be subjected to the authority of the Bengal The Nawab Government by whom their pay was to be issued, their expenses con- transfers trolled and their conduct immediately directed. They were however to act solely under the Nawab's order in all their military operations Company. (565). Francis ‘conceived it impossible that any Prince could give a voluntary consent to a measure which dethroned him.' The consent came even more readily than the author of the proposal had expected (676). The command of the brigade was given to Col. Leslie (609) and the Nawab assigned extensive tankhwahi for the maintenance of the establishment.</p>
+<p>‘Col. Hannay was appointed at the head of three battalions of sepoys q,] Hsnnny to collect the revenues from these ass'gnments (717); but he constiintly appointed showed a deficit in the collection and received fre.-h taiiJ^Kalis and more collect ' men to work under him. The Supreme Council insisted that the pay of the troops should be paid regularly. The ryots groaned under heavy taxation. At last the Nawab, tired of making supplementary grants,, called upon him to produce his accounts. Q’he Colonel failed to do so (164i); the Nawab then resolved to remove him from bis office; the Governor-General however backed him (1682) and the Nawab had no alternative but to allow him to continue in service (1739).</p>
+<p>During this time Asafu’d-Daulah’s liabilities were multiplying Nawab’j enormously. Col. Hannay represented that the assignments made to financial cmthe Company did dot yield the expected revenue. The Subsidy was in bamssmentB." arrears. Besides, the whole Khajlf crop of the year 1186 Fasli (1778-9 A.D.) was destroyed on account of a severe drought that visited the Nawab's dominion. Thus the Nawab's own revenues also fell off. At this juncture Mr Purling, the Kesident, pr esented to him the esti­ mates of the expenditure during the ensuing financial year, 1779-80. They amounteil to Rs 1,36,62,188 inclusive of the arrears. The Nawab explained his distress and pleaded his inability to find assign­ ments for such a big demand (1690). He gave a hint that the English brigade which absorbed so much of his revenues might be dismissed (1679). Hastings firmly told him that the security of his dominion against all aggression depended on the brigade and that if it was with­ drawn the Mahaiattas would give him no end of trouble, as indeed they bad given no peace to his father. He m^'ist, therefore, continue to pay (1691).</p>
+<p>Accordingly a regiment of 1500 horse and 3 battalions of' sepoys Relrencbthat formed his personal attendants were dismissed. The pensions of meats in the some of his old servants were stopped, the expenses of his household were reduced and the jciglrs of some of his relatives were partly reduced (1739-40). In this way a sum of Rs 1,06,62,000 was got together (1879) • but another 30 lakhi had yet to be found. ThO Nawab requested that the previous year's arrears might he remitted in order to ease his burden. This was refused. The Nawab was mortified but he knew pot what else to do. Thus, straitened iu circumstances and devoil of means -to better them, he was fast heading for absolute bankruptcy which ultimately led to the spoliation of the Bogams to the disgrace of all concerned-. i</p>
+<p>Meanwhile affairs in the Bombay Presidency were steadily assuming FreJKh indangerous propoitions. In 1776 the Treaty of Purandhar was con­ cluded between the English and the Mahruttas establishing peace Poona, between the two governments; neither party, however, observed it and each accused the other of 'breach of faith. In March'177 7 there arrived at Chaul a party of Frenchmen with Mons. St Lubin at their head. They proceeded to Poona, arriving there in May. St Lubin declared himself an Ambassador from the King of France and was received in that character by Nana Farnavis, the Prime Minister of the infant Peshwa. Nana entered into a secret engagement with him by which the latter agreed, in return for certain trade and territorial con­ cessions to bring out to India a body of French soldiers and a supply of stores and ammunitions to be employed in a war against the English (98'2,1033). This news caused great alarm, both in Bombay and in' Calcutta. Hastings knew that the French could not attack Bengal with any prospect of advantage. He had proudly declared that ‘the English had nothing to fear from the exertions of a nation who had no sure footing in India and who must transport every soldier that they were to bring into the field from a distant country across a wide ocean' (815). What they did fear was lest ‘they should form an alliance with the Maharattas and, attack the English territory from the westward' (828). Against this contingency it was decided to reinforce the Rei n force­ Bombay Presidency by six battalions of sepoys, a proportion of artil­ men t ordered lery and a body of cavalry from Bengal. The command of the to Eombay. detachment was given to Col. Leslie who was instructed to proceed overland through Berar lo Bombay.</p>
+<p>The Maharatta Government was at this time divided into two Split in the</p>
+<p>One, headed by Nana Farnavis, was in power administering 'ewna.Darlar. factions. the state in the name of the young Peshwa. The other party with Moraba Farnavis at its head wished to instal the Peshwa's uncle, Raghunath Rao, in full sovereignty at Poona. In March 1778 the latter party applied to the Bombay Government for help in carrying out their design. Both the Government of Bengal and the Court of Directors favoured Raghunath ; and the proposal was readily accepted. It was settled among the Ministers that Raghunath should be Regent with Nana Farnavis as his coadjutor and that Moraba should be the Minister of Finance (984). Raghunath accordingly advanced towards Poona (920). Nana Farnavis pretending acquiescence to the new arrangements retired to Purandhar; but the triumph of Moraba was short-lived. Nana's adherents llari Pant Phadke and Mahadaji Sindhia, who were engaged in the far south fighting Ilaidar, came immediately to his rescue. Oh the 12th of July they seized Moraba and his friends and confined them in the fort of Purandhari (1176),</p>
+<p>The Government of Bombay had not as yet made any preparations Bombay Government’s when the news of this sudden revolution reached them. They were carry their pet project into execution. They sent an order<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">7</a></sup> to the commander of the Bengal detachment asking him, to expedite his march but they did not await his arrival. On the 24iid of November they sent out an expedition towards Borghat; but before setting out they expressly engaged with Raghunath to help him only to obtain the Regency which was to be yielded up as soon as the Peshwa attained majority. Proclamations to this effect were issued to the different chiefs and the inhabitants of the Poona District (1422). Raghtniath accompanied the English forces.</p>
+<p>From the outset the expedition was marred by grave errors of Th© expcdi. leadership. The command of the army was vested in a committee of three. Nothing like a consistent plan of action seems to have been formed. The forces seemed to be devoid of all energy and moved at a snail’s pace. The result was that the Mahratta Ministers were fore­ warned. They settled their personal differences and presented a united front to the English. When the latter army arrived at the village of Talcgaon the Mahrattas completely surrounded them. Hardly was -the battle fought when the English Commander losing courage gave orders for a secret retreat. This movement did not pass unobserved. The Mahratta cavalry fell upon the rear and inflicted heavy losses. Peace negotiations were at once opened. A convention was executed Convention at the village of Wargaon. The English agreed to cede all their of Waignon. territorial acquisitions since 1772, to give two hostages, to surrender Raghunath to his enemies and to countermand the reinforcement that was coming to their aid from Bengal (1376, 1461). Raghunath sur­ rendered to Sindhia and agreed to retire with a pension to Jhansi (1449), though he did not keep his word (1550).</p>
+<p>Hastings disavowed the convention as soon as he heard of it. He progress of however offered to renew the Treaty of Purandhar with slight modi- tn© Bengal fications through Col. Goddard, who was proceeding towards Sm-at detachuieut. with the Bengal detachment (1432). It may be mentioned here "that Col. Leslie who was first entrusted with the command of this detachment failed to show that alacrity and tact which were expected of him. As soon as he entered Bundelbhand he met with some opposition at Kalpi while crossing the Jumna (946). He however occupied the place and_ proceeded on his journey. On the way he began to interfere in the domestic affairs of the different Rajas (1037). He went so far as to make treaties of alliance with them (1114-15, 1162-3). Thus by direct infringement of positive instruction he lost valuable time without any adequate advantage to counterbalance it. He was removed from the command which was made over to Col, Goddard (1157), and letters were written to the Rajas of Bundelkhand disavowing the acts of Col. Leslie and declaring his treaties invalid (1150-1). Col. Goddard admirably led his forces through Bhilsa and Bhopal to Hoshangabad. Here he stayed for a few weeks awaiting some communications from Mudhoji Bhonsla. When he received orders from Bombay to hasten to their aid in the expedition which they had sent to Borghat he started for that Presidency about the 26th Exploits of of January 1779 and, in less than a month, arrived at Surat. In Col. Goddard, consultation with the Bombay authorities he entered into an alliance with Fath Singh Gaikwar (1721) and captured practically the whole of Gujarat including Ahmadabad (1954-5). A diversion was created by starting hostilities in the Konltan where the English gained brilliant successes (1706), and iii'Malwa where in conjunction with the Rana of</p>
+<p>Gohad the impregnable fortress of Gwalior was taken (1985). The forces of Sindhia and Hulkar followed the movements of Goddard’s army but except for one or two occasions never came to close quarters for decisive .action. Everywhere there were indications of a happy conclusion of the war. In i^ite of the unwarranted conduct of Col.</p>
+<p>Leslie, the surrender of the English army at Wargaon and the luke­ warmness of Mudhoji, Hastings would yet have enjoyed the triumph of concluding the Aiahratta War on his own terms. Unluckily, however, the Aladras Government chose this very moment to provoke the hostility of Nizam All and Ilaldar All. On the very eye of reaping the reward of his success Hastings found himself suddenly called upon to engage in a n^w struggle, not for the aggrandisement of</p>
+<p>British empire in India, but for its very existence.!</p>
+<p>In 1780 Haidar Ali invaded the Carnatic and in one sweep com­ pletely overwhelmed the Madras Presidency. Hastings thought it imperative to come to an accommodation with the Alahrattas and to devote all his energy and resources to the suppression of one formidable enemy. Accordingly the articles of a treaty were duly drawn up and Peace over­ executed on the part of the Bengal Gcvernmeiit and three copies of the tures to the same were sent to Maharaja Mudhoji Bhonsla with the request that he Mahriittaa.</p>
+<p>should seal and sign them in the capacity of a. mediator and guarantor and forward them to Poona for the Peshwa’s ratification (2025). The proposed treaty stipulated that the English should restore to the Peshwa all the acquisitions which they had made during the war, except those that were made over to Fath Sing Gaikwar and the Rana of Gohad.</p>
+<p>Mudhoji declined to intervene (2072) because he had received early news of the disaster that befell the English army in the Carnatic and conceived that the English were not likely to recover from the effect of the blow received so close on the discomfiture at Talegaon.^ The war dragged on till 1782 when the Treaty of Salbye re-established peaceful relations between the belligerents.</p>
+<p>The mention of Mudhojfs refusal to mediate between the English Hastings’</p>
+<p>and the Mahrattas has anticipated an account of his relationship with the negotiations</p>
+<p>When Hastings resolved to send the Bengal detachment to with Mudhoji. English.</p>
+<p>Bombay the regions through which it was to proceed were unexplored by the English, It was' necessary therefore to cultivate friendship with some rulers of those parts. Beniram, Aludboji's</p>
+<p>Calcutta, assured Hastings that he could rely on his Al aster for such'an alliance. He even urged without a formal reference to his Master that the forces might proceed through Berar, rather than any other province.</p>
+<p>Hastings who had long wished to form an alliance with the Bhonslas Proposal of now felt that the opportune moment had arrived for carrying the project into execution. Two advantages were offered to Mudhoji.® The an ofiensive and defensive first was the co-operation of the English forces to establish And uphold alliance.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">8</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">9</a></sup> him as the Raja of Satara, or in other words, the Raja of all the Mahrattas. He was to be induced to put in a olaim to the gad di on the ground of his being a descendant of Sivaji, the founder of the Ro;', as the last occupant of the throne had died in December 1777 without leaving a male issue. The second advantage was assistance of a like nature in recovering such of his possessions as had been wrested from him by Nizam All. In the event of the offer being accepted the English could depend upon a powerful barrier on their frontier and an hlliance that would give them a permanent and strong influence on. the affairs of the Mahrattas and would thus dissipate all the designs of the French on the western coast. Mr Alexander Elliot was accordingly deputed to negotiate a treaty on this basis (1008). Col. Leslie was directed to halt with his forces in Berar till the result of the mission was known. Mr Elliot left for Nagpur on the 20th of July (1015) but unfortunately he died on the 12th of September at Sarangarhl while still on his way. The embassy was therefore transferred to Col. Goddard who was shortly expected to reach Berar (1208).</p>
+<p>At Hostangabad Col. Goddard crossed the Narbada and entered Mudhoji into the Bhonsla’s dominion. Here he was accorded a warm reception vaciUaMs. and liberally supplied with provisions, fodder and other necessaries' by Lala Jadu Ray, an officer on the part of Mudhoji. As his instructions were to "take no steps without consulting the Maharaja and obtaining his concurrence the Colonel stayed with his army on. the bank of the Narbada and sent Lieut. Watherston to Nagpur, in order to ascertain his sentiments. Mudhoji entered warmly into the proposals of Hastings but when pressed to launch an immediate offensive he pleaded that the time was not opportune (1328). The fact was that he was afraid of Nizam Ali and Nana Farnavis who were in close alliance just then and who were already incensed at the reception given by the Bh’onsla to Col. Goddard. He, however, suggested that the Colonel might usefully em'ploy himself in reducing Mandla in conjunction with the Bhonsla’s forces (1382). In the meantime he would, send Beniram Pandit with his own proposals to Calcutta for the Governor-General’s approval. These however were nothing better , than the rejection of Hastings’ plan (1423). The Governor-General’s disappointment was great, for he had built great hopes on this alliance. I After the reversal of the-English-trOops at Telegaon, Mudhoji grew His alter- "Tnore and more reluctant to-enter into the kind of alliance that-Hastings native plan, bad proposed. For the success of that design it was necessary that he should op^ly break away from his old allies, throw in bis lot with the English and put everything to the hazard of war. He shrank from taking such a momentous decision. Yet the offer of English military aid had awakened his ambition. He could not reject the instrument by which it could be achieved. A weak alternative suggested itself to him. He would reconcile the English with the Poona Ministers. A triple alliance could then be formed and employed in carrying out his schemes of conquest.<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">10</a></sup></p>
+<p>Accordingly when Col. Goddard was commissioned to renew the Mndhoji</p>
+<p>Treaty of Purandhar Mudhoji sent Devakar Pandit to Poona to offer declines to his mediation (1596) ; but the negotiations fell through (171»). mediate between the</p>
+<p>When Haidar attacked the Carnatic, Hastings requested the Maharaja English and to bring about an--understanding with the Ppona Government (1922). the Mahrat­</p>
+<p>Mudhoji, in reply, suggested terms that could not be acceeded to by tas.</p>
+<p>the Governor-General and his Council (1993-5). Then it i?aa that a duly ratified treaty was forwarded to him for his confirmation with the result already stated.</p>
+<p>Hastings^ negotiations with Mudhoji naturally aroused the sus­ Nijam 'Ali picions of Nawab Nizam ‘Ali, the Ruler of Hyderabad. He was annoyed at already annoyed at the support given by the Bombay Government to the English</p>
+<p>Raghunath, his erremy. He did not fail to see that Mudhoji would policy in the Deccan.</p>
+<p>surely utilise his alliance with the English to wrest back from the</p>
+<p>Nawab that portion of his territory which was now in his hands. He however preferred to wait and see what turn the situation of affairs should take. Heisoffended In July 1778 the Madras Presidency anticipating the war with the of Guntur to— - st the cession French desired Basalat Jang, the Jagirddr of Guntur, to dismiss his</p>
+<p>French troops, to cede Guntur to the English for a fixed rent and to receive English battalions for the defence of his tenitory. Basalat the English.</p>
+<p>Jang who was at this time threatened with an attack by bjaidar ‘AK agreed to the proposal and on the 27th of January 1779 a formal treaty was concluded to that effect. This procedure offended Nizam 'Ali who maintained that the English had no right to negotiate with one of his jdgirAars over his head. He immediately wrote to Basalat Jang for­ bidding him to cede Guntur to the English and recommending that as he had already received a formal application from Haidar ‘Ali (1611)</p>
+<p>he should make it over to him (1612). When the Madras Presidency learned of the unfriendly attitude of Nizam ‘Alt they deputed</p>
+<p>Mr Holland on the 6th of April* 177 V to go to his Court in‘order to remove misunderstandings from his mind. The Nawab was not pacified, as they had committed another act of great imprudence. They Niaam 'All requested him for a remission of the annual tribute of 5 lakhs which enraged at they had agreed to pay him in respect of the Northern Circars. This the request was adding insult to injury. Nizam ‘Ali was exasperated at their for the remission of growing presumption and thought it was a part of the scheme deli- - tribute.</p>
+<p>berately planned to engage him in war* HS contemptuously rejected their demand and declared that he would fight them, if need be, in order to preserve his rights (1681).</p>
+<p>This was no idle threat. The Nawab was at this time-actually Iris con­ engaged in forming a confederacy of Indian princes against the federacy</p>
+<p>English embracing the Peshwa, Mudhoji Bhonsla and Haidar ‘Ali. against the, English.</p>
+<p>The plan they had settled was that Sindhia and Hulkar were to continue, on behalf of the Peshwa, to engage Col. Goddard in Gujarat;</p>
+<p>Haidar ‘Ali was to attack the Carnatic ; Mudhoji Bengal and Nizam</p>
+<p>‘All the Northern Circars.</p>
+<p>"When Mr Holland communicated Nizam ‘All's threats to the He is</p>
+<p>Governor-General he at once grasped'the situation. He was distressed placated by that the Madras Presidency should have so bungled affairs at such a Hastings. uctitical time. He hastened to make peace with the Nawab. He suspended Holland’s commission and assured the Nawab that the Madras G overnment never intended to break with him nor to stop the ■tribute which was his by rights of treaty (1658). Orders were given for the restoration of Guntur to Basalat (Jang (1910). Every assurance was given to the Nawab that the tribute, both arrear and current, would be^paid to him (1992, 2060). By these means Hastings succeeded in detaching the principal party from a league which threatened the very existence of the English in India.</p>
+<p>Before Nizam ‘Ali was fully placated he and Nana Farnavis had He persistently urged Mudhoji Bhonsla to carry out his pai't of the programme by attacking Bengal. That Ruler although he declined the Bengal, offensive alliance with Hastings did not turn wholly unfriendly to the English. He erred on the side of extreme caution. But his hesitation to declare openly in favour of the English involved him in embaiTassments. While he professed friendship with the Peshwa and Nizam ‘Ali he could not refuse to join them in expelling the common enemy ; yet to send an army to Bengal was unthinkable. He feigned compliance with the wishes of the confederacy, and assembled an army of 35,000 cavalry; but he deliberately exhausted as much time as he could in making his preparations. He then secretly instructed Chimnaji whom ho appointed the Commander of the expedition to proceed with 80,000 cavalry towards Sambalpur at a very leisurely pace.</p>
+<p>In October 1779 the troops marched from Nagpur and proceeding Mudhoj?* strictly according to their instructions, were seven months in reaching Cuttack (1956). The presence of the Mahratta cavalry on the very border* of Bengal caused uneasiness in the Supreme Council. Hastings asked Mudhoji to withdraw the army to Berar. It was represented, however, that the troops were in a broken and distressed state and were besides short of ration and money. In October 1780 Hastings there- ' fore secretly paid 3 lakJis to Chimnaji for their relief and in March following another sum of 13 lakhs was handed to him in acknowledg­ ment of the past and seasonable instances afforded of the friendship ,of the Berar Government.! A loan of another 10 lakhs was at the same timd advanced. By these means Hastings secured the withdrawal 4)f the army fi’om the borders of Bengal.</p>
+<p>The only member* of the confederacy, who could not or would oiot be Confederacy appeased was ^aidar ‘Ali. .We have seen how Sindhia and Hulkar were '’«»ken. defeated in Gujarat, how by the cession of Guntur Higam ‘Ali was induced to give up iiis designs and lastly how Mudhoji’s army was bought off. Haidar was now left to fight his battles alone.</p>
+<p>The causes that excited the hostility of Haidar were many. By the Causes of treaty-of 1769 he was to receive military aid from the English in time I?'«da,r?8 of need. But when the very next year the Mahrattas attacked him and hostility, he applied^for their assistance it was not forthcoming (1857). Several times after this the Mahrattas courted his alliance but he rejected their overtures firstly because he was making extensive conquests at their ex­ pense and secondly because he preferred a strong alliance^with the English,<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">11</a></sup></p>
+<p>He several times opened negotiations with them hut every time tliC</p>
+<p>Madras Government chose to ignore them. This had the^ cfEect of driving him into theai’ms of the French (1418).</p>
+<p>When in 1778 war brohe out between England and France the Kahe</p>
+<p>Englisn besieged Pondichen-y which fell in a short time. The Madras esplnred by</p>
+<p>Council resolved to follow up (he victory by an expedition to Mahe, the the Bnglisb* last of the French possessions in the south. Haidar did not come to the help of bis French allies at Pondicherry as he was engaged in the siege of Chitaldroog (1607). Immediately on learning the intentions of the</p>
+<p>Madras Government he warned them against the consequences and declared that if the English persisted in their resolve ‘ he would not only devastate the whole country from Tinnevelly to Madras but would wipe out the very existence of the English nation ’ (1416). No heed was, however, paid to his remonstrances. Mahe was invested and taken. Haidar joined the confederacy of Nizam ‘Ali as soon as it was projected.</p>
+<p>Sir Thomas Rumbold, Governor of Madras, thought TTai&lt;la,r could yet be reconciled. In June 1779 he sent a Danish missionary, Swartz, to treat with him. The Bengal Government also showed their anxiety to befriend him (1606). The mission, however, proved fruitless. The Cession of Gantnr to the</p>
+<p>Madras Government now gave him another cause of dissatisfaction by i’uglioh.</p>
+<p>inducing Basalat Jang to cede Guntur to them and to receive English forces into Adoiii which was threatened with an attack by Haidar.</p>
+<p>Mabe was useful to the latter as the poi’t through which he received his sppply of arms and ammunition ; Guntur was so situated as to break the continuity of his new conquests. Both were now in the hands of the English. Hastings tries The Madras Presidency now anticipated that this aceumulatiort of H ^5“"®*** offences would sooner or later explode. They, therefore, proposed to offensive and attack Seringapatam and thus save the Carnatic ^aidar.</p>
+<p>from the effects of an invasion by Haidar.® But Hastings saw</p>
+<p>' pothing hostile in his (Haidar’s) conduct and thought he had no reason to deviate from his plans of making conquests of Mahratta lands by taking advantage of the diversion created by the English army.3' He wrote to Haidar a gentle, conciliatory and persuasive letter assuring him of the friendship of the English (1748). In this instance, how­ ever, Hastings was profoundly mistaken in his reading of the situation.</p>
+<p>•This is clearly proved by the contempt and insult with which Haidar treated Mr Gray, the Agent of the Madras Government, who had been deputed to treat with him (1857). Hastings himself was told in reply that he (Haidar) had lost all faith in the word of the English and the</p>
+<p>Governor-General might act as he pleased (1941). In June 1780</p>
+<p>Haidar ‘Ali moved from Seringapatam, his capital, and descended on the Carnatic plain with a large force. As soon as the news of his invasion was received in Calcutta, General Sir Eyre Coote v/as despat­ ched by sea to Madras im order to take the field against him (2034).<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">12</a></sup> TJvis war continued for four years and was concluded by the Treaty of Mangalore on the 11th of March 1784. . Of the administrative measures of Warren Hastings during the period under review mention may here be made of his abolition of the Mint at Mint at Murshidabad, and centralising the issue of coins at Calcutta Calcntta, (519). Another act of even greater importance was his scrutiny into the working of the Supreme Court. He asked Muhammad Riza®’"®*®* Khan to prepare and submit to him statistics, embodying certain the^’^uprema particulars, .of the lawsuits instituted in the Court since October 1775 Court and whether against the Nizumat and Fanjclan officers or the inhabitants the execati-e. of Murshidabad, he enquired from him if the Court had interfered with the administration of criminal justice entrusted to him (1783). The powers of the Court were ill-defined in the statute and this gave rise to various abuses. Complaints were pouring in against the high­ handed manner in which the Court sought to extend its authority and jurisdiction over the people. It even threatened to subvert the very basis of Government. The Zamindar who collected the revenue and the Faujdar who administered criminal justice were alike liable to be called away from their stations to answer flimsy charges brought against them by their enemies (659, 1154, 1367, etc.). The result was that all the work of the revenue collection and that of the laiijddri used to be totally dislocated, allowing a clear harvest time to the forces of disorder..</p>
+<p>On the 8rd of July 1780 Muhammad Riza Khan submitted his report containing an account of nine cases with which the Supreme Coui-t had had to deal (1932). From a perusal of these it is clear that justice as administered by the Court was costly, tortuous and tardy besides being a menace to the very existence of the Government. Hast­ ings proposed to place a share of the responsibility of civil government on the shoulders of Sk Elijah Impey, the Chief Justice, in order to induce him and his colleagues to use greater restraint in the exer­ cise of their powers. Accordingly about the end of October he offered him the office of the Judge of the ^adr Diwani ‘Addlat, a Court of Appeal, which was constituted in 1773 but had never yet functioned. The office carried a salary of 60,000 sikka rupees per annum besides what he was receiving as Chief Justice. Sir Elijah was recalled in 1782 for having accepted the offer j</p>
+<p>The present volume • has unearthed among others several interest- hnsl days ing documents throwing light on the last days of two of the most prominent figures of the eighteenth century. These are Nawab Mir Muhammad Qasim ‘Ali Khan, the Nawab Nazim of Bengal (1760-3 A. b.) and Ghaziu’d-Din, Vazir of Ahmad Shah (1748-54 A. D.) and Alamgir II (1754-9 A. H.), the Emperors of Delhi. In 1776 Mir Qs.sim was wandering about in search of a place of refuge. For twelve years he had been an exile from Bengal and was tired" of a vagrant life. His thoughts were now not so much for his own self as for his dear children whom he wanted to see settled in life. In June 1776 he wrote to Hastings seeking English protection (82’. Not receiving a reply he petitioned the Emperor, Shah ‘Alam, to give him shelter (265). Failing here, he turned again to Hastings praying for<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">13</a></sup> forgivenessy explaining’' how sheejr misunderstanding had created an estrangement between him and the English . (?58). Finally we learn that he died o£ dropsy at Shahjahanabad on the 7th of June 177Z (2) aa2iu’d. GhftzTu’d-Dln, the eldest son of Nizamul-Mulk of Hyderabad, was (1273). the Minister of the Emperor Ahmad Shah. In 1757 he deposed the i&gt;So, Emperor and became the Vazir of Alarogir II who then ascended the throne. Two years later he murdered his new Master and fled from Delhi. After extensive wanderings he settled at Saugor disguised as a Borah fakir. When he heard that the Bengal Government were send­ ing a reinforcement to Bombay he imagined that the occasion might be utilised to retrieve his lost fortunes. He offered to join the English army in all its expeditions and to do anything required of him, if he was installed on the maenad at Hyderabad in the place of his brother Nizam 'Ali (1659-60). The offer he made was politely declined (1899). In 1779 he went to Surat with a view to joining the English army un­ der Col. Goddard. Here his identity was discovered and as both Nigam ‘Ali and Shah ‘Alam had proclaimed rewards for the seizure of his person he was kept under close surveillance until the arrival of Col. Goddard (1598). The English not having any political use for him he was despatched to Mecca. It is believed that he returned to India<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">14</a></sup></p>
+<p><em>Scan pages 13–26 of the <a href="https://archive.org/details/india.history.resource.111246">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>Bizi M&gt;an of November 1779 (1080) Muhammad Riza Oan in spite of the Nawab's protests (1675-6), was reappointed Naib Nazim and Ndib [Skt.] of Bengal, Bihar and Orissa (1678).</p>
+<p>In the Madras Presidency dual government proved as disastrous Tanjoro as it had been in Bengal. In September 1773 the Government of restored Madra.3 had, at the request of Muhammad ‘Ali Khan, Nawab of Arcot, to Tuljaji. conquered Tanjore for him in consideration of certain payments. The Court of Directors not approving of these proceedings suspended the Governor and appointed Lord Pigot with express orders to reinstal the&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>See Imperial Record Department, Alinuies o/the Foreign Departtr.ont Figctilings,&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-3">
+<p>March I'/VS.</p>
+<p>iSee I. R. D., op, cit., 5 March 1778,&#160;<a class="footnote-backref" href="#fnref:p14-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>See I. R. D., (&gt;J the Foire^n Dept, Proceeditigs, 1 April 11??.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>See Abu Talib, Tafrihul OJinfilin, Eng. Trans., W. Hoey, (Allnbabad, 188&amp;),</p>
+<p>pp. 19-23.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>See Abn Taiib, op. cit, p. 35.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Ahmadnsgar, auvording to Grant DnB. Poons.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Sf« Rev. 6. R. Gleig, ’M.tmoirs of Warren Eastings. (London, 1841), Vol. II, pp. 227-34,. See Grant Duff, A Eistory of ilte SlaTtraitas (Calcutta, 1912), Vol. II, Pp. 433-1&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>See 1. R. D. JUi/iutei of the Foreign Department Proceedings, 9 July 1778.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>See I. B. D. rPttih'a Original ConsMaiions, 19 October 1778, no 13,&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>See I. R. D., Alinvtes of tHe Foreign Fept Froetedings, 29^March 1781, t See I. K. D., iiinntet of the Forei/jn Dept. Proceedings, 10 August 1778.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>See 1. R. I&gt;., eit,, 2.0 Deccinbor 1779. See T. B. T&gt;,, 07?. cit„ 0 Deecmber 1779,&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>See J. Mill, The History of British India. (London, 1840), Vol. IV, pp. SiC-oo. and died shortly after in obscurity.!&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>See Muhammad Zakaallab, Tarikh-i-Eindvitan, Mahammodab period (Delhi, 898), Vol. IX, p. 810.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="abbreviations.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Abbreviations">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Abbreviations
+</div>
+</div>
+</a>
+<a href="errata.html" class="md-footer__link md-footer__link--next" aria-label="Next: Errata">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Errata
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
