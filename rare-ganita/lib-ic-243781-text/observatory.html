@@ -1,0 +1,777 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-243781-text/observatory.html">
+<link rel="prev" href="jaipur-observatory.html">
+<link rel="next" href="european-astronomy.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. Observatory - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-observatory" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. Observatory
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Guide to the Old Observatories (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-guide-to-the-old-observatories.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Guide to the Old Observatories
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yantra-raj.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Yantra Raj
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="delhi-observatory.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Delhi Observatory
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jaipur-observatory.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Jaipur Observatory
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. Observatory
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="observatory.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. Observatory
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-observatory" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Observatory
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="european-astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. European Astronomy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-observatory" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Observatory
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-observatory">Chapter 4: Observatory<a class="headerlink" href="#chapter-4-observatory" title="Permanent link">&para;</a></h1>
+<h2 id="41-observatory">4.1 Observatory<a class="headerlink" href="#41-observatory" title="Permanent link">&para;</a></h2>
+<p>O B S E R1VIT&lt; &gt; It Y. U.TJA I N S e c t io n on C. C.</p>
+<p>Se c t io n on D . D.<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">1</a></sup></p>
+<p>U J J A IN pole at this place, and set in the meridian ; and on either side of this is a quadrant of a geometrical circle; also a dial made in lime, and a meridian wall in stone.”</p>
+<p>The only other account of any value is that by Hunter (from which we have already quoted), who accompanied the Agra Resident’s expedition to Ujjain in 1792-93. He briefly describes the instruments, and he states that Jai Singh determined the latitude of Ujjain to be 23° 10' N., and Hunter himself took considerable trouble in verifying this result, which he considered correct to the minute.1</p>
+<p>Ujjain, the Greenwich of India.</p>
+<p>0£pi&gt;f] of</p>
+<p>Ujjain (the the Greeks), or Avanti as it was often called, is mentioned in early Hindu astronomical works as situated on the prime meridian, and tradition also makes it the centre of astronomical learning in India.</p>
+<p>It is one of the most ancient astronomical centres in the world and even to the present day is regarded by the orthodox Hindu as the Greenwich of India. would, therefore not be inappropriate if Ujjain once more became the centre of Hindu astronomical learning.</p>
+<p>It is doubtful whether there ever was a fixed posi­ tion in ancient Ujjain which was considered as of zero longitude.</p>
+<p>Rather vaguely, the old city of Ujjainto the north of the present city— was m eant; or, it is just possible, that Jai Singh considered this point when he located his observatory to the south of the present city, and that the site of Jai Singh’s observatory is the<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">2</a></sup></p>
+<p>A G U ID E TO T H E O L D O B S E R V A T O R IE S traditional place—but this is doubtful.</p>
+<p>If a new obser­ vatory is to be located at Ujjain the plan to follow is to fix upon a suitable position and then determine its longitude and latitude.</p>
+<p>The map of the city and its environs in the larger volume should be of help : it gives the position of Jai Singh’s observatory as approxi­ mately 75° 46' east of Greenwich, and 23° 10' 16" north of the equator.</p>
+<p>4. Benares.</p>
+<p>Latitude</p>
+<p>25° 18' 24‘9 N</p>
+<p>Longitude.</p>
+<p>. 8 3 ° 0 ' 4 6 T " E of Greenwich</p>
+<p>Height above sea level.</p>
+<p>350 feet</p>
+<p>Magnetic declination</p>
+<p>E. 0° 45' (1919)</p>
+<p>Local time</p>
+<p>2 minutes 3 seconds before standard time</p>
+<p>The observatory is situated on the roof of the old part of the building known as the Manmandira, which was built by Man Singh, a Bajah of Amber who flourished at the beiiilining of the seventeenth century.</p>
+<p>(He died in A.D. 1614). This building is on the west bank of the Ganges, near the Mani Karnika ghat, and I f miles south-east by south from Queen’s College.</p>
+<p>The proper approach is from the river front, that from the city being through narrow, unsavoury alleys.</p>
+<p>“ Though not very architectural in its general appearance,” writes Fergusson,1 “ (it) has on the river face a balconied window, which is a fair and pleasing specimen of his (Man Singh’s) age.”</p>
+<p>i A History of Indian and Eastern Architecture, vol. ii, 178.</p>
+<p>* U til G e n e r a l Pl a n.<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">3</a></sup></p>
+<p>B E N A R E S</p>
+<p>On the roof of the Manmandira, as constructed by Man Singh, and a little over a century after it was built, Sawal Jai Singh of Jaipur placed the astronomical instruments that now form the observatory.</p>
+<p>Some time about the beginning of the nineteenth century the Manmandira appears to have been enlarged,1 and about the middle of the nineteenth century it was restored.</p>
+<p>The general plan of the roof of this part of the building (plate XIII) shows the larger Samrat Yantra (AA), the Narivalaya Yantra, the Chakra Yantra (CC), the Digaihsa Yantra (DD), and the smaller Samrat Yantra.</p>
+<p>On the east wall of AA is a double quadrant or Dakshinovritti Yantra, and to the south of A A is another Dakshinovritti Yantra, not shown in the plan.</p>
+<p>The Samrat Yantra (AA) is of the same type as those at the other observatories, and is the same size as that at Ujjain and the smaller one at Jaipur. Its height is 22 feet 33&gt;- inches, the edge of the gnomon is 39 feet 8£- inches long, and the radius of each quadrant is 9 feet inches.</p>
+<p>The edges of the gnomon and the quadrants are faced with sand-stone, and the gradua­ tions are carefully marked.</p>
+<p>On the quadrants every half-hour is marked by two inlaid metal discs, the one towards the north edge being inscribed in Indian characters, while the one on the south is in European figures.</p>
+<p>Each edge is also graduated into minutes<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">4</a></sup></p>
+<p>A G U ID E T O T H E O L D O B S E R V A T O R IE S and quarter minutes ; and also into degrees and tenths of a degree.</p>
+<p>The edges of the gnomon are graduated with the usual tangent scales.</p>
+<p>A comparison between a drawing made about 140 years ago (figure 67 in the larger volume) and a recent photograph shows that very little alteration has been made.</p>
+<p>On the east wall of the gnomon are two graduated quadrants, used as a Dakshinovritti Yantra or meridian instrument.</p>
+<p>Each quadrant has a radius of 10 feet 7 inches.</p>
+<p>The shadow of one of the pins (fixed at the top of each quadrant) gives the zenith distance at noon, and zenith distances of other heavenly bodies could be observed directly, by moving the eye along the appro­ priate quadrants. Under these quadrants is a platform (shown in the plan) for the observer.</p>
+<p>Apparently, in 1773, these quadrants were not in existence, but according to Pandit Bapu Deva Sastri they were there in 1865.</p>
+<p>The other Dakshinovritti Yantra is a self-contained instrument, consisting of a wall lying in the meridian, on the east face of which are two quadrants, each of 7 feet 9^ inches radius. Sir Robert Barker in 1777 stated that the quadrants were of different radii, the larger of which he judged to be 20 feet.</p>
+<p>If his description be correct, the instrument must have been entirely rebuilt later on, possibly when the Manmandira was added to.</p>
+<p>The smaller Samrat Yantra calls for little remark. It is 8 feet 3 inches high, and the radius of the quadrants is 3 feet 2 inches.</p>
+<p>If the early drawing is correct, the instrument has been moved from its original position.</p>
+<p>B E N A R E S</p>
+<p>The Narivalaya</p>
+<p>(' circular dial ’),</p>
+<p>Uttaradakshino Gola (north and south dial), is a cylindrical dial—the axis of the cylinder pointing north and south, and the northern and southern faces being parallel to, the plane of the equator.</p>
+<p>At the centre of each face, and at right angles to it, is a short iron style surrounded by two circles—the outer one (on the northern face) graduated in hours, etc., and the inner one in ghat is, etc.</p>
+<p>Besides serving as an ordinary dial the instru­ ment marks the equinoxes, since the northern face can only be used for sun observations when the sun is north of the equator.</p>
+<p>The inscription on the instrument reads</p>
+<p>“ Narivalaya Dakshin and Uttra Gola.</p>
+<p>The use of this instrument is to find whether the heavenly bodies are in the northern or southern hemisphere. It gives time also.”</p>
+<p>The</p>
+<p>Digamsa</p>
+<p>Yantra</p>
+<p>(‘ azimuth instrument ’), marked DD in the plan, is the large circular building at the east of the terrace.</p>
+<p>The exterior diameter is 31| feet, tire outer wall is 8 feet 4 inches high and the inner wall and central pillar are each 4 feet 2 inches high, and an iron rod fixed to the central pillar is of the same height as the outer wall.</p>
+<p>The tops of both walls were originally graduated into degrees, etc. ; and cross wires were stretched north to south and east to west on the outer wall.</p>
+<p>The use of the instrument is to measure azimuths or horizontal angles, but it is now of little practical use, owing to its being surrounded on all sides but one by buildings.</p>
+<p>To the south-east of the Digamsa Yantra there used to be another dial, whose diameter was G feet 2 inches. It was on a platform slightly higher than the terrace,</p>
+<p>A G U ID E T O T H E O L D O B S E R V A T O R IE S and approached by steps.</p>
+<p>At the present time there is no space to accommodate such an instrument and Campbell’s drawing of 1773 shows no such instrument. However, Williams mentioned that it had been excluded from Campbell’s drawings,1 and it was mentioned by Hunter in 1797 and by Pandit Bapu Deva Sastri in 1865.</p>
+<p>The Chakra Yantra is shown in the plan at CC. It is an equatorial, and was common to most mediaeval observatories.</p>
+<p>It consists of an iron circle (declina­ tion circle) 3 feet 7 inches in diameter, one inch thick and two broad, faced with brass, on which degrees and minutes are marked.</p>
+<p>The circle is fixed so that it can revolve round an axis parallel to the earth’s axis. At the southern extremity of this axis, and on the pillar which supports the instrument, is a graduated circle (hour circle) in the plane of the equator.</p>
+<p>There is no pointer for this hour circle, and, according to Hunter, there was none in 1797.</p>
+<p>Attached to the centre of the declination circle is a sighter, consisting of a hollow brass tube (figure 68), but this is comparatively new. Hunter w rote: “ Observations with this instrument cannot have admitted of much accuracy, as the index is not furnished with sights ; and the pin by which it is fixed to the centre of the circle is so prominent, that the eye cannot look along the index itself.”</p>
+<p>The sighting arrangement is fixed to the big circle by a pin, and this pin is fixed by a cotter or wedge, shaped roughly into some semblance of a horse’s head. In the section on the astrolabe it was stated that the<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">5</a></sup></p>
+<p>B &amp; N A R E S Arabs called such a wedge faras (‘ horse’), and that in mediaeval Europe it was generally made into some semblance of a horse’s head.</p>
+<p>“ Thorw which Pyn,” wrote Chaucer,* “ ther goth a litel wegge which that is cleped the hors that streyneth alle these parties to hepe.”</p>
+<p>There is evidence to show that the horse shaped design of the wedge was brought to India by the Muslims, and the example on the Chakra Yantra is interesting as evidence of the persistence of a tradi­ tional design, and in some degree as evidence of the ultimate source of the design of Jai Singh’s instruments.</p>
+<p>History.</p>
+<p>The Manmandira was built about the beginning of the seventeenth century.</p>
+<p>Campbell’s drawing of 1773, the Asiatic Society painting (circa 1791), Prinsep’s drawing of 1825, and recent photographs enable us, to some extent, to trace the additions and alterations made.</p>
+<p>The part of the facade that is directly under the observatory belongs to the oldest part of the build­ ing, and that part that has no balconied windows is comparatively new.</p>
+<p>The fine window on the extreme north of the building was given by Prinsep in his illus­ trations of Benares, and has been described by Fergusson and Havell.</p>
+<p>The astronomical instruments were added by Jai Singh about A.D. 1737.1 The date is not certain, and nearly every writer gives a different one.</p>
+<p>Sir Robert<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">6</a></sup><sup id="fnref:p78-2"><a class="footnote-ref" href="#fn:p78-2">7</a></sup> N&gt;sV^fry</p>
+<p>A G U ID E T O T H E O L D O B S E R V A T O R IE S Barker, who was almost a contemporary of Jai Singh,1 said that the observatory was built by Akbar ; Prinsep wrote : “ The building was converted into an observa­ tory by Jysing, A.D. 1680 ” and refers to a supposed description of it by Tavernier ;2 another writer gives A.D. 1693 and another 1700.</p>
+<p>Father Boudier who visited Benares in 1734 and made astronomical obser­ vations there makes no mention of the observatory. Jai Singh himself tells us that, in order to confirm the observations made at Delhi, he constructed instruments of the same kind at Jaipur, Mathura, Benares and Ujjain; and the Delhi observatory was probably built about 1724 ; that at Jaipur was built in 1734, and Williams’ date for the observatory at Benares, 1737, may be accepted.</p>
+<p>Early Descriptions.</p>
+<p>In A.D. 17773 Sir Bobert Barker, who was for a short time Commander-in-Chief in Bengal, published a description of the instruments, together with a perspec­ five drawing of the observatory as a whole, and detailed drawings of the Samrat Yantra, done by Lieutenant- Colonel Campbell, Chief Engineer of the Company’s service.</p>
+<p>This drawing shows that the main features of the observatory are the same to-day as they were nearly a century and a half ago.</p>
+<p>There are apparent differences, but some of them may be due to the nature of the drawing: e.g., the Narivalaya and the<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">8</a></sup><sup id="fnref:p79-2"><a class="footnote-ref" href="#fn:p79-2">9</a></sup><sup id="fnref:p79-3"><a class="footnote-ref" href="#fn:p79-3">10</a></sup></p>
+<p>B E N A R E S small Samrat appear to have been displaced slightly; the wall that supports the east quadrant is different in detail; there are no graduated quadrants on the east wall of the gnolnon; the edge of the plinth, on which the larger Samrat stands, has changed its alignment; and, in the drawing, no plinth at all is shown for the other instruments.</p>
+<p>From the notes of Williams and Hunter it appears that the drawing is somewhat incorrect, or, at any rate, misleading for the south-east corner of the terrace, for it shows no trace of the second Narivalaya described by them.</p>
+<p>Sir Robert Barker's account of the Benares obser­ vatory was of the nature of a communication to the Royal Society, London.</p>
+<p>Further information seems to have been asked for, and this was supplied by Mr. J. L. Williams of Benares in A.D. 1792, who recorded very careful measurements and added some interesting details as to the history of the place.</p>
+<p>He m ites: “ The area, or space comprising the whole of the buildings and instruments, called</p>
+<p>Hindoo, Maun-mundel; the cells and all the lower part of the area, were built many years ago, of which there remains no chronological account, by the Rajah Mansing, for the repose of holy men, and pilgrims, who came to perform their ablutions in the Ganges, on the bank of which the building stands.</p>
+<p>On the top of this the observatory was built, by the Rajah Jetsing, for observing the stars, and other heavenly bodies; it was begun in 17941 Sambat, and it is said was finished in two years.</p>
+<p>The Rajah died in 1800s<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">11</a></sup></p>
+<p>A G U ID E T O T H E O L D O B S E R V A T O R IE S Sambat.</p>
+<p>The design was drawn by Jaggernaut and executed under the direction of Sadashu Makajin; but the head workman was</p>
+<p>Mahon, the son of Mahon, a pot maker of Jepoor.”</p>
+<p>In 1799 Hunter gave a brief description of the obser­ vatory, supplementary to the previous accounts. speaks of the accuracy of Mr. Williams’ measurements and explains some of the terms used ; and clears up one or two other points.</p>
+<p>In 1848 Sir Joseph Hooker made excellent drawings of three of the instruments, and in his diary records1 that “ the observatory is still the most interesting object in Benares, although it is now dirty and ruinous, and the great stone instruments are rapidly crumbling away.”</p>
+<p>The only other descriptions it is here necessary to mention are those by Pandit Bapu Deva Sastri and Lala Chiman Lai.2</p>
+<p>Of previous restorations we know very little. Sherring states that the Brahmans “ were utterly' careless ” about preserving the instruments.</p>
+<p>According to Havell, the Manmandira was restored in the middle of the nineteenth century.</p>
+<p>In 1912 the present Maha­ raja of Jaipur ordered the complete restoration of the instruments.</p>
+<p>This work was very thoroughly done under the direction o' the court astronomer, Pandit Gokal Chand.</p>
+<p>The observatory at Benares has long' since ceased to be used for practical purposes.</p>
+<p>The Brahmans consulted by Williams in 1792 all agreed that it<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">12</a></sup><sup id="fnref:p81-2"><a class="footnote-ref" href="#fn:p81-2">13</a></sup><sup id="fnref:p81-3"><a class="footnote-ref" href="#fn:p81-3">14</a></sup></p>
+<p>B E N A R E S present situation, surrounded on most sides by buildings, is not ideal for astronomical purposes; and the instruments are, course, very crude compared with those in modern observatories.</p>
+<p>The value of the observatory is chiefly historical; it is a monument to one of the brightest intellects of India, and it illustrates a very interesting phase of the history of astronomy.</p>
+<p>It might have another value if advantage were taken, namely an educational one, for the demonstration of the elements of practical astronomy a better set of instruments could hardly be devised.</p>
+<p>But, apparently, astronomy is no longer studied at Benares, Ujjain and Jaipur.</p>
+<p>CHAPTER XI.</p>
+<p>H istorical Perspective.</p>
+<p>To enable us to place the material collected in its proper historical perspective it is necessary to survey briefly the development of astronomical science, as it affected Jai Singh’s work.</p>
+<p>Of Jai Singh’s theories wehavebut little information tradition has allotted to him the whole Ptolemaic theory, and possibly he accepted it without cpiestion, but he must have been acquainted with the teaching of Kepler, Galileo and Newton, for he possessed many European works.</p>
+<p>The topics he dealt with are outlined in the preface to the Zlj Muhammad Shahi.</p>
+<p>Principally he was concerned with the design of instruments and practical observation, with a view to the preparation of a catalogue of the stars, etc.</p>
+<p>His bent was practical, and he was particularly anxious to eliminate instru­ mental errors.</p>
+<p>These points have been illustrated in the foregoing chapters, which also have indicated, incidentally, the sources from which Jai Singh obtained his astro­ nomical notions and inspiration for his methods.</p>
+<p>There is not the slightest doubt as to the main influence that</p>
+<p>H IN D U A S T R O N O M Y directed his activities—it was that of the Muslim astronomers of the type of Ulugh Beg ; hut it is still popularly supposed that Jai Singh’s work was, princi­ pally, if not wholly, of Hindu origin, and previous writers have helped to strengthen the notion.</p>
+<p>Sir William Jones was one of the first to give this impres­ sion ; Hunter was also misleading in a negative way, and more recently Garrett’s (otherwise most excellent) book is also somewhat misleading on historical matters. It is necessary, therefore, not only to trace Jai Singh’s theory and practice back to their proper sources, but to examine the possible connexions between his work and the traditional Hindu theory and practice.</p>
+<p>For purposes of exposition it is convenient here to speak of the influence of three schools of astronomy (i) Hindu, (ii) Muslim and (iii) European.</p>
+<p>Jai Singh was, to some extent, in contact with all three, and it is a matter of considerable interest to determine the quality and quantity of their influence on him.</p>
+<p>Although he actually lived in the seventeenth and eighteenth centuries of our era, the influences that directed his activities were mediaeval : little advance had been made by the Hindu and Muslim schools for centuries, and the advances in Europe were too recent to be fully appreciated.</p>
+<p>Hindu Astronomy.1</p>
+<p>There is a certain amount of very interesting mytho­ logical astronomy recorded in the Vedas, but the earliest<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">15</a></sup></p>
+<p>A G U I D E T O T H E O L D O B S E R V A T O R I E S formal Hindu astronomical works are the Jyotisha Veddhga and the Surya Prajnapti, the latter of which exhibits a strange cosmography (with two suns, two moons, etc.1), while both have the crude elements of a scientific astronomy.</p>
+<p>These works are of considerable historical interest: they show little, if any, Greek influence.</p>
+<p>Soon after the beginning of the Christian era the traditional astronomical system in India was largely discarded, and the system in vogue in the Greek schools</p>
+<p>In the Pancha Sidwas imported and assimilated. dhdntika of Varaha Mihira we have, possibly, summaries of two western books— the PauU'na and Romaka Siddhantas, but, quite apart from this, there is abundant evidence to show, not only Greek influence, but, Greek domination.</p>
+<p>The representative Indian work, that exhibits the astronomy of this period, is the Surya Siddhdnta.</p>
+<p>In its original form this work was probably composed about A.D. 400, and the recension now in use about A.D. 1000.</p>
+<p>Since then very little attempt at advance has been made.</p>
+<p>The orthodox still accept the Surya Siddhdnta and similar works as authoritative.</p>
+<p>Such are the facts, but there has been an extra­ ordinary amount of misconception current.</p>
+<p>According to Hindu tradition the Surya Siddhdnta was composed some millions of years ago.2</p>
+<p>Badly, towards the end of the eighteenth century, considered that Indian astronomy had been founded on accurate observations made thousands of years before the Christian era.<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">16</a></sup></p>
+<p>Plate XV.<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">17</a></sup><sup id="fnref:p86-2"><a class="footnote-ref" href="#fn:p86-2">18</a></sup></p>
+<p>H IN D U A ST R O N O M Y Laplace, basing his arguments, on figures given by Bailly, decided that some 3,000 years B.C. the Indian astronomers had recorded observations of the planets correct to one second; Playfair1 supported Bailly’s views; Sir William Jones argued that correct obser­ vations must have been made as early as 1181 B.C.; and so on ; but, with the researches of Bentley, Colebrooke,</p>
+<p>Weber, Whitney, Thibaut and others, more correct views were introduced; and it has long been known that the figures used by Bailly are comparatively modern.</p>
+<p>Vedic astronomy is more poetical than exact, and it is of interest, apart from its poetic value,2 chiefly</p>
+<p>Certain scholars, e.g., as a subject of controversy. Tilak, Jacobi, Dikshit and others, argue, from rather vague astronomical premises, partly based on the texts, an extreme antiquity for the Yedic writings ; others do not accept their views.3</p>
+<p>The Vedic year was 12 months of 30 days each, with an occasional intercalary month, “ the thirteenth month fabricated of days and nights, having thirty members.” 4</p>
+<p>There is no indication of any definite cycle.</p>
+<p>The year was also divided into two equal courses or ay anas, a northern course or Uttar ay ana beginning at the winter solstice, and a southern course or Dakshina/yana beginning at the summer solstice.<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">19</a></sup><sup id="fnref:p87-2"><a class="footnote-ref" href="#fn:p87-2">20</a></sup></p>
+<p>A G U ID E TO T H E O LD O B SE R V A T O R IE S</p>
+<p>In the Rig Veda only two or three asterisms are mentioned but in later Vedic texts complete lists of the 27 or 28 nakshatras are given.1</p>
+<p>These early lists are headed by Krittilcd which marked, it is believed, the vernal equinox of the Vedic year ; and this is a founda­ tion, although not a very secure one, for Vedic chrono­</p>
+<p>If the vernal equinox was marked by Iirittikd, logy. and, if by Krittika the constellation of the Pleiades was meant, then the period of fixing this Was about 2350 B.C., when the vernal equinox was approximately of the same longitude as Alcyone (p Tauri), the brightest of the Pleiades.</p>
+<p>Other parts of the Vedic texts have also been used for the purpose of establishing their great antiquity e.g., Jacobi attempted to prove that the Vedic year commenced with the summer solstice.</p>
+<p>His arguments are based on the following somewhat doubtful rendering of a verse of the * Frog Hymn’:—</p>
+<p>“ Those leaders of rites observe the institutes of the gods, and disregard not the season of [the twelfth month]: as the year revolves and the rains return, then scorched and heated they obtain freedom.”</p>
+<p>Dikshit,2 from a passage of the Brahmanas (SB II, 1, 2 2“*), fixes the age of its composition at 3000 B.C. The words “ They (the Krittikas) do not move from the eastern quarter while the other nakshalras do move from the eastern quarter ” he takes to mean,<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">21</a></sup><sup id="fnref:p88-2"><a class="footnote-ref" href="#fn:p88-2">22</a></sup></p>
+<p>HINDU A S T R O N O M Y definitely, that the Pleiades were always on the equator; and he writes “ In my opinion the statement conclu­ sively proves that the passage was composed not later than 3000 B.C.”</p>
+<p>Many other similar interpretations have been striven after.</p>
+<p>In Vedic texts no definite mention is made of the planets, although much ingenuity has been exercised in interpreting the texts otherwise.</p>
+<p>There are possible references to eclipses, which Ludwig, with some skill, has attempted to identify.</p>
+<p>The Jyotislia Veddnga1 and the Suryaprajnapli con­ tain the earliest formal astronomical statements.</p>
+<p>The former introduces the five-year cycle of 1830 apparent solar days.</p>
+<p>The year was tropical in theory and con­ tained 366 apparent solar days, and was, therefore,</p>
+<p>There were 27 nakshatras, each sup­ much too long. posed to occupy -25— = 13| degrees of the ecliptic, and each nakshatra was considered to be divided into 124 equal divisions, or amsas.</p>
+<p>The five-year cycle appears to have commenced with the winter solstice, and Sravishtha is said to have marked the beginning of this cycle, and also the begin­ ning of the sun’s progress, and also the. winter solsticeall of which are in agreement.</p>
+<p>If Sravishtha is to be identified with /3, a, y and S Delphini (as it usually is), then it marked the winter solstice about B.C. 1100. But a list of nakshatras given in the text begins with Asvini, which is supposed to have marked the vernal equinox about the beginning of the Christian era.</p>
+<p>The<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">23</a></sup></p>
+<p>A G U ID E T O T H E O L D O B S E R V A T O R IE S Vedanga states that, during the northern progress of the sun, the days increase in length at an even rate of 1-57 minutes a day, or 4 hours 48 minutes in six months of 183 days1: the northern and southern progress are considered equal.</p>
+<p>The Surya'prajna'pti is a Jain treatise on astro­ nomy that is similar in many respects to the Jyotisha Vedanga.</p>
+<p>The Jainas held the old Indian idea of the heavenly bodies revolving round mount Meru, and, as a corollary to this, they conceived two suns, two moons and two sets of constellations.</p>
+<p>The five-year cycle began with the summer solstice, with the sun in Pushya, and Thibaut thought this was a correction, from actual observation, of the older Vedanga. Another point of difference was the employment of 28 nakshatras of unequal extent, and this altered, theoretically, the positions of the nakshatras — in some cases to a very considerable extent, and makes our estimations of the periods in which these works were composed very uncertain.</p>
+<p>The characteristics of this period are</p>
+<p>The five-year cycle, with a year of 366 days.</p>
+<p>The division of the ecliptic into 27 or 28 nakshatras.</p>
+<p>Equal daily change in the length of the day.</p>
+<p>Omission of any explicit reference to the planets.</p>
+<p>Varaha Mihira and others, about A.D. 550, made popular new ideas borrowed from the w est: they remodelled the Hindu astronomical system on Greek i An increase of 4J hours corresponds to a latitude of about 36° 38' N ., the obliquity being taken as 23 J degrees.</p>
+<p>For a greater obliquity it would be further north. .1v^y/</p>
+<p>H IN D U A ST R O N O M Y lines.</p>
+<p>The Greek names of the signs of the zodiac were adopted, and the seven-day week introduced; many Greek astrological terms and some Greek mathe­ matical terms were adopted without change.</p>
+<p>Practi­ cally all the Greek astronomical theories .were taught and the Yedahga astronomy was largely discarded. Varaha Mihira’s astrological works contain numerous Greek technical terms and show, unmistakably, Greek</p>
+<p>His great astronomical work, the Panchor influence. siddhdntika, consists of summaries of the Paitamaha, Vasishtha, Romaka, Paulisa1 * * * and Saura Siddhantas. “ The Siddhanta made by Paulisa is accurate, near to it is the Siddhanta proclaimed by Romaka, more accurate is Savitra and the two remaining ones are far</p>
+<p>The summary of the Paitamaha from the truth.” Siddhamta exhibits the teaching of the Vedanga stage but adds the epoch of 2 Saka (=A .D . 80).</p>
+<p>The Vasishtha Siddhanta appears to represent the transition stage.</p>
+<p>It alters the longest clay rule and introduces shadow calculations, and the lagna or ‘ rising sign 5 notion ; while the other three introduce, unequivocally, the Greek teaching.</p>
+<p>The main characteristics of the Romaka Siddhanta are—</p>
+<p>(a) A cycle of 2850=19x150 years, perhaps based on the Metonic cycle.</p>
+<p>(b) A year of 365d 5h 55m 12s, which is exactly the tropical year of Hipparchus.</p>
+<p>(c) The epoch of 427 Saka (= A . D. 505).</p>
+<p>(d) Omission of mention of epicycles.<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">24</a></sup></p>
+<p>A G U ID E T O T H E O L D O B S E R V A T O R IE S</p>
+<p>The Pauliia Siddhanta gives the elements of mathe­ matical astronomy and in particular introduces trigono­ metrical functions and a table of sines agreeing with Ptolemy’s table of chords.</p>
+<p>The Surya Siddhanta is probably the best known astronomical work of the Hindus.</p>
+<p>The several sections of the accepted text1 * * * relate to—</p>
+<p>1. The mean motions of the planets.</p>
+<p>2. The true places of the planets.</p>
+<p>3. The gnomon.</p>
+<p>4. Eclipses. 5. Planetary conjunctions.</p>
+<p>6. Asterisms.</p>
+<p>7. Heliacal risings and settings.</p>
+<p>8. Instruments.</p>
+<p>9. Time, Cos­ mogony.</p>
+<p>10. Astrology.</p>
+<p>The topics dealt with in most of the later Hindu works are fundamentally the same as those of the Surya Siddhanta, and the following notes apply, fairly generally, to all these works.</p>
+<p>The earth is considered as a fixed unsupported sphere, round which the other heavenly bodies revolve.</p>
+<p>Its diameter is given as 1,600 yojanas, and the distance of the moon as 51,570 yojanas, or roughly the same relative distance as Ptolemy gives radii of the earth).</p>
+<p>The distances of the other planets are calculated on the assumption that they move with equal velocities. The equation of the centre of a planet is calculated by assuming epicycles. A cycle of 4,320,000 years is employ­</p>
+<p>The precession of the equinoxes is explained as a sort of libration, within limits of 27 degrees east and<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">25</a></sup></p>
+<p>H IN D U A ST R O N O M Y west of a fixed position at a rate of 54 seconds a year; and the obliquity is generally reckoned at 24 degrees.</p>
+<p>A great many interesting topics must be omitted in this brief sketch of Hindu astronomical theory. Aryabhata taught that the earth rotated upon its axis, and a proper explanation of eclipses, but was not approved.</p>
+<p>The works of Brahmagupta and Bhaskara have considerable interest in matters of detail, but do not differ fundamentally from the Surya Siddhanta. Indeed, since the time of composition of this work there has been practically no alteration of fundamental importance in the Hindu theory.</p>
+<p>At the present time there are three schools of astro­ nomers : (i) The Saura-paksha, (ii) the Arya-paksha, (iii) the Brahma-paksha; and these only differ1 in matters of detail.</p>
+<p>For example, a distinctive feature is the length of the year2 employed.</p>
+<p>These are— (i) Saura-paksha year 365‘‘ 6h 12m 3G-56S.</p>
+<p>(ii) jrya paksha year 3G5d 611 * * V12™ 30&gt; (iii) Brahma-paksha year 365'1 6h 12™ 30-9153.</p>
+<p>The only instruments of practical utility for astro­ nomical purposes described in ancient Hindu works are the sun-dial consisting of a vertical gnomon, and the clepsydra.</p>
+<p>An armillary sphere is also described as an instrument for purposes of demonstration.</p>
+<p>The<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">26</a></sup><sup id="fnref:p93-2"><a class="footnote-ref" href="#fn:p93-2">27</a></sup></p>
+<p>A G U ID E TO T H E O LD O B SE R V A T O R IE S only Hindu instrument of any antiquity actually found is a clepsydra consisting of a metal bowl floating in a vessel filled with water.</p>
+<p>There is no trace of any early Hindu observatory.</p>
+<p>Muslim Astronomy.</p>
+<p>The Muslim astronomers frankly acknowledged their indebtedness to Greek writers.</p>
+<p>Indeed they were to some extent the direct successors of the Greeks in intellectual matters,1 and the historical problems of their astronomy are much less complicated than is the case with the Hindus.</p>
+<p>In the middle ages they were the foremost astronomers of the world.</p>
+<p>They accepted the ’ fundamental features of the Ptolemaic system of the universe.</p>
+<p>They were aware of the precession of the equinoxes, and discovered the slight movement of the apogee of the sun, and also they perceived the variation in the obliquity of the ecliptic.</p>
+<p>They dis­ cussed the possibility of the earth rotating on its own axis, but generally rejected the theory.</p>
+<p>They fully realised the necessity for methodical observation, and in practical astronomy, they excelled the Hindus and Europeans of their time.</p>
+<p>The first series of regular observations, with the aid of fairly accurate instruments, ajrpears to have been made at Gondeshapur, in the south-west of Persia, in the first years of the ninth century of our era.</p>
+<p>During the Califiate of al-Ma mun (A.D. 813—833), at the observa­ tory at Baghdad, all the fundamental elements of the<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">28</a></sup></p>
+<p>M U S L IM A S T R O N O M Y Almagest were verified—the obliquity of the ecliptic, the precession of the equinoxes, the length of the solar year, etc.</p>
+<p>A measurement of an arc of the meridian in the region of Palmyra was also carried out during the same period, and similar observations continued to be made throughout the Muslim world until the middle of the fifteenth century.</p>
+<p>The observatory at Cairo was founded in the tenth century, and the obser­ vations there were recorded in the ‘ Hakimid Tables.’ In Persia an observatory was founded, in A.D. 1074, at Naisabur, and there, in A.D. 1118, al-Khazini complied his ‘ Sanjaric Tables.’</p>
+<p>In 1259 a great observ­ atory was founded at Maragha in North-West Persia, and there</p>
+<p>Nasir al-Din-Tusi (mentioned</p>
+<p>Jai Singh), prepared his famous ‘ Ilkhanic Tables.’</p>
+<p>The practical view taken bv the Muslim astronomers led to attempts to improve the instruments in use, and to the design of others.</p>
+<p>With Ulugh Beg, the grandson of Tamerlane, the study of scientific astronomy throughout the Islamic world ceased.</p>
+<p>He founded a large observatory at Samarqand, to which he summoned such renowned astronomers as Jamshid al-Kashi (mentioned by Jai</p>
+<p>Kadi Zade, al-Raimi, ‘All al-Kusji, and others. He undertook a complete revision of the catalogue of the stars—based upon direct observation—and himself wrote a preface to the tables, a few months before he perished by an assassin’s hand.</p>
+<p>Jai Singh professedly followed Ulugh Beg in his astronomical work.</p>
+<p>The names of many Muslim astronomers of the middle ages, such as Ibn Slna or Avicenna, al-Blruni, Omar Khayyam and Averroes, are well known.</p>
+<p>A G U ID E T O T H E O L D O B S E R V A T O R IE S</p>
+<p>European Astronomy.</p>
+<p>In Europe, after the death of Ptolemy in the second century of our era, very little advance was made for a thousand years.</p>
+<p>The Christian church often opposed scientific enlightenment, and sometimes persecuted those who sought i t ; and the patristic writings contain the grossest of astronomical absurdities.</p>
+<p>But, about the thirteenth century, sounder opinions began to prevail, and in the early part of the sixteenth century Copernicus wrote his De Revolulionibus Orbium Coelestium. Tycho Brahe, Kepler, and Galileo preceded Jai Singh by about a century.</p>
+<p>Greenwich observatory was founded some forty years before that at Delhi. Newton’s Principia was written at the time of Jai Singh’s birth ; Huygens died a few years later ; Flam­ steed’s catalogue of stars was first printed in 1G88; Halley, in 1705, predicted the return of the comet named after him ; the aberration of light was discovered in 1727.</p>
+<p>Jai Singh succeeded to the Amber territory in 1699, and the Delhi observatory was built about 1724.</p>
+<p>The European instruments, at the beginning of the seventeenth century, were, in principle, much the same as those used by the Greeks and Arabs.</p>
+<p>Tycho Brahe1 (1546-1601) had several sextants and quadrants, parallacticum and armillary circles; Hevelius (1611- 1687) had a somewhat smaller battery of similar instru­ ments ; and Flamsteed (1646-1720) used a quadrant<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">29</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">30</a></sup> European Astronomy</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0069.jpg" alt="Page 69 of the scan: a picture, a plate or a page with little text." loading="lazy" width="546" height="861">
+<figcaption><strong>Scan page 69.</strong> Page 69 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 69–96 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Guide_to_the_Old_Observatories_at_Delhi;_Jaip.../nid=243781">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p70-1">
+<p>Dio a u s a Y a n t r a.</p>
+<p>E l e v a t io n on A . A.</p>
+<p>Ch a k r a Y a n t r a.</p>
+<p>f £ t T B E N A ltE S O B S E B V A T O U Y. LiUUudt &lt;W° IV'y-t'd" N.</p>
+<p>LvmjUudc &amp;3PQ' W l" K.</p>
+<p>K A M R A T M A N T U A.</p>
+<p>H cu o iix co o ia fh fo at tmc S urvcv of India O ffic e s , C alcutta,&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>Asiatic ResearchesV, 1799, p. 194 f.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>BENA1UES</p>
+<p>O B SE B Y A T O H Y. ^ ■o. No. £ 6 0 0 E JO H &lt; uojincocm*phed at the S u iv et op India O ppicep, C alcutta.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>Compare Campbell’s drawing (figure 67 in the larger volume)</p>
+<p>The latter is given in Banarcs Illustrated and Prinsep’s drawing. by a series of Drawings, by James Prinsep.</p>
+<p>There is also a large</p>
+<p>Daniell, entitled The Ohat, at painting of the Manmandira the Asiatic Society of Bengal. Calcutta.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>Phil, frana. Royal Soc. 1793, i- 45,&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>A Treatise on the Astrolabe, i, 14.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-2">
+<p>T h is is th e d a te g iv e n b y W illia m s, w h o, o n a ll p o in ts th a t ca n b e v e rifie d , is e x tre m e ly relia b le.&#160;<a class="footnote-backref" href="#fnref:p78-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>S ir R o b e r t B a r k e r liv e d fro m 1 7 2 9 -1 7 8 9 , a n d w e n t o u t t o In d ia in 1749, s ix y e a rs a fte r J a i S in g h ’ s d ea th.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-2">
+<p>T a v e r n ie r d ie d in 1689. th re e y e a rs a fte r J a i S in g h ’ s b irth.&#160;<a class="footnote-backref" href="#fnref:p79-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-3">
+<p>S ir R o b e r t B a rk e r le ft In d ia in</p>
+<p>1773.</p>
+<p>H is n o te s a n d th e d raw ingB w e re p r o b a b ly m a d e in 1772-7 3.&#160;<a class="footnote-backref" href="#fnref:p79-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>A .D . 1743.</p>
+<p>i A .D . 1737.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>never was used for any nice observations.”</p>
+<p>Its&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-2">
+<p>Himalayan Journals,</p>
+<p>1854,</p>
+<p>74— 77.&#160;<a class="footnote-backref" href="#fnref:p81-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-3">
+<p>S e e th e b ib lio g r a p h y o n p a g e 1)4.&#160;<a class="footnote-backref" href="#fnref:p81-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>T h e fo llo w in g n otes a tte m p t to g iv e , v e ry briefly , o n ly a fa ir n o tio n o f H in d u a stro n o m y.</p>
+<p>N o a tte m p t has been m a d o a t c o m ­ p leten ess.</p>
+<p>F o r fu rth er in fo rm a tio n referen ce sh ou ld b e m ad o t o m y History of Hindu Astronomy.&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>T h e a stro n o m ica l n otio n s o f th e early Christian writers were o fte n fa r m ore a b su rd.</p>
+<p>&gt; Surya Siddhdnta, i. 2-3.&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>[Skt.] . ig</p>
+<p>j^rp "igr iasSBESSMBT^</p>
+<p>jjc</p>
+<p>n6i</p>
+<p>&gt;» v i [Skt.] j*</p>
+<p>J p [Skt.] ! {​# ' J t f l g j , , *&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-2">
+<p>[Skt.] k i S frvjr</p>
+<p>ir [Skt.] ft BEN A 7? tfS [Skt.] K VA TO K Y.&#160;<a class="footnote-backref" href="#fnref:p86-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>Afterwards both Laplace and Playfair recanted.</p>
+<p>See my History of Hindu Astronomy, [Skt.]</p>
+<p>a Many of the&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-2">
+<p>astronomical ’ hymns of the</p>
+<p>Rig Veda are</p>
+<p>See my Hindu Astronomical Deities. exceedingly beautiful.</p>
+<p>[Skt.] 1919.</p>
+<p>See my History of Hindu Astronomy [Skt.] 32 and 86, where the extremely interesting views of Jacobi and Tilak are discussed,</p>
+<p>♦ fllharva Veda, X III, 3s,&#160;<a class="footnote-backref" href="#fnref:p87-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>Much has been written about the nakshatras or divisions of the ecliptic.</p>
+<p>They have been usually identified with certain constella­ tions, but recent researches seem to show that they were rather conceived as divisions of the ecliptic and not connected with parti­</p>
+<p>See my History of Hindu Astronomy, [Skt.] cular constellations.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-2">
+<p>Indian Antiquary, 1895, X X IV , p. 245,&#160;<a class="footnote-backref" href="#fnref:p88-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>Vedahga is the name of certain works, or classes of works, regarded as auxiliary to the Veda.</p>
+<p>They are generally considered »s_of a later date,&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Alblrunl writes (i, 153): “ Pauliia-Siddhanta, so called from Paulisa the Greek, from the city of Samtra, which I suppose to be Alexandria.”&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>Varaha Mihira’a summary of this work differs in some details from the text now in use, e.g., the length of the sidereal year in the</p>
+<p>works is : Old Surya Siddhanta 365d 6h two</p>
+<p>36s</p>
+<p>modem Surya Siddhanta 3G5d 61' 12™ SGmG5.</p>
+<p>The text now accepted possibly dates from about A. D. 1000, while the earlier limit for the original Surya Siddhanta is about A .D . 400.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Really the differentiation is a geographical one.</p>
+<p>The Surya Siddhanta is the standard authority in the greater part of India, but the first Arya-Siddhdrta is the authority in the Tamil and Malayalam countries of Southern India, while Brahmagupta i« followed in Gujarat, Rajputana and North-West India.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-2">
+<p>Theoretically, at least, the year is a sidereal one, but there is some vagueness, and there are no records of the methods by which the results were attained.&#160;<a class="footnote-backref" href="#fnref:p93-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>Possibly they owed something to India also.</p>
+<p>See my History of Hindu Astronomy, [Skt.]&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>of 3 feet and a sextant of 6 feet radius.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>See D r e v eb’s Tycho Brahe, xii, 3 1 5 II,&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="jaipur-observatory.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. Jaipur Observatory">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. Jaipur Observatory
+</div>
+</div>
+</a>
+<a href="european-astronomy.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. European Astronomy">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. European Astronomy
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

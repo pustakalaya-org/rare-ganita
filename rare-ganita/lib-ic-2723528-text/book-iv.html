@@ -1,0 +1,1406 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-2723528-text/book-iv.html">
+<link rel="prev" href="iv-discourse-on-the-chapter-of-the-summary.html">
+<link rel="next" href="corrigenda-etc.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. BOOK IV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-book-iv" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. BOOK IV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Expositor (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="risings-of-consciousness.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Risings of Consciousness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-discourse-on-the-chapter-of-the-summary.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IV - DISCOURSE ON THE CHAPTER OF THE SUMMARY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. BOOK IV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="book-iv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. BOOK IV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-book-iv" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 BOOK IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="corrigenda-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+CORRIGENDA, ETC.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-book-iv" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 BOOK IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-book-iv">Chapter 5: BOOK IV<a class="headerlink" href="#chapter-5-book-iv" title="Permanent link">&para;</a></h1>
+<h2 id="51-book-iv">5.1 BOOK IV<a class="headerlink" href="#51-book-iv" title="Permanent link">&para;</a></h2>
+<p>^ ^ ^ ™C ()U R S i:,O x 'I'HE C O M M E N T A R IA L C H A F fE J l pxplaining the Coramentarial</p>
+<p>?e chapter of the Summary.</p>
+<p>called Commentarial ?</p>
+<p>the meaning of the</p>
+<p>Vthe special doctrine</p>
+<p>'■’ing defined and ,'dett. niued becomes well determined.</p>
+<p>who cannot not;</p>
+<p>' .idhamma Pitaka, tl the Great together from the Common</p>
+<p>[■tlOj F ’■</p>
+<p>Elder.</p>
+<p>For</p>
+<p>,3il of his, who was harjpriU:’ - unable •' Summa,'</p>
+<p>.count hue jr 11</p>
+<p>• ■ account has been Great '</p>
+<p>the followin!</p>
+<p>k * n - j y is not the pr'^muce given:</p>
+<p>Abhidhamma. nor th*</p>
+<p>;; it is the pro^^^^’ ^ ^ the Bu'</p>
+<p>■leneralissimo of th '/^ amma, questiw,</p>
+<p>/-student, took him</p>
+<p>The Buddha uttered if' presene ■ Chapte</p>
+<p>-^ave ;i/ to that bhikkhu.</p>
+<p>How'^ One asv^a him, ‘ What states are moralP to .sa} which ido you mark as moral sta'tes ? remaining silent, he said, ‘ Have not 1, in the r</p>
+<p>,, of the sensuous states are moral ?</p>
+<p>When a moral thoug'</p>
+<p>ousness as divided realm arises ..</p>
+<p>^ shown moral consc<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">1</a></sup></p>
+<p>All that moral consciousness in the four planes he arranged point by point, group by group, cluster by cluster by that method; these are the moral states, etc., and gave it to him showing moral states, etc., by way of elucidation. ^ Herein in the four planes ’ means in the sensuous, material, immaterial realms and the unincluded.</p>
+<p>"Moral —f.e., such as the various kinds of contact, etc ,,‘ the.s^ ti e moM states,’ all these states, such as,c</p>
+<p>Jese planes are moral.</p>
+<p>But owing to the absent ties, the Blessed One said ness wherein ‘ sta ‘ consciousness 'is is said, the kir is implied, s '“</p>
+<p>J«ters, t associated states understooc.</p>
+<p>liould be associated sra with the consciousness.’</p>
+<p>The meaning of ai liable terms such as ‘ res</p>
+<p>^ class!- definition of pleasure, C tifm- &gt; be tested by the mer • ^ should and understood.</p>
+<p>method distinctive.</p>
+<p>'^tat is Among the triple^ 4 n 4. • there are these twf f ’ limited o liavc (1- 10) The ph to the twice-fiT refers five organs of ®</p>
+<p>^«se in de^.</p>
+<p>on the sense-objecta.</p>
+<p>concerning the five ^ ties of divisible into proceed only by natural law® and are undesired.</p>
+<p>JLWO ______________ ^nd-elements, the results of good and of bad 1 Bhs. § 1368.<sup id="fnref:p237-1"><a class="footnote-ref" href="#fn:p237-1">2</a></sup></p>
+<p>severally, arise in dependence on the heart-basi,s, ^^^Qhehrning the five varieties of sense-objects.</p>
+<p>They proceed by natural law immediately after visual and other sense cognition. (13) The element of mind-cognition, having no root-condi­ tions, being a result of gi)od conduct and accompanied by joy, proceeds by wa}'' of examination in the five doors, and by way of registration;'^</p>
+<p>^1*^ doors.</p>
+<p>It arises by natural law coacerning tb’ &gt;'</p>
+<p>varieties of limited objects, namely, sights, sounds, etc. ' (14,15) Th&lt;</p>
+<p>,ients of mind-cognition having no rootcouditions, be tultsof good and bad conduct severally, and accompa</p>
+<p>'itral feeling, arise by way of examina­ tion in the i</p>
+<p>'nd by way of registration in the six doors.</p>
+<p>The natural law concerning the six varieties of limited sense.</p>
+<p>Proceeding by way of rebirth they have object limited kamma, kamma-symbol, or tendenc</p>
+<p>; d during fife they proceed by way of'the subconscii muum, and at its end by way of decease they hav'</p>
+<p>ds as mental object,</p>
+<p>^ght risings of consciousness, results and with i f S pi jtions, arise by the aforesaid method concerning limited things only, by way of registration and by way of rebirth, subconscious continuum, and decease.</p>
+<p>‘^Inoperative^ mind-element arises in the five doors concerijjj^g the five varieties of sense-objects.</p>
+<p>' Inoperative element of mind-cognition, accom^"</p>
+<p>i®y|, and without root-cond-'</p>
+<p>'ses in concern limited also m 1 ^ mind-door ^ as are i mture, twf'nt^f 0 ^ i. .^s for Arahants.</p>
+<p>are the The neitb states "'ofC'</p>
+<p>spheres of infinite consciousness and of br [61- percept nor non-perception, becausift they arise raking as I'bject an attainment higher than themselves,<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">3</a></sup> take ‘ sublime objects.’^ [412] Path states and Fruition stat(E? from having Nibbana as object, take an ‘ immeasurable object.</p>
+<p>Eight states of consciousness dissociated from knowledge, four being moral, four inoperative, occurring to probationers, average persons, and Arahants, concerning such matters pf sense-experience as careless^ giving, reflection, hearing of the Dhamma, take at the time of occurrence limited objects; at the time of considering ■”</p>
+<p>" _ Jhiina, etc., when they are exceedingly fit for pract'</p>
+<p>ake sublime objects; at the time of considering the such as the de^nce-symbol, etc., they take an und object,</p>
+<p>Eou: states of consciousness associated w.</p>
+<p>immoral take limited objects at the time wher r ,he truth ] there is a being pleased with and dei, fifty-five stiitcs of sense-experience as implying</p>
+<p>[or fixed entity].</p>
+<p>In this way are they sublime in be time of occurrence by making the twenty-seven.</p>
+<p>.jects the object.</p>
+<p>And some time they may have olijects as at the time of occurrence with conceptua objects. The state of being limited, sublime, unde object should be known as of states which, when tv...</p>
+<p>ur, a dissociated from views by virtue of one’s being merely ,ple^' with and delighted at those said states, [limited, sublin'"&gt; conceptual] as object; of states associated with avers^®^ virtue of grief; of states associated with doubt by</p>
+<p>‘'ing at decision; of states accompanied by disti vai balance and calm.</p>
+<p>And of those [f te is able to arise making'</p>
+<p>mce they do not ha’ '''® meah,.,<sup id="fnref:p239-1"><a class="footnote-ref" href="#fn:p239-1">4</a></sup><sup id="fnref:p239-2"><a class="footnote-ref" href="#fn:p239-2">5</a></sup><sup id="fnref:p239-3"><a class="footnote-ref" href="#fn:p239-3">6</a></sup><sup id="fnref:p239-4"><a class="footnote-ref" href="#fn:p239-4">7</a></sup></p>
+<p>an immeasurable object of those eight fends of con­ sciousness associated with knowledge should be understood at the stage of adopticm [in Jhana], and when considering the transcendental state.</p>
+<p>But tl^at Fourth Jhana of Ilupa-consciousness, as moral and inoperative, is of twelve modes, as follows:— (1) every­ where a A’-antage-point; (2) space-device; (3) light device; (d) divine states; (5) respiration; [413] (G) varieties of potency; (7) supernormal hearing; (8) thought-reading; (9) knowledge of destiny according to kamma; (10) supernormal sight; (11) reminiscence of former lives; (12) knowledge of the future. Of these (1) is Fourth Jhana in the eight ‘ devices.’</p>
+<p>For ' 'iiiismuch as Fourth Jhana is the vantage-point for insight,</p>
+<p>&lt;erknowledge, cessation, the round of rebirth, it is called .erywhei'e a vantage-point.</p>
+<p>(2) and (3) are vantage-points for insight, superknowledge, and round of rebirth, not for cessation.</p>
+<p>(4) and (5) are vantage-points for insight and the round of rebirths, but not for superknowledge or cessation.</p>
+<p>In this connection the following are said to have an undefinable state as object:— tenfold device-Jhana because it arises with the device-concept as its object; the divine states of Fourth Jhana because they arise with the conception of a person as object; and breathing-exercise in Fourth Jhana because it arises with a symbol as object. The nuxles of jiotency of the Fourth Jhana have limited and sublime .states as objects.</p>
+<p>How 1</p>
+<p>When one makes the body dependent on the mind, being desirous of going by means of an invisible body, the potency bends the body b; the power of mind, inserts, places it in the sublime conscious­ ness; then there is an object of mind obtained by exercisethus there is a limited object, because the material body is the object.</p>
+<p>When one makes mind dependent on the body, being de.sirous cf going by means of a visible body, the potency bends mind by the power of body, inserts, places the basic jhana-consciousness in the material body; then the object of mind is obtained by exercise—thus from being the object of the sublime consciousne.ss it has a sublime object.</p>
+<p>feupernonnal hearing of the Fourth Jhana is certainly limited in object because it arises with sound as object.</p>
+<p>Knowledge of others’ thoughts has the limited, sublime, immeasurable for object.</p>
+<p>How?</p>
+<p>[4]4] It has a limited object at the time of one’s knowing the sense-realm thoughts of others, a sublime object at the time of knowing thoughts of the Rupa and Arupa realms, and an immeasurable object at the time of knowing the Path and Fruition.</p>
+<p>And here among average pe.?sons, etc., the average man does not know the Stream-winner’s thoughts, the Stream-winner does not know the Once-returner’s thoughts—-and so on up to the Arahant, who knows the thoughts of all beings.</p>
+<p>The person knows the thoughts of a lower person.</p>
+<p>Thus should this distinction be understood.</p>
+<p>Knowledge of the destiny of one’s actions has a limit object at the time of knorving action of the sensuous real^ and a sublime object at the time of knowing action of the Rupa and Arupa realms.</p>
+<p>Supernormal vision verily has a limited object from having a material object.</p>
+<p>Reminiscent knowledge of one’s former lives has limited, sublime, immeasurable, undefinable objects.</p>
+<p>How ?</p>
+<p>It has a limited object at the time of recollecting the aggr/egates of the sensuous realm, a sublime object at the time of recol­ lecting aggregates of the Ruj)a and Arupa realms, an immeasur­ able object at the time of recollecting the Path cultivated and the Fruition realized by self or others in the past.</p>
+<p>‘ The Buddhas in the past cultivated the Path, realized the Fruition, and entered Parinibbana by the element of Nibbana ’—-here also is an imrneasimable object from reflecting on the Path, .Fruition, and Nibbana of the Buddhas who have cut off the round of rebirths.</p>
+<p>It has an undefinable object when one is recollecting .such things as name, family, earth, sign, etc., in this way:— ‘ In the past there was the Buddha Vipassi; [415] he hadi^ the city Bandhumatl.</p>
+<p>His father was Lung Bandhuma, his mother was Bandhumati,’ and so on.^<sup id="fnref:p241-1"><a class="footnote-ref" href="#fn:p241-1">8</a></sup></p>
+<p>object at the time of knowing, e.g., ‘ in future this man will be born in the sensuous realm,’ and a sublime object at the time of knowing ‘ he will be born in the Rupa or Aruj)a realm,’ and an immeasurable object at the time of knowing ‘ he will cultivate the Path, reali;5e the Fruition, enter Parinib - bana by the element of Nibbtina,’ and an undefinable object at the time of knowing name and family in this way;—in future there will be the Buddha Metteyya, his father will be the Brahmin Subralima, and his mother will be the Brahmani Brahma vatid The Arupa realm and loss of the Intoxicants in Fourth tihana are to be discussed as they come in the Text. Mind-door-adverting accompanied by indifference is the precursor of all these classes of moral, immoral, and inoperative consciousness; its variety of objects should be understood by the method given in siich consciousness.</p>
+<p>But it certainly has a limited object at occurrence by virtue of determination being in the five doors.</p>
+<p>' Three- and four-fold Jhana of the Rupa realm,’^ etc., have undefinable objects owing to their occurring ivith the undefinable as limited, etc., for their object. For here Rupa realms arise in connection with the earth device, etc.; the sphere of infinite space arises in connection with space sepiarated from any one of the nine devices, and the sphere of nothingness arises in connection with the separation of Arupa consciousness. In the triplet of Path-object'"* the eight risings of conscious­ ness associated with knowledge described at the beginning [of this work] have the Path for object when probationers and adepts are themselves reflecting on the Path penetrated. But owing to not being co-existent with the Path they are not conditioned by it; they are dominantly influenced by the Path by virtue of object-dominance when they are reflecting whilepaying regard to the Path as penetrated by themselves. They should not be said to have the Path for object and for<sup id="fnref:p242-1"><a class="footnote-ref" href="#fn:p242-1">9</a></sup><sup id="fnref:p242-2"><a class="footnote-ref" href="#fn:p242-2">10</a></sup></p>
+<p>iiant influence when making any other, states than t t i^ i j the object of their thought.</p>
+<p>‘ The Four Ariyan I*aths ’ are certainly ‘ conditioned by the Path ’ owing to the existence of condition associated with the Path and called the Path. They are ‘ dOTuinautly influencfal by the Path ’ .sometimes by means of the dominant influence of co-existence at the time of cultivating the Path, energy [416] or inA^estigation being made the chief; but they should not be said to be sometime dominantly influenced by the Path at the time of making any other unspecified state in conational consciousne.ss the chief. ' The nine Jhanas, beginning with that w'hich is everywhere a vantage-point in the twelve kinds of the Fourth Jhana of the E,u])a realm, have not the Path for object, neither for condition nor for dominant iiifluence.</p>
+<p>Knowledge of the thoughts of others, of one’s former lives, of the future in the Fourth Jhana has the Path for object at the time of knowing the Path-consciousness of the Ariyans; but from not being co-existent with the Path it is not cf»nditioncd by it, and from not arising out of regard for the Path, it is not dominantly influenced by it.</p>
+<p>And Arhy ?</p>
+<p>Does such knowledge have no j'egard for the Path ?</p>
+<p>Nay, it is because of their bei.ng sublime. For all the world have regard for the king; but his parents do not have regard.</p>
+<p>For they do not rise from their seat .seeing him, do not raise their hands in homage; they call him just as when he was young.</p>
+<p>So these three kinds of know'ledge. because they themselves are sublime, have - no regard for the Path.</p>
+<p>The mind-door-adverting consciousness has the Path for object from being the precursor of reflection at th(' tune of reflecting on the Path of Ariyans; but from being not co-existent with it, it is not conditioned by the Path, and from not arising out of regard for it, it is not dominantly influenced by the Path.</p>
+<p>'Why does it not have regard 1</p>
+<p>Because it has itself no condition, being base and foolish.</p>
+<p>Thirs the whole, world has regard for the king, yet retainers, such as his hunch­ backs, dwarfs, and servants, from their own want of knowledge do not have regard like clever men.</p>
+<p>So this consciousness, becau.se itself has no condition, and is base and foolish, lias no regard for the Path.</p>
+<p>Moral thoughts, etc., dis.sociated knowledge, being void of knowledge, and having t h ^ ^tauscendental state for object, do not get to the state of having the Path for object, etc.; they have only the undefinable for object. [417] In the triplet of the past object^ the states of the .'S])here of infinite consciousness and that of neither perception nor non-perception, because they arise with the past attainment above for object certainly have the past only for object. ‘ There are no future objects without connection ’ means that assuredly an individual or separate consciousness is never known to have a future object.</p>
+<p>But surely, it may be said, does not knowledge for the future have a future object, and does not knowledge of others’ thoughts arise with a future object ?</p>
+<p>They certainly do.</p>
+<p>But this knowledge of the future and of others’ thoughts is never knowm as one separate consciousness; but, being taken vith the Fourth Jhana of the Rupa realm, is mixed with other sublime thoughts.</p>
+<p>Hence it has been said, ‘ there are no future objects without connection.’</p>
+<p>Ten cognitions, three; mind-elements, from arising about present sense-objects, etc., are known ‘ to have present objects. In the term ‘ ten states of consciousness,’ in the first place, eight have past objects when they occur with reference to kamma or a kamma-symbol at the time of taking conception among devas or men.</p>
+<p>And the same is true for the time of subconscious continuum and of decease also.</p>
+<p>But they take present objects at the time of taking conception wnth reference to the tendency-symbol, and subsequently at the time of subconscious continuum.</p>
+<p>Likewise when they occur by way of registration at the five doors.</p>
+<p>But they take past, future, or present objects when arising with reference to the object of apperceptions, which in the mind-door are past, future, or present objects.</p>
+<p>And the same with the element of mind-cognition which is a moral residtant, without root-conditions, and is accompanied Iry indifference.</p>
+<p>This is that&gt; case in the conception of such as are born-blind among men;<sup id="fnref:p244-1"><a class="footnote-ref" href="#fn:p244-1">11</a></sup><sup id="fnref:p244-2"><a class="footnote-ref" href="#fn:p244-2">12</a></sup></p>
+<p>has a present object by way of examining at the five doorV' also.</p>
+<p>This is the specific distinction here.</p>
+<p>But exaniining accompanied by joy has a present object by way of examining and registration at the five doors, and like the conditioned resultant has past, future, and present objects by virtue of registration at the mind-d®or.</p>
+<p>But examining with an immoral resultant, and accompanied by indifference, is similar in course to examining which is a moral resultant, and is accompanied by indifference.</p>
+<p>[418] For the former only arises to denizens of purgatory by way of rebirth, subconscious continuum, decease.</p>
+<p>This is the specific distinction here.</p>
+<p>The mind-door adverting, accom­ panied by joy, has a present object making laughter at the five sense-doors of Arahants, and has past, future, and present objects when occurring by virtue of causing laughter with reference to states differentiated as past, etc. In the phrase ‘ sensuous moral consciousness,’ etc., so far four states of consciousness associated with knowledge' have, as moral, past, future, and pre,-jent objects for probationers and average persons when these are contemplating the different kinds of past things such as aggregates, elements, sense-organs, and have undefinable objects at th(i moment when concepts and Nibbana are contemplated.</p>
+<p>And the same is true with states dissociated from knowledge.</p>
+<p>For there is no consideration of the Path, Fruition, and Nibbana by them.</p>
+<p>This is the specific distinction. In the phi’ase ‘ four risings of consciousness associated with opinions,’"'^ such states, as immoral, have past, present, future objects when taking pleasure and delight in, and perversely grasping such things, past, present, future, as aggregates, elements, sense-organs.</p>
+<p>They have undefinable objects when one takes pleasure and delight in, and perversely grasps the term-and-concept of ‘ person.’</p>
+<p>This is true also of risings dissociated with opinions; for it is not merely they which perversely seize. The ‘ two risings of consciousness associated with aversion ’’<sup id="fnref:p245-1"><a class="footnote-ref" href="#fn:p245-1">13</a></sup><sup id="fnref:p245-2"><a class="footnote-ref" href="#fn:p245-2">14</a></sup> ^»TEa^Spast, present, future objects in the case of persons grieved about things in time, and undefinable objects in the case of persons who are grieved about term-and-concept of such objects-in-tinie. The phrases, ‘ associated with doubt,’ and ‘ with distraction,’’ have past, future, present objects at occurrence owing to their not having reached decision in those states, and owing to excitement.</p>
+<p>The eight risings of consciousness with root-conditions, as inoperative, are similar in cjurse to moral states of consciousness.</p>
+<p>Mind-door-adverting accompanied by in­ difference has a present object at occurrence by way of deter­ mining, [419] and past, future, present, undefinable objects at the time of being the precursor to apperceptions having past, future, present objects; it has term-and-concept and Nibbana as object in the mind-door. These five, viz.,-that which is the basis of all, space-device, light-device, divine states, respiration-exercise, in the Jhana of the Eupa realm, different kinds of which have been men­ tioned, have an undefinable object.</p>
+<p>Variety of potency of the Fourth Jhana has a past object because of its arising with reference to the past basic Jhana-consciousness for one who , bends his mind by nteans of the body. There is a future object to those who are resolving on a future thing, as in the case of such elders as Mahakassapa on disposing of the Buddha’s relics.</p>
+<p>For Mahakassapa the Elder in depositing the Buddha’s relies made a resolve, ‘ For two hundred and eighteen years to come may these perfumes not dry up, these flowers not fade, these lamps not go out ’ f and all happened accordingly. Assagutta the Elder,^ seeing the clergy at the Vattaruya monastery eating dry food without curry, resolved: ‘ Daily may the pond before meals be tasty as milk curds ’ ; and it became as the taste of curds before meals and natural after meals.</p>
+<p>And there is a present object which arises with reference to the body, at the time of going by an invisible body making it dependent on t'he mind, [or<sup id="fnref:p246-1"><a class="footnote-ref" href="#fn:p246-1">15</a></sup><sup id="fnref:p246-2"><a class="footnote-ref" href="#fn:p246-2">16</a></sup> ^ .^ ^ ^ u pern orm al hearing of the Fourth Jhana has a preseilD-l^ ^^52L-^i2^5bject when it arises with reference to an actual sound. Knowledge of others’ thoughts of the Fourth Jliana has past and future objects for one who knows the thoughts of others within seven days in the past, within seven days in the future, but is unable to know them when seven days expire, because such knowdedge of others’ thoughts after seven days is the province of knowledge of the past and of the future.</p>
+<p>And it has a present object at the time of knowing the present.</p>
+<p>[420J This present is threefold: momentary, continuous, durational.</p>
+<p>Of these, that kind of state which has reached genesis, development, and disruption is the momentary present. That which is included in one or two continuous intervals is the continuous present.</p>
+<p>This is when an objecr does not at first become evident to one who goes to the light after having sat in darkness.</p>
+<p>The [material or immateriaP] continuity which occurs until it becomes manifest should be understood as one, or two continuous intervals.</p>
+<p>Matter also is not manifest at once to one who enters a room after having walked in the light.</p>
+<p>The [material or iimuateriaP] continuity which occurs until that is manifest should be known as one or two con­ tinuous intervals.</p>
+<p>And to one who stands afar, and who nevertheless sees the change in the hands of dyers, and in the reverberation of bells, drums, etc., the [material or hnmateriaP] continuity which occurs until the sound is heard should be known as one or two continuous intervals, fcio say the reciters of the Majjhima-Kikaya. Bit the reciters of the Sarnyutta-Nikaya,- saying that there are two distinct continuities:— (1) the material continui ty is when the ripples of the w'ater stepped into by one crossing to the bank have not settled dowm, or when, after a journey the heat of the body has not subsided, or when to one coming out of the glare into a room, the gloom is not yet dispelled, or when after being occupied with religious exercise in a room, one looks out of the window during the day and the qui^ ering<sup id="fnref:p247-1"><a class="footnote-ref" href="#fn:p247-1">17</a></sup></p>
+<p>are immaterial continuity— maintain l;hat b o tlO -L j continuous present. And the kind of state limited by one existence is called the durational present, concerning which it was said [by the Blessed One] in the Bhaddekaratta Butta:— ‘ Friend, the mind and asso(hated ideas that there are, are both called present; in just that present,” consciousness is bound with passionate desire.</p>
+<p>Because of consciousness being so bound, mind takes delight in the present.</p>
+<p>So delighting it is drawn into present things.’^</p>
+<p>[421] The continuous present is accepted in the Commentaries; the durational present, in the Buttas.</p>
+<p>Of the three presents some say that the momentary present is the object of knowledge of others’ thoughts.</p>
+<p>Why ?</p>
+<p>Because in a person with potency and another person a thought will arise simultaneously. And this is the simile:— just as a handful of flowers is thrown into the air, one flower-cluster is sure to pierce another, stalk by stalk, so I know another’s mind.</p>
+<p>Thus when people’s minds are considered as a group, mind of one is sure to be pierced by another mind at the moment of genkis, develop­ ment, or disruption.</p>
+<p>But this has been rejected in the Commentaries as improper, owing to the absence of co­ incidence in both minds by which one reflects and knows when reflecting even for a hundred and a thousand years, and owing to faultiness in reaching the state of a variety of objects. And the continuous and the durational present should be known as the object of knowledge of others’ thoughts. Of these two, all that consciousness which is another person’s at the time of having the measure of two or tlrree apperceptional processes by virtue of the past and future from the existing apperceptional process is called the continuous present. The saying in the Commentary, that present time should be shown by mean.s of an apperceptional interval has been well sa,id.</p>
+<p>Wherein this is the explanation: a person of potency desirous of knowing another’s mind reflects.</p>
+<p>The mind-tloor-adverting consciousness, making the momentary<sup id="fnref:p248-1"><a class="footnote-ref" href="#fn:p248-1">18</a></sup> ^^■^^^^bsequently there takes place four or five apperceptions, the last of which is the potency-consciousness.^</p>
+<p>The retnaining [third and fourth apperceptions] are of sensuous-realnj con­ sciousness.</p>
+<p>Of all these that which has ceased is the object, but the others have not different objects; and why ?</p>
+<p>Because they have a present object by virtue of present time.</p>
+<p>When there is oneness of object, of all apperceptions the potency-consciousness knows the mind of another, but the others do not.</p>
+<p>As in the eye-door visual cognition only sees the visible object and other cognition, such as adverting does not see it, so this knowledge of others’ thoughts has a present thought by virtue of continuous present and present time.</p>
+<p>[422] Or, because the continuous present also falls into present time only, therefore by virtue of present time only this knowledge of others’ thoughts should be known as having a present object. Knowledge of one’s former lives of the .Fourth Jhana has an undefinable object in the recollection of name and family, and in the consideration of Nibbana and syxnbol; it has a past object in the remaining time.</p>
+<p>Knowledge of the destiny of one’s actions of the .Foirrth Jhana has a past object.</p>
+<p>There­ in although knowledge of former lives and of others’ thoughts also have past objects, yet of them the past aggregates of the former lives and name and family which are bound with the aggregates are not known as object.</p>
+<p>Indeed, this knowledge of former lives in these past aggregates and states bound therewith is similar in course to omniscience.</p>
+<p>And of the other knowledge the thought past the limit of seven days is the object.</p>
+<p>For it does not know another aggregate or what is bound with aggregate.</p>
+<p>But it is said to have the Path for object by way of explanation from having as object the mind associated with the Path.</p>
+<p>And only the past volition of knowledge of the destiny of one’s actions is the object.</p>
+<p>This should be known as the specific distinction. This herein is the method of the Commentary.</p>
+<p>Yet because it</p>
+<p>^ I.e., Rapa-consciousnesa.— Ed.</p>
+<p>in the PatOidna: ‘ The moral aggregates are the cause by way of object; causal relation of the knowledge of the varieties of potency, of others’ thoughts, of former lives, of the destiny of actions, of the future,’ therefore the four aggregates are the object of knowledge of others’ thoughts and of the destiny of actions.</p>
+<p>There also of this last knowledge moralities and immoralities are the object.</p>
+<p>SupernoKual vision of the Fourth Jhana has a present object from having for object an actual form or coIoak.</p>
+<p>Knowledge of the future of the Fourth Jhana has a futm'e object, and indeed in the future aggregate and aggregatebound is similar in course to omniscient-like knowledge of former lives.</p>
+<p>Of them although knowledge of others’ thoughts has a future object, it make.s only the thought arising within seven days the object.</p>
+<p>[4J3] This knowledge of the fubiure takes for object the arising thought, aggi'egates, states boimd with aggregates, for one hundred thousand cosmic periods in the future.</p>
+<p>The ‘ threefold and fourfold Jhana of the Eupa realm,’^ because they do not arise with reference to even a single thing in the past, future, or present, have verily an undefinable object.</p>
+<p>In the ‘ personal ’ triplet,^ as that state which is bound to the controlling facuit)'- is subjective-personal, even though, in ancJher person’s continuity it would be called external, so the [given] state is not in any way personal w hen not bound to the controlling faculty and external to matter and to Nibbana. Hence it is said to be external because there is no way of explaining it as subjective-personal, and noc because the sub­ jective-personal just doe.s not come to pass.</p>
+<p>And in this triplet of the ‘ personal object,’^ it is with reference to just tliif, not coming to pass of the subjective-personal that the state of having an external object is mentioned.</p>
+<p>The phrase ‘ the sphere of nothingness has an undefinable and also a personal object is said without actpiiescence in the personal,<sup id="fnref:p250-1"><a class="footnote-ref" href="#fn:p250-1">19</a></sup><sup id="fnref:p250-2"><a class="footnote-ref" href="#fn:p250-2">20</a></sup><sup id="fnref:p250-3"><a class="footnote-ref" href="#fn:p250-3">21</a></sup> ef% naI, or personal-externa I state of the object of the s p h ^ j j %jj^.^;^f^^othingness merely because the personal state has ceased. Therein not only the Jliana of the sphere of nothingness has an undefinable object, but also its adverting, its access-thoughts, its object-reconsidering thoughts, its immoral thoughts, proceeding by way of enjoying its object, have undefinable objects.</p>
+<p>But all these are named along with it, helice they have not been taken separately.</p>
+<p>How, then, are they taken ? This sphere of nothingness, and that consciousness which, as its - precursor, arises and proceeds by Avay of adverting, access, etc., should have one object together with it.</p>
+<p>All that conscious­ ness is said to have an undefina ble object, because [iirstiy j the undefinable state of the object is granted by such a method as this; ‘ Boinetimes these risings of consciousness said, in the triplet of the “ past object,” to be the moral consciousness in the realm of sense, the immoral consciousness, the nine states of consciousness as inoperative, the fourth Jhana of the Rupa realm may not be said to have even a past object,’ and [secondly] because it is explicitly stated thus; ‘ Of the sphere of nothingness the sphere itself, the four unincluded , Paths and the four Fruitions—these states have an undefinable past object.’</p>
+<p>[424] Now because the undefinableness of the object of the moral consciousness in the realm of' sense, etc., has been mentioned above in the triplet of the ‘ past object’^ with reference to their hadng one object together with, the sphere of nothingness, therefore this last Jhana, though spoken of in the triplet of the personal object as single, shows, here also, the undefinableness of the object of the moral consciousness in the realm of sense, etc.^</p>
+<p>For, is there any obstacle to these states of consciousness, which have one object, together with that Jhana, in having an undefinable object ?</p>
+<p>It is in this way, when this Jhana is mentioned, that the adverting and other states are implied. The rest herein is plain in meaning from the Pali.</p>
+<p>But in the classification according to object, these [two] Jhana-<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">22</a></sup> spheres; infinite consciousness and neither perception nor Tion-percei&gt;tion, should be considered as having a personal object because they jiroceed as moral, resultant, inoperative, with reference to the [next] lower attainment of the six geneses of consciousness, bound up ivith their own continuity. Among them the inoperative sphere of infinite apace is the object only of the inoperative sphere of infinite consciousness and not of the other [moral, resultant sphere of infinite con­ sciousness].</p>
+<p>Why 1</p>
+<p>Because of the absence of a moral resultant sphere of infinite consciousness to one endowed with the inoperative sphere of infinite space.</p>
+<p>But the moral sphere of infinite space is the object of the threefold sphere of infinite consciousness, moral, resultant, and inoperative And why ?</p>
+<p>Because of the arising and becoming of the three­ fold sphere of infinite consciousness above that of the infinite space of one who has produced it. And the resultant sphere of infinite space is not the object of any thought of the sphere of infinite consciousness; and why ?</p>
+<p>Because of the thought not being brought forward after rising from the resultant. And the same with making the sphere of nothingness, moral and inoperative the object of that of neither perception nor non-perception. All the tlijeefold and fourfold Jhanas of the Rupa realm, etc., should, be considered as having an external object, because they proceed with reference to external earth and other ‘ devices ’ (hisina) external to the subjective-personal. connection with the passage ‘ all sensuous, moral, immoral, unmoral states, the Fourth Jhana of the Rupa-realm ^ . .. four states of consciousness associated with knowledge as moral, have personal objects for one who is reflecting on his own body and mind,” external objects for one who is reflecting on another’s body and mind, or is reflecting on concepts and Nibbana, and subjective-external objects for one who is reflecting on both.</p>
+<p>The same method should be understood in the case of states of consciousness dissociated with know­ ledge,</p>
+<p>In none of these is there reflection on Nibbana [425].<sup id="fnref:p252-1"><a class="footnote-ref" href="#fn:p252-1">23</a></sup><sup id="fnref:p252-2"><a class="footnote-ref" href="#fn:p252-2">24</a></sup></p>
+<p>risings of conscioupiiess associated with dogniati^-*—^ immoral have personal objects when [the conscious sub­ ject] is -enjoying, taking delight in, and wTongly handling [the idea of] his own body and mind, external objects when [the idea of] body and mind of another are so enjoyed, etc.; or mafjer, ‘ device,’ etc., not bound up ^'ith the c(imtrolling facultj^; and subjective-e.xternal objects when enjoying, etc., both.</p>
+<p>And the same method should be understood when the states of consciousness are dissociated with dogmatism, li’or here there is no wTong handling.</p>
+<p>‘ Two • states associated with aversion have personal objects when the subject is depressed about his own body and mind, external objects when depressed about another’s body and mind, or matter, concepts, etc., not bound up Avith controlling faculty, and subjective-external objects when depressed about both.</p>
+<p>‘ States associated with perplexity anci excitement should be considered as having a personal object; proceeding by way of doubting and wavering among those different Icinds already mentioned. Thirteen risings of consciousness, to wit, twice five [son.5e-1 cognitions and three mental elements, have a personal object when proceeding with reference to their own material quali­ ties, etc., and an external object when the qualities of another are concerned, .md a subjective-external object when con­ cerned with both.</p>
+<p>The element of mind-cognition without root-conditions and accompanied by joy has a personal object when proceeding with reference to its OAAm five material states, etc., by examining, registration at the five doors and to other personal sensuous states by way of registration at the mind-door; it has an external object when proceeding with reference to the states of another person, and a subjective-personal object when referring to both.</p>
+<p>The same is valid for the twofold element of mind-cognition without root-conditions, a resultant and accompanied by indifference.</p>
+<p>It is only those [two classes of consciousness] which proceed in happy destiny<sup id="fnref:p253-1"><a class="footnote-ref" href="#fn:p253-1">25</a></sup></p>
+<p>destiny by way of reoonception, subconscious confmuum, and decease in actions classed as personal, etc. The eight main classes of resultant consciousness are similar in course to these two, but do not proceed solely as examining; they proceed in a happy rebixth by reconception, subconscious continuum, and decease. Inoperative consciousness without root-conditions accom­ panied by joy has a personal object when so proceeding as to cause mirth in connection with the subject’s own material qualities, etc., at the five sense-doors, [426] an external object when proceeding similarly in connection with those of another; further, it has a personal object when proceeding so as to cause mirth in the Tathagata in connection with Ids own kainma, such as his actions when he was the youth Jotipala, the king Makhadeva, the ascetic Kanha,' an external object when proceedi]ig in connection with such actions as those of the queen Mallika,^ the minister Santati,'^ the flower-seller vSumana,’ and a subjective-external object when proceeding in both such connections. The element of mind-cognition without root-conditions, inoperative and accompanied by indifference, has a j&gt;ersonal object when proceeding as determining at the five doors, and as adverting at the mind-door.</p>
+<p>The eight main classes of inoperative consciousness are similar in the above-named respect to the moral consciousness.</p>
+<p>.But only these eight arise in .Arahants; the moral eight arise in probationers and average jiersons.</p>
+<p>To this extent is there any difference. The five Jhanas, having in the way above-stated a vantage-point everywhere in Fourth Jhaua, come also into this triplet, for in device, concept, symbol they have external objects. The variety of potency of the Fourth Jhaua has a personal object because it makes one’s own body and mind the object at the time of bending the mind by body, or body by mind, and at the time of itself creating forms such as a child’s; has an external object at the time of manifesting externally<sup id="fnref:p254-1"><a class="footnote-ref" href="#fn:p254-1">26</a></sup></p>
+<p>and horses and the like; and has a sub]active-extenk?-^ ^ ob ject at procedure, sometimes personal, sometimes external. Supernormal hearing of the Fourth Jhana has a personal object at the time of hearing its own internal sound and an external object at the time of hearing the sound of others, and a subjective-external object b}’- way of (combining.) both. Knowledge of others’ thoughts of the Fourth Jhana has an external object because it has others’ thoughts for object; but there is no need for it to know its own thought.</p>
+<p>Know­ ledge of one’s former lives of the Fourth Jhana has a personal object when there is a recollecting of one’s own individuality,^ an external object wdien another’s individuality is remernbered, or matter not bound up with controlling faculty or the three concepts, and a subjective-external object when remembering in both ways. [427] Supernormal sight in Fourth Jhana has a personal object when anything is seen inw^ardly, an external object when seeing in the ordinary way, and a subjective-external object when seeing in both ways. Awareness of the future in Fourth Jhana has a j^ersonal object when there is a recollecting of one’s own future in­ dividuality, an external object when another’s future individuglity'is recollected, or matter not bound up with con­ trolling faculty, and a subjective-external object wiien recol­ lecting in both ways. The reason why the sphere of nf)thingness has an undefinable object has been dealt with above. In the exposition of the root-condition group,^ the root-conditions are first shown: ‘ There are three moral condi­ tions ’ ; then their genesis is shown; ‘ They arise in the four moral planes.’</p>
+<p>In this way the explaining of the other groups should be understood. In ‘ where two or three Intoxicants arise together the co­ origin of the Intoxicants in three wnys should be understood. Therein, the Intoxicant of sensuality arises in one state of<sup id="fnref:p255-1"><a class="footnote-ref" href="#fn:p255-1">27</a></sup><sup id="fnref:p255-2"><a class="footnote-ref" href="#fn:p255-2">28</a></sup> ^"^^i^cioiisness in two ways; by virtue of ignorance in the four dissociated from view's, and, together with the Intoxicants of views and of ignorance, in those associated with views. The Intoxicant of existence arises in one state of consciousness in one way: together with the Intoxicant of ignorance in the four dissociated from views.</p>
+<p>And as in this expression the CO-origin of Intoxicants is understood, so in ‘ where two or three Fetters arise together ’ the co-origin of Fetters may be tenfold. Herein, ' sensual lust arises in one state of consciousness in four ways; ‘ aversion ’ in three ways; ‘ conceit ’ in one w'ay; ‘ doubt, and lust for existence ’ arise in one state of conscious­ ness likewise in one way.</p>
+<p>How ?</p>
+<p>Sensual lust arises in one state of consciousness in four v,'ays—with the Fetters of con­ ceit and of ignorance, of views and of ignorance, of observance ‘of rule and ritual and of ignorance, and of ignorance aloin. Aversion arises in one state of consciousness in three w^ays, with that' Fetters of em’y and of ignorance, of meanness and of ignorance, of ignorance alone.</p>
+<p>Conceit arises in one state of consciousness in one way with the Fetters of lust for exist­ ence and of ignorance.</p>
+<p>[128] And doubt also; for it arises. with the Fetter of ignorance.</p>
+<p>And the same with lust for existence.</p>
+<p>Thus here two or three fetters arise together in one state of consciousnes.s. dVnd in the Hindrance-group^ also in that expression which has been said thus, ‘ where two or three Hindrances arise together ’ the co-origin of Hindrances in eight ways should be understood.</p>
+<p>For among them ‘ sensual desire ’ arises in one state of consciousness in two ways, ' ill-will ’ in four ways, ‘ excitement ’ in one W'ay, ‘ doubt ’ also in one way.</p>
+<p>How' % Sensual desire arises in one state of consciousness in two ways, with the Hindrances of excitement and of ignorance in classes of aut6matic consciousness and with the Hindrances of sloth-torpor, of excitement, and of ignorance in voluntary con­</p>
+<p>Because it is possible for even four Hindrances^ to ^^■^4me together in one state of consciousness.</p>
+<p>‘ 111-will ’ arise.s in one state, of consciousness in four ways, with the Hindrances of excitement and of ignorance in automatic consciousness; of sloth-torpor, of excitement and of ignorance in non-automatic consciousness; of excitement, of worr&gt;, and of ignorance in automatic; and of sloth-torpor, of excitement, of worry, and of ignorance in non-automatic consciousness. And ‘ excitement ’ arises in one way with m e r e l y the Hindrance of ignorance.</p>
+<p>' Doubt ’ arises together with the Hindrances of excitement and of ignorance. In the eorruptioA-group,^ in the expression/ where two or three C'orniptions arise together,’ in various places two or three Corruptions arise together with other Corruptions. Why ?</p>
+<p>Because of the non-production of just two or three Corruptions in a single state of consciousness.</p>
+<p>Herein the co­ origin of the Corruptions is in ten ways.</p>
+<p>Bor among them ‘ areed ’ arises in one state of consciousness in six ways, ‘ aversion ’ in two ways, = delusion ’ also in two ways, xlow ? Greed arises in one state of consciousness in six ways,—-with delusion, excitement, shamelessness, recklessness of blame m automatic consciousness and in that dissociated from iews, with delusion, sloth, excitement, shamelessness, fearlessness of blame in the non-automatic; with delusion, conceit, excite­ ment, shamelessness, fearlessness of blame in the automatic; with delusion, conceit, sloth, excitement, shamelessness, fearlessness of blame in the non-automatic; with delusion, excitement, dogmatism, shamelessness, recklessness of blame in the consciousness associated with dogmatism and auto­ matic; and with delusion, dogmatism, sloth, excitement, shamelessness, recklessness of blame in the non-automatic. And ‘ aversion ’ arises in two ways with delusion, excitement, shamelessness, recklessness of blame in the automatic; and with delusion, sloth,'“excitement, shamelessness, reckless­ ness of blame in the non-automatic.</p>
+<p>And ‘ delusion ’ arises in two ways with doubt, excitement, shamelessness, reckless-<sup id="fnref:p257-1"><a class="footnote-ref" href="#fn:p257-1">29</a></sup></p>
+<p>blame in the doubt-associated; and with excitement, shamelessness, recklessness of blame in the excitementassociated. The rest everywhere is evident in meaning. End of the explanation of the Gommentarial Chapter of the Expositfir, the Commentary on the Compendium of States.</p>
+<p>Hither the Master of the world attained</p>
+<p>E.xpounding the fair Dhammasahgaui,</p>
+<p>Dividing it according to the names;— iMind, Matter, Exposition, Summary.</p>
+<p>But the interpreting thereof, which I</p>
+<p>Began by comprehension of the Truths</p>
+<p>Of Abhidhamma, is completed now</p>
+<p>And is by name called AtthasalinI,</p>
+<p>Revealing truths not incompatible.</p>
+<p>Through the same merit which I have attained,</p>
+<p>Who fashioned it in nine and thirty texts</p>
+<p>Of recitations, -that the holy Law</p>
+<p>May long abide, let all men understand</p>
+<p>The Law that bringeth blessing by' the grace</p>
+<p>Of the La w’s King, and let them thus attain</p>
+<p>Thro’ pure and happy life Nibbana’s bliss</p>
+<p>Ineffable, from bears and sorrow free.</p>
+<p>Forever may the Law abide, by all</p>
+<p>Revered ! May rain in its due season fall!</p>
+<p>As good kings guarded all mankind of old,</p>
+<p>May the king guard mankind as his own son ! This Commentary, called the Expositor on the (Jompendium OP States, was made by the Elder, in whom are grouped to­ a (jreut grammarian, gifted icilh sweetness of S'peecli, fuQ virtues of sweetness, nobleness, issuing from the bliss burn of the perfection of Ms acts, an ummring speaker like BakkCs thsmlerholt not missing Us mark, most excellent of speakers, a great poet, who is the ornament of the lineage of Elders resident at the Great Minster who are lamps in the lineage of the' Elders, of well- islahlished intelligence in the Law surpassing h uman law, and who is attended by analytical knowledge and ado7-ned with such virtues as the sixfold super-knoidedge, whose wisdo^n is very extensive and pure, who bears the name B todhaghosa given him by the Elders.</p>
+<p>While Buddha, the great na^ne of the great Sage,</p>
+<p>Pure-minded world-chief, in the world abides,</p>
+<p>So lo7ig may this hook live and show the v:ay</p>
+<p>Of wisdom’s purity to noble sons</p>
+<p>Who seek for liberatio7i frotn the world.</p>
+<p>By grace of this, the book I tvrote.</p>
+<p>Into MeUeyya's presence am I come.</p>
+<p>Within the Refuges established</p>
+<p>Upon the Sdsana I take my stand.</p>
+<p>May mother, father, teachers, they who loish me well</p>
+<p>.4 nd they who do nrU, give tne hajrpy thanks</p>
+<p>And long safeguard the merit 1 have won E</p>
+<p>May there be success !</p>
+<p>May there be ’welfare !​<sup id="fnref:p259-1"><a class="footnote-ref" href="#fn:p259-1">30</a></sup></p>
+<p>L—PEOPEE NAMES Abbhuta, 33</p>
+<p>I B h a m k a c c h a , 401 A b h id h a m m a , 2, 0, U , 21, 23, 26,</p>
+<p>B r a h m a , 18, 74, 262</p>
+<p>Great, 213</p>
+<p>35, 37, 38, 519 aeven books of. 5, 23 voice. 7 introduction to, A(),-i'i f.</p>
+<p>B r a h m a ja la S u t t a , 23, 32, 502 definition of, ‘i, 2A</p>
+<p>. B r a lim a v a tl, 525</p>
+<p>, Brazen Palace, 39 A b h iv in a y a , 25 A c jr a v a ti 188</p>
+<p>, B u d d h a . 1 /., 7, 12, 20, 41, 42, 43, A g g im u k iia , 393</p>
+<p>542</p>
+<p>^ord of. 6, 32 A g g iv e ssa n a . 485 his first and last words, 22 A h u n e y y a S u tta , 476</p>
+<p>‘ Buddhaghosa, 2, 542 Akanittha, 213</p>
+<p>, Buddhavamsa, 23 Alara Kalama, 43, 44. JJ71 n t i</p>
+<p>I'oo Ananda, 2, 19, 34,42; 60. 117, 436 d «0ie&gt;d,s. 112. 147, 393, 410, ,509 i litaka, 23 AVigas, nine, 22</p>
+<p>Sutta, 404 Anguttara-yiikaya, 12, 19, 23, 32 Afifiakondauiia, 44 Anoma, 43 Anotatta, Zaifce, 2, 20 Apadaiia, 23 Apannaka. Jataka, 33 Aparayoga, 393</p>
+<p>4o3 Arivapariyesana Sutta. 44</p>
+<p>Cittapariyadana Sutta, 23, 32</p>
+<p>I Commentary, ancient, 2, 149, 151, Ariyas, 37, 137, 234, 4,52 Asalhi,44</p>
+<p>156, ,302,410</p>
+<p>Great, 5. 105. 109, 115, 142, Assagutta, 529</p>
+<p>209. 213 n., 354, Assakanna, 393</p>
+<p>519 Asuras. 393 biikaya, 252-3 Ath.arvavcda, 122</p>
+<p>Commentaries, Yi, UH, m , U2, Atthan.aparikappa Sutta, 436<sup id="fnref:p260-1"><a class="footnote-ref" href="#fn:p260-1">31</a></sup><sup id="fnref:p260-2"><a class="footnote-ref" href="#fn:p260-2">32</a></sup><sup id="fnref:p260-3"><a class="footnote-ref" href="#fn:p260-3">33</a></sup> .Dharama (Suttas), ?&gt;</p>
+<p>Kalavallij'a, 215 j)rofundity of, 44 j Kaiida, 10 see Law</p>
+<p>' Kaiiha. 387, 537 Dhammapada, 22, 23, 32, 33, 37</p>
+<p>1 Kauthaka. 43 Bhainmasangani, 5, 8, 9, 10, 23,</p>
+<p>\: Kappa. 393</p>
+<p>46,49,321</p>
+<p>I Karavika, 39"</p>
+<p>contents of, 40</p>
+<p>Kasi. 44<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">34</a></sup><sup id="fnref:p261-2"><a class="footnote-ref" href="#fn:p261-2">35</a></sup><sup id="fnref:p261-3"><a class="footnote-ref" href="#fn:p261-3">36</a></sup><sup id="fnref:p261-4"><a class="footnote-ref" href="#fn:p261-4">37</a></sup><sup id="fnref:p261-5"><a class="footnote-ref" href="#fn:p261-5">38</a></sup><sup id="fnref:p261-6"><a class="footnote-ref" href="#fn:p261-6">39</a></sup> Meru, 213,462, 501</p>
+<p>Pgtavatthu, 23 Mettoyya, 465,525, 542</p>
+<p>Phussa, 501 Missaka 251 n.</p>
+<p>Pitaka, Abhidhamma, 2.», 27; Mitta, 116</p>
+<p>Sutta, 23, 27; Viaaya, 23, 24, Moggallana, 37; Maha' , 36, 307,</p>
+<p>27,36,484 3Q5</p>
+<p>Pitakas, thr.ee, 19, 22, 26, 2/; Moravapii'309; “Mahadatba, 37’3-6 study of, 2^,‘60, M Mucaliiida, 44</p>
+<p>Piyadassi, 40 Mudinga, 387</p>
+<p>Piyajaii, 40 Mulaparivava Sutta, 23, 32</p>
+<p>Piyapak, 40 Mundika', 76</p>
+<p>Popika princes, 32</p>
+<p>Potthapada, 464 Nagi, 393; creeper, 20</p>
+<p>Pubbavideha, 393 Nagasena, 149, 151, 157, 159, 162,</p>
+<p>Puggalapauilatti, 5, 10 igg</p>
+<p>Punnakasetthi, 2!5 Nakulanagara, 508</p>
+<p>Puni.iavallika, 153 Nalaka Sutta, 33</p>
+<p>Pvre Abodes, 18 Naadakovada Sutta, 308</p>
+<p>Putimukha, 393 Naudana, 53 Nomindhara, 393</p>
+<p>Rahula Bhadda, 42 Neraujara, 43</p>
+<p>Rajagalia, 37, 43 Nibbana, 22, 53, 56, 58, 191, 204,</p>
+<p>Pwajayatana, 44 291,300,312,391,430,455,501</p>
+<p>Rakkhita, 251 Nibbi.'dhika Sutta, 476</p>
+<p>Batana Sutta, 33 Mddosa, 23, 33</p>
+<p>Regents of the World, IS, 20 Nikavas, definition of, 32;</p>
+<p>Four, Rehearsal—first Council, 2, 34</p>
+<p>32; Fire, 22, 31, 35</p>
+<p>—Three Conncils, 87,120,122 Nimmauarati, 18</p>
+<p>Sabbiiaava Sutta, 416 Oghatarana Sutta, 23, 32</p>
+<p>Sahampabi, 44</p>
+<p>Saketa, 355 Pabbajja Sutta, 44</p>
+<p>Sakka, 493, 542 Paoittiya, 503</p>
+<p>Sakkapanha Sutta, 33 Padesavihara Sutta, 38/.</p>
+<p>Sakya, 42 Pali Tex7,224</p>
+<p>Sal irees, 22 Paru.lava, 43 i Sa]ayataua Sutta, 476 Pandukambala, 1, 19, 40, 45.</p>
+<p>Saiiiantapasadika, 129, 130 Parajika, 23,503 i Sambala, 41 Paranimniitavasavatti, 18, 82,496 Samiddhi, 118 Paricohattaka, 1, 19, 40, 45, 393 j Sammadittlii Sutta, 3,&gt;</p>
+<p>Sammohavinodani, 473 n„ 516 n. Paiinibbana, 5,22 Parivara, 2,3.3-3</p>
+<p>I Sarpyutta-lSikaya, 19, 2,1, 32, 80, Pa^aliputta, 16, 118</p>
+<p>530 Patidosaulya, 503</p>
+<p>Devata, 32 Patinjokkha, 23, 210, 224, 242,</p>
+<p>Sandcha, 40</p>
+<p>1 Sanghadisesa, 503 331,503 PatisambhidSmagga, 23, 256 j Sanghamitta, 102 Pat^liana, or the Great Hook, 5,21, ! Sangiti Suttauta, 12</p>
+<p>78, 115, 116, 285,</p>
+<p>347, Sankharabhajaniya Sutta, 33</p>
+<p>367, 379, 490, 519, 533</p>
+<p>Saukharupapatti Sutta, 217 divisions of, 11</p>
+<p>Saiitusita, 41 points in, 11</p>
+<p>Sarubhu, 188 lioentu-foiir universal methods</p>
+<p>Sariputta, 2,</p>
+<p>12, 20 , 2 1. 34, 36.</p>
+<p>0/, 13, 15,78</p>
+<p>40. 162, 217, 317, 492, 519 ,j,rt&lt;^attha:mukha. 393</p>
+<p>\: Udana, 23, 33 ----- ^ SavattM, 20, 361.</p>
+<p>' L'dayi, 217</p>
+<p>SSyana, 407 n.</p>
+<p>i Uddaka, 43, 44</p>
+<p>Senani, 43 j Upaka, 44</p>
+<p>Setambangana, 509</p>
+<p>I Uposatliakkliandha Sutta, 122</p>
+<p>Siddhattba, io</p>
+<p>! Uruv(da, 296</p>
+<p>Siggava, 40</p>
+<p>Utiarakuru. 20, 293</p>
+<p>Siiubalj.393</p>
+<p>Uttarav'addhaiiiana 17&lt;., 137</p>
+<p>Sineru, 35, 393</p>
+<p>I U ttija. 4i<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">40</a></sup><sup id="fnref:p263-2"><a class="footnote-ref" href="#fn:p263-2">41</a></sup><sup id="fnref:p263-3"><a class="footnote-ref" href="#fn:p263-3">42</a></sup><sup id="fnref:p263-4"><a class="footnote-ref" href="#fn:p263-4">43</a></sup><sup id="fnref:p263-5"><a class="footnote-ref" href="#fn:p263-5">44</a></sup></p>
+<p>4, 9, 38, 187</p>
+<p>^ Conceit, 478 Agitation, 72</p>
+<p>; Concentration, 30, 166, 161, 191, Aloof, 291</p>
+<p>217; three kinds of, 240 xlmity, 71</p>
+<p>Condition, 78, 81 conditioned (mhe- A'nalyse.s. four, 4. 30</p>
+<p>Conditional, tuka), 62, 63 Animal kingdom, 88 Annihilation, 70. 337, 457, 476</p>
+<p>' Confidence, 191 Apperception, 99, 110</p>
+<p>Confidences, four, 43 xVpplication of mind, initial, 55,</p>
+<p>Connate, 66</p>
+<p>56, 122, 151, 152, 227</p>
+<p>Conscientiousnes8(sense of blame),</p>
+<p>•sustained, 55, 58, 152,</p>
+<p>164, 171, 177, 198</p>
+<p>Consciousness {cilia), 65, 84/., 91,</p>
+<p>•227</p>
+<p>149, 162, 185, 187; {maiio), 91;</p>
+<p>of mindfulness, 4, 39</p>
+<p>(vinndrM), Appropriate, 184</p>
+<p>187; apperceptive, Arahantship, 30, 58, 243</p>
+<p>128; automatic, 94; receptive. Ardour, 193</p>
+<p>127; constructive, 316; .sum- Arisen {uppanm), 60,</p>
+<p>90, j maries of, 8 464</p>
+<p>Contact, 12, 16, 126, 143 /., 180, Assembly, 76</p>
+<p>182; six doors of, 127; fivefold.<sup id="fnref:p264-1"><a class="footnote-ref" href="#fn:p264-1">45</a></sup> 52L'52^ooi'i3&gt; of action, 109; of sense, 126 ' Funotiou, 84, 182 Doubt, 457</p>
+<p>Fiitare, 60, 78 Ear, 407</p>
+<p>Gift, of colour, 105 fiel-wriggling, 477 four purities of, 214 Efforts, four supreme, 182 n.</p>
+<p>Good conduct, 1.39 Elation, 190</p>
+<p>Goodwill, 171, 199 Elements, eighteen, 4</p>
+<p>Grasijed, 55. 109 Eliniination, 77</p>
+<p>Grasping, 47, 66 Emancipation, 72</p>
+<p>Greed, 332 Emptiness,- 299, 300</p>
+<p>Gross, 438 Endeavour, 193</p>
+<p>Group. 78. 81 Energy. 159</p>
+<p>Guide, 196 Envy, 479 Equanimity, 176, 259</p>
+<p>Happened, 464 Erudition, 195</p>
+<p>Happy, 184</p>
+<p>I HarmV°ful, “less, 67 Essential property, 84. Essentials, four, 66, 291,</p>
+<p>392,</p>
+<p>Harmony in antecedents, 76. 79 436</p>
+<p>Heart, 185 Etemaliam, 70, 337, 476, 501</p>
+<p>Heresies, sixty-two, 27 Etymology, 69</p>
+<p>Hermaphrodite, 421 Exalted (etodi), 226; (panUa), 59, ^ Hindrances, 47, 65, 219</p>
+<p>Homage, fivefold, 96 n. 284 Examination, 189, 195 Excitement (flurry), 173, 191</p>
+<p>Ignorance, 64. 70. 451: belonging Exertion, 193 to, 68 lilxistenoe, craving for, 70</p>
+<p>Ill-will, 133-5 Exposition (dmmd). 28, 29;</p>
+<p>Immea.surable,</p>
+<p>;247,</p>
+<p>262;</p>
+<p>the {veyydlcara7M).iiS</p>
+<p>Four. 262/. Expressions, 69</p>
+<p>Immediate, 462 Extension, 147, n. 2</p>
+<p>Immoral action, ten courses of, E.xtemal (hahiddhM,, laU),</p>
+<p>128, 134 (bdhird). 06 lm{jennanence, 429 Eye, 402-3</p>
+<p>Incitement, 196</p>
+<p>Incomparable (an-uitara), 67</p>
+<p>{^I'pekhd). Ffiith, 157, 158, 191</p>
+<p>Indifference, hedonic False (micchd), 59</p>
+<p>56; ten kinds of, 230</p>
+<p>Infinite {apjMimdiM), 58; four, 213 Falsehood, conscious, 123 Fear of blame, 165, 198</p>
+<p>Infinitudes, four, 4 Peeling, 54, 145</p>
+<p>Infinity, 70 Felicity, 189</p>
+<p>Inoperative, 385</p>
+<p>Insight {dassana), 56, Femininity, 419</p>
+<p>57, 460;</p>
+<p>(ndna). 407;</p>
+<p>{rnpa/^sana), Potters, 47, 64, 320 Final coujilets, 48 i7S’ 196 Finite (pamdna), 58</p>
+<p>Intemperance, 71 Purity, 70</p>
+<p>Intention, 189 i'itness, 200</p>
+<p>Intermediate coupk't.s. Lesser and Fixation, 189</p>
+<p>Greater, 47</p>
+<p>Internal (ajjhnUika). 66 Floods, 40, 47, 65 riuster, 470</p>
+<p>Intimation, li 0-2</p>
+<p>Intoxicant (dmva), 47, 55, 63 Focussing, 189</p>
+<p>Intuition (pativedkn), 29 Food, 430 Foolish, 68</p>
+<p>Investigation, 189 Fortitude, 193</p>
+<p>Invisible, 61, 404</p>
+<p>'Irreversible {avipantn). 28, 29 Foul, ten bases of the, 264 52_.wjJwyous, 162</p>
+<p>Niggardliness, 483 K»„,m a. 37. 88, 116; v.rfet, „l, helu), 61 86; three forms of, 117; four-</p>
+<p>JJ^^.^oncUticm K' ot ’ 47 61</p>
+<p>Non-covetousness, 171 three kind^ of, .10; superb ( a &amp; t o</p>
+<p>Non-oblirfousness, 195 Lateiit bias, 3-6</p>
+<p>Non-restraint, eightfold, 127<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">46</a></sup><sup id="fnref:p266-2"><a class="footnote-ref" href="#fn:p266-2">47</a></sup> Powers, ten, 43</p>
+<p>Sound, 417 Preamble, 251, 256</p>
+<p>Space-element, 425 Precepts, five, 4; (risfi^a), 23</p>
+<p>Speech, 114; harsh,</p>
+<p>132; inti- Predecerinined, 444 mation by, 115, 423;</p>
+<p>lying. Prefl.v, 181</p>
+<p>131 Present, 60, 530</p>
+<p>Stability, 190 Principles (vividhd), 23</p>
+<p>Stage, 291 Process, 314</p>
+<p>State, 50-2, 75 Proficiency, 70, 195</p>
+<p>Steadfastness, 190 Profundity, fourfold,*28</p>
+<p>Strength, 16^1, 205 Progre.s.s, 198; fourfold, 218, 244-6</p>
+<p>Striving, 193 Proximate cause, 84</p>
+<p>Studentship, 68 Purity, 72, 262, 459; precepts of, j Subjective {ajjhatta), 225; (mui- Purgatoriesr 53</p>
+<p>Suavity, 70, 200</p>
+<p>See Gift.</p>
+<p>ramrnana), fe ; {niyakajjhatta), 201.</p>
+<p>Sublime (mahaggata). 58 Questions, five kinds of, 73, 74</p>
+<p>Subsistence, 197 Papture (zest), 153, 154, 222</p>
+<p>SubtleQv, 195 Rays, Buddha’s, 17, 18 Reacting, 61, 404, 414</p>
+<p>Support, 71 Recollection, 194</p>
+<p>Surliness, 70 Rectitude, 200</p>
+<p>Suttantika ootiplets. 48 ’ Reflection, 195</p>
+<p>Sympathy', 170,258-9 Refuge formula, 36, 542</p>
+<p>Synonymous. 69. Registration, 352, 358 Relative {sappaccaya), 63</p>
+<p>Taste, 418. Remembrance, 194</p>
+<p>Temperance, 71 Renouncement, 296</p>
+<p>Thaidcsgiving. 211 Representative process, 96; illus-</p>
+<p>Theft, 130, 134-3 trations of, 97</p>
+<p>Thought, quickness of, 81; accom- Research, 193 plished virtue, culture. Resolution, 175 charity, 102 Respect, 210</p>
+<p>Thrice-conditioned, 180 Restraint, eightfold,</p>
+<p>128;</p>
+<p>and</p>
+<p>Thunderbolt, resembling, 08 control (samvardsamvara), 27</p>
+<p>Time, 78 Results, 54</p>
+<p>Tongue, 407 Reversed, reversing, perverting.</p>
+<p>Torpor, 489</p>
+<p>Tortoise, blind, 80 Reversion(perversion),47, 65,492 ' Touch, 180</p>
+<p>Training, threefold (sihkhd), 27 Riddance, threefold, 27 Rule and ritual, 458</p>
+<p>Tnvnquillity, 171, 199, 301 Rupa-world, 25</p>
+<p>Tranquillizing, 225</p>
+<p>Transcendental {lohuUam). 03</p>
+<p>Transgression (ajjhdcdra), 27 Sagacity, 190 Samsara, 13</p>
+<p>Triplet, moral, 47, 73; of feeling. Scattering, lOl</p>
+<p>39, 47, 50 Season, 76</p>
+<p>True, 59 Sense, avenue, 410</p>
+<p>Trust, 191 Sense-desires, 219</p>
+<p>Truth, act of, 137 Sense-organs, twelve, 4, 186</p>
+<p>Tniths, four, 4, 39, 323 Sen.suous, 82, 83; universe, 82</p>
+<p>Twist, 202 Signless, 301 Slander, 132</p>
+<p>Ugly, 253 Solidity, 190</p>
+<p>Ulterior (irflraro), 63, 67</p>
+<p>■ Uncertain (aniyata), 07 Soul, theory of, 6 ^^Un^fer^ived {nupxM), 66 ori OnderstaJiding {paiind), 30, 92,</p>
+<p>Wheels, tour, 77, 80 161, 162, 195, 196. 217</p>
+<p>Whiter bf) TinHesirod 300</p>
+<p>Wieldinoss, 200, 425 Uniform {kyata}, 59</p>
+<p>Wisdom (bhufi) 101; ( ^ i ) . 68</p>
+<p>72; seven factors of {bodki-}, 295 Unincluded, 67 Unitary method, 5</p>
+<p>Wise, 68 Unthinkables, four, 31</p>
+<p>Woman, 8b, 88; nuarried and un- Untraincd, 454 Uplift (paggdku), 173</p>
+<p>World, worldly, 63 Uprightness, 71</p>
+<p>Wrong conduct, 130, 134, 135 Vibration, 152 Vigour, 193</p>
+<p>, '^oke, O.o Visible (sanidassana), 61, 411 Visible object, 95, 99, 256</p>
+<p>Zeal, 193 Void. 206 i Zest(ptO), o6, 100, lo3</p>
+<p>III.—PALI WORDS DEFINED OR DISCUSSED A ku sala, 50 Agha, aglmgatanu 425</p>
+<p>Abbhana, 50H Ajjhatta, 60, 225 Annatlm, 203 ?i. Anna, 481</p>
+<p>Ablukkanta. 3, 25 Annaiia, 259 n.</p>
+<p>Abhihna. _244, n. 3 Ati-,</p>
+<p>°chattain,</p>
+<p>“deva, ’’dhaja,</p>
+<p>Abhumata, ^ 4 «. “brahma, “rajakumara, 4</p>
+<p>Abliidhamma, 24 Attaniniittani, 301 n.</p>
+<p>Abhinibbatti, 442 n. Attabhava, 61, n. 1, 404 n.</p>
+<p>Abhippesada, 192</p>
+<p>Abhibbayatana. 2o2 n. Attamanata, 190, 505 «. Atta, 61 n.</p>
+<p>^khibhu, 252 «. Attba, 28</p>
+<p>Abmlakkbita, 25 ?i.</p>
+<p>Abhisamaya, 28 n., 7b Adinnadana, 129</p>
+<p>Amanussa, 41 / n. Adukkha-m-asukha, 54 Adhamma, 49</p>
+<p>Anibahkuravanna, 4h&gt; Adliikaiunasaraatha. 191 7i.</p>
+<p>Aiupa, ^69 Adhimuccana, 235</p>
+<p>Arupavacara, 6; Anatikkaina, 296-7</p>
+<p>Alobha. 167 «- Artattamanata, 344</p>
+<p>Avyakata. aO, Anatthass.T, 455</p>
+<p>Asamsappana, 17o Anu-apa-vicara, 189</p>
+<p>Asakkacca, 5^^_». Anuagahana. 155 n.</p>
+<p>Asaukhariyabhava, 94 Anui)ekkhata, 189</p>
+<p>Asuropa, 343</p>
+<p>Ahetuka, 4:id Anubhavana, 145 Anumajjana. L52m. Anuloraa. 300 ft.. 311 n.</p>
+<p>i A-, 6.1 189 Anusandhi, 34 w.</p>
+<p>, Aka&lt;Jdhana, 1^1 Auusaya, 313 m.</p>
+<p>Akasagata, 42o .ntarain. 14 n.<sup id="fnref:p268-1"><a class="footnote-ref" href="#fn:p268-1">48</a></sup><sup id="fnref:p268-2"><a class="footnote-ref" href="#fn:p268-2">49</a></sup> ^^^^^^^"^Ayatana, 186, 203, 262 »., 337</p>
+<p>Kamavacara, 67 Ayu, 197 n.</p>
+<p>Kaya, 61 n„ 171, 176, 199, 408 n„ ' lra ti,2 9 6</p>
+<p>483 w., 486 Arabhatha, A rabhanti, Arambha,</p>
+<p>Kicchati, 344 192/.</p>
+<p>! Kiriya, 8 M. Avuso, 44 n.</p>
+<p>Kilesa, 4, 219 ft. Aaayapo.sana, 220 n.</p>
+<p>Kukata, 343 A sa v a , 56, 63, 64</p>
+<p>Knkkucca, 343 A sa , 470</p>
+<p>Kusala, 48,49,50. 83 -4hara, 430</p>
+<p>Khandha, 186; ‘’adini, 535 ft. Iti,6 ft.</p>
+<p>Khara, 439 Itthindriya, 192</p>
+<p>Khelagata, 425 liidriya, 157</p>
+<p>Gata. 290 n., 425, 439</p>
+<p>Gantha, 47 n. Udana, 33 Udeti, 226</p>
+<p>Galajjhoharaniya, 430 ITddana, 34</p>
+<p>Gatha, 33 Upacitatta, the storing up, heap-</p>
+<p>Gaha, 337 ing, developing is both a growth i Guna, 129 of its own result and the pre- j Giithagata, 330 vention of the result of other</p>
+<p>Geyya, 33</p>
+<p>Gotrabhu, 56 n., 310 ft. karma. — Upadaniya, 55</p>
+<p>Ghapa, 407 Upadayati, 402 n, Upadinnakakaya. 109</p>
+<p>437</p>
+<p>Carapa, 85 ft. Upadinmipadaniya, 55</p>
+<p>Caro, 189 Upadiyanti. 66 ft.</p>
+<p>Cito, 85 TJpekkha-sahagata, 208</p>
+<p>Gitta, 84, 162, 172, 177, 185 Gppanna, 88, 90, 222 n.</p>
+<p>Cittekaggata, 156 Uni, 296</p>
+<p>Citra, 85 Usuma, usma, 439</p>
+<p>Cinoti,84</p>
+<p>Cetana, 185, Ghana, 151 ft.</p>
+<p>Cetasika, 65 ft., 146, 184</p>
+<p>Cetaso, 226, 491 ft. Ekodi. 220</p>
+<p>Cetosainphassaja. 184 Elapi .506</p>
+<p>Chanda, 225 »., 326 ft. Eva, 218, 219</p>
+<p>Jappa, 470 Oja, 110</p>
+<p>Javana, 99 ft., 110 i Jatarupa, 415-6</p>
+<p>.Janam, 7, n. 2 Kankha, 345 Katukanciikata:</p>
+<p>katuka — asa- i JIviti'ndriya, 129 ft. dattho, dukkhattho; ancuka- ^ Jotira.sa, 416 -addo gatyattho.— MadhuaCira. j Or, katacchu - spoon -f- ancu: i Napavippayutta,208 aficati, ‘ to offer,’ hence a mere ! spoon-offering.</p>
+<p>, Thana, 1-19, 213 ft.. Katania, 184 Kamnia, 88, 465</p>
+<p>Takka, 69, 188; takkana, 189 w. Kamma-Matta,°finabhava, 200</p>
+<p>; Tacchati, 185 ft. KammavSea, 508 ft.</p>
+<p>Tajja, 184, 187 Karaja, 485 ft.</p>
+<p>- Tapha, 326 ». Karupa, 258 ft.<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">50</a></sup> ''^^5j"'s^^^nudhammata. 246 w.</p>
+<p>’ Patipassaddhi, 199 TSttha, “aj'atana. 997 i Patipassiambliaaa, 199 Tidasalaya. I n.</p>
+<p>Pativlrati, 296</p>
+<p>\: Pativedha, 28, 81 n. Tidivokkama, 38 m. Tejogata, 439</p>
+<p>. Patihamma, (51</p>
+<p>\: Paiidakagocara, 201 n. -</p>
+<p>1 Padatthana, 84 Thambhana, 423</p>
+<p>Padessa, 39 n. Tliavariva, 148 w.<sup id="fnref:p270-1"><a class="footnote-ref" href="#fn:p270-1">51</a></sup><sup id="fnref:p270-2"><a class="footnote-ref" href="#fn:p270-2">52</a></sup><sup id="fnref:p270-3"><a class="footnote-ref" href="#fn:p270-3">53</a></sup><sup id="fnref:p270-4"><a class="footnote-ref" href="#fn:p270-4">54</a></sup><sup id="fnref:p270-5"><a class="footnote-ref" href="#fn:p270-5">55</a></sup> Mahabodhinidatio, 38 ii.</p>
+<p>Vipphara, 152 n. Mahika, 315</p>
+<p>Vibhavadittbi, 70 ii. Mahisa, 83</p>
+<p>A ibhavana, 217 Manasa, 185</p>
+<p>Abriya, lo8, 193; arainbha, 192-3 Maya, 333, 368 n.</p>
+<p>Vivara, 425 Masaka, 416</p>
+<p>Visakkati, 468 «, Mnkhadana, 19 li. ’</p>
+<p>Visankhara, 22 ?i. Mukhasiya, 430</p>
+<p>Visakanlaka, 273<sup id="fnref:p271-1"><a class="footnote-ref" href="#fn:p271-1">56</a></sup><sup id="fnref:p271-2"><a class="footnote-ref" href="#fn:p271-2">57</a></sup> SSraiiata, 194</p>
+<p>Svikhona sukhain, 515 «. SarirasabLava - vipatti - vasena,</p>
+<p>Sutta, 24, 35 256 11.</p>
+<p>Suddhika, 248 n. Savasa, 81 n.</p>
+<p>Sumano, 162 Saa^ibhattika, 177</p>
+<p>Suvanna, 416 iSasankharena, 207</p>
+<p>\: Settha, 262</p>
+<p>Setu, 297 n. Sabagata, 92, 209 Sabetiik,; 47,3</p>
+<p>I Sotam, 407<sup id="fnref:p272-1"><a class="footnote-ref" href="#fn:p272-1">58</a></sup><sup id="fnref:p272-2"><a class="footnote-ref" href="#fn:p272-2">59</a></sup></p>
+<p><em>Scan pages 236–272 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Expositor_Vol.II/nid=2723528">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p236-1">
+<p>^ D k s . [Skt.] l.</p>
+<p>^ Pat.thana.</p>
+<p>519 &lt; DAs. [Skt.] 1368-1423. [Skt.] 1370. [Skt.] 1406.&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-1">
+<p>Niyameiia, niyamuto.&#160;<a class="footnote-backref" href="#fnref:p237-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>,Cf. Compendium, p. 149/. (a, b, c). !i See p. 985.&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-1">
+<p>1 1</p>
+<p>Eight.</p>
+<p>of c</p>
+<p>with [Skt.] four being i.voral, fou..</p>
+<p>hi*f*^as rence limited, sublime, and uuu., their object hose aforesaid matfi</p>
+<p>ie-expcrie ^art a careless gift, reflection, hearing of the Ei'.amiua on the^&#160;<a class="footnote-backref" href="#fnref:p239-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-2">
+<p>DAs. [Skt.] 1407.&#160;<a class="footnote-backref" href="#fnref:p239-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-3">
+<p>m^. [Skt.] 1408.&#160;<a class="footnote-backref" href="#fnref:p239-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-4">
+<p>Asakkacoii, oince saints have calmed all anxiety,, all care.__&#160;<a class="footnote-backref" href="#fnref:p239-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-1">
+<p>Cf. Dialogues of the Buddha ii. LS/. {Dlgha ii. 6 /.).&#160;<a class="footnote-backref" href="#fnref:p241-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-1">
+<p>Cf. Anugatavamsa, vor. 96.</p>
+<p>JPl'S, 1886, 50.&#160;<a class="footnote-backref" href="#fnref:p242-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-2">
+<p>Dho. [Skt.] 1408. ^ Dh-s. [Skt.] 1415.</p>
+<p>To bo divided under three heads (in P .T .S. edition).&#160;<a class="footnote-backref" href="#fnref:p242-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p244-1">
+<p>Dh.s. [Skt.] 1417-19.&#160;<a class="footnote-backref" href="#fnref:p244-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p244-2">
+<p>£)}^g^ [Skt.] 1418.&#160;<a class="footnote-backref" href="#fnref:p244-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-1">
+<p>Dhs. [Skt.] 141,').&#160;<a class="footnote-backref" href="#fnref:p245-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-2">
+<p>I&gt;hs. [Skt.] 1412. of showing any other miracle]."’ [Skt.] 141-1.&#160;<a class="footnote-backref" href="#fnref:p245-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p246-1">
+<p>Of. .Z)ia?of;«es ii. 185.&#160;<a class="footnote-backref" href="#fnref:p246-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p246-2">
+<p>Of. Milinda i. 11.</p>
+<p>^ P.T.S. ed. omits,</p>
+<p>Ifi of the eyes has not .subsided, but (2) the twm or three appercep-&#160;<a class="footnote-backref" href="#fnref:p246-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p247-1">
+<p>r.T .S . ed. omits.&#160;<a class="footnote-backref" href="#fnref:p247-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p248-1">
+<p>Majjhima iii. 197.&#160;<a class="footnote-backref" href="#fnref:p248-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-1">
+<p>Dhs. [Skt.] 1418.</p>
+<p>Dhs. [Skt.] 1419,&#160;<a class="footnote-backref" href="#fnref:p250-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-2">
+<p>Or ‘ subjective,’ etc., triplet.&#160;<a class="footnote-backref" href="#fnref:p250-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-3">
+<p>Dhs. [Skt.] 1420.&#160;<a class="footnote-backref" href="#fnref:p250-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-1">
+<p>Dhs. [Skt.] 1419.&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-1">
+<p>Dhs. [Skt.] 1420.&#160;<a class="footnote-backref" href="#fnref:p252-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-2">
+<p>Khandhadiai, lit. aggregates, etc.&#160;<a class="footnote-backref" href="#fnref:p252-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-1">
+<p>Dhs. 1 1421.</p>
+<p>g 2420. ^ Jatahi, No. 415.&#160;<a class="footnote-backref" href="#fnref:p253-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p254-1">
+<p>See on all three above, p. 387. ^ iJ/uimmapada Conimentary, iii. 7 8 /.</p>
+<p>Ih. ii. 4 0 /.&#160;<a class="footnote-backref" href="#fnref:p254-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-1">
+<p>Khandba</p>
+<p>^ D h s. [Skt.] 1424.&#160;<a class="footnote-backref" href="#fnref:p255-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-2">
+<p>D h s. [Skt.] 1448. sciousness. Why was ‘ two or three ’ saitl by way of the above classificai i&gt;hs. [Skt.] 1460. [Skt.] 1^186.&#160;<a class="footnote-backref" href="#fnref:p255-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-1">
+<p>DJis. [Skt.] 1548. gether the immaculate and gentle virtues of pi-ecepl and condiKt, adorned by pure and exalted faith, understanding and energy, who is capable of diving into the depths of his own and other doctrines, endowed with keen intellect, replete with the ability of unhindered knowledge in the Teacher s religion,—-the udiich is divided into three Pitakas, together unth the conunentaries,—&#160;<a class="footnote-backref" href="#fnref:p257-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-1">
+<p>These last seven lines are not ir the Burmese texts, but are in the P.T.S. edition, presumably transcribed from the three Sinhalese [Skt.] used by the editor.</p>
+<p>The allusion to Mettoyya, as associated by a prophetic utterance with Buddliaghosa in the future (see BuddJiagho- Kuppatti, p. 66) is of interest, and may be compared rrith the similar envoi at the end of the Visuddhi Magga.</p>
+<p>It is quite possible tha,t we have here the author’s coda to his book, so 1 have translated and inserted the lines.</p>
+<p>(The last two .sentences are probably additions by a scribe.)— Ed. 224,_o31 Atthasalini, 541&#160;<a class="footnote-backref" href="#fnref:p259-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-1">
+<p>Coranaga, o08 Avici, 82&#160;<a class="footnote-backref" href="#fnref:p260-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-2">
+<p>Culaham.5.a Jataka, 414</p>
+<p>Cullavedalla Sutta, 33 B a h itik a S u tta , 84&#160;<a class="footnote-backref" href="#fnref:p260-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-3">
+<p>B a b b a grass, 122 B a n d h u jiv a k a /Z o ia er, 17</p>
+<p>■ B a lh a d h a n u g g a h a S u tta , 80 B a n d h u m a ti, 524</p>
+<p>B a s a k a , 40 B h a d d a ji, 40</p>
+<p>B a s u tta r a S u t t a n t a, 12 B h a d d a n a m a , 41</p>
+<p>B a t t a , 116. 409 B h a d d e k a ra tta S u tta , 531</p>
+<p>B a t t a b h a y a , 356 B h a ra ta ’ s , 135</p>
+<p>Deer Park,'14^</p>
+<p>543 Dhammiya, 40 Kasaapa, Buddha. 21 Dhatukatlia, 5; contends of. 10 Kathavatthu, 5, 0, 8, H, 54 Digha-Kikaya, 0, 12, 19. 23, 32 I Kattharnukha, 393 (definiHon), 201, 211. 257 i Khaiidha. 124,&#160;<a class="footnote-backref" href="#fnref:p260-3" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>bhanaka Abhaya, 509 j Khandhas, 33; eighty-four thou-</p>
+<p>sand, 22; twenty-two, 23 Diparikara, 40. 41, 44 j Khuddaka-Nikaya,23;co«.^e«i;so/', Dubbhasita, 503 I)uka-Nipata, 12 D'lkka^a, 503</p>
+<p>-Patha, 23,32 [Skt.] Abhaya, 105&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-2">
+<p>Kisagotaml, 42 I Kofiala, 401 j Kosiyaputta. 40 Eka-NiiJata, 12 \: Knlumpa Satta, 120 Kasa prass, 50 Ganges, Garulati. 393 Kusavati. 470 eSya, S . 49</p>
+<p>(Dhan.ma), 2, 18. 19, 20, 22 Girikanijaka, 153 i Madhupindika Suttanta, C Godhavari, 186 i Madira, 63 Gosiugasala/or^-si, 36 j Magadha, 43, 401&#160;<a class="footnote-backref" href="#fnref:p261-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-3">
+<p>Mahabralimas. 44 Gotfima, 217 j Mahadatta. 309, 355 Great Enlightenment, 38 Forest, 43 j Mahadhaminahada&gt;a, 5 Minster,‘d, 5i2 Mahadhammarakkhita, 306, 376-7 Regents, 393 i Mahadhatukatha, 5 Renunciation, 43 Mahagatigamiya Tissa, 14 Shrine, 153 Mahagosiiiga Sutta, 36 Guttasala, 508 Mahakaccana. 7, 8 Mnhakassapa, 2, 34, 35. 529 Himava, 393 &lt; iMahali, 53&#160;<a class="footnote-backref" href="#fnref:p261-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-4">
+<p>]Iahanaga, 508 Iddhiya. 41&#160;<a class="footnote-backref" href="#fnref:p261-4" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-5">
+<p>Mahaiiiddesa. 217 India, 41 I Mahapimnama Sutta, 33 Indriyagocara Sutta, 404 Maharohiuiagutta, 261 Isadhara. 393 i Mahasakuludayi Sutta, 249 Iiiipatana, 44 I Mahasaminata, 499. 501 Itivnttaka, 23, 33 I Mahasahgharakkhita, 356 Mahasiva, 354. 514 Jainbu. °dlpa, 393 Mahatissa, 153 Jataka, 23, 33, 37. 40, 84 Mahayi.dalla Sutta, 33 Jetavana, 361 Mahi, 188 Jewel House, 40 Mahiuda. 2, 41 Jewels, Three, 2 Majjhima-Xik3,ya. 19, 23, 530; ,/otipaia. 387, 537</p>
+<p>contents of, 2&#160;<a class="footnote-backref" href="#fnref:p261-5" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-6">
+<p>Makhadeva, 387, 537 Kadamba, 393 Mallika, 76. 537 Kakusandhii , 89 Mana, 76 Kala, 43 Matigala Sutta, 33 Ka!;,valli-mandapa, 508 Mano.^iJa, 20&#160;<a class="footnote-backref" href="#fnref:p261-6" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-1">
+<p>Siriaa, 393 Sita, 135</p>
+<p>; Valckali, 453 Siva, 124</p>
+<p>I Vasetthi, 499 Sobliita, 40</p>
+<p>{ Vattakalaka, 153 Sonaka, 40</p>
+<p>i Vedalla, 33</p>
+<p>I Veyyakarana, 33 Sotthiya, 43&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-2">
+<p>Vohapphala, 18 Submhma, 625 Sudassana, 393</p>
+<p>Vibhanga, 5, 9, 10, 23. 217-219, Snjata, 43</p>
+<p>222, 226, 238, 270, 271, 277, Suraana, fiowcr-se.Uer, 215, 537</p>
+<p>449, 473; Bhikkhuni, 36; Boj- Sumanadeva, thera, 39</p>
+<p>jbanga, 100.1 0 1 .3 2 1 ;Dliamma- Sumvikha, 414</p>
+<p>hadaya,</p>
+<p>5; indriya,</p>
+<p>4, 236; Svipapna. 365</p>
+<p>iddbipada,</p>
+<p>321;</p>
+<p>Khudd,aka- Sufcta, 3, 23, 24, 26, 33, 49</p>
+<p>vatthu, 473; Magga. 321; Ba- Sutta-nipata, 23, 33, 37</p>
+<p>ticcasarauppada.</p>
+<p>504;</p>
+<p>Saeca,</p>
+<p>321; Satipatthana, 321&#160;<a class="footnote-backref" href="#fnref:p263-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-3">
+<p>Videhi dame. 2 'ranibapanrii, 3 Tantissara, 387</p>
+<p>; Vimaiiavatthii, 23 Tathagata, 7, 19. 33, 242, 317, , Vinaya, 23, 24, 26, 36, 90 387, 451, 463, 499, 537</p>
+<p>i Vipas.'^i, 524 Tavatimsa, 18. 1 9 ,2 0 , 40,4.5, 393 ! Visaklia, 4 0 ,4 3 , 401 Thi?rambatthala, 251</p>
+<p>Vissakamma, 42 Thera-then-g.4tha, 23, 33</p>
+<p>i Vi.sudatta, 40 Thirli/-three(deva,s!,), 1</p>
+<p>I Visnddhimagga, 3, 224, 245. 249, Thnllaccaya, 503</p>
+<p>2.50,251,2.54,2.55,257,265 Timiratipingala, 17</p>
+<p>I Vitanda arlioo?, 5 Tipitaka-ofllabhaya. 310</p>
+<p>j Wisdom Tree, 14, 16, 21, 38, 40,</p>
+<p>culanaga, 309-10, 354, 373</p>
+<p>Mahadliammaralikhita, 355</p>
+<p>41, 43 Tissa, 116, 499, 501; Mogg.ali’e; son, 5, 68; “bhuti, 38</p>
+<p>I Yakkh.as. 393 Tusita, 18, 41, 42, 44</p>
+<p>j Yaina, 18 Tuvataka Sutta, 33&#160;<a class="footnote-backref" href="#fnref:p263-3" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-4">
+<p>Yamak.a, 5, 11 Twin Mirade, I, 16, 21, 38, 463</p>
+<p>Yiigandhara, 1, 393</p>
+<p>II.— MAIN [Skt.] AND [Skt.] A bsolutb (appaccaya), 63</p>
+<p>Acquisition, 77 Abstention, 295</p>
+<p>Act of body, speech, and thought, Abstinence, 136, 204, 296&#160;<a class="footnote-backref" href="#fnref:p263-4" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-5">
+<p>112, 139 Abuse, 132</p>
+<p>threefold b.asis of men- Access jhana, 242</p>
+<p>torious, 106 Acoornpanied, 92</p>
+<p>Action, ten courses of immoral. Accumulation (dcaya). 57, 290,</p>
+<p>128, 134; doors of, 106, 109</p>
+<p>Adaptation, 311&#160;<a class="footnote-backref" href="#fnref:p263-5" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-1">
+<p>n. 2 Associated, 54 ^Assurance, 19</p>
+<p>Control, 27 Attainment, 72</p>
+<p>Corpse, kinds of, 264 Attention, 175</p>
+<p>Corrupt, corruptible, corrupting. Average, 452</p>
+<p>Corruptions {kilesa), 4, 48, 495 Avoidance, 296</p>
+<p>Cosmogony (bhummantara), 5, 122 Balance (avikkhepa), 71, 173</p>
+<p>Co-ulterior (sa-uttara), 67 Beautiful, 253</p>
+<p>Courtesy, 506 Black, 69</p>
+<p>Covetousness, 133, 134, 135, 332</p>
+<p>Culture (bh&amp;vana), 57, 210 Blame, fear of, 164, 171</p>
+<p>Cumulation {caya), 58 Bliss (ease), L54/. Body, fourfold, 109; three parts, 413; intimation, 110, 422</p>
+<p>Decades, 413 Bonds, 47</p>
+<p>Declaration</p>
+<p>Preponderance, Brahmins, five kinds, 513</p>
+<p>355, 376 Breadth, 195</p>
+<p>Deflection, 202 Buoyancy, 199, 425</p>
+<p>Deliverances, 255 Burning, 69</p>
+<p>Delusion, 332</p>
+<p>Depravity, 72</p>
+<p>Derived (upadd), 66, 402 Calm, 71, 173, 191</p>
+<p>Desire (chanda), 175 Carelessness of blame, recklessness (anoiiappa), 70</p>
+<p>Destiny, 87 Causal Genesis, 4, 39</p>
+<p>Device, ten kinds of (Jhana), 223,</p>
+<p>Relation, 78</p>
+<p>248 Causeway, 297</p>
+<p>Dhamma, profundity of, 44; true Certain (niyala), 67</p>
+<p>preachers of, 37 Cessation, 30,465</p>
+<p>Differentiation, 195 Changed, 465</p>
+<p>Discernment, 195 Characteristic, 84, 182</p>
+<p>Discrimination, 195</p>
+<p>Dispersion (apacaya), 58 Charity, 209 Coefficients {sankhdrd), 11</p>
+<p>Dissolved, 465 Cohesion, 435</p>
+<p>Divine States, 257 / . ; why so Co-intoxicant (adsava), 64</p>
+<p>called, 262</p>
+<p>Doctrine {dhamma), 28, 35 Common, 452&#160;<a class="footnote-backref" href="#fnref:p264-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>S ! S ' » f « 7 LbetjM to), 163,108,421; {pana),</p>
+<p>^^‘^-rimeiif, 203</p>
+<p>i.Ti</p>
+<p>TOO</p>
+<p>I'll</p>
+<p>Object of the senses, 95</p>
+<p>Objective (sarammana), 65 hve factors and SIX means</p>
+<p>obliviousness, 71</p>
+<p>Observations, five great, 42 I i g h C g “</p>
+<p>252 Limited</p>
+<p>Occurrence, 197 Low(/niia) 59 280</p>
+<p>Odour, 417 Lusty maids, 1.14</p>
+<p>OffencU, 70</p>
+<p>Omniscience, 15, 16, 17 Man, 86, 88</p>
+<p>One-pointedness of mind,</p>
+<p>156, -lanifestation, 84</p>
+<p>190, 331 Masculinity, 420</p>
+<p>Onward effort, 193 Mass, 78</p>
+<p>Opinion, 76; rectified, 211 Material [Skt.] ira°, 63</p>
+<p>Opportunity, 76 Matter, 8. 69</p>
+<p>(tpposition, 182 -Meaning (atlha), 28</p>
+<p>Order, fivefold. 360 Meanness, 480</p>
+<p>Origin, 66 Medium {majjhima), 59</p>
+<p>Origination, 441 Mental, 184&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-2">
+<p>Or whatever,’ 174, 225, 417 action, 185 adjustment, 189</p>
+<p>Painting, art of, 85 properties, 65</p>
+<p>Passionate delight, 467 successors, 66</p>
+<p>Past, 60, 78, 465 Merit, sharing of, 210; striving</p>
+<p>Patience, 71 after, 214</p>
+<p>Path, 7, 56. 59, 119, 204, 314, Meritorious acts, ten bases of, 209</p>
+<p>315, 460; eightfold, 4</p>
+<p>Penetration (pntivedJut), 28, 77 Merriment, 189 Mildness, 71</p>
+<p>Perception, 146, 184, 279 Mind (cittu), 88, 90, 91; (mano).</p>
+<p>Perfection, 72 95,116, 162, 185, 186; (mma),</p>
+<p>Persistence. 197 69,162</p>
+<p>Personal (a;yAaVcs), 60 f, 466 Mindfulness, 71, 160, 173, 194,</p>
+<p>Persons, four, 31 233</p>
+<p>Pity, 176. 259 Mirth, 189</p>
+<p>Plane, 89 Moment, ninth, 77, 80</p>
+<p>Plasticity, 200,425 Moral, 51, 52, 75;</p>
+<p>good, 84;</p>
+<p>Poise. 191 action, ten courses of, 136</p>
+<p>Positions of mastery, 2.52</p>
+<p>Potency,</p>
+<p>tenfold,</p>
+<p>121; Name, 181,499</p>
+<p>Atharvaveda . 122;</p>
+<p>trans- Negligible, 120, 122. 124, 125</p>
+<p>formation, 260&#160;<a class="footnote-backref" href="#fnref:p266-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-1">
+<p>Aganmttbakatheau, 2o- ft. Auto, 256 Aganuna 40b ft. Appanihita, 300 &lt;o Apatiia, 9/ ft. Abboharika, 1, 120 n., 125, ft. 2&#160;<a class="footnote-backref" href="#fnref:p268-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-2">
+<p>Apo, 435&#160;<a class="footnote-backref" href="#fnref:p268-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>TatraniajjhattatS, 176 ft. Kasipa, 249, m. 1, 535 TathS, 203 ft. Thina, 4&amp;4’». j Paramasa. 47 n. Thallakuniarigocara, 201 n. i Parikassati, 91 «. I Parikkhara, 470 n.&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-1">
+<p>Pariiiipphamiu, 444 n. Dittlii, 330; °gata, 336 Dvikkata, 123</p>
+<p>^ Paribhavaua, 217 Dukkha, 53&#160;<a class="footnote-backref" href="#fnref:p270-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-2">
+<p>Paiibheda. 429 Dussila, 502 n.</p>
+<p>Pari3’adatim, 335 n. Deaana, 28</p>
+<p>Pariyutthana, 471 Desetya nayato, 2, n. 2</p>
+<p>i Parivasa, 508 Devav^atana, 186</p>
+<p>; Parihara, 392 Doso,; 342</p>
+<p>Pali-, 468</p>
+<p>; Passam. 7, n. 2 Dhanima. 5. 7 n„ 21 n,, 28, 49,</p>
+<p>Pacittij'a, 123 w. .50, 03, n. 6, 218; “tthili, 455 n. j Paiiagaragoeara, 201 n.&#160;<a class="footnote-backref" href="#fnref:p270-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-3">
+<p>Palito, 384 7!.^ Dbatw, 187</p>
+<p>■ Pi taka, 25, 26</p>
+<p>Piiidajayaiia, 376 n. Xamana, 500 Namanti, 69</p>
+<p>j Piti, 153,»). 1 Nama, 69, 500 n.</p>
+<p>; Pitisnkhuip, 222 Namarupa, 149</p>
+<p>i Ifbima. ]&gt;ura, pori, 506 Nikayii 32; “antacam, 3, «. 2</p>
+<p>Fey yala, 34 Nikkhopa, !• n. Nikbileiia. 15 «.</p>
+<p>, Phalattha, 447 Nidaua. 6&#160;<a class="footnote-backref" href="#fnref:p270-3" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-4">
+<p>Pbassa, 183. 187; “phwaiia, 181 Nipata, 34</p>
+<p>j Pbusaua, 180, 183 XibbulO'. 170. M. 1</p>
+<p>j Bala, 164; “ppattain, 156 Xiyaka, 225 Niyamattho, 218 n.</p>
+<p>i Bujjhati. 294 Niyamena, 520 77.</p>
+<p>i Eodhi, 294&#160;<a class="footnote-backref" href="#fnref:p270-4" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-5">
+<p>Btalmia, 7 n., 258 Xirayn, 495 »4. Xiruttipatha, 69</p>
+<p>I Bliava, 289 77.,^ 471 7).. Xissayakamnia, 37 ft.</p>
+<p>j Bhavanga, 18^)/). Xila, 414</p>
+<p>Bhanavara, 8 7(.</p>
+<p>Bhava, 206 n. Xela, 506</p>
+<p>Bhuvana, 217 Pa-,189</p>
+<p>Bhaveti, 218, 289 77. Pakati bhava, 343 n.</p>
+<p>Bhikkhunigocara, 201 n.</p>
+<p>Bhuta, 409 n. Paggaha, 71 77. Paccatta, 225 77.</p>
+<p>Bhumi,29l Paccaya, 399</p>
+<p>Bburi. 101 77., 195</p>
+<p>Bhedakavavnttlui, 37 n. Paeciipattbaiia, 84 Pajaniiti, 161 PaiiriaUi, 499 n.; “paths, 69</p>
+<p>Magga, 216, 354 Panna, 161</p>
+<p>Miinda. 132 ft. Pannadasaka, 101 ft..</p>
+<p>MaddavatS , 200 ti, PaniHsa, 34</p>
+<p>Mano, 162, 177, 18.5, 186, 187; Patitthauii, 432</p>
+<p>“gahanam, 186 n. Piitipada, 467 77.</p>
+<p>Maunna. 132 i7. Mutaih, 439 i Visattika, 468 Muttagata, 830 , Visada,238 ». Madita,200, M. 2, 258 I Viharati, 223 «. Metta, 238 Vithicittani, 357 n. Mbdana, 189 Vuttbana, 508 Veclana, 53, 184 /i. "aip,184 i Vedalla, 34 Yapana, 197 i A"o.yyakarajia, 33&#160;<a class="footnote-backref" href="#fnref:p270-5" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-1">
+<p>VeraiJiaiii, 296 liana, 67, n. 4</p>
+<p>■ I'ela, 296 llafia, 84</p>
+<p>j Velayati, 297 Rajabhiraja, 25 n.</p>
+<p>Vesiyagocara, 201 n. Rajayatana, 44 n.</p>
+<p>yanjana, 421 Rupa, 67 n., 92, 150, 255, 500 w.; °jbana, [Skt.] 269 n.</p>
+<p>Samsattha, 93 Rupararamana, 407</p>
+<p>Samsara, 13 Rupavacara,67, 216 n., 264 n.</p>
+<p>Sankappa, 69, 189 Rupl, 89 n., 255-</p>
+<p>Sankhata, a , 63 n.</p>
+<p>Sankha, 499 n.</p>
+<p>Sankbara, 11 n„ 69, 207, 399 Lakkhapa, 84 Lujiana, 63</p>
+<p>485</p>
+<p>“kkhandha, 447 n. LuddhikS, 361 n.</p>
+<p>Sangaha, 202 n. Loka, 63</p>
+<p>Sanjanana, 146, 185 Lokiya, 63 n.</p>
+<p>Saujanitatta, 185 Lokuttara, 8 n., 289 n.</p>
+<p>Safina, 146, 18o&#160;<a class="footnote-backref" href="#fnref:p271-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-2">
+<p>Sati, 159 Vairka, 185</p>
+<p>344 n. A’’agga. 34</p>
+<p>Saddha, 157 Vacoha, 83</p>
+<p>Sautati, 70 «. Vanatha, 469</p>
+<p>Santhambhana, santhambliitatta, Vanam, 518</p>
+<p>423 Vayogata, 439</p>
+<p>Sabbasamayikapansaj^a, 35 n., Vasudeva’, 186</p>
+<p>Sabbliavato, 440 n. Vikkhambhana, 455 w.</p>
+<p>Sabhavattha, 447 w. Vikhadana, 430</p>
+<p>Sabhavapada, 180</p>
+<p>Ibj n. Viuaya, 195</p>
+<p>Samaya, 76, 82, 193 Vijji, 72, 517; “mayiddhi, 122</p>
+<p>Saniapatti, 230 n. Vififiatti, vifinapana, viflfiapitat-</p>
+<p>Saiuarambba, 193 l.a, 423</p>
+<p>Sampattiya, 198 Vinfiana, 186-7; “afica, ^ananca,</p>
+<p>Sampadii, 72 ». 275</p>
+<p>Samphusana, sampbusitatta. 18U, Yitakka,69,188, 189«.</p>
+<p>181,183 Vidhavagoeara, 201 w.</p>
+<p>SambhaTJanai, 217 Vinaya, 23</p>
+<p>Samma, 163 n. Vipaliyesagaba, 337</p>
+<p>Samyutta, 34 Vipakadbamraa, 54 n.</p>
+<p>Samyojaiuya, 04 n. SaUi, 184 Saraka, 16 n. Hadayavatthu, 342 n. iSinelia, 435 Sila, 102 n. Hari, 414 Su-, 71 Hiriyitabbena, 198 Kiiipsumara, 411 n. Hetu, 62, 76, 399 Suklia, .52, 154 n., 184 n. Hetu dhamma, 61 ^ IV.—CHIEF [Skt.] ’ BLtlTOroLDED arelier, 313 King find artisans, 179 Blind rortoiae, 80 King and craftsmen, 277 Bom-blind and cripple, 370 I .Mango, 359 j Minister’s son, 241 Cobweb. 367 Conjunction of, stars, 312 Crow flying in sky, woman in j besmearing bowls, -7J mid-ocean, bhikkim in cave. 361 Pavilion in unclean place, 282 Dealer in molasses, 273&#160;<a class="footnote-backref" href="#fnref:p271-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-1">
+<p>j&gt;obe 304 Door-keeper, 368</p>
+<p>i Soap, 325 Embankment in river, 357</p>
+<p>Sugar-cane machine, 363 Enemies with swords, 429</p>
+<p>I Traveller, 497 Pour garments, 281</p>
+<p>Treasure-baiskets. 323 ll'our-storeyed palace, 281 Frontier country in revolt, 327</p>
+<p>Village child, 369 Hungry demon, 431</p>
+<p>Water in one’s path, 279 Hungry man, 306&#160;<a class="footnote-backref" href="#fnref:p272-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-2">
+<p>Woman arahant, 503 ^ In the Indexes we acknowledge wdth pleasure the kind assistance voluntarily rendered by Mrs. A. Batuwantudave, of Colombo.— Ed,&#160;<a class="footnote-backref" href="#fnref:p272-2" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="iv-discourse-on-the-chapter-of-the-summary.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. IV - DISCOURSE ON THE CHAPTER OF THE SUMMARY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. IV - DISCOURSE ON THE CHAPTER OF THE SUMMARY
+</div>
+</div>
+</a>
+<a href="corrigenda-etc.html" class="md-footer__link md-footer__link--next" aria-label="Next: CORRIGENDA, ETC.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+CORRIGENDA, ETC.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
