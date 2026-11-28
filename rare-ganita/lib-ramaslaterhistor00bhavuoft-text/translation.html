@@ -1,0 +1,640 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ramaslaterhistor00bhavuoft-text/translation.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="uttara-rama-charita.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. TRANSLATION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-translation" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. TRANSLATION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rama's later history (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-harvard-oriental-series.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HARVARD ORIENTAL SERIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rama-s-later-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAMA'S LATER HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. TRANSLATION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="translation.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. TRANSLATION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-translation" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 TRANSLATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="uttara-rama-charita.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. UTTARA-RAMA-CHARITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ACT II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ACT III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ACT IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ACT V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ACT VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ACT VII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-translation" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 TRANSLATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-translation">Chapter 1: TRANSLATION<a class="headerlink" href="#chapter-1-translation" title="Permanent link">&para;</a></h1>
+<h2 id="11-translation">1.1 TRANSLATION<a class="headerlink" href="#11-translation" title="Permanent link">&para;</a></h2>
+<p>TRANSLATION 1 [H.O.B. at]</p>
+<p>DRAMATIS PERSON AE1</p>
+<p>A. MAIN CHARACTERS. Rama, King of Kosala (capital Ayodhya),"son of Da6aratha and Kausalya.</p>
+<p>Ashtavakra, a Brahman messenger.</p>
+<p>Durmuk"ha,f a state spy.</p>
+<p>An aged chamberlain (kanchukiri).</p>
+<p>A female warder f (pratlhdrl).</p>
+<p>Sambuka, a Sudra ascetic killed by Rama.2</p>
+<p>Kausalya, f Rama's mother, widow of King Dasaratha.3</p>
+<p>Grishti, a chamberlain in attendance upon her. Sita,f Rama's wife, daughter of King Janaka and Earth-goddess.</p>
+<p>Janaka, Sita's father, King of Videha (capital Mithila).</p>
+<p>Arundhati, wife of sage Vasishtha, Rama's family-preceptor. Ku6a and Lava, twin sons of Rama and Sita.</p>
+<p>Valmlki, foster-father and teacher of the twins, author of the Ramayana. Lakshmana, Rama's half-brother, son of Dasaratha and Sumitra.</p>
+<p>Chandraketu, son of Lakshmana and Urmila.</p>
+<p>Sumantra, Chandraketu's charioteer.</p>
+<p>A man (pui'usha) from Chandraketu's army.<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">1</a></sup><sup id="fnref:p94-2"><a class="footnote-ref" href="#fn:p94-2">2</a></sup><sup id="fnref:p94-3"><a class="footnote-ref" href="#fn:p94-3">3</a></sup></p>
+<p>B. INTEELOCUTORS.1 For the Prologue at the beginning of Act i.</p>
+<p>Reciter of the customary Invocation (Ndndl).</p>
+<p>Stage-manager (Sutradhdra).</p>
+<p>An actor. For the Interlude at the beginning of Act ii.</p>
+<p>Vasanti, a sylvan deity of the forest of Dandaka.2</p>
+<p>Atreyi, a former student of Valmlki's. For the Interlude at the beginning of Act iii.</p>
+<p>Tamasa, Goddess of the river Tamasa.2</p>
+<p>Murala, Goddess of the river Murala. For the Interlude at the beginning of Act iv.</p>
+<p>Bhandayana )</p>
+<p>S udli~t k' t asce^c k°ys&gt; fellow-students of the twins at Valmlki's. For the arrival of the horse, near the end of Act iv.</p>
+<p>Boys (batavah) much excited upon seeing the unfamiliar animal. For the Interlude at the beginning of Act vi.</p>
+<p>An air-sprite (Vidyadhara} } witnesses, in an aerial car, of Lava's</p>
+<p>His mate (Vidyddhari),^ J combat with Chandraketu. For the play within the play in Act vii.</p>
+<p>Stage-manager, for the Prologue in Valmlki's little play.</p>
+<p>Sita,f a heavenly nymph (apsaras) representing Sita.</p>
+<p>Earth-goddess (Prithiw), mother of Sita j nymphs enacting these</p>
+<p>Goddess of the river Bhagirathi (Ganges) j parts.3</p>
+<p>Twin boys, just born.<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">4</a></sup><sup id="fnref:p95-2"><a class="footnote-ref" href="#fn:p95-2">5</a></sup></p>
+<p>PEOLOGUE : i. 1— i. 72</p>
+<p>TRANSLATION, PAGES 15-17. Scene* 1 (i. 1 — i. 2). Ujjain (?) : a booth at the fair of Kalapriyanatha. The Director recites the customary Invocation (i. 1) ; he withdraws upon the entrance of the Stage-manager (i. I1), who announces the title of the play, with a few words about its author (i. I3 — i. 2). Scene 2 (i. 21 — i. 72). Ayodhya: a large square near Rama's palace. The Stage-manager, now representing one of the many bards assembled for the coronation of Rama after his victory at Lanka, inquires (i. 23) why the festal music in the squares has ceased. Enters an actor and replies that it is because the coronation is over and the guests are gone. He adds that the Queen-mothers and other persons of age and authority have left Ayodhya1 to attend the twelve-year2 sacrifice (i. 3) at the hermitage of Rishyai^ringa, the husband of Rama's sister Santa, and that they did so reluctantly, as it involved their leaving behind them Sita, now far gone with child. The actor also alludes incidentally to a false rumour about Sita (i. 6), and expresses assurance (i. 62) that sages and deities will intervene 3 in order that no evil may come out of it. Upon inquiry they learn that Rama is just returning home to comfort the disconsolate Sita (i. 7), and so the Stage-manager and his<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">6</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">7</a></sup><sup id="fnref:p96-3"><a class="footnote-ref" href="#fn:p96-3">8</a></sup></p>
+<p>ACT I. THE PICTURE-GALLERY</p>
+<p>TRANSLATION, PAGES 17-30. Scene 1 (i. 73 — i. 143). Ayodhya: A chamber in Rama's palace. Enter</p>
+<p>Rama and Sita. He tries to console her. Enters the chamberlain (i. 86)</p>
+<p>to announce the arrival of Ashtavakra, a messenger from Rishya^ringa's hermitage, and exit. Enters Ashtavakra with his message : A. that all is well with the Queen-mothers and the rest, and that they confidently expect (i. 91) for Sita heroic * progeny ; B. that all the women enjoin upon Rama to satisfy promptly any longings of pregnancy (i. 102) that</p>
+<p>Sita may have ; and C. that his family-preceptor, Vasishtha, exhorts</p>
+<p>Rama to do his utmost to keep his subjects pleased.2 Exit Ashtavakra, announcing the entrance of Lakshmana. Enters Lakshmana and proposes (i. 125), as a diversion, a visit to the picture-gallery. Scene 2 (i. 144 — i. 3316). Ayodhya : the palace-corridor with paintings on the walls depicting Rama's earlier history. Rama and Sita inspect the paintings,3 Lakshmana serving as cicerone or guide and explaining them (i. 144 — i. 332). The pictures of these familiar scenes arouse in</p>
+<p>Sita a longing (i. 336 f-) for an excursion to the Ganges. Rama orders</p>
+<p>Lakshmana to bring forthwith an easy carriage for her (i. 33" f-).</p>
+<p>Exit Lakshmana (i. 3316). Scene 3 (i. 3317 — i. 5115). Ayodhya : a balcony near the palace-corridor.</p>
+<p>After the pictures Sita feels fatigue. Rama begs her to rest ; she does so, her head pillowed on Rama's arm, and falls asleep (i. 373). Enters a female warder (i. 381) to announce Durmukha, an old and trusty spy, and exit. Enters Durmukha (i. 388), who, with grief, whispers to Rama (i. 397) the scandalous rumour about Sita. Rama knows her<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">9</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">10</a></sup><sup id="fnref:p97-3"><a class="footnote-ref" href="#fn:p97-3">11</a></sup> He bids Durmukha tell his change of plan to Lakshmana (i. 431). Exit Durmukha (i. 442). Rama tears himself gently from his sleeping wife (i. 46). His lamentations (i. 461 — i. 492). A voice behind the c curtain tells him of a danger threatening some of his Brahman subjects from the demon Lavana (i. 50). The voice recalls him to his kingly duty. He resolves to send his brother Satrughna against the demon (i. 501 f-). With the prayer * (i. 503 f-), ' O holy Earth, watch over thy daughter Sita', Rama leaves her and exit. Sita wakes and finds herself alone (i. 5 13). Enters Durmukha (i. 5 19) and tells her that Lakshmana has the carriage in readiness for her. She rises (i. 5 111) to go — as she supposes — with Rama to the Ganges. Exeunt all.</p>
+<p>ACT II DANDAKA EEVISITED</p>
+<p>TRANSLATION, PAGES 31-40.</p>
+<p>Between Act i and Act ii is an interval of twelve years. Scene 1, Interlude (ii. O1 — ii. 92). The forest of Dandaka. Vasanti, the sylvan deity of Dandaka, welcomes, from behind the curtain, Atreyi, who enters in the habit of a traveller. Vasanti herself follows (ii. O4). They exchange compliments and fall into a conversation, in the course of which Atreyi explains why, although studying at Valmiki's, she is compelled to travel southwards in search of instruction (ii. 3) : because 1. she could not keep pace (ii. 4) with Kusa and Lava, twins of unknown lineage, of whom Valmiki is both teacher and foster-father (ii. 313 ff-) ; and because 2. Valmiki himself was recently much occupied with the composition of a new poem, the Ramayana (ii. 55 f-). Having rested (ii. 510), Atreyi rises to go, but the incidental mention (ii. 511) of some places associated with the life of Sita in the Dandaka arouses painful memories. Vasanti, ignorant of the happenings in the distant Ayodhya, makes anxious inquiries. Atreyi tells her all, including the most recent act of Rama — his starting out (ii. 8lf-) in search of a Sudra ascetic, Sambuka, whose austerities 2 have caused the premature death of a Brahman's son. As Sambuka is in the Dandaka, Vasanti<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">12</a></sup><sup id="fnref:p98-2"><a class="footnote-ref" href="#fn:p98-2">13</a></sup></p>
+<p>expresses hopes (ii. 83f&gt;) of soon meeting Rama there. It is midday</p>
+<p>(ii. 9) ; so they both retire. Scene 2 (ii. 93 — ii. 301). The forest of Dandaka, particularly that portion of it called Janasthana. Enters Rama, in his aerial car1 named</p>
+<p>Pushpaka, sword in hand, and makes a pass as if to kill some one behind the curtain (ii. 101). Enters a celestial being who explains that he is no other than Sambuka, the Sudra ascetic of the Dandaka, just killed by Rama (ii. 11 and ff.). The mention and the actual sight of</p>
+<p>Dandaka and Janasthana arouse very painful memories in Rama</p>
+<p>(ii. 17 — ii. 18). Sambuka's eloquent description (ii. IQMJl) of the forest scenery affects Rama all the more, and Rama consequently dismisses him (ii. 21 1). Sambuka, however, goes away to pay his respects to the sage Agastya, who lived near by, before mounting the car to heaven (ii. 213). A pathetic soliloquy (ii. 22-28) by Rama follows. It is interrupted by Sambuka who reappears with the word that Agastya's wife, Lopamudra, desires that Rama will stop a while at her hermitage before returning to Ayodhya (ii. 28lff&gt;). Rama accepts the invitation and goes away followed by Sambuka, expressing, however, the intention of visiting the old familiar scenes once more</p>
+<p>(ii. 286) before leaving for his kingdom.</p>
+<p>ACT III. THE SHADOW</p>
+<p>TRANSLATION, PAGES 41-59. The interest of this Act is mainly psychological. Act i saw the separation of Rama and Slta, and the motif of Acts ii-vii is their union, which, to be complete, must be both mental and physical.2 Act iii achieves the former, and Acts iv-vii the latter. Accordingly, what seems here to be lacking in dramatic movement is more than made up by the richness and faithfulness of its psychology. Scene 1, Interlude (iii. O1 — iii. 52). That part of the Dandaka called the</p>
+<p>Parichavatl. Time : afternoon of the same day as Act ii. Enter two</p>
+<p>River-goddesses, meeting. The first, Murala, is the bearer of a message from Lopamudra, who has asked (iii. O4 — iii. 2) the river Godavari to try, by means of cool scented breezes, to soothe and revive Rama in<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">14</a></sup><sup id="fnref:p99-2"><a class="footnote-ref" href="#fn:p99-2">15</a></sup> case the sight of Panchavati proved too much for his sorrowing heart. The second, Tamasa, relates (iii. 24~8) that Queen Sita, abandoned by Rama in the forest, there gave birth to twin sons, whom her mother, the Earth, and the divine Ganges have placed in charge of Valmlki; and that the holy Ganges, anticipating Rama's present visit to Panchavati, has contrived to bring Sita herself there (iii. 31"4) ; and that being, by the favour of the Ganges, rendered invisible (iii. 313) to men (like Rama) and sylvan deities (like Vasanti), Sita can now, in a case of need, revive Rama by her touch.1 Thereat Murala goes to carry the news (iii. 316) to Lopamudra, and Tamasa to bear company with Sita. Scene 2 (iii. 53 — iii. 102). Place and time, the same as before. Enters Sita, gathering flowers and listening to the speech of Vasanti behind the curtain. This speech refers to an attack by another elephant upon a young elephant once the pet of Sita (iii. 6). Sita, in great excitement, calls upon Rama to protect her pet, but realizing her situation faints away (iii. 64). Enters Tamasa to comfort her. Sita is in fact comforted by the sound of Rama's voice behind the curtain (iii. 69 ff-). Tamasa explains that Rama was then in Panchavati on state business (iii. 74). ' How fortunate ', observes Sita (iii. 76), ' that the King is so very assiduous in the discharge of his kingly duties ! ' Greatly overcome by grief, Rama, still behind the curtain, calls out Slta's name and faints (iii. 9s). This affects Sita deeply, and on Tamasa's asking her (iii. 10) to do so, she hurries to where Rama was (iii. 101). Scene 3 (iii. 103 — iii. 1519). Place and time as before. Enters2 Rama, at Slta's touch reviving from his swoon. Sita, afraid lest Rama might blame her for presenting herself unbidden before him, suggests to Tamasa that they withdraw. The latter reminds her that she is invisible to Rama3 (iii. 1211). Enters Vasanti (iii. 154) to announce the fight of the elephants, whereupon the whole party — including Sita and Tamasa — proceed to where the fight was going on (iii. 1519).<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">16</a></sup><sup id="fnref:p100-2"><a class="footnote-ref" href="#fn:p100-2">17</a></sup> Scene 4 (iii. 1520 — iii. 491). Another part of Panchavati: At a distance, the river Godavari, with elephants fighting in the waters. Characters same as before. The elephant-fight has resulted in a victory for Sita's pet (iii. 1521) ; all rejoice in consequence (iii. 16 ff.). Vasanti now avails herself of the occasion to point out a number of other objects (iii. 19,</p>
+<p>22, 375, 38, 44) connected with their earlier life in Panchavati, as if casually, but really with a view to reprobate Rama's conduct towards his wife. Rama in reply lays his whole heart open to Vasanti (iii. 276 ff-,</p>
+<p>29, 32, 33, 34, 36, 37, 39), who is much moved by his sorrows and his sufferings and the sublime grandeur of his soul. All this takes place, of course, within the hearing of Sita, though neither Rama nor Vasanti was aware of her presence. The result is that Sita, who in Scene 2</p>
+<p>(iii. 76) was full of just resentment against her husband, gradually finds herself softening towards him,1 until finally she absolves him from all wrong whatsoever (iii. 4613f-). As it was getting late, Rama rises to go to Ayodhya and take part in the holy horse-sacrifice (iii. 481).2</p>
+<p>Exeunt all.</p>
+<p>ACT IV. KAUSALYA AND JANAKA</p>
+<p>TRANSLATION, PAGES 60-72. This Act is practically synchronous with the last two, and is partly meant as a humorous relief after the intense emotional excitement of Act iii. Scene 1, Interlude (iv. O1 — iv. 22). Valmiki's hermitage on the Ganges:</p>
+<p>An open space near by. Enter two pupils. One of them admires the beauty of the hermitage, which is now putting on its best appearance</p>
+<p>(iv. 1) to welcome some venerable guests. The other — evidently a youngster 3 — is delighted at the thought that the guests bring with them also a holiday for the schools (iv. I1). In the course of their conversation it transpires that the guests are no other than Arundhati,</p>
+<p>Vasishtha, and the Queen-mothers, who, on the conclusion of</p>
+<p>Rishyas'ringa's twelve-year sacrifice (cp. i. 3), not caring to return to Ayodhya where Sita was not, have repaired to Valmiki's hermitage. Among the day's guests there is also Janaka (iv. I23),</p>
+<p>Sita's father, come on a friendly visit to Valmlki (iv. I33). The boys go off to play.<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">18</a></sup><sup id="fnref:p101-2"><a class="footnote-ref" href="#fn:p101-2">19</a></sup> Scene 2 (iv. 23 — iv. 2611). A yard adjoining Valmlki's hermitage. Enters Janaka, seated sorrowing at the foot of a tree. His lamentations for his daughter (iv. 3-5) are interrupted by the appearance of Arundhati and Kausalya, who, led by a chamberlain and under instructions from Vasishtha, are coming to meet Janaka. Janaka is not at first well-disposed towards Kausalya, the mother of ' that shepherd of the people ', meaning Rama (iv. 103) ; but he soon relents at the sight of the grief - stricken old widow of his late friend Da£aratha (iv. 13, 14). A noise of the boys making merry over their holiday-games is heard from behind the curtain (iv. 181). Among the boys all watch with interest one — evidently a Kshatriya youth (iv. 20) — who resembled in his looks not only Rama but Sita also (iv. 19, 22). Arundhati, who has had the secret (iv. 187) from Bhagirathi (the Ganges), knows that he must be one of the twin sons of Rama. They send the chamberlain (iv. 203) after the boy, who comes and announces himself (iv. 213) as Lava. They inquire after his parentage (iv. 221), but he naively answers (iv. 225) that he belongs to Valmiki (who of course never married). A voice behind the curtain conveys to the soldiers of the army Prince Chandraketu's order (iv. 229) to the effect that they must not molest the hermitage in any way. Janaka and Kausalya rejoice at the prospect of meeting Chandraketu (iv. 22loff-), and in reply to Lava's inquiry they tell him that Chandraketu is no other than Lakshmana's son (iv. 2220). Lava, who knew Valmlki's Ramayana by heart, was instantly able to identify Chandraketu. Janaka now asks Lava (iv. 2223) if from the Ramayana he could tell them some of the Later History of Rama. Lava replies that Valmiki has composed that portion, but, wishing to give a dramatic representation of it, he has sent it, in charge of Lava's brother Ku£a, to the sage Bharata.1 The published portion of the Ramayana, he adds, ends with the abandonment of Sita (iv. 2243). The memory of that event calls forth a passionate expression of grief from Janaka (iv. 23), and Lava now learns who all the elders were (iv. 232). At this point a number of disorderly boys break in upon the stage and inform (iv. 26) Lava of a wonderful sight — a horse — that they have seen. They drag Lava off the stage (iv. 262). The rest of the party also go away anxious to meet Valmiki and learn from him, if possible, the secret of Lava's parentage (iv. 2611). Scene 3 (iv. 2612 — iv. 291). Another open space near Valmlki's hermitage the sacrificial horse in sight. Re-enter 2 the boys with Lava. Lava at<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">20</a></sup> once perceives that it is a sacrificial horse, and the boys, from inquiry, learn (iv. 27) that it is let loose by Rama, ' the foremost hero of the seven worlds'. The youthful Lava, incensed at this supposed insult to his own heroism asks his companions to capture the horse (iv. 281 f-). Enters an enraged soldier to prevent the capture. Lava makes ready to fight (iv. 29). Exeunt all.</p>
+<p>ACT V. PEINCES IN COMBAT</p>
+<p>TRANSLATION, PAGES 73-81. In the short interval — an hour or so — between this Act and the last, Lava has utterly routed the army. Scene 1 (v. O1 — v. 362). An open space near Valmiki's hermitage. Enter Chandraketu in a chariot, and Sumantra his charioteer. Chandraketu has heard of the fight and is hastening to the rescue (v. 1). He cannot help admiring Lava's appearance and courage (v. 2, 3, 5) and feels abashed to find that Lava singly has defeated the whole army (v. 63). Chandraketu now invites Lava for a personal combat (v. 7). Enters Lava, bow in hand, leaving the army, who, however, continue to harass him (v. 84, v. 104) the moment his back is turned upon them. Finding no other way to stop them, Lava makes use of the magic missiles1 (v. 122 f&gt;). The hubbub in the army is now at an end (v. 13) and the two youths meet face to face (v. 153). Chandraketu courteously oflers Lava a chariot (v. 282), which Lava as courteously, but not without a mixture of pride, declines (v. 286). Lava adds that the fight was partly forced upon him (v. 29) by the insolent vaunting (iv. 27) of the attendants of the horse. Chandraketu wonders if Lava really believed himself superior to the great Kama (v. 291, 34). Lava, who knew the Rama story well, replies that no great man need be absolutely perfect, and mentions a few weak points (v. 35) in Rama's earlier career. This provokes Chandraketu and both repair to a place where they can fight undisturbed (v. 361).2<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">21</a></sup></p>
+<p>ACT VI. THE PEINCES EECOGNIZED</p>
+<p>TRANSLATION, PAGES 82-93. In respect of time, this Act is an immediate sequel to the last. Scene 1, Interlude (vi. O1 — vi. 73). Place : aerial regions above Valmlki's hermitage. Enter an air-sprite (Vidyddhara) and his mate, viewing the combat between Lava and Chandraketu from an aerial car. They describe the fight : how one missile supersedes another only to be itself superseded by a third. Victory trembles in the balance. At last they see Rama returning from Dandaka in his Pushpaka car (vi. 65) and stopping the battle. The air-sprites go away. Scene ft (vi. 74 — vi. 423). The fighting-ground at a considerable distance from Valmlki's hermitage. Enter Rama, Chandraketu, and Lava. Chandraketu tells Rama of the fight and particularly of Lava's valour (vi. 82). Rama feels an unaccountable attraction towards Lava (vi. 9, 12). Lava, in his turn, is deeply impressed (vi. 10, 11) by the sight of the great man, who, Chandraketu tells him (vi. 125), is no other than the hero of the Ramayana. Rama embraces Lava (vi. 13). Lava begs to be pardoned for his insolent conduct (vi. 133) but Rama praises him for it (vi. 14). Chandraketu then points out how by his jrimbhaka missiles Lava has thrown the whole army into a stupor (vi. 142). Rama asks Lava to withdraw the missiles and sends Chandraketu away to comfort his army. Exit Chandraketu. Rama inquires of Lava how he came to have this power over the missiles (vi. 153). Lava explains that they two were born to the knowledge of them. 'Who is the other ? ' asks Rama. The answer is partly given by a voice behind the curtain, inquiring in great agitation, after Lava (vi. 16). This is Lava's elder brother, Kusa, returning from his errand to sage Bharata (vi. 171, cp. iv. 2233ff-). Enters Kus*a, bow in hand. Rama admires his bearing (vi. 19). Lava introduces him to Rama, who embraces him (vi. 21). As the day was growing hot, Lava suggests reposing under the shade of a tree (vi. 221), which they all do. The appearance and the deportment of the two boys (vi. 23 f .), their resemblance to Rama and Sita (vi. 25-27), their presence near the place where Sita was abandoned, their inborn power over the missiles, which Rama remembers now to have transferred in anticipation (i. 152) to the offspring of Sita, and particularly the fact of the boys being twins, as he knew would be the case with Slta's issue (vi. 28), — all this seems to him to be mournfully tantalizing. Rama weeps. Lava expresses concern for him (vi. 29). Kusa wonders why Lava, knowing the Ramayana, should be surprised at Rama's grief (vi. 30). If Kama had hoped to ask the boys about their parentage and learn something definite, all his hopes were now at an end. The boys spoke of the hero of the</p>
+<p>Ramayana in the most unconcerned way imaginable. Rama now asks the boys to recite some stanzas from the Ramayana (vi. 303). Ku3a</p>
+<p>(vi. 31, 32) and after him Lava (vi. 36) hit upon passages which awaken the most painful memories in Rama's mind (vi. 34, 37).</p>
+<p>At this point a voice behind the curtain states that Vasishtha, Valmiki, the Queen-mothers, Janaka, and ArundhatI, havingj heard of the fight between the boys and anxious for their safety, arej coming that way</p>
+<p>(vi. 39). Rama and the boys go away hurriedly to meet them (vi. 423).</p>
+<p>ACT VII. THE EEUNION</p>
+<p>TRANSLATION, PAGES 94-102. In the interval between Acts vi and vii Rama has met all the elders. When their first grief had abated a little, all plied Valmiki with questions regarding Kusa and Lava. Valmiki, anticipating all this, has arranged to have the Later History of Rama enacted (EJ^^j^hin |&gt;lay)&gt; in the sight of gods and men, by the celestial nymphs trained by Bharata (cp. iv. 2231). Scene 1 (vii. O1 — vii. 201). An extensive open-air stage on the banks of the</p>
+<p>Ganges, near Valmiki's hermitage. Time : afternoon of the same day.</p>
+<p>Enters Lakshmana, who announces that the stage is ready and the audience seated. Enters Rama (vii. I1) who orders the players to commence (vii. I7).1</p>
+<p>Play within play, Prologue (vii. I8 — vii. 21). Enters Stage-manager, who requests the audience to be graciously attentive to the play of</p>
+<p>Valmiki, ' the speaker of the Truth '. The lament of a woman is heard from behind the curtain (vii. I13ff*). The Stage-manager explains that it is Sita, who, unable to bear the pangs, is throwing herself into the Ganges (vii. 2). Exit Stage-manager.</p>
+<p>Play within play, Scene 1 (vii. 27 — vii. 1510). Enters Sita fainting, supported by two Goddesses — Earth and the Ganges — each with an infant in her lap. The Goddesses congratulate Sita on the birth<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">22</a></sup><sup id="fnref:p105-2"><a class="footnote-ref" href="#fn:p105-2">23</a></sup></p>
+<p>that one of them was her mother, the Earth, she embraces her and swoons away (vii. 313). On recovering, the Earth-goddess reproaches</p>
+<p>Kama bitterly for his conduct (vii. 4a»b, 5), while Bhagirathi (the</p>
+<p>Ganges) tries to defend him (vii. 6). Sita requests her mother to receive her into her womb (vii. 72), but the Earth-goddess reminds Sita of her duty by her two sons. A noise behind the curtain (vii. 83). This is caused by the appearance of the jrimbhaka missiles, who1 have come, in accordance with Rama's wishes</p>
+<p>(cp. i. 152), to wait upon Sita's offspring (vii. 10). The missiles are asked to depart, with an injunction that they should attend the twins whenever called upon (vii. II). Sita is at a loss to know (vii. 122) how her sons were to be reared and educated.</p>
+<p>Bhagirathi proposes to give them over into the charge of Valmiki</p>
+<p>(vii. 131 f-). Slta once more prays the Earth-goddess to receive her into her womb (vii. 153), but is asked to wait till the boys are weaned (vii. 157). Exeunt all the characters of the play within the play. Rama,2 who all along was watching the play and experiencing alternating impulses of grief and joy, is quite overcome at its conclusion and goes into a swoon (vii. 1518). Lakshmana calls upon Valmiki for succour. A voice behind the curtain orders (vii. 15M) the removal of the stage-apparatus. It is not a drama but a reality that is happening now ; for, from the heaving waters of the Ganges arise the forms of Bhagirathi, the Earth-goddess, and Sita (vii. 16). The two Goddesses hand over the virtuous Sita into the charge of Arundhati, who now enters leading Sita (vii. 18). Sita touches Rama, who revives, and is overjoyed to meet his lost Queen. The Goddess Bhagirathi reminds Rama (vii. 186) of his prayer to her (i. 231), which she heard and has granted. The Earth-goddess also reminds Rama (vii. 189) of his parting adjuration (i. 503) to her, which she has faithfully followed. Arundhati now admonishes the assembled people for their past conduct (vii. 1812ff-), and they salute Sita in token of acceptance. Rama also readily accepts his wife (vii. 193). Exit Arundhati (vii. 199). Enters Valmiki who now presents Ku6a and Lava as the sons of Rama and Sita (vii. 1913). To fill the cup of joy, Satrughna, who had been sent (cp. i. 501) against the demon Lavana, returns victorious (vii. 1929). Valmiki now asks Rama if he desires anything else (vii. 1932). The customary<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">24</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0093.jpg" alt="Page 93 of the scan: a picture, a plate or a page with little text." loading="lazy" width="671" height="1044">
+<figcaption><strong>Scan page 93.</strong> Page 93 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 93–106 of the <a href="https://archive.org/details/ramaslaterhistor00bhavuoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p94-1">
+<p>Speakers behind the curtain and persons darah or mahishyah, Rdmasya matarah,</p>
+<p>addressed akd&amp; are not separately men- ambdh, &amp;c. This may be a plural of</p>
+<p>tioned here. respect, although there is also the impli-&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-2">
+<p>He is immediately reborn as a celestial cation of the mere presence of the step-</p>
+<p>being, mothers of Rama.&#160;<a class="footnote-backref" href="#fnref:p94-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-3">
+<p>Often spoken of in the plural : Datarathasya</p>
+<p>f These four characters speak Prakrit ; the rest, Sanskrit.&#160;<a class="footnote-backref" href="#fnref:p94-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>These figure mainly in the Prologue and s The real Prithivl and Bhagirathi have only</p>
+<p>the Interludes, and give information of a stanza in common (vii. 17), and each</p>
+<p>events not enacted on the stage. has separately a short speech from behind&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-2">
+<p>Takes also an active share in the main plot the curtain.</p>
+<p>of Act iii.</p>
+<p>t These three characters speak Prakrit ; the rest, Sanskrit. companion go about their duties (i. 71, i. 43).&#160;<a class="footnote-backref" href="#fnref:p95-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>In this synopsis the play has been divided into scenes, irrespective of the canons of Hindu</p>
+<p>dramaturgy, which do not recognize such a division. The entrances and exits and the</p>
+<p>place of action have served as the guiding principle.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>This statement makes it clear that, in the the first Act and the rest of the action of</p>
+<p>absence of persons to whose authority the play. It is alluded to more than once</p>
+<p>Rama owed deference (his gurus), he is later ; compare ii. 612, iii. 34, vii. 15, &amp;c.</p>
+<p>acting of his own accord when he aban- s And this in fact they do, thus bringing</p>
+<p>dons his wife. Compare ii. 610, iv. 105. about a non-tragic ending to the play.&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-3">
+<p>This period represents the interval between Cp. iii. 3, vii. 17, vii. 18'ffinnocence and yet, to please the people, resolves to abandon her (i. 401).&#160;<a class="footnote-backref" href="#fnref:p96-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>The Sanskrit word for ' heroic ' means both s This episode gives occasion for the tender</p>
+<p>love between Rama and Sita to show itself,&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>valorous ' and ' male '.</p>
+<p>and thus heightens by contrast the grief&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-3">
+<p>This message has an important bearing on the action of the play. A. The confident</p>
+<p>of their ensuing separation. Incidentally</p>
+<p>the sight of the picture of the magic expectation as to the sex of Sita's offspring,</p>
+<p>missiles (jrimbhakastra) leads Rama to and Rama's further knowledge (cp. vi. 28)</p>
+<p>assure Sita that the actual missiles shall that it was to be twins, serve as im-</p>
+<p>portant links in the recognition and final</p>
+<p>be at the service of her offspring (i. 152). identification of the two sons when Rama</p>
+<p>The picture of the Qanges culls forth encounters them in Act vi. B. gives</p>
+<p>from Rama a prayer to the river for Rama the pretext under cover of which</p>
+<p>Sita's welfare (i. 231). Both these inci-</p>
+<p>dents are important in the denouement Sita is led away (cp.i.887f-, i.481, i.519f-).</p>
+<p>of the play. G. Vusishtha's reminder fortifies Rama in his resolve (i. 411, i. 42).&#160;<a class="footnote-backref" href="#fnref:p97-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>A prayer which did not remain unheard : so was therefore an offence which, if</p>
+<p>cp. iii. 26, vii. 189f- unpunished, might cause trouble in the&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-2">
+<p>The law permitted only Brahmans to kingdom.</p>
+<p>practise austerities. Sambuka's doing&#160;<a class="footnote-backref" href="#fnref:p98-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>It is not clear whether Rama gets down Kalidasa's Sakuntala, but his treatment</p>
+<p>from the Pushpaka before striking the is somewhat different from that of our</p>
+<p>blow. Probably he does. poet. Compare Introduction, sections&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-2">
+<p>The same motif underlies Acts vi-vii of 39 and 41.&#160;<a class="footnote-backref" href="#fnref:p99-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>The mysterious power of the beloved one's course of events. touch is the constant theme of our poet. 3 This may appear dramatically improbable, Cp. i. 18, 34, 35, 38 ; iii. 10-12, 14, 399, but so is the statue-scene in The Winter's 40, 41, 42 ; iv. 21" ; vi. 44ff', 8, 13, 22 ; Tale (Actv, sc.iii). Each, however, has vii. 18. the same purpose to serve, and it is unfair&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-2">
+<p>In the absence of curtains which could be to question a poet's premises. Invisibility raised up or pulled sideways, it would was regarded in India as one of the inciseem that Rama had to enter the stage dental attainments due to the practice walking, and then assume the necessary of Yoga (cp. Yoga-sutra, iii. 21), and is position. Sita comes in shortly after, constantly employed as a dramatic dewhile Tamasa, whose exit is not indicated vice: cp. Sakuntala vi, Vikramorvaslya at the end of the last scene, watches, iii, Bhasa's Avimaraka iii, &amp;c. along with the spectators, the whole&#160;<a class="footnote-backref" href="#fnref:p100-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>The psychological moments in this process a deft handling of them. are described at length in the note to - For the nature of this sacrifice compare iii. 76. They show the poet's thorough Introduction, [Skt.] 18, P. understanding of human passions, and s Who cannot yet speak his Sanskrit properly.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-2">
+<p>[H.O.S. 21]&#160;<a class="footnote-backref" href="#fnref:p101-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>Author of the Natya&amp;Lstra, the earliest biography : cp. Introduction, [Skt.] 4.</p>
+<p>extant book on Hindu dramaturgy. This 2 Not strictly ' re-enter '. The boys merely</p>
+<p>whole account sounds like a bit of auto- withdraw to a remote part of the stage at the end of Scene 2, and now come to Acts vi and vii. the centre. " According to the canona of Hindu drama-&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>Called jrimbhaka or stupefying. Their use, turgy, combats could not be represented so naturally brought in, playa an im- on the stage, portant- part in the final recognition in&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>of twin sons (vii. 3). Sita inquires who they were, and on learning&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-2">
+<p>The play within the play which follows is rupt the course of this secondary play by of the one-act kind known as prekshanaka. occasional remarks. For convenience the The characters of the original play inter- inner play is here given all by itself. benediction (vii. 20) brings the drama to a happy close.&#160;<a class="footnote-backref" href="#fnref:p105-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>Conceived as persons with human speech. 2 At this point the first scene df the play</p>
+<p>They, however, speak from behind the proper is resumed,</p>
+<p>curtain.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="uttara-rama-charita.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. UTTARA-RAMA-CHARITA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. UTTARA-RAMA-CHARITA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
