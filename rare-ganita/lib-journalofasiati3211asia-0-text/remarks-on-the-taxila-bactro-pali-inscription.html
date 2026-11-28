@@ -1,0 +1,789 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-journalofasiati3211asia-0-text/remarks-on-the-taxila-bactro-pali-inscription.html">
+<link rel="prev" href="on-dr-gerard-s-collection-of-spiti-fossils.html">
+<link rel="next" href="note-on-the-taxila-inscription.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. Remarks on the Taxila Bactro-Pali Inscription - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-remarks-on-the-taxila-bactro-pali-inscription" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. Remarks on the Taxila Bactro-Pali Inscription
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Journal of the Asiatic Society of Bengal (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="journal-of-the-asiatic-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+JOURNAL OF THE ASIATIC SOCIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhoja-raja-of-dhar-and-his-homonyms.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Bhoja Raja of Dhar and his Homonyms
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-of-the-trigonometrical-survey.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Progress of the Trigonometrical Survey
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-dr-gerard-s-collection-of-spiti-fossils.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. On Dr. Gerard's collection of Spiti fossils
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. Remarks on the Taxila Bactro-Pali Inscription
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="remarks-on-the-taxila-bactro-pali-inscription.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. Remarks on the Taxila Bactro-Pali Inscription
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-remarks-on-the-taxila-bactro-pali-inscription" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Remarks on the Taxila Bactro-Pali Inscription
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-taxila-inscription.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Note on the Taxila Inscription
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-ancient-sanskrit-numerals.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. On Ancient Sanskrit Numerals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-lectureon-the-method-of-the-science-of-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Introductory Lecture—On the Method of the Science of Language
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings-of-the-asiatic-society-of-bengal.html" class="md-nav__link">
+<span class="md-ellipsis">
+PROCEEDINGS OF THE ASIATIC SOCIETY OF BENGAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meteorological-observations.html" class="md-nav__link">
+<span class="md-ellipsis">
+Meteorological Observations
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-remarks-on-the-taxila-bactro-pali-inscription" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Remarks on the Taxila Bactro-Pali Inscription
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-remarks-on-the-taxila-bactro-pali-inscription">Chapter 4: Remarks on the Taxila Bactro-Pali Inscription<a class="headerlink" href="#chapter-4-remarks-on-the-taxila-bactro-pali-inscription" title="Permanent link">&para;</a></h1>
+<h2 id="41-remarks-on-the-taxila-bactro-pali-inscription">4.1 Remarks on the Taxila Bactro-Pali Inscription<a class="headerlink" href="#41-remarks-on-the-taxila-bactro-pali-inscription" title="Permanent link">&para;</a></h2>
+<p>the Bacteo-Pali</p>
+<p>Inscription from Taxila.</p>
+<p>Major-General A. CuNNixaHAM.</p>
+<p>years have inscriptions Thirty elapsed since the first Bactro-Pali discovered by Ventura, Court, and Masson,— and during that were little progress has been made in their decipherment long period but</p>
+<p>“ King”</p>
+<p>and as Maharaja and such</p>
+<p>Chhatrapa, Certain titles “ Satrap,” and particular terms, such as Bhagavata S'arira, or “ relics and father,” putra, “ son,” and mdta-pita, or “ mother of Buddha,”</p>
+<p>“ a monastery,”</p>
+<p>known</p>
+<p>; but greater have long been the vihdra, at any all attempts portion of these records still continued to bafile</p>
+<p>Several of these inscriptions satisfactory rendering of their contents.</p>
+<p>to make are dated, and so far back as</p>
+<p>January 1848 I was the first out the Hindu months of Srdvana and Chaitra, and during last year in reading the names of the Macedonian months, Arte- I succeeded misios and</p>
+<p>The figured still remained a dates, however,</p>
+<p>Apellaios.</p>
+<p>; but the recent discovery of Mr. Roberts’s Taxila inscription, riddle characters much better with date written as well as figured, in its defined than cursive records has enabled Professor is usual these Dowson to unravel the mystery of the Bactrian numerical figures. am indebted of Mr.</p>
+<p>Grote to the kindness for the copy of this to India by Mr. Thomas, with inscription, which has been sent out the avowed object of obtaining independent translations in anticipation of the receipt of Professor Dowson’s rendering of the text.* The of such following a version parts of this important record have been able to make out during the short period that I have had</p>
+<p>Although this rendering is imperfect, yet I would fain it before me. hope that it may still be of some service towards object which the Mr. Thomas had view, when forwarded the inscription</p>
+<p>My discovery of the Bactro-Pali symbol used the India.</p>
+<p>pre-for such important words purvva, sarvva, and dchdryya, fixed r, in of the Macedonian month Artemisios, and in the names and the Hindu month Kdrtika, seems to me to be of sufficient value to warit may assist more comrant the publication of this translation, as petent scholars hereafter in rendering versions of other inscriptions.<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">1</a></sup></p>
+<p>HemarTcs on the Taxila Bactro-Pali Inscription.</p>
+<p>Transliteration. Line 1.</p>
+<p>Samvats'araye athasatatimae, 20, 20, 20, 10, 4, 4, mahatasa MOGASA, Panemasa muhdrdyasa divase panmdsasa,</p>
+<p>( = 5) etdye purvvdye,</p>
+<p>Chhaharasa chame, 4, 1,</p>
+<p>Chukhsasa</p>
+<p>(line 2) cha, Chhatrapasa LIAKO, KTJSJJLJJKO ndma, atasa patropati (?) ** Talchas' ildye nayara utarena pacham des'o Chhema ndma atra (line 3) s'apatiko aprativadita Bhagatata S'AKA-MuNISAs'ar^&gt;a»^/)a&lt;^&lt;^^asarvva Budhdnam puyae, mdta-pitaram</p>
+<p>Sanyha Rachite (na) rati (?)</p>
+<p>Chhatrapasa saputraddrasa Atu-Bala taedhika puya, yuta (line 4) hhrdtara sarvva cha, satiga ** dharasa cha, puya, mahatana (?) patipatikasa *** — (line 5) Rohini gatrena ya imati Sanghdrdma Kamika. On the back, Patipasa Chhatrapa Liaha.</p>
+<p>Teanslatio:s'.</p>
+<p>(in the reign)</p>
+<p>of the king, the the seventy-eighth year, great MOGA, in the month of Panemos, on the fifth day, 5, on this of LI AKA, of Chhahdra and date, (in the time)</p>
+<p>Satrap aforesaid Chukhsa (? Hazara and Chach, or Chach-Hazara of the present day)</p>
+<p>in the north-western district of Takhasilanagara,</p>
+<p>(the village) named Chhema, (this monument) was made to hold relies of the matchless teacher, Bhagavata Sakya Muni, by Buddha Eaksbita, of his mother and for the benefit of all Buddhists, the for benefit the benefit of the Satrap, together with the wife of father, also for his son AYU-BALA-A^ARDDHAKA, and all her brothers, and * * * dhara ; also for the benefit of— (not made out down to last two the words) the monastery of Nava Kamika.</p>
+<p>Notes on the inscription.</p>
+<p>On the date.</p>
+<p>The number of the year is written thus, athasatatimae, which is evidently the</p>
+<p>Sanskrit ashta-saptatitama, or eight</p>
+<p>The unit number also occurs, both written and figured, and seventy.</p>
+<p>in my in Masson’s Hidda inscription, and again in the year Yusufzai inscription from Ohind, in the day of the month.</p>
+<p>In figures is made up of six cyphers, namely 3 twenties, the of the year date plus 1 ten, plus 2 fours, which together amount to 78.</p>
+<p>The number of the month is formed in a similar manner, thus, 4 plus of the day 1=5, which being preceded by the word panchame,</p>
+<p>“ fifth,” leaves no doubt of the correctness of the value assigned to the sym-</p>
+<p>The name of the month is Panemos, which was the ninth of bol X. the Macedonian calendar.</p>
+<p>This is preceded by the words Mahdrdya-</p>
+<p>RemarTcs on the Taxila Bactro-Fali Inscription. sa mahatasa Mo gas A, the name and which would appear give</p>
+<p>The first word I take to be the same as of the reigning king. titles Maharaja, as both terms</p>
+<p>Kapurdigiri used the are indifferently is well known</p>
+<p>The second word, mahata,</p>
+<p>“ great,” inscription.</p>
+<p>kings both Greek and from the coins as all the the title later</p>
+<p>The third word can proper name, Scythian.</p>
+<p>therefore only be</p>
+<p>We have which I take to be that of the reigning king.</p>
+<p>similar mode of expression in my Yusufzai inscription from Panjtar.</p>
+<p>In this record the month is the Hindu Sravana, during the reign of the king</p>
+<p>The name of the Gushan</p>
+<p>{jMaharayasa</p>
+<p>Gushanasd).</p>
+<p>of the tidbe king most probably followed the title, but has been lost by the break-</p>
+<p>I think it probable that the great MOGA ing of the stone.</p>
+<p>of this inscription is the same as the great MOA, or MATJA, of the coins. If the real name was MAWA, it might have been written indifferently either as Moa, oiMoga, as we find in the parallel case of the name of Gondophara, which is written both Undopherras and Gondophares on the coins. Now the coins of Moas prove, by their superior execution, that he must have been one of the</p>
+<p>Indo-Scythian of the principal leaders tribes who overthrew the Greek power in India.</p>
+<p>Indeed the pi’iority all other Indo-Scythian Princes, whose coins we of Moas to possess, is so clear, that it has been admitted at once by all who have examin-</p>
+<p>; but the precise date of his accession to power ed the subject still doubtful, although the period may be fixed with some certainty with-</p>
+<p>For this event the year in the narrow limit of about thirty years.</p>
+<p>assigned by H. H. Wilson, and 120 B. 0. by 300 has been while my own which was Professor chronological</p>
+<p>Lassen, table,</p>
+<p>The mean framed some twenty years ago, places it in 130 B. C.</p>
+<p>B. C. which is very close to the date of</p>
+<p>116 these three periods 126 B. C. assigned by the Chinese for the conquest of Kipin, or Ko-</p>
+<p>Now phene, by the great horde of the Su, or Sahas.</p>
+<p>if we suppose that Moas, or Moga, was the leader of a branch of the Su which settled in the Panjab, we may fix his date at a few years later than 126 B. C. or in about 116 B.</p>
+<p>According as just suggested.</p>
+<p>this in which the Taxila inscription is dated will be supposition the era somewhere about 60 years earlier than 316 B. 0. or B.</p>
+<p>176; and inscription will be 176—78=98 B. C.</p>
+<p>Now as the the date of the occupation of Transoxiana by the Su is stated by the Chinese to have taken place in the first half of the second century before</p>
+<p>Christ, to me not seems improbable that the era in which the Taxila plate is dated, may refer to this particular event.</p>
+<p>As the year 163 is quoted by Lassen from the Chinese authorities as the actual date of this conquest, I think that it ma}"^ be accepted for the present as the most probable approximation to the era used by</p>
+<p>Indo-Scythian the adopting Sakas.</p>
+<p>starting point, the date of the Taxila inthis scidption will be 163—78=85 B. C. In a recent number of this Journal, 1862, p. 425, mention is made to my of two small silver coins belonging which cabinet, are close</p>
+<p>The legend is in two lines imitations of the Oboli of Eukratides. * * OKO KOZOYAO sufficient room</p>
+<p>; and as there for two is just letters before OKO, I think it highly probable that the full name will hereafter, when more perfect specimens are obtained, to be turn out AIOKO, which is almost the same as that of the Satrap mentioned in near Eawal</p>
+<p>These coins were found the present inscription.</p>
+<p>Pindi, company with a number of different types of Hyrkodes, and of a few of the barbarous imitations of the coins of Alexander and</p>
+<p>Seleu-</p>
+<p>They appear to me to be about the same age kos.</p>
+<p>the coins Kozola Kadaphes, or about 90 B. C. But there is another name in the Taxila inscription, if</p>
+<p>I have read it rightly, which will also serve to fix the date of the in the record of the century immediately preceding the Christian era.</p>
+<p>part early According to my reading the name of the Satrap’s son is Ayu-Bala-</p>
+<p>“ the possibly may Yarddhaka, strengthener which have life,” been the full name of Azas, or Apa, as he the native called</p>
+<p>As Liaka was the Satrap of king Moas, there legends of his coins. is no improbability in making the Satrap’s son Ayu the successor Moas on the throne of Taxila. It now remains to fix the which date should be assigned the</p>
+<p>The leader of this tribe, which is called also Kushan, Gtishan era. Khushan, and Koran, was certainly Kozola Kadaphes, as the himself king of the Kushan, or his coins scriptions calls all Khushan, whilst on some of them his name with that associated of Hermseus, who allowed by all numismatists to have been the</p>
+<p>Kozola Kadphises was therefore beyond of the Greek Princes. last</p>
+<p>The all doubt the subverter of the Greek power in Kabul.</p>
+<p>date to 85 B. C. by Professor Lassen, and also by event assigned this</p>
+<p>BemarJcs on the Taxila Bactro-Pali Inscription- H. H. Wilson, while my own chi’onological table places it somewhat</p>
+<p>The mean of these dates would be about earlier in about 105 B. C.</p>
+<p>C. which may 90 B.</p>
+<p>the approximate date of this accepted</p>
+<p>There is, however, another date connected with the history event. of the Gushan tribe which has perhaps even stronger claim considered the starting point of their national era.</p>
+<p>This is the date on which the king of the Gushan tribe subjected the other four</p>
+<p>Yuclii, an event which, according to the Chinese, took of the tribes place about JOO years after their first settlement in</p>
+<p>Baetria, or about</p>
+<p>The king of the Gushan tribe 26 B. C.</p>
+<p>then to have said conquered Kabul, Gandhara and to which</p>
+<p>India was after-</p>
+<p>Arachosia,</p>
+<p>Now according to our present knowwards added by his successor.</p>
+<p>conquest of India can be assigned only to Kanishka, and ledge, the his brother Hushka, or Huvishka,* whose still found coins are great numbers on the banks of the Ganges and Jumna.</p>
+<p>The father</p>
+<p>Princes would of these two therefore have been the consolidator of the Yuchi power by</p>
+<p>But of the the subjection other four tribes. who was</p>
+<p>In settling this point we have little, or notheir father ? thing to guide from except the inferences derivable the coins. On these, however, all the authorities are unanimous in making Hima Kadphises the immediate predecessor of Kanishka and his brothers. It is probable therefore that he was also the father of these princes. The main objection to this assumption is the fact that Hima Kadphises does not inscribe the name of the Gushan tribe his coins, was done by his predecessor Kozola Kadphises, as well as by his sucas Hima</p>
+<p>But cessors, Kanerki, Hoverhe, and Bazwano.</p>
+<p>Kadphises does not inscribe the name of any tribe on his coins, there is a strong probability that he belonged to the same tribe as his immediate suc-</p>
+<p>Lassen, Hima Kadphises to 24</p>
+<p>Professor assigned cessors.</p>
+<p>; by H. H. Wilson to the beginning of the era, and</p>
+<p>Christian by my own chronological table to 60 B. C. In fixing this date, I was influenced by the opinion that the consolidation of the Yuchi power under the king of the Gushan tribe, and the subsequent overthi-ow of the power of the Su, or Sakas, were not improbably connected with of the Sakas by Vikramaditya in B. C. 57. the defeat</p>
+<p>I think still<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">2</a></sup></p>
+<p>Hemarlcx on the Taxila Bactro-Pali Inscription. that this conjecture is a plausible one, and I am therefore inclined to easily remembered the assign of 57 B. C. as the approximate date</p>
+<p>Gushdn period of the consolidation of the</p>
+<p>Yuchi power under the</p>
+<p>This noticed by Trogus Pompeius, important event tribe.</p>
+<p>also who says that the Asiani gave kings to the Tochari.*</p>
+<p>The Asiani I take to be the same as Strabo’s Pasiani, and both the same as the Gushan, Kushan, and Khushan of the coins, and the Kuei-slmang of the Chinese authors. I will now apply these eras to the other which dated inscriptions are accessible to me.</p>
+<p>1.—Manikyala inscription of General Court</p>
+<p>; see Thomas’ Prin-</p>
+<p>The second line opens with the date sep’s Essays, Vol.</p>
+<p>I. Plate IX.</p>
+<p>( = 18), etaye purvvaye,</p>
+<p>Maharajasa as follows:</p>
+<p>San, 10, 4, 4 shdna * * * and the last line gives the month and daj', thus</p>
+<p>Karti-</p>
+<p>“ In the 18th kasa muse divase 20.</p>
+<p>year, on this aforesaid date, (in the reign) of king Kanishka of the Gushan tribe,—in the month Kdrtika, on the 20th day.”</p>
+<p>Accepting B. C. 57 as the approximate of the aggrandizement of the Gushan power, the date of this period</p>
+<p>The inscription of the of Kanishka will be 39 B.</p>
+<p>reign local Satrap’s name which occurs certainly twice and perhaps three times in this record, I read of which the doubtfully</p>
+<p>Ilovedarta, third letter is pureh'^ conjectural. No. 2.—Ilidda inscription. No. 13, Tope, Masson</p>
+<p>\:— See Ariana An-</p>
+<p>Samvafsaraye afhavis'atihi 20,4,4(= tiqua, Plate of Alphabet, p. 262</p>
+<p>( = 21). “In the twenty-eighth 28) mdse Apilaesa ehavisatihi Di. 20. 1 in the month the twenty-first day, 21.”</p>
+<p>of Apellaios, on year, There is nothing in this inscription to show in which of the two eras</p>
+<p>; but as the earlier era of 163 B. C. would refer this record to it is dated</p>
+<p>135 while the forms of the letters, even allowing for the cursive nature of the writing, seem to me to be of later date than the characters on the coins of the first Saka kings Moas and Azas, I conclude that the Gushdn era is that which</p>
+<p>The has been employed.</p>
+<p>therefore be 57—28 = 29 B. C.</p>
+<p>The date of this inscription will wmrd s'arira (relies) occurs shortly after the date, and the</p>
+<p>I observe word dharma twice in the lower line, which ends with puyae, the local form of the wmll known wmrd punya. No. 3.—The Wardak inscription, of which a translation has been<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">3</a></sup></p>
+<p>No doubt this Journal by Babu the</p>
+<p>Bajendralal Mitra. given general scope of the record has been determined by this first attempt</p>
+<p>; but I must demur to the</p>
+<p>Babu’s reading at a complete translation of nearly every proper name, except those of Bhagavata and Huvish- Tca, which had been previously deciphered by</p>
+<p>I have other myself.</p>
+<p>to make values assigned to several of the letters, the objections but I will here notice only the words read as pushae and asanthdnam,</p>
+<p>Both which should be puyae (for punyd) and aclidrydnam.</p>
+<p>of these</p>
+<p>This inscription opens with the words will be referred to hereafter.</p>
+<p>( = 51) mdsa Artamisiyasa* hi, the 15th——</p>
+<p>San 20, 20, 10, date as follows</p>
+<p>“ In the year 51, in the month of Artemisios, on 10, 4,</p>
+<p>One letter only is doubtful, although according to the form given to it in the copy, it should be ste, or perhaps vri. A similar character occurs again between the words Vihdra and Bhagavi'i occurs on my beautiful little</p>
+<p>The true form of the syllable vata. bilingual silver coin of Vrishni Raja, and I at first thought that the word might be vriki, or vridi, for vriddhi, and that it might refer to the fortnight of the increasing moon.</p>
+<p>But if I have read the date of the Hidda inscription correctly, the days of the Macedonian months must have been numbered up to 30, as was done by the Macedonians themselves. If we might read dwiti, or hati, or some word meaning “ second,” then the month would be Artemisios the second, which was the name given to Baisios by Alexander the Great shortly before his death. No. 4 — Yusufzai inscription from Ohind, Cunningham—See Jour. As. Soc. Bengal, 1854, and Thomas’s Prinsep, Plate</p>
+<p>This fig. 2.</p>
+<p>San, 20, 20, 20, 1 ( = 61) Chetrasa inscription opens with the date Mahasa Divasa athamiti,</p>
+<p>“ In the</p>
+<p>4, 4</p>
+<p>61st the year, month of Chaitra, on the 8th day”</p>
+<p>inscription from Panjtar, Cunningham—See both</p>
+<p>San plates just quoted.</p>
+<p>This inscription also opens with the date.</p>
+<p>1, 1 ( = 122), Sravanasa masa sudi prathame,</p>
+<p>1, Mahara- 100</p>
+<p>Gushdnasa Ba (or Ta)</p>
+<p>“ In the year 122 jasa</p>
+<p>(?) on the first of the waxing moon of Sravana of the king</p>
+<p>(in the reign) the Gushdn</p>
+<p>The value of the figure for hundreds is doubt-</p>
+<p>; but as the power of the Kuei-shwang is said by the Chinese not ful to have lasted beyond the third century, this figure is most probably the symbol</p>
+<p>100.</p>
+<p>confess, however, that in a Bactro Pali infor scription dated after the beginiring of the Christian era I should have expected to have found the Bactrian letter the of hat, initial as we find in the western “hundred,”</p>
+<p>used the symbol for</p>
+<p>100, cave inscriptions, and on the Gupta coins. In the Taxila inscription the words etaije purvvaye, “ on this aforesaid” (date), follow immediately after the date</p>
+<p>; and I think that the same words follow the date</p>
+<p>Court’s Manikyala</p>
+<p>But inscription. in the Mathura inscriptions form the of expression always asya purvvaye, as well as in the two copperplate inscriptions of king Hastina, published by Professor Hall.</p>
+<p>lu another however, inscription, which have lately discovered in the ruins of the ancient Srdvasti, the form of etaye purvvaye is used.</p>
+<p>Unfortunately the date of this lost, with the exception of the cypher for 10, followed inscription by another cypher which could only have been a 4 or a 5, and which</p>
+<p>The date of this together no doubt formed the day of the month.</p>
+<p>however, the only part that is lost.</p>
+<p>It is a short re-inscription, cord on the pedestal of a colossal statue of Buddha the teacher formed of the red sandstone of Fatehpur-Sikri, and therefore most proba-</p>
+<p>The name of Sdvasti is mentioned in this bly executed at Mathura. inscription, as well as the significant Buddhist terms,</p>
+<p>Trepitaka, Bo-</p>
+<p>The concluding words are dhi-Satwa and Bhagavata.</p>
+<p>Kosamhakutiya dchdryydndm Sarvastidinam parigrahe, that is “ the accepted gift of the Sarvastidina teachers of the Kosamhakuti,” or upper storied hall named Kosamiakuti.</p>
+<p>I found the ruins had anticipated in a letter to Mr. Bayley already of Sravasti, written before I visited the place, in the ruined city now called het-Mdhet,—Sdhet being the city, and Mdhet the</p>
+<p>Jetavana great</p>
+<p>In Sdhet I recognize the most corrupt form monastery adjoining it. of Sdwet, for the Pali Sdwatthi, which was the spoken form of the</p>
+<p>I am happy to say that, on my recom- Sanskrit Srdvasti or Sdvasti. mendation the Governor-General has been pleased to direct that this inscription shall be forwarded to the Society’s Museum in important Calcutta, and, if possible, the statne also.</p>
+<p>for the purpose</p>
+<p>Sravasti inscription I have noticed this illustrating the Wardak inscription, of which the last line has been read by Babu Rajendralal Mitra as esha vihdra asanthdnam mahdsanghigana pafigaha.</p>
+<p>I am Bv mv discovery of the true form of the prefixed able read the third word as dchdrydnam, by which simple change this passage of the record becomes quite clear and satisfactory, and in accordwith the concluding passage of the</p>
+<p>Sravasti ance inscription just noticed. The translation of this passage is as follows, “ This monastery</p>
+<p>The Mahdis the accepted of the</p>
+<p>JIahdsanghiha teachers.”</p>
+<p>gift were one of the principal Buddhist sects, the followers of sanghikas Kasyapa</p>
+<p>; and</p>
+<p>Sarvdstivddas)</p>
+<p>were another the</p>
+<p>Sarvdstidinas numerous sect, the followers of Rdhula, the son of Sakya Sinha. I may notice here that the oft-recurring word VQ&amp;d. pushae by Babu Eajendralal Mitra is properly puyae, iov puny a, the y being formed with a rounded head instead of the usual pointed one. II.— On the place.</p>
+<p>I read the words</p>
+<p>Ohhaharasa</p>
+<p>Chukhsasa cha as giving the name of the district of which liaka was the</p>
+<p>Satrap, the monument was and in which</p>
+<p>Chhahara, rather situated. Tshahara as it would be pronounced on the Indus, very probably the original name of the modern Hazara, and Chukhsa of the modern</p>
+<p>These two names are always joined together in speaking Chaeh. Chach-Hazdra, and it is certain that the inscription was found in the</p>
+<p>With regard to the situdistrict which is called by this joint name. ation of the village I think that there must be some mistake the inscription which reads utarena prachu, copy of the East,'^ whereas Hasan Abdal, the place of discovery, is to the iSTorth</p>
+<p>By dropping the tail of the^, which West of Manikyala, or Taxila. forms the letter r, the woYtkpraclm will become pachain, or West, and the description of the place will thus accord with the actual position of the site of discovery. III.— On the Satrap's name.</p>
+<p>have ventured translate the term Kusuluka, as “ Bed,” because I find that there are no less than three kings of the name of Kadphises, who are severally distinguish-</p>
+<p>Where there were ed as Kozola, Kara, and Hoemo (or Hima). many it became of the same name, a matter of absolute princes necessity to distinguish the one from the other by some characteristhese names therefore I read the simple distinctive epithets. tic</p>
+<p>Black—and Kandu</p>
+<p>Bed,</p>
+<p>Kara, epithets</p>
+<p>Kazal,</p>
+<p>The Handdl,</p>
+<p>White.</p>
+<p>last term of course connected with the Sanskrit Sima, and Tibetan Kyun, of which mean snow.</p>
+<p>both In Greek the name is written OOHMO, but in the native character it</p>
+<p>“ White,” is simply Hima, which I translate as the</p>
+<p>“ Fair.”</p>
+<p>the Now as all three of these epithets are pure Turki words, the prince.s who made of them must have been of Turki race.</p>
+<p>use</p>
+<p>This is of importance in the case of Hima Kadpliises as we have no other whether he belonged to the Su or Sakas, or to the proof as rect wdll now Yuchi, describe the of these three</p>
+<p>Toclidri.</p>
+<p>coins kings.</p>
+<p>The</p>
+<p>Kozola</p>
+<p>Kadphizes.</p>
+<p>coins of this Prince are three 1st.</p>
+<p>the name of IIerma?us in the Greek of which those bearing kinds, legend are most probably the</p>
+<p>Tliis Greek legend is as earliest.</p>
+<p>follows BASIAEGS STHPOS 2Y EPMAIOY, which I look upon as being a blundered copy' of BA2IAEQ2 2GTHP02 EPMAIOY by' a native artist who w'as ignorant of the Greek characters. This legend will therefore refer to king Hermteus himself.</p>
+<p>The native legend on the reverse the name</p>
+<p>Kujula Kapsa, -viith. the title of Kushdna Yatugasa, has or king of the Kushan tribe.</p>
+<p>This coin I look upon as having been struck by Kadphizes during the lifetime of Ilermjeus, practice which we know to have been customary these frovinces.</p>
+<p>of the same size and ty'pes w'e read the same native leanother coin gend, but w’ith theGreek inscription altered to KOZOYAO KAAd&gt;IZOY KOPQDA—that is struck in the name of Kadpliises alone. The third kind of this Prince’s money a small copper coin, of stiff but neat execution, bearing the Greek legend of KOZOAA KAAAd&gt;EC XOPAN CY ZA0OY, and on the reverse the native legend of Kujula Kaphsasa Sacha Bharmapidasa Khitshdnasa Yatuvasa.</p>
+<p>of Kara-Kadphises are of the well known Bull and Ca- The coins mel types, which are always of rude execution and in bad preserva-</p>
+<p>The</p>
+<p>Greek legends I can make nothing of, but the native letion. gends appear to be alway's the same, although the w'ords are disposed</p>
+<p>The two different ways.</p>
+<p>wdiole of the native legend</p>
+<p>I have not yet succeeded in making out satisfactorily', but I have deciphered the beginning and the ending beyond all doubt. Maharajasa</p>
+<p>Beva-putrasa</p>
+<p>Kara</p>
+<p>Rajatirajasa</p>
+<p>Kapsasa “ (coin) of the king, the king of the kings, the God descended--</p>
+<p>The undeciphered portion Kara Kadpliises.'"</p>
+<p>of the legend consists of three letters, and may possibly' be Kushdna.</p>
+<p>coins of Bima Kadpliises are the well known gold and copper The pieces wdiich bear the same unvarying legends in</p>
+<p>Greek and</p>
+<p>Bactro the gold coins the</p>
+<p>Greek Pali characters.</p>
+<p>legend simply' BACIAEYC OOIOIO</p>
+<p>KAA4&gt;ICHC, which the copper coins</p>
+<p>BACIAEcoN CcoTHP MEEAC OOHMO into BACIAEYC expanded</p>
+<p>The native legend, which is the same on both coins, KAA'I’ICHC. as follows</p>
+<p>3Ialii-surasa Hima JLaharajasa Rajdtirajasa</p>
+<p>Sarvva-logai-s'ttrasa</p>
+<p>“ (Coin) of the king, the king of kings, the lord of Rad2)Jiisasa tradata. the Universe, the supreme lord, Plima Kadphises, the Preserver.” The compound term SarmaJogais'ura I take to be the same as Sarvva-</p>
+<p>Jc and g being used lolces'wara, the lord of all worlds, the letters</p>
+<p>Mahisura may be either Ilahi -fdifferently in Gushdn and Rushan. is'ioara — 3Iahis'ivara the lord of the earth, or Mahd--is'warn= A/h* hes'ivara, the great lord, but the meaning is much the same. The only objection that strikes me to my rendering of the terms</p>
+<p>Kima, Kozola, Kara, and distinctive epithets signifying lied, Black and White, is the fact that they are not translated in the Greek versions, but simply transcribed.</p>
+<p>I do not think, however, that this objection has much weight, as we know that the very same epithets when attached to the names of Gaelic chiefs, whether Scotch or Irish, are generally used in the original, as Koderick J)hu, Rob Roy.</p>
+<p>The name</p>
+<p>On the name of the donor.</p>
+<p>of Sangha Rakshita was a very common one amongst the Buddhists, meaning “ preserved, cherished, by Sangha,” the third person of the Buddhist Triad.</p>
+<p>Bhilsa and Mathura</p>
+<p>The It occurs frequently in the inscriptions. name is followed b^' the words Sarvva Budhdnam puyae, mdta pitaram piiya, “ for the benefit of all Buddhists, for the benefit of his mother is common to all these donaand father,” a form of expression which</p>
+<p>It occurs in Major Pearse’s Hazara inscription as vidlative records. pitu puyae and in Masson’s very inscription on the also perfect brass casket found in No. 2 Tope at Bimaran.</p>
+<p>this read the donor’s name father’s name but</p>
+<p>Siva</p>
+<p>Racliita, his is doubtful. The of Wiagavata of Buddha,”</p>
+<p>eonsisted gift sarirahi,</p>
+<p>“relics sarvva Budhdnam puyae, “for the benefit of all Buddhists.</p>
+<p>See Ariof Tope ana Antiqua,</p>
+<p>Plate discoveries, for this inscription, which the final letter of Budhdnam is omitted, but which is found in copy,—see of Thomas’s</p>
+<p>The Prinsep’s</p>
+<p>Vol.</p>
+<p>Plate edition.</p>
+<p>in puyae induces me to read the four letters of the y form peculiar immediately preceding Bhagavata as deya dharma, a “ religious gift,”</p>
+<p>is common to most a form of expression which</p>
+<p>Buddhist donative at Mathura, or in the Western whether found</p>
+<p>Benares, records, Caves.</p>
+<p>Additional Note, l^rd April.</p>
+<p>on my the remarks</p>
+<p>Eusufzai inscription from Panjtar I have read the date as the year 122 the only doubtful figure being that for hundreds, which I have taken</p>
+<p>100 on the ground that the power of the Yuchi kings did not, according to the Chinese, last beyond the beginning of the 3rd centuiy.</p>
+<p>Since writing these remarks referred to Gesenius, Monumenta I have</p>
+<p>88, 89, where</p>
+<p>T'hoenic., pp. I find the fullest confirmation of the value which I have assigned</p>
+<p>The word the centenary contracted</p>
+<p>San,</p>
+<p>“ year,”</p>
+<p>figure. followed by upright stroke which</p>
+<p>Phoenician well Bactro Pali represents</p>
+<p>This followed by the unit sjunbol, in Phoenician, Aramseo-Jilgyptian, and Palm3'renian which is the inthe two dex for hundreds, together signifying simpfy one sjnnbols hundred, as 1 £ signifies</p>
+<p>1 pound. In the Phoenician scheme units up to nine are represented by the equivalent number</p>
+<p>That of upright this was also the strokes.</p>
+<p>Pali scheme is rendered case in the original highfy’ probable</p>
+<p>Bacti’o by the fact that the numbers 4 and 5 in the</p>
+<p>Kapurdigiri inscription</p>
+<p>But in the are represented exactly in the same manner.</p>
+<p>inscriptions under review an independent symbol has been adopted for the figure source from whence 4, and I would refer to India as the this figure the number was obtained, because in the Khalsi inscription have already noticed, is represented bj’^ a St. George’s cross, -b, where the Kapurdigiri inscription has four upright strokes. The Bactro Pali cypher for 10 is also derived from the Phoenician, and the cypher for 20 merely a duplication of that for</p>
+<p>10, one cj'pher being placed over the other, as in the Aramseo-JDg^-ptian and</p>
+<p>A reference to Gesenius, pp. 88 and 89, Palmyrenian numbers.</p>
+<p>will prove at once that the Bactro Pali scheme of numbers was originally the very same as that of the Phoenicians, and that it was afterwards slightfy modified by the adoption of an independent symbol for the number 4, which was introduced from</p>
+<p>India. Whether the Indians had a separate and original scheme of their own I am not prepared to say</p>
+<p>; but the symbols of the dates in the Mathura inscriptions, and on the Gujrat and Gupta coins, are quite distinct from of the Bactro those</p>
+<p>Pali inscriptions, even although of them are simple most</p>
+<p>Bactro Pali letters for instance the is the initial letter of the word hat, or “ hundred.” which I have re-examined my two small silver coins which I have attributed doubtingly to the Satrap Liaka.</p>
+<p>There are only three letters of the name remaining, which I have read as OKO</p>
+<p>; but a more careful scrutiny shows that there is a decided difference in the shapes</p>
+<p>The first letter is not only larger the first and third of these letters. but it is also differently formed below, while the as well last letter, in KOZOYAO, as the three is simply a small plain circle.</p>
+<p>omiJcrons The remaining both coins can, think, only letter first intended for an A.</p>
+<p>This the shapes of the first and difference render my seems attribution of the coins to Liaka third letters Kusiilaka almost certain. The Peshawar Vase inscription, of which two copies have kindly sent to me by Mr. Bayley and Babu Eajendra Mitra, been</p>
+<p>I read as follows.</p>
+<p>Sihilena Siha-Lachliitena clia hliaratehi Takhasilae As'a-tlmva pratitliavito sarva Biidhanam puyae. “ The Asa Stupa was erected</p>
+<p>Taxila and Sinha-</p>
+<p>Sinhila Kakshita, brothers, for the benefit of all Buddhists.”</p>
+<p>engraved—I The characters appear rather loosely have therefore read thupa for thuva, and pratithapito for pratitliavito. The peculiar form of the chli in Bachliitena induces me to read the the Wardak somewhat character ch, and similar insciiption line may suggest that the words towards the end of the first be read thus Agrainatigra Yiliara dm Thuva cha Lhayavata Sakya-muni Sariram patidhareti. “Both the AyramatiyraTiliiiY^ and the Stupa were erected for the relics of Bhagavata Sakya Muni.” Note on Major General A. Cunningham's BemarJcs on the Baetro-Pali</p>
+<p>Taxila Inscription.—By Babu Rajendualala Mitea. It is with some diffidence that I venture to offer a few remarks on the of the preceding paper. subject</p>
+<p>Entertaining the highest sentiment of respect author earliest and most successful for one of the its antiquarians of India, I would have, under never ordinary circumstances, presumed to give expression to opinions opposed, even though</p>
+<p>But the hut slightly, to his subject of Bactro-Pali inscripviews. tions is involved in so much difficulty, and has as yet derived so little benefit from the researches of oriental scholars feel convinced that that the following contribution towards its elucidation, insignificant is, will not be altogether useless to future enquirers. as it</p>
+<p>To the genei’al scope and purport of the Taxlla inscription as interpreted by General Cunningham, 1 have no</p>
+<p>They objection to offer. accord pretty with had prepared on closely version that the receipt of the last number of the Journal, but which I could not, owing to want of leisure, complete, for presentation to the Society.</p>
+<p>I think, however, that some of the explanations and inferences of the General are</p>
+<p>In the first line of the record he reads, after evidently inadmissible. the name of the King Mogasa, the name of the Greek month</p>
+<p>Paneare p, m and but mos, as the only s, with a blank letters visible by no means between the p, and the m, the deduction such as can claim immediate confidence.</p>
+<p>In all the Ariano-Pali inscriptions that have hitherto been decyphered the words for month, year and day have all been taken from the Sanskrita.</p>
+<p>The sj'stem of naming days according to the moon’s age is peculiarly Sanskritic, and the division of the month into the light and the dark halves the moon, Indian or Sanskritic origin. A priori, therefore, one would expect that the Taxila tablet should have the name of an Indian and not a Greek month, and is strengthened by the expectation fact that in the this the General has himself read the name of the Manikyala inscription, seventh Hindu month</p>
+<p>KArtiha ; and we have his authority for the last Hindu month Cliaitra in the from</p>
+<p>Ohind,</p>
+<p>Yusafzai inscription and for the fourth month S'rdvana in the</p>
+<p>Punjtar record from the same locality. It is to be admitted that in the Hidda inscription he has read the name of apeUaios, and in the AVardak the word vase, artayniseyasa, but those readings are yet open to question and cannot, therefore, he cited as authorities. The Hidda record, according to the General, opens with the words,*</p>
+<p>4, Muse Samvafsaraye ekavisatihi, but</p>
+<p>Atliavisatihi apilccsa on referring to the facsimile in the Arlana Antiqua find</p>
+<p>(p. 262,) the only letters visible are 4, 4, Muse apeusa the variants cJiidasa,</p>
+<p>The being w for o in the first word, andy, t or v for u in the second.<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">4</a></sup> “ Samvat” to “ 20” do not</p>
+<p>The from the original. exist letters</p>
+<p><em>Scan pages 61–74 of the <a href="https://archive.org/details/journalofasiati3211asia_0">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p61-1">
+<p>Vide vol. xxxi. p. 532.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>Mr. Thomas</p>
+<p>lias ascribed to Babu Eajendralal</p>
+<p>Mitra</p>
+<p>the suggestion that Huvishka of the Mathura and Wardak inscriptions is the same as the Hushka of</p>
+<p>The</p>
+<p>suggestion was</p>
+<p>mine, and was published by me in the Kashmir</p>
+<p>history. note which first made loiown the name of Huvishka.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>Reges Thocharornm Asiani.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>Ante, p. 141.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="on-dr-gerard-s-collection-of-spiti-fossils.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. On Dr. Gerard&#39;s collection of Spiti fossils">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. On Dr. Gerard's collection of Spiti fossils
+</div>
+</div>
+</a>
+<a href="note-on-the-taxila-inscription.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. Note on the Taxila Inscription">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. Note on the Taxila Inscription
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
