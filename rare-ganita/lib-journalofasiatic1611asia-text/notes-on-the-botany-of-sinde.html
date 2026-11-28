@@ -1,0 +1,932 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-journalofasiatic1611asia-text/notes-on-the-botany-of-sinde.html">
+<link rel="prev" href="observations-on-the-language-of-the-goands.html">
+<link rel="next" href="reply-to-the-minute-of-capt-munro.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. Notes on the Botany of Sinde - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-notes-on-the-botany-of-sinde" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. Notes on the Botany of Sinde
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Journal of the Asiatic Society of Bengal (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="journal-asiatic-society-november.html" class="md-nav__link">
+<span class="md-ellipsis">
+JOURNAL ASIATIC SOCIETY. NOVEMBER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-on-the-timber-trees-of-bengal.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Report on the Timber Trees of Bengal
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-on-a-passage-made-on-the-nurhudda-river.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Report on a Passage made on the Nurhudda River
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-cut-toed-subplantigrades.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. On the Cut-toed Subplantigrades
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-new-mineral-newboldite.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The new Mineral Newboldite
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geological-and-mineralogical-observations.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Geological and Mineralogical Observations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-cave-temples-and-emerald-mines-of-sakeyt.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Cave Temples and Emerald Mines of Sakeyt
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="observations-on-the-language-of-the-goands.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Observations on the Language of the Goands
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. Notes on the Botany of Sinde
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-on-the-botany-of-sinde.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. Notes on the Botany of Sinde
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-notes-on-the-botany-of-sinde" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 Notes on the Botany of Sinde
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="reply-to-the-minute-of-capt-munro.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Reply to the Minute of Capt. Munro
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-curator-zoological-department.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Report of Curator, Zoological Department
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-notes-on-the-botany-of-sinde" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 Notes on the Botany of Sinde
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-notes-on-the-botany-of-sinde">Chapter 8: Notes on the Botany of Sinde<a class="headerlink" href="#chapter-8-notes-on-the-botany-of-sinde" title="Permanent link">&para;</a></h1>
+<h2 id="81-notes-on-the-botany-of-sinde">8.1 Notes on the Botany of Sinde<a class="headerlink" href="#81-notes-on-the-botany-of-sinde" title="Permanent link">&para;</a></h2>
+<p>f Goand.—Sandsumjee, na saka. &lt; English.—Sandsumjee’s song. [ Canarese.—Sandsumjee-ya Hadu.* I' Goand.— Sandsumjee, na saka kuyat ro Babau. &lt; English.—Sandsumjee’s song hear, O Father. [ Canarese.—Sandsumjee-ya Hadu* kelu Ele uppa. Goand.—Sark ask kitur sing Baban hille puttur. English.— Six wives he took, Sing Baba not born. Canarese.—Aru hendarannu madicondanu Sing Baba Huttalilla. ( Goand.—Yirrun ask kitur awite Sing-baban autarietur. -j English.—Seventh wife took by her Sing baba was conceived. I Canarese.—Elne Hendati yennu madicondanu Avalu</p>
+<p>Singu babannu garbhadali dhariudalu. Some the Botany of Sinde, notes</p>
+<p>Captain</p>
+<p>N. Vicary, 2nd</p>
+<p>European Regt. The have been made from following notes plants, collected under considerable seasons</p>
+<p>(Dec.</p>
+<p>Jan.</p>
+<p>Feb.)</p>
+<p>the worst difficulties, that could be selected plants, or when I was accompanying collecting for an army in an enemy’s country, with scarcely the means of transporting my private baggage.—I mention this merely to show that much remains</p>
+<p>Sinde, and that my collection gives be done of botanical interest in but a limited, although a characteristic idea of the plants that flourish</p>
+<p>The Flora of Sinde that region.</p>
+<p>falls naturally into three divisions, that of the hills, the plains, and</p>
+<p>The hills being either the the coast. bases or out-liers of the Hala range, are barren in the extreme, owing the want of the rareness rivers, natural springs, their saline nature where they do exist, and the absence of periodical rains. Little that could be called soil exists</p>
+<p>; a few of the intervening valleys only are favored with arable land. The most desolate and country generally presents barren hilly appearance—little vegetation meets the eye—scarcely anything but the strata, of which they yellow</p>
+<p>Tertiary are bare, broken, pale or rusty informed me composed.</p>
+<p>guides that proper</p>
+<p>Belocli rain season falls on an average about every fourth year, that shortly after-wards vegetation appears abundantly, and that on those occasions the Belochees and are the habit of collecting storing dried grass find much such seasons the botanist would doubtless excite attention, but at any time the few plants found are very interesting.</p>
+<p>I’ronounccd long.</p>
+<p>species of Palm abundant division, near springs very this and lining the banks of water courses.</p>
+<p>If not new, believe it to</p>
+<p>The Cheemerops humilis, but have seen neither flowers fruit.</p>
+<p>scarcely any stem above ground</p>
+<p>; the leaves tree lias are flabelliform,</p>
+<p>The denuded and the petioles channelled with stiff’ margins.</p>
+<p>lacerate saw was and dry spadix of one tree which about 6 feet high, with</p>
+<p>The Belochees, make sandals of the leaves numerous lateral branchlets.</p>
+<p>A Viola is found near water courses, nearly of this allied to tree. not identical with V. patrinii.</p>
+<p>differing somewhat from species of Reamuria, with the leaves tops of some lower the of the described kinds, also exists hills.</p>
+<p>the most This, and a Scrophularineous</p>
+<p>(Anticharis)</p>
+<p>are ornaplant mental plants found in the lower Ha las. A Grewia, allied to small shrubs rising from the forms sapida, fissures of the rocks its small red berries are eatable.</p>
+<p>hills, Hepfound base of the Orygia triauthemoides, near the valleys, and Peganum Ilarmala upper tophyllum tuberculatum in the and</p>
+<p>Calligouum, both found</p>
+<p>Tribulus</p>
+<p>Del. everywhere.</p>
+<p>alatus, of Zygophyllum, Egyptian forms, base of the</p>
+<p>; a species the hills forming matted differing little from Z. simplex, found dense beds</p>
+<p>Seetzenia, a Sierra Leone genus, in the upper valleys. near springs a new and species of abundant both in their bases, also the hills</p>
+<p>“ Monsonia,”—Neurada procuinbens, the Cape genus</p>
+<p>Egyptian or is plentiful on the borders of the Sinde desert, and Arabian plant, also is particularly plentiful too near Shahpoor on the western in the hills, the same found sand place border of the the desert.</p>
+<p>hills so much species of Rhazya it is a pretty small shrub with the habit of the garden Oleander that our sepoys called it “ Bun Kunale.” also found throughout the hills but invariably in sandy places. A species of Forskalea, with ovate leaves, is abundant in some places adhere to everything with amongst leaves of this plant the the hills great tenacity and can only be removed piece meal</p>
+<p>; the whole plant clothed with sharp hooked hairs. A Sophora, with pretty yellow Laburnum-like flowers, also found amongst rocks near water, accompanied by Linaria and ramosissima, of Lindenbergia variety</p>
+<p>Several of Salsolse urticsefolia.</p>
+<p>species are</p>
+<p>One abundant. also the country with particular hilly terete leaves, and pungent of which axillary capitate inflorescence, unfor-</p>
+<p>I am without specimens.</p>
+<p>A new species of the African genus tunately Limeum, is also found on the skirts of the</p>
+<p>Plantago amplexi-</p>
+<p>Ilalas.</p>
+<p>along with Haplophyllum.</p>
+<p>found the inner valleys caulis, Echium of the Cape type, and new, and</p>
+<p>Trichodesma possibly</p>
+<p>Africanum, B. B. are abundant in midst higher the fissures of rocks the hills. Salvia primula—vEgyptica, and a new species same the section, new through</p>
+<p>Linaria, very like L.</p>
+<p>the widely spread hills. are tripliylla, is found from the base of the hills upwards.</p>
+<p>is also abundant. Uyocya- Solanum Forskalii, or a species akin to</p>
+<p>An Asclepiad, with the habit of mus muticus is found in moist places. Orthanthera viminea, is very abundant on the margins of water courses. It forms a large bushy shrub, and I suspect is the same plant described by my friend Dr. Falconer</p>
+<p>“ Campelepis.”</p>
+<p>Cometes</p>
+<p>Surattensis found occasionally whole</p>
+<p>Hala mountains along the base of the Caralluma or some nearly allied plant is abundant on the higher ranges, never saw new but and species of Cleome flower pretty is found in the passes leading into the Hala range a low elevation with this I close my notice of the hilly region of Sinde. The some plains of Sinde are of a very variable character, places being very fertile, and others barren, and naked desert with little to be except Salsolea and Tamarisk, and even the borders seen these affect of desert places. The Tamarisk on borders of the desert in some places yields a the considerable quantity of manna, it exudes from the bark of the younger in some form of translucent branches the tears.</p>
+<p>collected abundance in the neighbourhood of Meher, south of Larkhana, and used</p>
+<p>; my servants eat a considerable quantity of to adulterate sugar it without being in any way affected.</p>
+<p>fact they were wonder-stricken and to God for having miraculously returned thanks sugar in the created</p>
+<p>I had desert jungle.</p>
+<p>about seer of it for near it remained a year, unaltered, and was at last destroyed by exposure to rain. This species of manna is noticed by Doctor Iloyle in his Illustrations saw of Botany, p. 214.</p>
+<p>neither nor fruit, so cannot speak flowers shrub the habit and the species, but the has appearance of T. gallica. The desert of Sinde flanks the base of the Ilala range, varylitttle ing from</p>
+<p>10 to 25 miles (or more) in breadth, extending in a southerly to beyond Meher, where narrows direction three four miles, are more or and there extensive patches desert nearly less fatsouth as the Munchaul Lake.</p>
+<p>In a northerly direction branches of the desert extend to near Mittun Kote, the base of the Boogtee flanking</p>
+<p>Ilills (spurs of the Ilalas) upon which Deyrah Beloch and Kaliun are</p>
+<p>This sometimes the Burshoree desert, from situated.</p>
+<p>tract is called side, N. W. of Shikarpoor. the name of a halting-place on the other The soil is a hard baked yellow clay, often exhibiting proofs of lacustrine or alluvial origin, generally extremely arid and devoid of all vegetation. In some places even in the heart of the desert abundant,</p>
+<p>Salsoleae are</p>
+<p>; in many places saline is perfectly naked in others the surface for miles matter abounds, efflorescing and whitening the surface, or cementing the soil, which crackles under the feet if icebound is or has saltpetre been manufactured at the southern end of the</p>
+<p>It will be seen desert. that but</p>
+<p>Indus this desert would form a branch for the of the great Jeysulmeer desert, which in some places south of Bhawulpoor, proaches the Indus so closely that its sands are poured into the stream, hence we may expect the vegetation on the borders of both to be somewhat similar. Not far south of Bhawulpoor a species of “ Anabasis,”</p>
+<p>very like not identical with) A. florida, makes its appearance</p>
+<p>; this plant abounds on the borders of the desert and on both banks of the Indus wherever the desert approaches. The</p>
+<p>Sinde borders of the desert are usually belted with sand hills, and outside them a belt of Acacia catechu, of greater or less breadth. I have already noticed Monsonia as existing on the western borders of the desert, I also found it in desert places in lower Sinde.</p>
+<p>depressus, abounds Antichorus (Corcliorus)</p>
+<p>the desert borders, at Khangurh somnifera also found here, and</p>
+<p>Physalis particularly</p>
+<p>In lower Sinde, south of Sewan, a species extends into the hill valleys. of Euphorbia, very like E. pentagona, abounds in many places forming impervious patches of jungle; near Kotree, and also between that place</p>
+<p>“ Ochradenus,” and Sewan found identical with believe the Egyptian O. baccatus,</p>
+<p>Fagonia is abundant throughout Sinde,</p>
+<p>Delisle.</p>
+<p>and plains,</p>
+<p>I have no specimens, but both iu the hills considered the species to be F. Mysorensis, the flowers are pale purple. At Meher and some other places a species of sugar-cane is in cultiit is called “ Buhadoovation, which I believe to be unknown in India</p>
+<p>; they grow the stems are slender and ten or trailing fifteen ree feet in length, the base not being thicker than a finger</p>
+<p>; ten twelve so as to afford mutual support are usually fastened together the cane</p>
+<p>Cleome but small is said to yield the best sugar, quantity.</p>
+<p>ruta,</p>
+<p>Sukkur, and throughout abundant on the rocks</p>
+<p>Sinde. Jacqt. Typlia angustifolia is found on most lands subject to the annual floodit vast quantities of mats are manufactured. ing of the Indus, and from A species of Adenanthera, believe A.</p>
+<p>pavonia, is found near often</p>
+<p>; this tree has a weeping habit, and at a distance villages in lower Sinde</p>
+<p>Salix Babylonica. A remarkable species of Acacia looks not unlike its mode of growth and appearance found near also villages. strongly resembles the funereal Cypress. The Sindeans call it “ Cauboolee Baubool,” a name which points to its foreign origin. I was not fortunate enough to see this tree either in blossom or fruit. Between Kotree and Kurrachee I noticed a species of wild cotton trailing up trees to</p>
+<p>I was sick in a Doolce at the time and unable</p>
+<p>20 feet to take specimens.</p>
+<p>Burmanniana, and</p>
+<p>I believe another species, are found in Dodoneea Lower Sinde. Aristolocliea bracteata and a Verbena akin to V. officinalis, but perhaps distinct, exist on the smaller hills of lower Sinde</p>
+<p>; Orthan-</p>
+<p>Sinde and thera viminea abounds throughout is a very plant useful like many its order, the bark others of yields strong fibre</p>
+<p>; in this</p>
+<p>I am shrub it is of greater length than perhaps in any other Asclepiad.</p>
+<p>being used by the Sindeans, but the thin osiernot aware of the fibre like branches are bruised and twisted into a strong coarse kind of rope in common use. There are also numerous well known Indian forms of plants in the plains of Sinde, particularly near the cultivated districts, of which</p>
+<p>I took nor specimens parts of neither notes the date flourishes several vicinity, on both banks of Sinde, but</p>
+<p>Sukkur, and thrives best at its</p>
+<p>One</p>
+<p>There are two varieties.</p>
+<p>yellow, and the Indus.</p>
+<p>with pale the other with brown fruit; the fruit is smaller than the Egyptian date, but when ripe is very palatable</p>
+<p>; only certain trees produce good fruit, about</p>
+<p>The fruit a-third of the whole perhaps.</p>
+<p>of the remainder injured by tapping for the juice, from which sugar is manufactured. The plants of the coast are of a mixed and character, and peculiar many of them belong to more northern genera.</p>
+<p>incana, Cav.</p>
+<p>Serrsea</p>
+<p>; the only known species grows plentifully on the sand hills of the coast of this genus, is a native of Succotra, and being only described</p>
+<p>The forms a bush two three inches high.</p>
+<p>Kurracliee plant feet it may be height, and when a new</p>
+<p>; perhaps in flower is very pretty species ? A very hoary Atriplex, not far removed from A. verruciferum, is also</p>
+<p>Ipomsea bilobata spreads over the sand in every direcvery plentiful is abundant on the tops of the sand tion, and</p>
+<p>Sceevola Taccada, Roxb.</p>
+<p>A new turns purple when white first but hills, the berry ripe. species of .Egialitis is also found all along the coast, and a new shrubby plant of the Paronychiae, with the bark and almost leaves of an the Equisetum. Cadaba Indica ? grows on the rocks at Minora point</p>
+<p>I also noticed mountains, but am the Hala this plant rather doubtful to th e</p>
+<p>I have only seen the cucumber-shaped fruit which is made into species a pickle by the Sindeans.</p>
+<p>notice seriatim, such plants of my proceed to I shall now’</p>
+<p>Herbarium as appear to me deserving of elucidation.</p>
+<p>TJmbelliferce. Indigenous plants of this class are rare in Sinde</p>
+<p>I have but one specimen from the Hala mountains which for the present I have refered to</p>
+<p>“ Libanotus the plant smells strong of asafcetida.</p>
+<p>Rhizophoracece. I found a fresh flowering branch of a tree of this class floating the surf on the beach at Kurrachee, but no where detected living trees.</p>
+<p>“ Ceriops”</p>
+<p>the many</p>
+<p>Genus belongs the</p>
+<p>Arnott mouths of the Indus will doubtless afford others of this order.</p>
+<p>Cruciferce.</p>
+<p>Farsetia abounds from</p>
+<p>Bhawulpoor, throughout species it is often the only food procurable for camels, who eat it greedi- Sinde; ly, along with a frutescent Crambe?</p>
+<p>In the Hala mountains it is used for the same purposes. The plant of this order, along with some others, will form the subject of a future communication.</p>
+<p>Capparidece.</p>
+<p>Cleome ruta, Jacqt</p>
+<p>Sukluir and other rocky places in Sinde. The petals are pink, and bear at base of each a fringed scale.</p>
+<p>“ Cleome fimbriata, Vic</p>
+<p>\: lower hills in Sinde. Stems and hispid from leaves gland-capitate stiff hairs leaves all lower simple, ones long petioled, round-cordate, quintuple-nerved, outer lateral nerves lost in the margin, three medial nerves stronger and inarcuately reaching the apex.</p>
+<p>Upper leaves smaller, subconform purple ? from the narrower, subsessile, flowers pale terminal axillae pedicels lengthening in fruit</p>
+<p>; calyx clothed with gland-capitate hairs. Sepals</p>
+<p>; subequal, lanceolate.</p>
+<p>Petals 4 shortly clawed with acute and oblong-deltoid bearing out gland-capitate laminae, apices hairs, them.</p>
+<p>Bases toothed slightly on the margins and bearciliate with fimbriate petaloid scales. ing above claw transverse free</p>
+<p>Fertile stamens 4, rather longer than petals, one anther larger, torus small.</p>
+<p>Ovary subsessile, linear, rather rough</p>
+<p>; style caducous, cylindric, short</p>
+<p>; stigma</p>
+<p>Capsule linear-cylindric furrowed ou opposite sides, capitate. discoid, shortly stipitate, densely clothed with strongly stipitate, peltate glands, narrow separating from the placentiferous valved, valves celled, replum, seeds most numerous, cordiform, smooth, amphitropous.</p>
+<p>I have given my note of this plant, as seems far removed from to be not it may prove to</p>
+<p>Del and perhaps eventually be the C. Droserifolia, same.</p>
+<p>the Hala range of</p>
+<p>Cleome rupicola,</p>
+<p>Vic passes leading into mountains and lower hills.</p>
+<p>glauca, Dec. Vol. This not unlike</p>
+<p>239, but the plant stems and leaves of my plant are clothed w rith scattered gland-headed hairs, and young branches are</p>
+<p>4 angled.</p>
+<p>Leaves ovate and elliptic, upper obovate, leaves reduced petiolate, linear-lanceolate bracts. Racemes often G inches</p>
+<p>Petals orange-rufescent, secund, smooth long. stamens secund, in gland opposite direction the petals, pendulous,</p>
+<p>15 lines torus semiluuate, siliques falcate, subsessile, flat, long, 2 lines broad, bearing some scattered capitate hairs</p>
+<p>; seeds densely beset with brown hairs, numerous.</p>
+<p>and Hala mountains.</p>
+<p>Cadaha Indica ? on rocks near Kurracliee 1 am doubtful</p>
+<p>The about plant, having seen it only this in fruit. leaves near the apices of branches are often supported by two stipulary and cucumber-shaped</p>
+<p>The longly nutant, stipitate thorns.</p>
+<p>fruit bluntly trigonal, 3 to 4 inches long and turning red when ripe.</p>
+<p>Resedaceee.</p>
+<p>Ochradenus</p>
+<p>Delile, lower Sinde.</p>
+<p>believe this to be baccntus, differs in some trilling parthe Egyptian plant, although the Sinde one ticulars; my specimens are not sufficiently advanced to show the spiuifacient habit.</p>
+<p>Violaceee.</p>
+<p>; Kurrachee, and Hala mountains.</p>
+<p>Viola patrinii,</p>
+<p>Reamnriaceee.</p>
+<p>Wild. Doz</p>
+<p>Akhooshtee, and spurs</p>
+<p>Rcamuria</p>
+<p>Hypericoides, the Hala mountains.</p>
+<p>and crowded The of the Sinde plant are spatulate-linear leaves the ends of the branches.</p>
+<p>Sapindacece.</p>
+<p>U. C. Lower</p>
+<p>Dodonaea</p>
+<p>Burmanniaua,</p>
+<p>This shrub is</p>
+<p>Sinde. not more than three feet in height, with leaves about an inch in length, never more, and have some doubt blunt cuueate-linear.</p>
+<p>as to the</p>
+<p>; there is another in Sinde of which I have no specimens. species</p>
+<p>Malvacece.</p>
+<p>near Shikarpoor, plant herbaceous, from</p>
+<p>Althaea pumila, Vic: 6 to 10 inches. Stems slender, hairy, stipuke stellately ovate, leaves stellate, hairyon both sides, lower ones caudate base, palmatelv 3 parted with the roundly tridentate, midlobe lateral lobes bifid, the apices cuneate, the apex roundly 3—5 toothed.</p>
+<p>Flowers very shortly pedicelled, axillary, blue. Involucre 10 cleft with linear lobes. Calyx half, 5 cleft, with acute</p>
+<p>; anthers about 10</p>
+<p>; styles 10, filiform. Stigmata capitate. lobes</p>
+<p>Carpels</p>
+<p>1 0 winged columella, the apex of which arranged round a central shortly is filiform, not marginate, transversely corrugate, seeded.</p>
+<p>Pavonia odorata, Wild, between Kurrachee and Hyderabad.</p>
+<p>Kurrachee.</p>
+<p>This incana, Cav.</p>
+<p>saud</p>
+<p>Serraea plant is hills, rather pretty when forms small bushes about two feet in in flower,</p>
+<p>Anthers veniform, height.</p>
+<p>stigmata stipitate, celled, ciliate.</p>
+<p>Abutilon Indicum, Sinde and Hala mountains.</p>
+<p>Sida acuta.</p>
+<p>Plains of Sinde.</p>
+<p>Tiliacece.</p>
+<p>depressus, Linn.; Khangurh and bor-</p>
+<p>Antichorus (Corchovus) ders of desert.</p>
+<p>Grewia sapida?</p>
+<p>I have doubtfully hilly places</p>
+<p>Sinde.</p>
+<p>all to G.</p>
+<p>but</p>
+<p>I suspect a very different plant, referred this sapida, my specimens are to determine not sufficient</p>
+<p>; the petals bear a large</p>
+<p>The berry scale at base and are red and bifid with toothed lobes. eatable when ripe.</p>
+<p>Portulacece.</p>
+<p>\: eastern base of Hala mountains.</p>
+<p>Orygia decumbens, Forsk The sepals and and leaves red, and the stems petals are are often not seem to differ much from colored</p>
+<p>; this plant does trianthemoides, Heyne.</p>
+<p>ParonychieeB.</p>
+<p>Cometes Surattensis all Sinde.</p>
+<p>Rutacece.</p>
+<p>Peganum Ilarmala all Sinde.</p>
+<p>Ilaplophyllum</p>
+<p>Andr.</p>
+<p>tuberculatum,</p>
+<p>Juss near</p>
+<p>Deyrah, Boogtee, Beloch hills.</p>
+<p>Zygophyllece.</p>
+<p>Tribulus alatus, Bel eastern base of Ilala mountains.</p>
+<p>; Sukkur and all Sinde.</p>
+<p>Fagonia Mysorensis</p>
+<p>Zygopliyllum obtusum, of the</p>
+<p>Vic.</p>
+<p>; valleys eastern slopes of Hala range decumbent, plants gregarious, herbaceous, pale green. Leaves simple, rounded fleshy, spatulate-linear, blunt, apex, sessile and acuminate, of stamens subsessile, stipulae scales base deeply bifid. Capsule deeply each cell opening</p>
+<p>5 wing-lobed, 5-celled, inwards with 2—3 pendent seeds.</p>
+<p>Flowers short pedicelled, yellow.</p>
+<p>The rocky</p>
+<p>Sinde.</p>
+<p>Seetzenia lanatum,</p>
+<p>Wild.</p>
+<p>places all in the Sinde plant are most certainly alternate with the sepals stamens</p>
+<p>; some doubt may exist with respect of calyx, and not opposite to them this plant with that from</p>
+<p>Leone, to the identity of</p>
+<p>Sierra</p>
+<p>I therefore give my note of it.</p>
+<p>semi-erect, stems and branches woolly at Plant spreading, flexuose, the joints within the stipulac, younger branches under surface of leaves, and margins papillose from smooth, their glands, otherwise sessile opposite, 3 leaves petioled, midlcafet obovate, often foliate, refuse, and shortly apiculate, stipulae oblique-ovate, all entire lateral leafets the margins of the stipulae of the opposite with often uniting linear, green tinged yellow, leaf and thus appearing interpetiolary flowers</p>
+<p>Calyx 5, than the leaves.</p>
+<p>longer pedicels fruit axillary, solitary, parted with a valvate aestivation, lobes lanceolate, each bearing opposite and with free shortly its central base an adherent scale half its length to the divisions of fimbriate margins, stamens 5, hypogynous, opposite smooth, tapering, style</p>
+<p>5-cleft filaments flattened, calyx, slightly almost to the base, with long linear terete lobes, stigmata capitate, rough, apex</p>
+<p>Ovula 5-pendent from the</p>
+<p>5-celled and ovary oblong, ribbed.</p>
+<p>detaching from base</p>
+<p>5-furrowed and seeded,</p>
+<p>Capsule of columella.</p>
+<p>time pendent short long and thus remaining into 5 cocci, for the apex of columella the cocci are interfuniculi from the seeds to nally bivalved and perforated on the inner angles of apices for the paslong time after the</p>
+<p>Columella persistent for sage of the funiculi.</p>
+<p>and apex discoid, with with the</p>
+<p>5-lobed seeds have fallen,</p>
+<p>5-angled, sinuses between</p>
+<p>; seeds, brown, oblong, the lobes the placentae in the acute at both ends, with a scanty green arillus.</p>
+<p>Geraniacece.</p>
+<p>eastern base of Ilala mountains and</p>
+<p>Monsonia Asiatica,</p>
+<p>Vic. lower Sinde. I believe that this is the first species of Monsonia found out of Africa. The Sinde plant belongs to the section “Holopetalum.” Plant semi-erect, everywhere with silky hairs</p>
+<p>; leaves clothed long, white, herbaceous, irregularly dentate,</p>
+<p>7-nerved, long-petioled, cordate-ovate, blunt,</p>
+<p>; peduncles slender, 2—5 flowered, stipulae herbaceous, linear-lanceolate with from 4 to</p>
+<p>(5 unequal linear bracts at apex, pedicels slender, flowers</p>
+<p>Calyx sepals apiculate, 3-nerved, petals entire, stamens pentadelblue. phous in a double series. Capsule very longly rostrate.</p>
+<p>Rosacea—Sub-Ord. Neuradeec.</p>
+<p>Neurada procumbens, Lin.</p>
+<p>borders of Sinde desert, at base of Hala mountains, and near Shahpoor.</p>
+<p>This curious has hereplant tofore been noted as a native of Egypt, Numidia and Arabia.</p>
+<p>Leguminosee.</p>
+<p>At Coombe in the Boogtee Beloch</p>
+<p>Sophora tomentosa, Lin. ? hills, a shrub of 4 feet.</p>
+<p>Crotolaria arida, Royle</p>
+<p>\: borders of desert.</p>
+<p>\: eastern base of Hala range.</p>
+<p>Pros-</p>
+<p>Crotolaria oxalidifolia, Vic.</p>
+<p>semi-erect, with branches from inches long, all parts trate or adnate clothed with appressed strigose hairs, stipulae lance-linear, midleafet obcorleaves petioled, shortly foliate, leafets petiololate, leafets oblique, obovate, blunt, peduncles slender, leaf opdate, lateral and legume</p>
+<p>9-seeded posed, trigone-hairy, constricted sessile linear, between the seeds.</p>
+<p>Tavernieria nummularia, D. C.</p>
+<p>; Hala mountains, near Deyrah.</p>
+<p>Alliagi maurorum, Town ; Sinde passim.</p>
+<p>is also abun-</p>
+<p>Cassia obovata,</p>
+<p>Sinde passim</p>
+<p>; this plant</p>
+<p>Coltad. dant in the Punjaub.</p>
+<p>Adenanthera pavoniaua ?</p>
+<p>Near villages, cultivated ?</p>
+<p>; my herbarium Plants of this order are comparitively rare in Sinde contains only four others, and two of these are Indigoferse.</p>
+<p>TJrticaceee.</p>
+<p>Plant rising erect to two</p>
+<p>Forskalea ovata, Vic</p>
+<p>\: Ilala mountains.</p>
+<p>all parts clothed with sharp hooked hairs, leaves alternate, triplefeet, nerved, white, tomentose beneath excepting the nerves, lower ones broad ovate, upper all narrowed petioles and ones base the ovate, into of 4—7,</p>
+<p>This dentate involucres spatulate grossly linear lobes.</p>
+<p>perhaps may be a plant comes near F. tenacissima, and broad-leaved, variety of it ?</p>
+<p>Aristolochiacece.</p>
+<p>; Lower Sinde.</p>
+<p>Aristolochia bracteata</p>
+<p>Chenopodiacece.</p>
+<p>Sinde desert and Ilalas.</p>
+<p>Salsola Indica.</p>
+<p>Upper and Lower Sinde.</p>
+<p>Salsola stricta ?</p>
+<p>Anabasis florida, M. B.</p>
+<p>desert, and banks</p>
+<p>Borders of Sinde of Indus to near Bhawulpoor.</p>
+<p>verruciferum, M.</p>
+<p>Sand</p>
+<p>Atriplex near</p>
+<p>Kurrachec.</p>
+<p>hills a new is probably I have doubtfully refered this above, but spe-</p>
+<p>The whole plant lepidate-hoary and shrubby.</p>
+<p>Leaves short cies. petioled, oblong, ovate, and obovate, blunt, narrowed the at base into</p>
+<p>Upper remotely petioles, lower leaves often toothed.</p>
+<p>leaves entire, entire margins, and subcordate valves of fruit with orbicular reflexed</p>
+<p>Stamens of the male Howers 5. bases, lepidate otherwise smooth.</p>
+<p>Phytolaccacece.</p>
+<p>Limeum obovatum,</p>
+<p>Ilala mountains near</p>
+<p>\: skirts of the Kotree</p>
+<p>; roots ligneous, descending deep into the soil, stems herbaceous prostrate, minutely pubescent.</p>
+<p>Leaves cuneate and obovate, ovate, obtuse with a point, minutely pubescent, leaf opposed.</p>
+<p>flowers together, very shortly pedunculate, minutely pedicels bibracteolate. This plant comes near L. Capense.</p>
+<p>Polygonacete.</p>
+<p>The specific characters</p>
+<p>Calligonum polygonoides ?</p>
+<p>All Sinde. of this curious genus are founded on peculiarities of the fruit</p>
+<p>; unforhave fruit of our</p>
+<p>Sinde shrub, and have tunately never seen the merely refered it to C. Polygonoides, because that plant makes a nearer approach in habitat to Sinde than C. Pallasia.</p>
+<p>is common</p>
+<p>This shrub throughout</p>
+<p>Sinde, and is found on the banks of the Indus nearly as far up as Bhawulpoor;</p>
+<p>near Shahpoor, the eastern base of the Ilala mountains, most abundant, forming small trees of 10 or feet to 10 inches at base; when high, with a diameter of full flower it looks rather pretty.</p>
+<p>Menispermaceee.</p>
+<p>Cocculus leceba ?</p>
+<p>; lower Sinde.</p>
+<p>Myrsinacece.</p>
+<p>\: mud flats Kurruchee harbour.</p>
+<p>iEgiceras fragrans, Kon</p>
+<p>Convolvulacece.</p>
+<p>Ipomsea bilobata</p>
+<p>; sand hills, Kurrachee.</p>
+<p>Convolvulus lanuginosus, Besr</p>
+<p>\: Hala mountains.</p>
+<p>Convolvulus parviflorus, Vahl.</p>
+<p>; base of mountains.</p>
+<p>Hala</p>
+<p>Breweria</p>
+<p>Chois;</p>
+<p>mountains.</p>
+<p>evolvuloides ?</p>
+<p>feel considerable uncertainty about this plant I add my note. Shrub feet, stems slender ligneous, erect of parts densely all clothed with a sericeous pubes.</p>
+<p>Leaves very shortly petioled, elliptic, upper mucronate and emarginate from ones the lanceolate, entire, pubes more</p>
+<p>Flowers mucro, dense beneath. reflexed triple-nerved,</p>
+<p>Calyx persistent, not enlarging, axillary, together, subsessile. with 2 linear bracts exterior and base, sepals,</p>
+<p>2 interior, a little shorter, lanceolate acute, hairy out. Corol with a deeply</p>
+<p>5 lobed limb, the lobes</p>
+<p>Stamens hairy out.</p>
+<p>scarce exsert, filaments broad base with 5 short teeth alternating, anthers reniform-cordate, ovary 2-celled,</p>
+<p>2, divergent, filiform, stigmata ovulae</p>
+<p>4, styles discoid orbicular, con-</p>
+<p>Capsule tinuous</p>
+<p>(not chartaceous, dry hairy towards apex, peltate).</p>
+<p>than the dry calyx, 2-celled, sept membranous, longer</p>
+<p>4 valved, seeds from 2 to</p>
+<p>3, oblong, black, very minutely scrobiculate, of a nutty hardness.</p>
+<p>Evolvulus linifolius, base of Halas.</p>
+<p>Cressa Cretica, Var</p>
+<p>\: Indica all Sinde.</p>
+<p>Sccevolacece.</p>
+<p>Scmvola Taccada, Roxb. tops of sand hills near Kurrachee.</p>
+<p>Plantaginece.</p>
+<p>Ilala mountains.</p>
+<p>Plantago amplexicaulis, Cuv.</p>
+<p>Plumbayinece.</p>
+<p>\: sand hills, Kurrachee, shrub of 2 feet, iEgialites obovata, Vic.</p>
+<p>ensheathing bases of fallen stems ligneous, annulate with the leaves, densely upwards, leaves blunt cuneate-obovate, refuse, glaufoliaceous cous hoary, smooth, articulated to the sheaths at base, spikes paniculate, apex terminal flowers secund, utriculus bursting into 5 flexuose, short acute teeth.</p>
+<p>BoraginecE.</p>
+<p>Heliotropium Rotleri.</p>
+<p>Kurrachee.</p>
+<p>I am unable</p>
+<p>Echium ?</p>
+<p>Hala</p>
+<p>Range.</p>
+<p>to any of to refer this the many described species, and therefore attach my note. Plant fruticose, erect, about in height, growing from fissures a foot</p>
+<p>Younger leaves and rocks.</p>
+<p>stems, calyces densely clothed with</p>
+<p>Leaves 5— 6 lines short appressed strigse.</p>
+<p>long, ligulate-linear, blunt</p>
+<p>Racemes many flowered pointed, sessile, alternate.</p>
+<p>simple, flowers solitary, sessile, secund, bluish white, bracts like the leaves but smaller, bractcolse none, pedicels short, adherent to rachis for half their length.</p>
+<p>unequal segments</p>
+<p>(sometimes Calyx with blunt only the linear</p>
+<p>; corol tube 10-nerved with a ring within fourth broader)</p>
+<p>hairs base, smooth in the middle and the faux closed with hairs which indistinctly form 5 very tubes between the anthers;</p>
+<p>lobes of limb small patent, blunt ovate, slightly at base (one lobe often broader).</p>
+<p>auricled</p>
+<p>Stamens not exsert, filaments Margins minutely and remotely toothed.</p>
+<p>blunt and undivided at base, very short, anthers linear oblong mutic, base becoming style shortly exsert, angular in seed</p>
+<p>; stigma peltate its rather smooth capitate with two minute central with points, acheniue one attached only maturing, an incurved point, one or two, often base of style, perforation at base oblong triangular.</p>
+<p>Trichodesma Indicn, Sinde passim.</p>
+<p>Trichodesma Africanum, llala mountains.</p>
+<p>It. B. ?</p>
+<p>the above with some it has the same I have referred doubt;</p>
+<p>this to prickly hispid habit, but differs in some particulars</p>
+<p>; plant growing from</p>
+<p>Leaves and stems dark green, rocks, fissures in erect,</p>
+<p>1 } feet.</p>
+<p>from hard white 'prickle hispid bearing leaves opposite at the calli, upper divisions of the racemes, otherwise leaves subsessile, alternate, longer on the margins and midrib beneath. lanceolate, acute, prickles Racemes lax, the lower ones from opposite axillae upwards, from alter-</p>
+<p>; peduncles usually 3-flowered, lengthening with nate axillee and terminal none calyx the enlarging calyx seed</p>
+<p>\: bracteolse rigid, hairy, angled with rounded auriculae, segments acute, corol blue with caudate much lengthened with the stigma blunt, pedicels lobes, simple, creased and</p>
+<p>4, subtrigonal</p>
+<p>; the outer nutant calyx seed, achenise the margin with concave, marginate, acutely serrulate slightly faces glochidate teeth. My specimens do not exhibit the lower leaves.</p>
+<p>Labiatce. Salvia.</p>
+<p>slopes of Hala mountains.</p>
+<p>Salvia iLgyptica, Linn.</p>
+<p>Salvia pumila, Benth</p>
+<p>\: slopes of Hala mountains.</p>
+<p>slopes of Hala mountains.</p>
+<p>Halaeusis,</p>
+<p>Salvia</p>
+<p>Vic.</p>
+<p>Plant of 10— 12 stems younger stems inches, old ligneous, erect, obsoletely 4-angled, densely clothed with short hairs, and sessile yellow glands, leaves much corrugated, cordate-ovate, and broad ovate, blunt or round-</p>
+<p>; slightly winging the and short often forming petioles, lateral</p>
+<p>; margins undulate their apices</p>
+<p>Racemes denticulse at lobate-crenate.</p>
+<p>dense flowered subspicate inches long,</p>
+<p>; flowers blue, solitary, leaves small, bractea-formed, hairy almost sessile ovate,</p>
+<p>; floral entire, and longly ciliate, bracteolae nearly as long as bracts</p>
+<p>; linear-lanceolate, and becoming hairy calyx enlarging nutant the lanatopilose,</p>
+<p>Tith</p>
+<p>; upper lip shortly tridentate</p>
+<p>; the midtooth smaller lengthening pedicel</p>
+<p>Corol, upper lip all acute, lower lip 2 part with linear filiform lobes.</p>
+<p>; midlobe of lower lip orbicular emarginate. erect, short, bifid</p>
+<p>The acheniee of this plant give out much mucilage in water.</p>
+<p>Verbenacece.</p>
+<p>Verbena officinalis ? Spurs of the Hala mountains, Lower Sinde.</p>
+<p>of my have</p>
+<p>The refered doubtfully this officinalis.</p>
+<p>foliage specimens is from the ends of the flowering branches.</p>
+<p>The leaves are petioled, opposite and alternate, both surfaces shortly pilose, ovate and blunt or</p>
+<p>5 -nerved, margin broad-ovate, emarginate, with serrate the three serratures at apex larger.</p>
+<p>Scrophularince.</p>
+<p>of Hala mountains, Upper and</p>
+<p>Base</p>
+<p>Linaria</p>
+<p>Vic.</p>
+<p>sindensis, Lower Sinde.</p>
+<p>This plant is extremely like L. triphylla.</p>
+<p>Herbaceous, stems procumbent, or semi-erect, 8 to 10 inches; leaves scattered, solientire, ovate narrowed and winging the petioles tary, glaucous, into</p>
+<p>; young leaves often shortly pubescent apices soft-pointed</p>
+<p>; flowers pursolitary, bracteolse none</p>
+<p>; upper ple tinged, yellow, subsessile, axillary, of calyx exceeding the lobe foliaceous, broad-ovate, greatly other 4 linear lanceolate lobes, lower stamens with their anthers united</p>
+<p>; stigma simple globular, 2-celled, upper capsule obliquely cell abortive, lower cell many- seeded, bursting irregularly</p>
+<p>; seeds</p>
+<p>Testa spongy, conic. furrowed, Linaria ramosissima, Wall.</p>
+<p>\: Hala mountains</p>
+<p>; the Sinde plant is softit is the same. ly pilose, in other respects</p>
+<p>Endlich</p>
+<p>\: Llala mountains. Anticharis.</p>
+<p>This plant belongs most certainly A. Viscosa, to Endlicher’s</p>
+<p>Vic. genus, and probably to the very species, but as I have no means of re-allowed my Herbarium have fering to the specific characters given, I name to stand for the present. The adheres</p>
+<p>Sinde everything plant viscous that Flowers blue, leaves ovate-lanceolate, narrowed into the short petioles pedicels short, minutely bibracteolate above the middle seeds</p>
+<p>\: truncate oblong, longitudinally grooved with minute transverse striae.</p>
+<p>SolanacecE.</p>
+<p>Forskalii, Dun Solanum cordatum,</p>
+<p>\: Hala mountains</p>
+<p>Fors</p>
+<p>; both be different forms of the same plant species appear to</p>
+<p>; our Sinde plant is sometimes prickly, sometime not, the leaves are also. Stems variable</p>
+<p>; prickles both curved and straight, near the ends of the branches slender</p>
+<p>; young shoots and only smooth, leaves starry pubescent, old leaves round-cordate base, narrowed or subcordatc</p>
+<p>; marinto the petioles toothed flowers rather longly pedioccasionally sinuate gin entire greatly exceeding the cleft calyx</p>
+<p>; berry celled, blue the corol half 5 red, smooth rather, larger than pea.</p>
+<p>all Sinde, and Hala mountains. Physalis somnifera, var flexuosa,</p>
+<p>Hala mountains. Ilyocyanuis muticus, Lin.</p>
+<p>Apocynece. Rhazya</p>
+<p>This shrub abundant the Hala stricta, ltecaisne. mountains, and at their eastern bases, but particularly at Shahpoor. usually grows upon sandhills, and has somewhat the habit of our garden Oleander, but does not rise to more than three feet. The flowers are pale is a small entire margined nectarium. blue turning white by age.</p>
+<p>There</p>
+<p>Asclepiadece. Periploca aphylla, Dec.</p>
+<p>All hilly parts of Sinde.</p>
+<p>Bot. Jueq.</p>
+<p>is my friend Dr. Falconer’s Campelepis. Ann. Nat. Hist. Vol. X. This page 362. This shrub abounds in the Boogtee Beloch hills near Deyrah. The habit is that of Orthanthera Viminea branches are devoid</p>
+<p>; the</p>
+<p>The leaves are linear lanceolate (not all pubes.</p>
+<p>ovate,) and are seen</p>
+<p>The only on the young surculi.</p>
+<p>flowers are of a dark dull red colour long uncinate the filiform processes of the faucial corona, are inflected in the earlier stages of the flower, but subsequently over the genitalia</p>
+<p>The pollen of this become reflexed through the divisions of the corol.</p>
+<p>in my opinion plant requires to be re-examined in the fresh flowers from the pollen of every from that of Periploca, but not only differs genus of the order. Orthanthera Viminea.</p>
+<p>All Sinde. With few exceptions the above noted plants are foreign to our Indian</p>
+<p>25° and 30’ N. Lat. or nearly Flora, flourishing between the parallels</p>
+<p>At first sight equivalent to the tract between Allahabad and Hurdwar. it appears strange that so many in Sinde should northern forms exist</p>
+<p>India, but a the same excess of those found between parallels examination of the countries forming our northern frontier will slight I think sufficiently account</p>
+<p>The Himalaya mountains, the Hinfor doo</p>
+<p>Coosh, and probably the Tukt-i-Sulleemaun range, form passable barrier to certain classes of plants, but the lower ranges of the Hala mountains, which in many not more than 1,500 places are feet above the sea, offer no such obstacle</p>
+<p>; besides this there is the coast line, which with its facile mode of transconstantly drifting sands offers</p>
+<p>; thus we</p>
+<p><em>Scan pages 70–85 of the <a href="https://archive.org/details/journalofasiatic1611asia">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="observations-on-the-language-of-the-goands.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. Observations on the Language of the Goands">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. Observations on the Language of the Goands
+</div>
+</div>
+</a>
+<a href="reply-to-the-minute-of-capt-munro.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. Reply to the Minute of Capt. Munro">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. Reply to the Minute of Capt. Munro
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
