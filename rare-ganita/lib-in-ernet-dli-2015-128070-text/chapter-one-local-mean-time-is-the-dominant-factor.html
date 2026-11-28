@@ -1,0 +1,467 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-in-ernet-dli-2015-128070-text/chapter-one-local-mean-time-is-the-dominant-factor.html">
+<link rel="prev" href="part-one-horoscope.html">
+<link rel="next" href="chapter-two-placing-the-signs-on-the-houses.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Chapter One: Local Mean Time Is the Dominant Factor - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-chapter-one-local-mean-time-is-the-dominant-factor" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Chapter One: Local Mean Time Is the Dominant Factor
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Beginners Horoscope Maker And Reader (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beginners-horoscope-maker-and-reader.html" class="md-nav__link">
+<span class="md-ellipsis">
+Beginner’s Horoscope Maker and Reader
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+Foreword
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-one-horoscope.html" class="md-nav__link">
+<span class="md-ellipsis">
+Part One: Horoscope
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Chapter One: Local Mean Time Is the Dominant Factor
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-one-local-mean-time-is-the-dominant-factor.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Chapter One: Local Mean Time Is the Dominant Factor
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-chapter-one-local-mean-time-is-the-dominant-factor" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Chapter One: Local Mean Time Is the Dominant Factor
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-two-placing-the-signs-on-the-houses.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter Two: Placing the Signs on the Houses
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-three-placing-the-planets-in-the-chart.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter Three: Placing the Planets in the Chart
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-four-unifying-the-horoscope.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter Four: Unifying the Horoscope
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-two-beginners-horoscope-reader.html" class="md-nav__link">
+<span class="md-ellipsis">
+Part Two: Beginner’s Horoscope Reader
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-one-we-make-an-easy-start.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chapter One: We Make an Easy Start
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-three-we-consider-aspects-between-each.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter Three: We Consider Aspects Between Each
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-four-we-consider-each-planet-in-each-house.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter Four: We Consider Each Planet in Each House
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reference-reading.html" class="md-nav__link">
+<span class="md-ellipsis">
+Reference Reading
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-chapter-one-local-mean-time-is-the-dominant-factor" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Chapter One: Local Mean Time Is the Dominant Factor
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-chapter-one-local-mean-time-is-the-dominant-factor">Chapter 1: Chapter One: Local Mean Time Is the Dominant Factor<a class="headerlink" href="#chapter-1-chapter-one-local-mean-time-is-the-dominant-factor" title="Permanent link">&para;</a></h1>
+<h2 id="11-chapter-one-local-mean-time-is-the-dominant-factor">1.1 Chapter One: Local Mean Time Is the Dominant Factor<a class="headerlink" href="#11-chapter-one-local-mean-time-is-the-dominant-factor" title="Permanent link">&para;</a></h2>
+<p>Chapter One LOCAL MEAN TIME IS THE DOMINANT FACTOR The position of an object or an event cannot be completely defined by three dimensions When we say that a certain individual was on the street level at the intersection of Seventh and Broadway in Los Angeles, full information is not yet at hand It was Einstein who first emphasized the importance of time as the fourth dimension And the relation of velocity to time is a significant factor m explaining the release of planetary energies by progressed aspects which time and indicate the probable nature of the events that will enter a given person’s life But even in such a simple matter as locating an individual m Los Angeles, in addition to the three dimensions — street level, Seventh Street, and Broad way — the fourth dimension, time must be added It must be stated he was there on a given day of a given year at a speci fled time of day</p>
+<p>In like manner, to locate a birth, while the surface of the earth gives one dimension, we must ascertain the latitude of birth — the distance north or south of the earth s equator and the longitude of birth — the distance east or west of Greenwich When the town or city in which, or near which, birth took place is known, the latitude and longitude of birth may be ascertained from a map or atlas They are expressed in °s and 's</p>
+<p>Latitude and longitude of birth on the surface of the earth, however, do not completely locate the birth To these data, which are essential to the erection of a birth chart, must be added the year month, day of month and time of day when the birth took place</p>
+<p>Unfortunately for simplicity, the kind of time used m a given locality at different periods has been made a football of politicians At various periods they have installed differ ent systems of recording time Yet as a correct chart cannot be erected unless the time used at the place of birth is kno'n, this matter of ascertaining what kind of time was used on a given date, while often quite complicated, is of the utmost importance. And before any attempt is made to erect a chart of birth, positive Information should be gained not merely as to the time of day the birth took place, but as to the kind of time used in recording it.’</p>
+<p>The Dominant Factor — As the astronomical data given in the cmphemcris is calculated for Moan Time, unless the time of birth is given in terms of local mean time It becomes necessary to convert the recorded time into local mean time. Because it is necessary first to find Local Mean Time before any of the other calculations can be made, it is called the DOMINANT FACTOR. The first step in calculating any horoscope, therefore, is to ascertain this DOMINANT FACTOR, or Local Mean Time. And this necessitates a consideration of the various systems of recording time that have been employed, and how to convert the time thus recorded into local mean time. In some countries, notably Russia, the Julian Calendar' was used up to the time of the Revolution in 1917. But there were exceptions, as some places on the Black Sea used the calendar of their neighbors. When, however, the date is given Old Style, as it was reckoned in Russia, it must be converted into the Gregorian Calendar, or New Style, because the ephemeris is calculated New Style. This is done by adding 12 days to Old Style dates occuring in the 19th Century, and by adding 13 days to Old Style dates since 1900. Thus Josef Stalin’s birth, according to his mother, occurred December 21, 1879, Old Style. Adding 12 days to this date brings us to January 2, 1880, as the date for which his birth-chart should be erected.</p>
+<p>Before November 18, 1883, at Noon, in the United States, and before 1880 in Great Britain, it was customary to use local mean time. Therefore the times of such births usually need no conversion, for as recorded they represent the DOMINANT FACTOR Such use of focal mean ime required that every pface having a different longitude should have a different time. This not only was a nuisance, but as railways stretched across the continent it became too impractical to tolerate The clocks m dfferent longitudes might either keep identical time, or show differences easily adjusted. Standard Time was adopted in the United States and in most countries of the world.</p>
+<p>As shown by Map 1, the United States is divided into six Standard Time Zones each containing 15® longitude The standard meridian for Eastern Time is 75°, or 5 hours, west, the standard meridian for Central Time is 90°, or 6 hours scst, the standard mcridnn for Mountain Time is 105°, or 7 hours west, and the standard meridian for Pacific Time IS 120°, or 8 hours, west Puerto Rico has a further zone, called Atlantic Time, which is hut 4 hours west Hawaii and Alaska use 150° W</p>
+<p>Standard Time is a logical necessity in this day of swift travel and instanoous long distance communication Nor is there anything complicated about it The complication arose when Daylight Saving Time was adopted m many countries during World War I It was m general use in the U S during 1918 and 1919, and continued m use in some sec tions of the country up to the date of World War II And while Daylight Saving Time was made legal in these com munities, it so complicated railroad schedules that the rail roads, to conform to the time used in other localities on their route, used Standard Time Thus for years there were towns in the eastern U S that were using two kinds of time</p>
+<p>Dunng World War II, starting May 3, 1941, and lasting to August 9, England each year used Double Summer Time, the clock two hours ahead of Standard Time m summer, and having It one hour ahead during the balance of the year In the United States War Time commenced February 9, 1942, 2 00 a m and ended September 30, 1 945 The clock was set one hour ahead of Standard Time, not merely during sum mer, but for the whole year</p>
+<p>Daylight Saving Time m 1918 was in use in the US from March 31 to October 27, and in 1919 from March 30 to October 26, but where continued the change date varied When the birth is timed according to the Double Summer Time of England, it becomes necessary to subtract two hours from the clock to get the Standard Time When the birth IS timed according to Daylight Saving Time, or War Time, such as was used m the U S , it becomes necessary to subtract one hour from the clock to get the Standard Time In the years between World War I and World War II careful inquiry should be made to be sure which time was used in the record *</p>
+<p>When the time of birth is recorded in Standard Time or ard Time b) subtracting one Iiour, vie must next Joiow what Standard Time Zone as used</p>
+<p>TbcorcticalK, all places 7i&#36;*cast and 7*/^*vcst of a stand ard meridian should keep the same time As a matter of fact, railroad divisions and natural boundaries greatly influence the actual place where time changes arc made rurlhermore the dividing line where such changes of lime lake place has not rematned constant but has shifted along with railroad changes and the development of certain regions Map I gives the zones and places of time change But if a birth IS near these places of time change, much pains should be exercised to learn just what time was used in recording the birth</p>
+<p>All of us arc aware, through listening to radio broadcasts, that time is later in England than m the United States, and those west of the Eastern Time Zone are aware that time in New York or Washington is later than it is m the other US Time Zones For instance we on the Pacific Coast must turn on our radios at 9 00 a m to listen to a presiden tial speech given from the White House in Washington at noon From everyday experiences we become aware that there is a close relationship between longitude and time One complete revolution of the earth on its axvs which vs the time between two successive transits of the sun’s semi diameter across the same meridian measures 24 hours In the complete revolution the 360" of geographical longitude measuring the earth’s circumference pass under the sun at meridian Dividing 360" by 24 gives 15" that pass under the sun at meridian every hour Dividing this hour of 60 minutes by 15 gives 4 minutes as the time required for 1" longitude to pass under the sun at meridian For reckoning distance on any circle a starting point must be selected This is true not only relative to the circle along whi(i geographical longitude is measured but also of the circle along which is measured time And to use as such a Prime Meridian from which to compute geographical longi tude and to use as a standardized time reference in locating the position of the heavenly bodies the longitude of Green wich England is considered as 0" and 0 hours and the universally accepted starting point Any adequate map indi cates how many degrees and minutes each important geog nphjca! ^rca is cast or west of Greenwich And the inter national date line (see Map 2) is 12 hours, or 180°, from Grecnujch</p>
+<p>As distance cast or west of Greenwich may be expressed either m degrees or in hours and minutes of time the preva lent manner of locating the standard time meridians has been to divide the world into 24 such standard time zones each succossue meridian being just 15® of geographical Jon gitudc and therefore representing just 1 hour difference in time from the next meridian How the world and how the U S are thus divided is shown in Maps 1 and 2</p>
+<p>On each of these standard meridians the standard time "md the local mean time are identical But as clocks at all points approximately 7*/® both east and west of such a standard meridian keep the local mean time of this standard meridian since standard time came into use if the place is Cither cast or west of the standard meridian the clock time must be converted into local mean time (LMT)</p>
+<p>Clocks west of a standard meridian are FAST Clocks east of a standard meridian are SLOW And as J° longitude is the equivalent of 4 minutes time the number of ° east oi west of the standard meridian may be converted into time merely by multiplying by 4 and calling the result minutes of time If the place is East of the standard meridian ADD the number of minutes thus found to the standard time If the place IS West of the standard meridian SUBTRACT the number of minutes thus found from the standard time The result IS the Local Mean Time of Birth and this is the DOMINANT FACTOR</p>
+<p>The Method of Presenting Examples Employed — ^Where this seems advisable for the sake of greater clearness other ex amples of the problems involved in erecting a chart will also be given but to show in their proper sequence bow to em ploy the principles explained four complete charts repre sentative of each condrfiwi comoKmlyeno^ntered m actcfsj astrological practice will be erected a step at a time The problems relating to these four example charts will be interspersed with other examples but the problems relat mg to each of these complete fscample charts wherever they occur will be preceded by the same capital letter by which the chart is designated and thus no difficulty will be encoun tered in following the steps m its erection from start to finish. The data of the four birth-charts thus erected, and the letters by which their problems are designated, are as follows:</p>
+<p>(A) November 14, 1930, 10;44 a.m. Central Europe Standard Time (CET), Rome, Italy, Longitude 12E^, Latitude 41N54.</p>
+<p>(B) November 22, 1930, 2.00 a.m. Pacific Standard Time (PST), Thrail, Calif., Longitude 122W29, Latitude 41N54.</p>
+<p>(C) April 2, 1943, 2:10 p.m. Central Standard Time (CST), Elmhurst, 111., Longitude 87W56, Latitude 4IN54. (3:10 p.m. Central War Time.)</p>
+<p>(D) April 20, 1943, 11:30 p.m. Eastern Standard Time (EST), Taunton, Mass., Longitude 71W05, Latitude 4IN54. (12:30 p.m. Eastern War Time.) Examples of Finding the LMT of Birth}* — Instead of multiplying the difference in longitude betveen the birthplace and the standard meridian by 4, consult the Table of Conversion of Longitude to Time in Part Three. This Table performs the multiplication for you.</p>
+<p>(A) The longitude of Rome is 12** E 29'. The Central Europe Standard Meridian is 15® E. The difference is 2" 31', for which the Conversion Table gives 10' and 04". As Rome is west of the standard meridian, the 10' and 4" must be subtracted from the standard time of birth. A birth at 10:44 a.m. CET, Rome, gives 10.33.56 a.ra. as the local mean time of birth.</p>
+<p>(B) 'The longitude of Thrail, California, is 122® W 29'. The Pacific Standard Meridian is 120® W. The difference is 2® 29', for which the Conversion Table gives 9' and 56". As Thrail is west of the standard meridian, 9' and 56" must be subtracted from the standard time of birth. The birth at 2:00 a.m. PST gives 1:50:04 aun. as the local mean time of birth.</p>
+<p>(C) The longitude of Elmhursf, Illinois, is 87“ W 56'. The Central Standard Meridian is 90° W. The difference b 2® 4’, for which the Conversion Table gives 8' and 16". As Elmhurst is east of the standard meridian, 8' and 16" must be added to the standard time of birth. As the birth was 2:10 p.m. CST, the local mean time of birth was 2:18:16</p>
+<p>(D) The longitude of Taunton, Massachusetts, is 71 ® W 05' The Eastern Standard Mendian IS 75° W The difference IS 3° 55', for which the Conversion Table gives 15' and 40" As Taunton is east of thestandard meridian, 15' and 40" must be added to standard time of birth The birth at 1 1 30 p m EST gives 1 1 45 40 p m as the local mean time of birth The longitude of Berlin, Germany, is 13° E 23' The Cen tral Europe Standard Meridian is 15° E Here the difference IS 1° 37', for which the Conversion Table gives 6' and 28" As Berlin is west of the standard meridian, 6' and 28" must be subtracted from the standard time of birth That is, if a birth was 9 10 a m CET, the local mean time was 9 03 32 a m</p>
+<p>The longitude of Tokyo, Japan, is 139° E 45’ The Jap anese Standard Meridian is 135° E The difference is 4° 45', for ivhich the Conversion Table gives 19 As Tokyo is east of the standard meridian, 19' must be added to the standard time of birth 'Thus if a birth occurred at I 15 pm JST, the local mean time of birth, or Dominant Factor, was 1 34 00 p ra</p>
+<p>The longitude of New York is 73° W 57' The Eastern Standard Meridian is 75° W The difference is 1° 03' for which the Conversion Table gives 4' and 12 ' As New York IS east of the Standard Meridian, 4' and 12" must be added to the standard time of birth If a birth took place at 2 00 a m EST, it took place at 2 04 12 a m local mean time</p>
+<p>The longitude of Washington, DC, is 77° W 01' The Eastern Standard Meridian is 75° W The difference is 2° 01', for which the Conversion Table gives 8 and 4" As Washington is west of the standard meridian, 8' and 4" must be subtracted from the standard time of birth An event that took place in Washington at exactly noon EST would have a local mean time of 1 1 5 1 56 a m</p>
+<p>The longitude of Los Angeles is 118° W 15' TTie Pacific Standard Meridian is 120° W The difference is 1° 45', for which the Conversion Table gives 7 As Los Angeles is east of the standard meridian, 7' must be added to the standard time of birth to get the local mean time A birth that took place at 1 1 45 p m PST, took place at 1 1 52 00 p m local mean time</p>
+<p>Tables Needed for Erecting a Horoscope~^To erect a chan of birth or any horoscope, m addition to the data supplied to the astrologer, only two things are required. One is a Table of Houses for the latitude of the place, and the other is an ephemeris for the year of birth.</p>
+<p>EPHEMERIDES: To ascertain the position of the planets, an ephemeris for the year of birth is required. An ephemeris, unlike a Table of Houses, If for one year, will not do for some other year. The most economical method is to purchase the Astrologer’s Ephemerides (A-P Ephemerides), which may be had in convenient volumes each containing all the positions each day for ten years. These cover the years 1880 to 1950, There is also a thirty-year volume, covering years 1850 to 1880. The A-P volumes, which end with the year 1949, are the American Edition of Die Deutsche Ephemeride, which are still available for the years 1950 through 1970.</p>
+<p>The ephemerides used in astrology are calculated from the government ephemerides — of which the American Ephemeris and Nautical Almanac is the one published by the Nautical Almanac Office, U.S. Naval Observatory, and sold by the Superintendent of Documents, Washington, D.C. ^^ile the true declinations of the planets and the true longitude of the sun and moon are given, the longitude positions of the planets are not given. Instead, which is more convenient for navigation, the positions of the planets are given in hours, minutes and seconds of Right Ascension. The astrological ephemeris makers convert this, by means of tables made for that purpose, into celestial longitude, which is expressed as signs, degrees and minutes.</p>
+<p>Now before the volume of 1925, the planetary and other positions given in the government ephemeris were for noon. But changing observatory practice and other practical considerations caused the astronomers to change this long established custom in favor of the civil day which begins at midnight, twelve hours before mean noon of the same day. Thus Greenwich Civil Time, which because of its present universal use by astronomers is now called Universal Time, is twelve hours before Greenwich Mean Noon of the same date. Beginning with the year 1925, the government ephemerides count the day as from midnight, as js the custom in our ordinaiy' walks of life, instead of from noon to noon as previously had been done, and the positions of the planets since 1925 have been given in the government ephemerides for zero hour (midnight) Every additional computation makes the necessity of checking against slight error more imperative And because this avoids the necessity of making a computation for the intervening 12 hour interval when converting the Right Ascension of the planets as given in the government ephemeris into zodiacal longitude, and because to give precision in computing the places after such a 12 hour interval the troublesome factor of Acceleration must be included — ^which IS usually neglected by the makers of ephemerides for astrological purposes— commencing with the year 1931, the makers of the A P Ephemerides and Die Deutsche Ephemeride have followed the example of the astronomers and given the various positions at Greenwich Zero Hour (midnight), which is Universal Time In using these highly precise A P Ephemerides therefore, It must be remembers that preceding and including the year 1930, the positions are given for Greenwich Noon, but that since that year they are given for Greenwich Zero Hour In the example charts which follow, two charts are erected from the A P noon ephemeris, the two pages of which for November, 1930, are reproduced in Part Three, ASTROLOGICAL TABLES Furthermore two charts are erected from the A P Zero hour ephemeris, the two pages of which for April, 1943, are also reproduced in Part Three, ASTROLOGICAL TABLES "</p>
+<p>TABLES OF HOUSES A table of houses is perpetual and good for all years, but the table must cover approximate!) the geographical latitude of birth Near the equator, differ ences are small, and therefore a table which is 1</p>
+<p>” removed from the latitude of birth is close enough, which means that if tables cover every 2® that is sufficient But as higher lati tudes are reached the differences are greater, and the table should cover every degree of latitude</p>
+<p>Until the A P Tables of Houses u ere published the avail able tables covered only certain latitudes in one book, and other latitudes m other books To get all latitudes for uhich such tables are of practical use thus required the purchase of several volumes For reasons that involve the peculiar performance of planets in reference to rising and setting as the land of the midnight sun is approached, ^arts in latitudes above 67* present spedal problems, and cannot conveniently be handled in the ordinary way by recourse of a table of houses. But the A-P Tables of Houses, in addition to being economical, contain tables suitable for use in all latitudes in which such tables can be made of value. "They run from the equator to 66“ North Latitude; and contain instructions for easily using them to erect charts in South Latitudes. In Part Three of this book will be found reproduced from the A-P Table of Houses the tivo pages covering latitude 41“ 54' north, at which latitude the births took place for which the four example charts of this book are erected,</p>
+<p>TABLE OF PROPORTIONAL LOGARITHMS: Either for erecting a chart of birth or for calculating progressed aspects the only mathematical ability necessary is that required in adding, subtracting, multiplying and dividing. The multiplying and dividing Is employed in solving simple probblems in proportion by the RULE OF THREE such as is taught in grammar school. In a proportion the two end numbers are called the extremes and the ^vo intermediate numbers are called the means The Rule of Three is: If three kno^vn numbers are related proportionally, the product of the t^vo of the same kind divided by the third gives the fourth member of the proportion. Therefore, if the extremes are known, divide their product by the known mean, and the quotient is the desired unknown term. And if the means are knov-m, divide their product by the known extreme, and the quotient is the desired mean. Thus on a day when the Sun moves (a) 59' in the zodiac, suppose we wish to know how many minutes (b) it will move in (d) 7 hours, 25 minutes. 24 x 60 minutes (one hour) gives (c) 1440 minutes in one day. 7 x 60 minutes, plus 25 minutes, gives (d) 445 minutes. The proportion then is: 59: 1440 ; X 445. 59 x 445 gives 26255. 26255 divided by 1440 gives 18' as the distance the Sun travels. Now mathematicians have devised a table of proportional logarithms based on always considering 1440 minutes (one day) as the (c) term of the proportion.</p>
+<p>With this table problems in proportion involving 24 hours as one term can be solved merely by addition or subtraction. To find the distance a planet travels during a given interval (b) the logarithm of the (d) interval is merely added to the logarithm of the (a) daily motion of the planet. Such use of logarithms lessens the work and makes for precision. Turn to the table of logarithms given in Part Three of this book and observe how the problem above worked by propertion more quickly is handled by logarithms thus:</p>
+<p>Log. (a) 1.3875 0® 59' daily motion of Sun</p>
+<p>Log. (d) .5100 7h 25m add interval</p>
+<p>Log. (b) 1.8975 0® 18' distance Sun travels</p>
+<p><em>Scan pages 11–21 of the <a href="https://archive.org/details/in.ernet.dli.2015.128070">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="part-one-horoscope.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Part One: Horoscope">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Part One: Horoscope
+</div>
+</div>
+</a>
+<a href="chapter-two-placing-the-signs-on-the-houses.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Chapter Two: Placing the Signs on the Houses">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Chapter Two: Placing the Signs on the Houses
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

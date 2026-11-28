@@ -1,0 +1,626 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-in-ernet-dli-2015-128070-text/chapter-three-placing-the-planets-in-the-chart.html">
+<link rel="prev" href="chapter-two-placing-the-signs-on-the-houses.html">
+<link rel="next" href="chapter-four-unifying-the-horoscope.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. Chapter Three: Placing the Planets in the Chart - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-chapter-three-placing-the-planets-in-the-chart" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. Chapter Three: Placing the Planets in the Chart
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Beginners Horoscope Maker And Reader (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beginners-horoscope-maker-and-reader.html" class="md-nav__link">
+<span class="md-ellipsis">
+Beginner’s Horoscope Maker and Reader
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+Foreword
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-one-horoscope.html" class="md-nav__link">
+<span class="md-ellipsis">
+Part One: Horoscope
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-one-local-mean-time-is-the-dominant-factor.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Chapter One: Local Mean Time Is the Dominant Factor
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-two-placing-the-signs-on-the-houses.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter Two: Placing the Signs on the Houses
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. Chapter Three: Placing the Planets in the Chart
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-three-placing-the-planets-in-the-chart.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. Chapter Three: Placing the Planets in the Chart
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-chapter-three-placing-the-planets-in-the-chart" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Chapter Three: Placing the Planets in the Chart
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-four-unifying-the-horoscope.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter Four: Unifying the Horoscope
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-two-beginners-horoscope-reader.html" class="md-nav__link">
+<span class="md-ellipsis">
+Part Two: Beginner’s Horoscope Reader
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-one-we-make-an-easy-start.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chapter One: We Make an Easy Start
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-three-we-consider-aspects-between-each.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter Three: We Consider Aspects Between Each
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-four-we-consider-each-planet-in-each-house.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter Four: We Consider Each Planet in Each House
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reference-reading.html" class="md-nav__link">
+<span class="md-ellipsis">
+Reference Reading
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-chapter-three-placing-the-planets-in-the-chart" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Chapter Three: Placing the Planets in the Chart
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-chapter-three-placing-the-planets-in-the-chart">Chapter 3: Chapter Three: Placing the Planets in the Chart<a class="headerlink" href="#chapter-3-chapter-three-placing-the-planets-in-the-chart" title="Permanent link">&para;</a></h1>
+<h2 id="31-chapter-three-placing-the-planets-in-the-chart">3.1 Chapter Three: Placing the Planets in the Chart<a class="headerlink" href="#31-chapter-three-placing-the-planets-in-the-chart" title="Permanent link">&para;</a></h2>
+<p>Chapter Three</p>
+<p>PLACING THE PLANETS IN THE CHART When ue place the signs properly on the houses aker the method explained m Chapter Tno tve have finished all cal mlations relative to the clockuise apparent ™ planets due to the rotation of the earth on Its axis still remains consideration of the much ^ clockwise apparent motion of the planets through the z sign, degree and minute of the zodiac i g each planet at Greenwich noon or Greenwich zero ( hours before noon) are given for each day of the yea ephemeris The distance the planet travels m a given ^ hours is thus the difference between the plane s p on the two successive days embracing the given ^ ^d from this, by simple proportion, can be distance traveled during an&gt; given portion of ^ i ’ and therefore exactly where m the zodiac the pla cated at any hour and minute of time m</p>
+<p>Thus to ascertain just where the planets are 1 the zodiac at any given hour and minute, hoA^ve » Jhat the time, not ]ust any%here, but at WwTi, for the places of the planets in the eph , j wlculated for Greenwich The fmm Greenwich has been chosen as the Prime Men i tvhich to calculate longitude on the earth s sur , ’ , i Greenwich Mean Time has been selected as a time reference m locating the positions of the, bodies Thus the places of the planets in tutcaN m^uted by using EQUIVALENT GREENWICH MEA</p>
+<p>In using Equivalent Greenwich Mean Time h IS not the time of day at Greenwich which is emp ? . . j the INTERVAL from noon if the ephemeris ts ca i g for Greenwich noon, or the Intervnl from zero “*^5 1 ephemeris is calculated for Greenwich zero ho'^^ rpr EGMTI becomes the key to the positions of the p</p>
+<p>EGMTI of all four example charts w as calculated m c.napi«. Two , , rrtcA finding the Sign, Degree and Minute Occupie X</p>
+<p>Planet at Birth is the Final Problem — ^This requires crcd until 1930, moves less than 2 degrees in the2odlacpcr year, this enables its position to be ascertained within less than Vi degree, which Is close enough for purposes of delineating a birth-chart. When progressed aspects arc calculated to this planet it is better to have its position as precisely as possible. INFLUENCE OF THE PLANET PLUTO‘; IN-</p>
+<p>CLUDING EPHEMERIS OF PLUTO 1840 to 1960, gives the position of this planet each month from 1840 to 1940; and once a year from 1940 to i960. The positions given in that book for October, November and December, 1930 are:</p>
+<p>Day Month</p>
+<p>19. X. 20° CancerSS' Declination 21° N53'</p>
+<p>18. XI. 20°Canccr44' Declination 21 ° N 57'</p>
+<p>18. Xn. 20° Cancer 16' Declination 22“ N</p>
+<p>Here we find that Pluto retrograded 9' in the 30 days behcen October 19 and November 18, From Nov. 14 to Nov. 19 is 4 days. Then 9 (a) x 4 (d) give 36, 36 divided by 30 (c) gives V as the movement of P/uto during 4 days. Add y to the position of Pluto on Nov. 18 — 20“ Cancer 44' — and it gives the position of Pluto on Nov. 14, 1930, os 20“ Cancer 45'R, Declinations — For each chart, in addition to the zodiacal positions, the declinations of each planet, the M C. and the Asc. should be calculated. Declination of a planet, the M.C., or the Asc, is its angular distance north or south of the celestial equator. As the movement by declination is so slow, those of the more slowly moving planets may be copied from the ephemeris, or be ascertains merely by inspection. The declination of the Moon should be calculated by logarithms, just as in calculating the zodiacal position of a planet. It should be noted that when a planet moves from north decHnuation to south declination, or from south declination to north declination, the daily motion Is not to be had by subtracting the smaller declination from the greater, as otherwise is the case, but is the sum of the north declination and the south declination as recorded in the ephemeris.</p>
+<p>Other than the Sun and the Moon the declinations are given every third day in the AP Ephemeris, The daily motion of a planet, therefore, is found by dividing the difference between its two successive positions by 3</p>
+<p>The M,C and Asc always have the same declination as</p>
+<p>Log. (a) .6333 5* 35' Moon moves Nov. 14</p>
+<p>Log. (d) 1.0248 odd Gjnstant Log.</p>
+<p>Log. (b) I.658I 0® 32' Moon moves in 2h 16m.</p>
+<p>13® N 37' Moon Nov. 14 add as dccJ. is decreasing.</p>
+<p>14® N 09' declination of Moon at birth.</p>
+<p>Between Nov. 13 and Nov. 16, 1930, Mercury increases declination 85'. of 85 gives 28' as the daily motion. 1/12 of 28 gives 2' as the motion during 2h 16m.</p>
+<p>19® S 22' declination Mercury Nov. 13</p>
+<p>28' add daily motion</p>
+<p>19® S 50' declination Mercury Nov. 14</p>
+<p>02' subtract motion for 2h 16m</p>
+<p>19® S 48' declination Mercury at birth. Betv.'ecn Nov, 13 and Nov. 16, 1930, Venus decreases declination 49', Vz of 49 gives 16' as the daily motion. 1/12 of 16 gives 1' as the motion during 2h 16m.</p>
+<p>25° S 35' declination Venus Nov. 13</p>
+<p>1^ subtract daily motion</p>
+<p>25® S 19' dedUiation Venus Nov. 24</p>
+<p>01' add motion for 2h 1 6m</p>
+<p>25® S 20' declination Venus at birth. Betw’een Nov. 13 and Nov. 16, 1930, Mars decreases declination ir. of II gives 4' as the dally motion. As 1/12 of 4 is less than Vi we ignore the motion during 2h I6m.</p>
+<p>19° S 33' declination Mars Nov. 13 subtract daily motion</p>
+<p>19® S 29' declination Mars at birth. Between Nov. 13 and Nov. 16, 1930, Jupiter increases declination only I'. 'Therefore its decimation on Nov. 13 may merely be copied from the ephemeris. Jupiter’s declination at bu’th is 21 ® N 55.</p>
+<p>BcUvccn Nov. 13 ond Nov. 16, 1930, Saturn decreases declination only T. Therefore its declination on Nov. 13 may merely be copied from the ephcmcris. Saturn’s declination at birth is 22® S 46',</p>
+<p>BcUvecn Nov. 13 and Nov. 16, 1930, Uranus decreases declination only 2'. Therefore its declination on Nov. 13 may merely be copied from the ephemeris, Uranus* decliation at birth is 4® N 07'.</p>
+<p>Be^vecn Nov. 13 and Nov. 16, 1930, Neptune decreases declination only 1'. Therefore its declination on Nov. 13 may merely be copied from the ephemeris. Neptune’s declination at birth is 10® N 06'.</p>
+<p>Benveen October 19 and Nov. 18, 1930, as sho^vn above where the positions of Pluto are given, Pluto increases declination only 4'. Therefore its declination on November 18 may merely be copied. Pluto’s declination at birth is 21* N57'.</p>
+<p>The M.C. of birth Is 3 Scorpio 29. Using the table of Declination of Anglet in Part III, look to second column under Scorpio, and go down to 3 and 4 degrees. Answer must appear between corresponding declinations of 12;3I and 12:52. The interval sought is 29*. 29' is half a degree, thus half the difference between 12;31 and 12’52 is 10'. The 10' must be added to 12*31, and the answer is a decimation of 12S41. (S, found at the head of column, indicates South Declination.)</p>
+<p>The birth Asc. is 7 Capricorn 55. See third column m Table and go down to 7 and 8 degrees under Capricorn. We find a difference in declination (between 23 16 and 23:12) of 4'. The Asc. falls 5', 1/12®, short of 8 Capricorn 4 divided by 12 equals zero. No correction is necessary. The declination of the Asc. is 23S12.</p>
+<p>CalcttZccting All Planetary Posittotu la Chart (B) — The EGMT Interval (d) has been found to be minus 2h. The logarithm (see Table of Proportional Logarithms) is 1.0792 This is called the Constant Log because it is one of the logarithms that will be used in finding the distance traveled by each planet for chart (B).</p>
+<p>Log. (a) 1.3802 1® 00' Sun moves Nov. 21-22, 1930</p>
+<p>Log. (d) 1.0792 add Constant Log.</p>
+<p>Log. (b) 2.4594 0“ 05' Sun moves in 2h</p>
+<p>8S 29® 2B' Sun In cpliemcrls Nov. 22, 1930</p>
+<p>05' subtract Sun*s travel HGMTI</p>
+<p>8S 29“ 23' Sun is 29 Scorpio 23 at birth</p>
+<p>Iu)g. (n) .2629 13* OG* Moon moves Now 21 -22</p>
+<p>Log. (cl) 1.0792 add Constant Log.</p>
+<p>Log. (b) 1.3421 1* 03' Moon moves in 2h</p>
+<p>9S 24® 48' Moon In eplicmcris Nov. 22</p>
+<p>I* 05' subtract Moon's travel EGMTf</p>
+<p>9S 23® 43' Moon is 23 Sagittarius 43 at birth</p>
+<p>Log. (a) 1.1946 1* 32' Mcrcur)* moves Nov. 21-22</p>
+<p>Log. (d) 1.0792 add Constant Log.</p>
+<p>Log. (b) 2.2738 0® 08' Mcrcur&gt;' moves in 2h</p>
+<p>9S 8® 1 1' Mcrcurj' in cphemcris Nov. 22</p>
+<p>08' subtract Mcrcur}’'s troN'cl EGMTI</p>
+<p>9S 8® 03' Mercury Is 8 S.agittarius 03 at birth</p>
+<p>Log. (a) 1.5902 0® 37' Venus moves Nov. 21-22</p>
+<p>Log. (d) 1.0792 add Constant Log.</p>
+<p>Log. (b) 2.6694 0® 03' Venus moves retrograde in 2h</p>
+<p>8S 29® 53' Venus in cphcmcris Nov. 22</p>
+<p>03' add Venus retrograde travel EGMT7</p>
+<p>8S 29® 56' Venus is 29 Scorpio 56 at birth 2h is 1/12 of 24h. 'Therefore, for the slower planets, we need not use logarithms, but merely subtract 1/12 of the daily motion of each from its position in the ephemeris on November 22, 1930. From Nov. 21, 1930 to Nov. 22, 1930, Mars moves 17'. 1/12 of 17' is apprccsimalely 1'.</p>
+<p>5S 12® 52' Mars in ephemeris Nov. 22</p>
+<p>01' subtract Mars* travel EGMTI</p>
+<p>5S 12® 51' Mars is 12 Leo 51 at birth From Nov. 21, 1930 to Nov. 22, 1930, Jupiter moves 3' retrograde. 1/12 of 3' is 0. Jupiter is 20 Cancer lOR at birth.</p>
+<p>rrom Nov 21, 1930 to Nov 22, 1930, Saturn moves 6' 1/12 of 6' IS 0 Saturn at birth is 9 Capricorn 19</p>
+<p>From Nov 21, 1930 to Nov 22, 1930, Uranus moves 2' retrograde As 1/12 of 2* is less than V2, we merely use the position of Uranus as given m the ephemeris Uranus is 1 1 Aries 47R at birth From Nov 21 1930 to Nov 22, 1930, Neptune moves V Therefore, 0 merely use its position as shown in the ephemeris Neptune is 5 Virgo 43 at birth</p>
+<p>As shown previouslj, during the 30 days from Nov 18 to December 18, Pluto moves retrograde from 20 Cancer 44 to 20 Cancer 16, or 28' From Nov 18 to Nov 22 is 4 days Then 28 (a) x 4 (d) gives 1 12' 1 12' divided by 30 (c) gives 4' as the movement of Pluto during 4 days Subtract from the position of Pluto on Nov 18 — 20 Cancer 44— and it gives the position of Pluto on Nov 22, 1930 as 20 Cancer 40R</p>
+<p>'The Sun on November 22, 1930, has declination of 20 S 03 Between Nov 21, 1930 and Nov 22, 1930, it moves 13' by decimation 1/12 of 13' is I' Subtracting 1' from 20S03 gives 20 S 02 as the declination of the Sun at birth</p>
+<p>'The Moon on November 22, 1930, has declination of 27S54 Benveen Nov 21, 1930 and Nov 22, 1930, it moves V 52'</p>
+<p>Log (a) 1 1091 U 52' Moon moves Nov 22</p>
+<p>Log (d) I 0792 add Constant Log</p>
+<p>Log (b) 2 1883 0” 09' Moon moves m 2h</p>
+<p>27° S 54' declination Moon Nov 22</p>
+<p>09^ subtract Moon's travel EGMTI</p>
+<p>27° S 45' decimation Moon at birth</p>
+<p>Mercur&gt; on November 22, 1930, has decimation of 23S08 Between Nov 19, 1930, and Nov 22, 1930, Mercury in creases decimation 1° 06' (66') of 66 gives 22 as the daily motion 1/12 of 22' gives 2' as the motion during 2h</p>
+<p>23° S 08' decimation Mercury Nov 22</p>
+<p>02' subtract motion for 2h</p>
+<p>23° S 06' decimation Mercury at birth Between Nov. 19, 1930, and Nov. 22, 1930, Venus decreases declination 1® 04' (64'). VS of 64' gives 21'astbcdailymotion. 1/12 of 21' gives 2' os the motion during 2h.</p>
+<p>22® S 44' declination Venus Nov. 22</p>
+<p>0^ odd motion for2li (dccl. decreasing)</p>
+<p>22® S 46' declination Venus at birth</p>
+<p>Mars on November 22, 1930, has declination of I9N02. Between Nov. ^19, 1930 and Nov. 22, 1930, declination decreases 9', or 3' per day. We use the position in the ephemeris. The declination of Mars at birth is 19® N 02'.</p>
+<p>Between Nov. 19, 1930, and Nov. 22, 1930, Jupiter’s declination increases 2'. We therefore copy its position from the ephemeris. Jupiter’s declination at birth is 22® N 00'- Between Nov. 19, 1930, and Nov. 22, 1930, Saturn’s declination decreases 1'. We therefore copy its November 22 position from the ephemeris. Saturn’s declination at birth is 22® S 43'. Between Nov. 19, 1930, and Nov. 22, 1930, Uranus decreases declination 2'. We copy its declination from the ephemeris for Nov. 22. The declination of Uranus at birth is 4® NOI'. Between Nov. 19, 1930, and Nov. 22, 1930, Neptune decreases declination 1'. We therefore copy its declination from the ephemeris. Neptune’s declination at birth is 10® N03'. Between Nov. 18, 1930, and Dec. 18, 1930, Pluto increases declination 6'. This is a little less than T for 4 days (Nov. 22). We therefore add 1' to its declination on November 18. Pluto’s declination at birth is 21® N 58'. M.C. declination calculation by use of the Table of Declinations of Angles in Part Three; The M. C, of birth is 28 Gemini 20. Look to third column under Gemini, and go down to 28 and 29 degrees. Answer must appear between corresponding declination of 23*45 and 23:26. The interval sought is 20'. 20' is 14®, thus 54 the difference between 23 25 and 23'26 is O'. Therefore, there is no correction Declination of M.C. at birth is 23® N 25'. Asc. decimation at birth is 0” N 33', as calculated in the example given under Decimations. Calculating All Planetary Positions in Chart (C) — The EGMT Interval (d) has been found to be minus 3h 50m. The logarithm of 3h 50 m</p>
+<p>(see Table of Proportional Logarithms in Part III) is .7966. This is called the Constant Log. because it is one of the logarithms that will be used in finding the distance traveled by each planet for chart (C).</p>
+<p>Log. (a) 1 3875 0® 59' Sun moves April 2, 1943</p>
+<p>Log. (d) .7966 add Constant Log</p>
+<p>Log. (b) 2.1841 0® 09' Sun moves in 3h 50m</p>
+<p>IS 12° 22' Sun in ephemeris April 3, 1943 or subtract Sun’s travel EGMTI</p>
+<p>IS 12° 13' Sun is 12 Aries 13 at birth.</p>
+<p>I/Dg (a) .2279 14° 12' Moon moves April 2</p>
+<p>Log (d) .7966 add Constant Log.</p>
+<p>Log. (b) 1 0245 2° 16' Moon moves in 3h SOm</p>
+<p>12S 17° 30' Moon in ephemeris April 3</p>
+<p>2° 16' subtract Moon’s travel EGMTI</p>
+<p>12S 15° 14' Moon is 15 Pisces 14 at birth</p>
+<p>Log. (a) I 0720 2° 02' Mercury moves April 2</p>
+<p>Log (d) 7966 add Constant Log</p>
+<p>Log (b) 1.8686 0° 19' Mercury moves in 3h SOm</p>
+<p>IS 10° 56' Mercury in ephemeris April 3 subtract Mercury’s travel EGMTI</p>
+<p>IS 10° 37' Mercury IS 10 Aries 37 at birth</p>
+<p>Log (a) 13010 1° 12' Venus moves April 2</p>
+<p>Log (d) .7966 add Constant Log.</p>
+<p>Log (b) 2.0976 0° 12' Venus moves in 3h SOm</p>
+<p>2S 14° 37' Venus m ephemeris April 3</p>
+<p>12' subtract Venus’ travel EGMTI</p>
+<p>2S 14° 25' Venus is 14 Taurus 25 at birth.</p>
+<p>Log. (d) .7966 odd Constant Log.</p>
+<p>Log. (b) 2.3017 0® 07' Mars moves in 3h 50m</p>
+<p>US 19® 06' Mars In cphcmcris April 3</p>
+<p>07^ subtract Mars* travel EGMTI</p>
+<p>IIS 18“ 59' Mars Is 18 Aquarius 59 at birth.</p>
+<p>3h 50m is approximately 1/6 of 24h. Therefore for the slower planets wc need not use logarithms, but merely subtract 1/6 of the daily motion of each planet from its position in the cphcmcris on April 3, 1943.</p>
+<p>On April 2, 1943, Jupiter mm-cs 4'. 1/6 of 4 is 1.</p>
+<p>4S 15® 56' Jupiter in cphcmcris April 3</p>
+<p>01' suDtraci Jupiter's travel EGMTT</p>
+<p>4S 15® 55' Jupiter is 15 Cancer 55 at birth</p>
+<p>On April 2, 1943, Saturn moves 6'. 1/6 of 6 is 1.</p>
+<p>3S 8® 18' Saturn in cphcmcris April 3 or subtract Saturn's travel EGMTI</p>
+<p>3S 8® 17' Saturn Is 8 Gemini 17 at birth.</p>
+<p>On April 2, 1943, Uranus moves 3'. As 1/6 of 3 is not over Vz we may merely copy the position of Uranus from the ephemeris on April 3. Uranus is 1 Gemini 48 at birth.</p>
+<p>On April 2, 1943, Neptune moves retrograde only I'. 'Therefore we may copy its position from the ephemeris on April 3. Neptune is 0 Libra 22R at birth. The AP Ephemeris, volume 1940 to 1950, shows Pluto on April 15, 1943, Leo 4 9®. As l/IO of 60 is 6, 9/10 (.9“) is 54'. Therefore the approximate position of Pluto is 4 Leo 54R at birth. Using Raphael’s Ephemeris, we come closer as Pluto’s position is given every 10 days. Therefore, Chart (C) shows birth Pluto as 4 Leo 59R. The Sun on April 3, 1943, has declination 4“ N 53'. On April 2 the Sun increases its decimation 23'. 1/6 of 23 gives 4'. Subtracting 4' from 4“ N 53' gives 4® N</p>
+<p>49' as the declination of the Sun at birth. The Moon on April 3, 1943, has declination 6®^S 49'. On April 2 the Moon decreases its decimation 4® 15'.</p>
+<p>Log (n) 7518 4* 15' Moon moves April 2</p>
+<p>Log (d) .7956 add Constant Log</p>
+<p>Log (b) I 5484 0® 41' Moon moves in 3h 50m</p>
+<p>6® S 49' Moon m cphcmcris April 3</p>
+<p>4^ add Moon's tricl EGMTI</p>
+<p>7“ S 30 declination of Moon at birth</p>
+<p>Between April 1, 1943 and April 4, 1943, Mercury increases Its declination 2® 45' Vi of 2® 45' gives 55' as the dail) motion 1 /6 of 55 gives 9' as the motion during 3h 50m</p>
+<p>4® N 10' declination Mercury April 4</p>
+<p>55' subtract dall&gt; motion</p>
+<p>3® N 15' declination Mercuiy April 3</p>
+<p>09* subtract Mcrcur&gt;*s travel EGMTI</p>
+<p>3® N 06' declination Mercury at birth Between April 1 and April 4, 1943, Venus inereascs its declination 1® 14' */jof I® 14' gives 25' ns the daily motion /G of 25 gives 4' as the motion during 3h 50m</p>
+<p>17® N 08' declination Venus April 4 subtract daily motion</p>
+<p>16® N 43' declination Venus April 3</p>
+<p>0£ subtract Venus’ travel EGMTI</p>
+<p>16® N 39' declination Venus at birth Between April 1 and Apnl 4, 1943, Mars decreases decli nation 40' Vs of 40 gives 13' as the daily motion 1/6 of 13 gives 2' as the motion during 3h 50m</p>
+<p>16° S 02' declination Mars April 4</p>
+<p>13' add daily motion</p>
+<p>16° S 15' declination April 3</p>
+<p>02' add Mars’ travel EGMTI</p>
+<p>16® S 17 decimation Mars at birth Between April 1 and April 4, 1943, Jupiter decreases its decimation only 1' Therefore we may copy its decimation on April 4 Jupiter’s decimation at birth is 22° N 53' declination 3', 1/3 of 3 Is I'. Subtract 1' from the declination of Saturn In the cphcracris on April 4, 1943, and it gives Saturn’s declination at birth as 20“ N 13'.</p>
+<p>Between April I and April 4, 1943, Uranus increases its declination only 1'. Therefore wc may copy Its declination on April 4. Uranus’ declination at birth is 20“ N 24'.</p>
+<p>Between April I and April 4. 1943, Neptune increases its declination only 2'. Therefore we may copy its declination on April 4. Neptune’s declination at birth is 1“ N 09'.</p>
+<p>The declination of Pluto in the back of AP Ephemeris, volume 1940 to 1950, is given for April 15, 1943. Pluto changes declination very slowly. Therefore it may be copied as there given. Pluto’s dedination at birth is 24* N 00'.</p>
+<p>M.C. of birth is 17 Taurus 20. In Declinations of Angles Table, look to second column under Taurus, and go down to 17 and 18 degrees. Answer must appear between corresponding declinations of 16:55 and 17:22. The declination sought is for 17* 20'. 20' is 'A of a degree (60'), thus Vs of 17' (the difference between 16:55 and 17:12) is 6'. 'The 6' must be added to 16*55, and the answer, or decimation of the M.C. at birth, is 17* N 01'. (N, found at head of column adjacent to 'Taurus, signifies North Declination.)</p>
+<p>The Asc. is 24 Leo 47. To find its declination by Logs: Look to 24 and 25 degrees under Leo in the Table of Declinations of Angles. See formula under Declinations.</p>
+<p>(a) 2 0444 13'</p>
+<p>(b) 1.3802 60'</p>
+<p>.6642</p>
+<p>(c) 1.8573 20'</p>
+<p>(d) 2.5217 04'</p>
+<p>13* N 12' neatest declitiation</p>
+<p>04' add correction</p>
+<p>13* N 16' Asc. declination at birth Calculating All Planetary Positions in Chart (D) — The EGMT has been found to be 4 30 a.m. of April 21, 1943, giving an interval of 28h 30m (d) from Oh of birth day. This interval could be used as plus of April 20, 1943, to calcuHtc the planets* true positions at birth However, as the planets arc uniform in motion during a 24 hour period and as it is easier and more accurate to work with smaller intervals, we will correct the planets from the positions of the da) after birth, April 21, 1943 From zero hour (April 21) to 4 30 a m (April 21) gives a plus interval of 4n 30m (EGMTI) The Log of 4h 30m is 7270 This is called the instant Log because it is one of the logarithms that will be used in finding the distance traveled by each planet (both in longitude and declination^ for Chart (D) Re minder the daily planetary travel between April 21 and April 22 IS used, as 4 30 a m falls between Oh of each of these dates Correction (b) will be added to April 21, 1943 positions</p>
+<p>Log (a) 13875 0* 59' Sun moves April 21, 1943</p>
+<p>Log (d) 7270 add Constant Log</p>
+<p>Log (b) 2 1145 O'* I r Sun moves m 4h 30m</p>
+<p>2S 0” 01' Sun in ephemeris April 21, 1943</p>
+<p>11' add Sun’s travel EGMTI</p>
+<p>2S 0® 12' Sun in 00 Taurus 12 at birth</p>
+<p>Log (a) 2382 13® 52' Moon moves April 21. 1943</p>
+<p>Log (d) 7270 add Constant Log</p>
+<p>Log (b) 9652 2® 36' Moon moves in 4h 30m</p>
+<p>8S 6® 48' Moon in ephemeris April 21</p>
+<p>2° 36' add Moon’s travel EGMTI</p>
+<p>8S 9° 24 Moon is 9 Scorpio 24 at birth</p>
+<p>Log (a) 1 1584 I® 40' Mercury moves April 21,</p>
+<p>1943</p>
+<p>Log (d) 7270 add Constant Log</p>
+<p>Log (b) 1 8854 ly Meicuty moves m 4h 30m</p>
+<p>2S 16® 51' Mercury m ephemeris April 21</p>
+<p>19' add Mercury’s travel EGMTI</p>
+<p>2s 17® 10 Mercury is 17 Taurus 10 at birth</p>
+<p>Ix)g (a) 13133 1® 11' Venus moves April 21, 1943</p>
+<p>Log (d) 7270 add Constant Log</p>
+<p>Log (b) 2 0403 13' Venus moves m 4h 30m</p>
+<p>Tlicrcin it is indicated that the most unchangeable factor of all arc the characteristics of the energy of the thought-cells which each planet maps. The nature of these unchanging characteristics of each planet arc set forth in the first two chapters.</p>
+<p>It is also indicated that resonance of the tone, but not the pitch, of the energy of the thought-cells mapped by a fdanct is indicated by the sign the planet occupies. Thereore, in the first two chapters the significance of each planet in each sign is considered.</p>
+<p>Then, in Chapter Four, after explaining that the house occupied by a planet has significance relative to the amount of thought-cell activity mapped, and that the thought-cells mapped by a house indicate the department of life affected by the activity of the thought-cells thus mapped, the significance of each planet in each house is set forth. While Chapter Five of that Part explains how to judge the most important phases of a life from the chart, Chapter Three explains that the power of a group of thought-cells mapped by a planet is indicated not merely by its house position, but by the aspects the planet receives. The more numerous and the more powerful the aspects the planets receive, house position remaining the same, the more active the thought-cells thus mapped, and therefore the more important the events they are able to bring into the life, and the more importantly they are abie to influence the thoughts and behavior. And in the same chapter, after explaining that the desires of the thought-cells for fortunate events are mapped by harmonious aspects, and their desires for unfortunate events are mapped by discordant aspects, the signficance of aspects between each two planets is explained. Thus BEGINNER’S HOROSCOPE READER, while indicating how to find the significance of any single position or relation in a chart, and how to judge any significant phases of the life as indicated by bi/tk predispositions, does not attempt to indicate how to go about it to give a complete reading of a chart. Yet to become truly proficient in giving sudi readings, not only must it constantly be borne in mind that the specific thing indicated by any one position or relation in a chart may be completely nullified or rhaneed by some other position or relation in the chart, but t to avoid overlooking important indications some definite system of taking up the various factors should be selected and invariably followed. In formulating such a system to be followed it should be borne in mind that in proportion to their degree of activity will the thought-cells mapped by a planet or by a house be able to affect the thoughts, the behavior and the events attracted. And that the activity of the thought-cells mapped by a planet are indicated by two different factors: by the house the planet is in, and by the aspects the planet receives.</p>
+<p>First, Fourth, Seventh and Tenth are angular houses. The thought-cells they map have very powerful energy. Second, Fifth, Eighth and Eleventh are succedent houses.</p>
+<p>Third, Sixth, Ninth and Tnelftk are cadent houses.</p>
+<p>The old rule is that succedent houses map less energy than angular houses, and cadent houses map less energy than succedent houses. But modem investigation indicates that greater precision is gained by substituting for this general rule the following:</p>
+<p>Eighth, Ninth, Eleventh and Tuelftb houses map thought-cells having moderately powerful energy.</p>
+<p>Second and Third houses map thought-cells having feeble energy.</p>
+<p>F^th and Sixth houses map thought-cells having very feeble energy.</p>
+<p>Thus planets in the angular houses are always considered prominent; but planets in the other houses are not considered prominent unless they aspect within a reasonable degree of closeness Sun, Moon or Mercury, or are otherwise very powerfully aspected As every aspect to a planet indicates a stellar aerial which picks up energy of the quality of the two planets involved, and delivers it to the thought-cells mapped by these planets, numerous and powerful aspects to it indicate greater energy of the tought-cells it maps.*</p>
+<p>Each planet maps a dynamic stellar structure; but distinct from these most active thought-cells are those less vigorous and less well organized thought-cells mapped by a house of the birthchart which are called common thought-cells. The volume of activity they possess, and therefore their power to channel the behavior and the thoughts into expressions related to the departm^t of life mapped by the house, and their ability to attract events relative to this department 1943, and Nov. 22, 1943. H of 47' is 15^' (16'), its daily motion. Its motion for 2 days Is approximately 31'. Subtracting this from 12® S 23' gives 11® S 52', its declination Nov. 21, 1943.</p>
+<p>Log. (a) 1.9542 0“ 16' Mars moves Nov. 21, 1943</p>
+<p>Log. (d) .7270 add Constant Log.</p>
+<p>Log. (b) 2.6612 03' Mars moves in 4h 30m</p>
+<p>11® S 52* declination Mars Nov. 21, 1943</p>
+<p>03' subtract Mars* travel EGMTI</p>
+<p>II® S 49' declination of Mars at birth</p>
+<p>Jupiter decreases Its declination 3' between Nov. 19, 1943, and Nov. 22, 1943. This Is i' per day, or 2' for two days. Subtracting 2' from 22® N 43', Its declination on Nov. 19, 1943, gives 22* N 41' as its declination on Nov. 21, 1943. We consider this as the declination of birth (no correction, as Jupiter’s dally motion Is I').</p>
+<p>Saturn increases its declination 3' betnetm Nov. 19, 1943, and Nov. 22, 1943. This Is 1' per day, or 2' for two days. Adding 2' to 20® N 30' (Its declination Nov. 19, 1943) gives the birth declination of Saturn as 20® N 32'. As Uranus increases Its declination by only 2' between Nov. 19, 1943, and Nov. 22, 1943, we use the declination on Nov. 22, 1943, the nearest day. This is 20° N 35', the declination of Uranus at birth. Neptune increases its declination only 1' beteen Nov. 19, 1943, and Nov. 22, 1943. We use the declination on Nov. 22, 1943, the nearest day. This is I® N 19', the declination of Neptune at birth. Pluto’s approximate declination is given in A-P Ephemeris, volume 1940 to 1950. On April 15, 1943, and also on Feb. 9, 1944, its declination is given as 24° N 00'. We use this as the Pluto declination at birth. M.C. at birth is 26 Libra 44. Using Logs, and the Table of Declinaiion of Angles, determine the M.C. declination. See formula under Declinations, page __ 26 Libra 44 falls between 26 Libra and 27 Libra. It is 44' from 26 Libra and 16' (}/a°) from 27 Libra, the nearest longitude. The differliavlnc fcvcr decrees than the degree on the cusp of a house must be in the house next to the cusp in a clocWise direction. But planets having more degrees than the degree on the cusp of a house must be in the house next to the cusp in n counter-clockssise direction Tliis relation between house-cusns and planets must be carefully obsered when copying tne codiacal positions of the planets, when found, into the chart. Inspection of the places occupied by the planets in the four example charts will make it clear in which house each planet should be placed And placing the planets in the correct houses is extremely important, as the house position determines which of the 12 departments of life will be cbicfly influenced by the thought-cells mapped by the planet.</p>
+<p><em>Scan pages 41–56 of the <a href="https://archive.org/details/in.ernet.dli.2015.128070">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-two-placing-the-signs-on-the-houses.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. Chapter Two: Placing the Signs on the Houses">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. Chapter Two: Placing the Signs on the Houses
+</div>
+</div>
+</a>
+<a href="chapter-four-unifying-the-horoscope.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. Chapter Four: Unifying the Horoscope">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. Chapter Four: Unifying the Horoscope
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
