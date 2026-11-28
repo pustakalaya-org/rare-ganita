@@ -1,0 +1,1523 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-242765-text/changes-of-compound-consonants.html">
+<link rel="prev" href="changes-of-single-consonants.html">
+<link rel="next" href="../lib-ic-243216-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. CHANGES OF COMPOUND CONSONANTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-changes-of-compound-consonants" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. CHANGES OF COMPOUND CONSONANTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Comparative Grammar of the Modern Aryan Language of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata-et-corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA ET CORRIGENDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="comparative-grammar-of-the-modern-aryan-languages.html" class="md-nav__link">
+<span class="md-ellipsis">
+COMPARATIVE GRAMMAR OF THE MODERN ARYAN LANGUAGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-on-vowel-changes.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER II. ON VOWEL CHANGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="changes-of-single-consonants.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHANGES OF SINGLE CONSONANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. CHANGES OF COMPOUND CONSONANTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="changes-of-compound-consonants.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. CHANGES OF COMPOUND CONSONANTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-changes-of-compound-consonants" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 CHANGES OF COMPOUND CONSONANTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-changes-of-compound-consonants" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 CHANGES OF COMPOUND CONSONANTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-changes-of-compound-consonants">Chapter 3: CHANGES OF COMPOUND CONSONANTS<a class="headerlink" href="#chapter-3-changes-of-compound-consonants" title="Permanent link">&para;</a></h1>
+<h2 id="31-changes-of-compound-consonants">3.1 CHANGES OF COMPOUND CONSONANTS<a class="headerlink" href="#31-changes-of-compound-consonants" title="Permanent link">&para;</a></h2>
+<p>type, to use Renan’s expression, “ the consonants swim in a sea of vowels ” ; comparing Aramaic forms, such as Malt, Main, mektlan, khnun, with the Hebrew ketaltd, kdtalnu, kaUlenu, anakhnu, afid Arabic katalatd, katalnd, inkidland, nakhnu, the gradual increase of vowels is clearly seen. This instance is adduced merely as an illustration of what is meant by the power of articulation. To utter a series of consonants, each of which requires a separate contact, without allowing any vowel to intervene, is an effort of the organs of speech which can only be accomplished when those organs are vigorous and strong. Thus we find the Dravidians of the south of India unable to pronounce Sanskrit words containing a compound consonant without the insertion of one or more vowels.</p>
+<p>Lor instance, in Tamil, tsfoW=:Skr. stri, tdnam—Skr. sthdnam, kirutlmankrishna, appirayomna= aprayojana, tatuva=tatwa.</p>
+<p>“ Ihe lan­ guages of the Indo-European class are fond of combining clashing consonants and welding them into one syllable by sheer force of enunciation; and it is certain that strength and directness of character and scorn of difficulties are character­ istics, not only of the Indo-European languages, but of the races by which those languages are spoken.</p>
+<p>On the other hand, the lira vidian family of languages prefers softening away difficulties to grappling with them; it aims at ease and soft­ ness of enunciation rather than impressiveness : multiplying vowels, separating consonants, assimilating differences of sound, and lengthening out its words by successive agglutinations ; it illustrates the characteristics of the races by which it is spoken by the soft, sweet, garrulous effeminacy of its utterances.” 1 Within the domain of the Indo-European family, however, there are many degrees of power in this respect. In the highest grade are to be placed the old Aryan, Latin, and old<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">1</a></sup></p>
+<p>279 German.</p>
+<p>In the next Zend, which is a degree weaker than • Sanskrit; Greek, which can bear less consonant-clashing than Latin; and Sclavonic, which interpolates vowels with greater frequency than its Teutonic neighbour.</p>
+<p>Weakest of all are the modern Romance languages, and the Indian Prakrits. And, considering the subject chronologically, each stage of every language is, as a rule, less capable of elaborate articulation than that which preceded it.</p>
+<p>And this brings us back to our immediate subject: just as the Prakrits effeminately soften or omit single consonants from Sanskrit words, so, in the case of compound consonants, they have recourse to several devices for avoiding the effort of uttering them.</p>
+<p>Here again, however, the modern Indian languages are stronger than the Prakrits, in many cases exhibiting a greater power of consonantal articu­ lation, though always weaker than the original Sanskrit. modern Tadbhavas indeed, in which no trace of Prakrit influ­ ence is to be expected, the amount of softening or weakening is not very great, not more so than in modern English as compared with the English of a thousand years ago.</p>
+<p>Take for instance a passage from King Alfred’s translation of Gregory’s Pastoral:1 “ Ne sceal he noht unalyfedes don, ac thast thsette othre menn unalyfedes doth he sceal wepan swse swas his agne scylde, hiora untrymnesse he sceal throwian on his heortan, and thses godes his nihstena he sceal fagenian swae swse his agnes.” This w'ould run in modern English thus; “ Nor shall he nought unallowed (unlawful) do, and that that (that which) other men unallowed do, he shall weep so so (as) his own guilt (Germ, schuld, Dan. sky Id, our guilt for sguilt), their untrimness (infirmity) he shall dree in his heart (sympathize with), and of the good of his next (neighbour) he shall fain (rejoice) so to (as) of. his own.”</p>
+<p>The words in parenthesis are the modern way of expressing the word, which they follow, which is the etymological equivalent of the old English.</p>
+<p>Now the modern<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">2</a></sup> 280 Tadbhavas in the Indian languages differ very little more from Sanskrit, and sometimes not so much as ‘ unallowed’ from ‘unalyfedes,’ ‘ dree’ from ‘ throwian,’ ‘ next’ from ‘nihsta,’ or ‘fain’ from ‘ fagenian.’ It must be remembered that the earliest of modem Tadbhavas, dating from the wane of Buddhism, are about con­ temporaneous with Alfred, while early Tadbhavas are of course far more ancient.</p>
+<p>It is necessary to bear this in mind, because some writers have asserted that the modern Indian languages have deviated far moro widely from their primitive type than the European languages, and have argued from thence that the former are now more hopelessly corrupted and confused than the former. It may be replied that the rate at which develop­ ment has proceeded seems to be the same in both cases, and that climatic influences, while they determine the direction of that development, do not accelerate it. When we find an Indian word much more extensively changed than we can produce a parallel for in European languages, the reason is generally to be found in the fact that the process has been going on for a much longer time in India than in Europe. Certain it is that some of the Prakrits exhibit at times extreme forms of corruption, but reasons have been given for doubting whether these Prakrits were ever spoken; and from the example of the Bhagavati, we may conjecture that when more texts come to light, they will confirm what is now only a suspicion, that in the two leading points of hiatus and assimilation the real spoken languages of those times did not go so far as the literature would make us believe. The hiatus caused by the elision of single consonants is an attempt to reduce the labour of speaking, and quite parallel to it is the process of assimila­ tion, which will now be explained, both processes being ex­ emplifications of the fact that as a rule modern articulation is simpler and less harsh than ancient, and that especially in the case of consonants, whether compound or single, there is a tendency to reduce their number and simplify their enunciation</p>
+<p>281 running through all the languages of the Indo-Germanic * family.</p>
+<p>§ 73. For the purpose of expressing the combination of two consonants without the intervention of a vowel, as in kt, pi, sn, the term “ nexus” is employed.</p>
+<p>Three kinds of nexus may conveniently be distinguished :—</p>
+<p>(1.) The strong nexus, composed of strong letters only, as Id, ?T,</p>
+<p>(2.) The mixed nexus, composed of a strong and a weak letter, as mq, ?T-</p>
+<p>(3.) The weak nexus, composed of weak letters only, as 1?I,</p>
+<p>-OSS, v?. By strong letters are meant the first four letters of the five vargas: By weak letters are meant the nasals ^3b »T&gt; Wj »b &lt;R j sibilants</p>
+<p>; semivowels</p>
+<p>^ ; and IT.</p>
+<p>The combinations vf and §|, so often treated as single letters, I include under the mixed nexus. The laws of these three kinds of nexus are briefly as follows: (1.) In the strong nexus the Prakrits assimilate the first letter to the last, and the modern languages, except Panjabi and Sindhi, reject the first of the two letters and in general lengthen the preceding vowel.</p>
+<p>(a) Where the second member of the nexus is an aspirate, Prakrit changes the first member into the corresponding un­ aspirated letter.</p>
+<p>(/3) Where the nexus is followed by a long or heavy syllable, the modern languages do not always make the compensatory lengthening of the preceding vowel. (2.) In the mixed nexus the weak letter, whether preceding or following the strong letter, is in the Prakrits assimilated to i t ; and in the moderns one of the two letters is rejected, with the usual compensatory lengthening of the vowel.</p>
+<p>(a) When the weak letter is a nasal and precedes the strong letter, it is changed to anuswara; in Prakrit without, and generally in the moderns with, compensatory lengthening of the vowel. (3.) In the weak nexus three processes take place</p>
+<p>(a) When the two letters are of unequal strength, the weaker is assimilated, as in the mixed nexus.</p>
+<p>(£) When they are of equal or nearly equal strength, they are divided from one another by the insertion of a vowel; or,</p>
+<p>(7) They are combined into a third and entirely different consonant. A table of the relative strength of the weak letters will be found in § 92. Certain and accurate laws for all these three processes can hardly be expected at the present initiatory stage of the in­ quiry, but the examples to be hereafter given will fairly sub­ stantiate the tentative rules now laid down. The whole of this part of the development of the modern languages seems purely Aryan, and may be paralleled by corresponding changes in the other languages of the family, as, for instance, the modern Romance languages of Southern Europe.</p>
+<p>As none of the non-Aryan families in India are prone to the use of compound consonants, their influence can hardly be looked for in this branch of the inquiry.</p>
+<p>It is, how­ ever, held by some writers, who are never easy unless they can drag in some hint of non-Aryan influence to account for changes which require no such explanation, that the weakness of Dravidian enunciation, which forbids the use of any complex accumulation of consonants, is parallel to the weakness which led the Prakrits to assimilate Id into it.</p>
+<p>As, however, the Italians do precisely the same, it is not evident why non- Aryan intervention should be suggested.</p>
+<p>There is a process in Prakrit, carried on into the moderns, which certainly does resemble Dravidian customs, namely, that of splitting up a nexus by the insertion of a vowel; when the custom is discussed it will be seen how far this supposition is true; at any rate it has become of late years quite a nuisance, this perpetual sug­ gestion of non-Aryans here, there, and everywhere; one will soon have to believe that the Aryans did not know how to speak at all till the Dravidians taught them the use of their tongues, and that the Yedas are a mangled copy of some ancient Tamil liturgy ! § 74. T he S trong N exus.—This form of nexus is not so common as the others.</p>
+<p>The number of groups of two letters each, which can be formed by combinations of twenty letters, is in itself small, and is further in practice limited by the euphonic laws, which forbid the union of a media with a tenuis, and the placing of an aspirate as the first member of the nexus. Some organs, also, are incapable of combination with others; and of other combinations which would be euphonically permissible, the Sanskrit language affords no examples.</p>
+<p>The actual in­ stances, therefore, of the strong nexus are comparatively few.1 Vararuchi’s way of handling this process is rather extra­ ordinary.</p>
+<p>He considers that of two consonants in a nexus the<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">3</a></sup> 2 8 4 first is elided, and the second doubled. He also omits all men­ tion of</p>
+<p>5f, "Z, and. ^ • In spite, however, of his uncritical way of putting it, it is clear that he means to lay down the same law as that given above.</p>
+<p>^ he confuses with which being a weak letter would, in any case, whether preceding or following, be assimilated to the other member of the nexus. This is clear from his examples. Thus, Skr. victim lubdhaka — Pr. vftrT^Tf loddhao, and Skr. t?H5 pakwa—Pr. fblfi pikkam; Skr. vJ^T lubdha=Pr. WifT luddho.—Yar. iii. 51. As to Z , it so seldom occurs as the first member of a nexus (except in combinations where</p>
+<p>“ six,” constr.</p>
+<p>forms the first element), that Yararuchi probably thought it useless to mention it. Similarly I am not aware of any cases where the palatals form the first member of a nexus. By Sandhi they would migrate into gutturals in composition ; e.g. W%twach+ doshin ~ vf. twagdosMn, rack + rdkya.</p>
+<p>So that probably no instances exist of palatals as initials in a nexus.</p>
+<p>Yararuchi’s examples are: HW = *PrT,</p>
+<p>= y-gj, fw s*= farftriY, etc. Lassen (p. 239) repeats Yararuchi for the most part, but shows some consciousness of the difference between a strong and a weak nexus.</p>
+<p>He gives (p. 235) five classes of nexus, among which is No. II., “ Complexes consouantium quaternarum ordinatarum,” which corresponds to my “ strong nexus.” His list of examples is different from Yararuchi’s, but does not add anything to the general rule already obtained from the Indian author. Hoefer, de dialecto Prakritfi, p. 90, § 73b, gives a list of words in which the Sanskrit form of the nexus is retained in Prakrit, but this list has no value, as it rests upon5 incorrect readings.</p>
+<p>The principal instance is in Yikramorvasi (110, 2, Calcutta edition), which Lassen concludes to have arisen “ ob negligentiam editorum,” or, perhaps, rather from e proclivity of the scribe towards Sanskrit forms,* a fertile source of bad readings in the plays. We should undoubtedly read HltRsfi0.</p>
+<p>Hoefer’s work does not appear to be one of much value.</p>
+<p>If now we turn to Pali and the Prakrit of the Jain writings, wo find the same principle carried out.</p>
+<p>Instances from the Dhammapadam and Bbagavalt are, yzpjp!}, •'8&#36; = Tjpri,</p>
+<p>(or in Bh%. q ta rt),</p>
+<p>W'rffe =</p>
+<p>= ^T5f (f^T is probably for hence the aspirate). Pali seems to ha ve the best claim to be considered as pure Magadhi, and in the Mahawanso, one of the chief works in that language, we find the same rule, e.g.</p>
+<p>HTF^Y tT,</p>
+<p>Numerous instances may be collected from every page of the Mahawanso, or any other Pali work.</p>
+<p>The rule is apparently absolute and without exception, so much so, that any deviations from it may at once be set down as errors of copyists. There seems to be no good ground for supposing that the last member of a strong nexus is ever assimilated to the first. The examples given by Hoefer rest chiefly on incorrect read­ ings, as shown by Lassen, and no such proceeding can be discovered in any of those works of which original MSS. are available. In the modem languages a good many of the examples given by Yararuchi occur :—• khadga, “ a sword,” Pr.</p>
+<p>Var. iii. 1.</p>
+<p>H. 1st, TfTIJ, Chand, Prith. 15, 24,</p>
+<p>YJ3T<sup id="fnref:p299-1"><a class="footnote-ref" href="#fn:p299-1">4</a></sup><sup id="fnref:p299-2"><a class="footnote-ref" href="#fn:p299-2">5</a></sup><sup id="fnref:p299-3"><a class="footnote-ref" href="#fn:p299-3">6</a></sup> 286 JTsS" muJga, “ a sort of pulse”1 (Phaseolus mungo), Pr, ITIlfT, Var. ib.,</p>
+<p>M. ip [ (ulso as a Tatsaraa Ip f, but rare), S. TT^f (mungu), O. HIT (milgo), G. deest, p - t * or M7JT, B. Ijlf (mugti). •gJET dugdha, “ milk,” Pr. ejT^, H. «£J, M. and G. Tgq, O. P. &lt;g^), S. Iftfaf, B. &lt;pj, TS^r, &lt;|«g.</p>
+<p>M., G., and B. have also the Tatsama form in pretty common use. *nS"T mudgara, “ hammer,” Pr.</p>
+<p>This word is used in two senses in the. modern languages,</p>
+<p>(a) Late Tadbhava, = an athlete’s club for exercising the muscles. H.</p>
+<p>(^^T ^T ), M. IJ^iPsT, S. deest, G. U H ^T , O. and B. TT7^T and TRsfr;, P.</p>
+<p>(£ ) Early Tad­ bhava, = a washerman’s mallet for beating clothes.</p>
+<p>H. IJTPCT and i f f i m , M. W tarr "TT, and o f t, S- I j f ^ f t , «■ *fGR; and o f t. The latter form is clearly the older of the two.</p>
+<p>fubda, “ a word,” Pr. ^ f , Old H. TJT«[, H.</p>
+<p>and ^ 5 ^, M., S., G., and B.</p>
+<p>(not very frequent, except in B.), P. deest, O.</p>
+<p>(&lt;;iSbdo).</p>
+<p>kubja, “ crookbatked,” Pr.</p>
+<p>and I^EifT-</p>
+<p>II. 1st, 2nd, cptT; 3rd, ■^'^TT (kubrd, commonest form). M. qj^gT (in the Wadi dialect, Tg^FS), G.</p>
+<p>(both in M. and G. tspfTT is “ the snail,” i.e, humpback), S. f f t , P- fWT and tgWT, 0. &lt;|Wr, B. gj5J, «|3f, and eR^5I.</p>
+<p>mugdha, “ foolish,” Pr. T jff.</p>
+<p>ITTkt occurs in M. and B., but in the others the form in use is JJ®, from the Skr. US, which is the other form of the p.part. of !?!(. IT'S) bhaktam, “ boiled rice,” Pr. IT Tit, H. ITTef, M. and G. id., S. Wcf, B. and 0 . Iff?!, P- deest. ftfoR'SJ'cfi “ beeswax,” also generally any soft wet substance. fin e r # , h . mYs “ indigo refuse,” but wtsr “ boiled rice,” M. €trf<sup id="fnref:p300-1"><a class="footnote-ref" href="#fn:p300-1">7</a></sup><sup id="fnref:p300-2"><a class="footnote-ref" href="#fn:p300-2">8</a></sup><sup id="fnref:p300-3"><a class="footnote-ref" href="#fn:p300-3">9</a></sup> The class of words containing the nexus Tfi kt is rather numerous, hut does not present many interesting features; a few examples follow :— b h a k ta , “ a devotee,” I’r. W t , H ., M „ and B.</p>
+<p>and B W.</p>
+<p>m uktu, “ a p earl,” Pr. TJt IT, H . B lffth M. T f lf ft , G. B . and O. B t f a , B . also H IST, B tffP tiT , and B f i f , 8.</p>
+<p>P . id. T W ra k ta , “ red,” P r. T^rfY, H . TTfffr, M . id ., wlicn it m eans “ red,” but when m ean ing “ blood,” S.</p>
+<p>P . deest, O. and B. T W in both senses. In the above examples the duplicate consonant of Prakrit is retained in P.</p>
+<p>The lengthening of the vowel with rejection of one consonant occurs nearly always in the rest.</p>
+<p>S., though, it writes only one consonant, pronounces two, as P. does; this accounts for the short vowel being retained.</p>
+<p>srfw, xrfW, arflG, *jfW, hf|;, occur The Sanskrit words as Tatsamas in nearly all the languages, but with slight modifi­ cations in some.</p>
+<p>They do not, however, offer much that is noteworthy. § 76. The most common and most varied exemplification of this kind of nexus is to be found in the word sapian “ seven,” and its numerous derivatives.</p>
+<p>The whole of them are given here in full as a good example of the harmony of the whole seven languages, a harmony all the more striking on account of the slight local peculiarities, “ not like in like, but like in<sup id="fnref:p301-1"><a class="footnote-ref" href="#fn:p301-1">10</a></sup></p>
+<p>stiptama (oxytone), “ seventh,” Pr. ¥PrTBt, H. 1st, B rt (Chand, Prith. 1, 5 ); 2nd, BrcBTT (B raj)j 3rd, BTcRT »»•, W t/■ (modern). same as H. 3rd., G. s n r w M f f M g, p . B W and O. B U B - saptadasan (accent on first syll.), “ seventeen,” P r .B -rf^ B. H. B R ? (satraha), modern B B T l (satarah), M. BRT or BrTTT. G- 'SJPfT- s - B ’t f &gt; P* B riT T l. in respect of the long vowel it stands quite alone; b . b ?!t &gt; o . b w t - saptadasah (id.), “ seventeenth,” H . B ^ IR T or</p>
+<p>P. BcrTfEJt and « n t » B. and O.</p>
+<p>, or B. B B T (same as the number for “ seventeen ”). B H fB saptati (oxytone), “ seventy,” Pr. B r f fB , B T lfT 5 W rltT , H. B T ffT (Braj), B t TT (mod.), M. B tTT&gt; «• B * B &#36; , 8 . B B f r , P . B TT&#36;, B. B t TCj O. B T ftfT j ‘n which it stands alone (M., B., and O. also indulge in their favourite pedantry by using B JlfB occasionally). BH ffftTBi mptatitamah (oxytone), “ seventieth,” H. B T R t — ^ 5 M. and P. id., G. B tB flf—B t—B , S. B BB T (aataryo). B. and 0 . the Skr. form. It is next necessary to observe the curious modifications which the word for “ seventy” undergoes when it occurs as the last member of a compound word.<sup id="fnref:p302-1"><a class="footnote-ref" href="#fn:p302-1">11</a></sup><sup id="fnref:p302-2"><a class="footnote-ref" href="#fn:p302-2">12</a></sup> Also the still greater transformations of “ seven,” when it is , the first member of a compound, e.g.:</p>
+<p>“ Twenty-seven.”</p>
+<p>“ Thirty-seven.” skr.</p>
+<p>saptavinsatih saptatrinsat.</p>
+<p>b b t I b sat fits.</p>
+<p>sai lifts.</p>
+<p>b ttt^ N i sattdvts.</p>
+<p>¥ r R f t« sat t is.</p>
+<p>^ rr r C lf f satdvis.</p>
+<p>b sddtis.</p>
+<p>satdvih.</p>
+<p>BB«flT£ satatih.</p>
+<p>b b t * satdi.</p>
+<p>S N ft saintri.</p>
+<p>itT B T t'sJ1 *m i *-</p>
+<p>B T t r l ’sr sdi-ntrlL w t t l f satuiio ( shotaisho).</p>
+<p>B T f a f R I sanitiriso.</p>
+<p>“ Forty-seven.”</p>
+<p>“ Fifty-seven.” Skr.</p>
+<p>B fT R T T rft.saptapanchdsat.</p>
+<p>saintdKs.</p>
+<p>R R R B satdwan. M. B%TTwft?T sattechdiis.</p>
+<p>B 'f n c R sattduanna.</p>
+<p>^'SrTTwftR sudtdlU.</p>
+<p>B R R R satdwan.</p>
+<p>B A fT T ^ ? satetdtih.</p>
+<p>satwanjdh.</p>
+<p>RHT&lt;?ft santdl'i.</p>
+<p>l i i P n satuvanjd.</p>
+<p>R T rR tw fb l sdtchalts?</p>
+<p>RTRTW sdtdnno.</p>
+<p>satchaliso.</p>
+<p>R r iT R satdvann.</p>
+<p>“ Sixty-seven.”</p>
+<p>“ Seventy-seven.” Skr. R R d fg : saptashashfih,</p>
+<p>^TTHTTfa: saptasaptatih.<sup id="fnref:p303-1"><a class="footnote-ref" href="#fn:p303-1">13</a></sup><sup id="fnref:p303-2"><a class="footnote-ref" href="#fn:p303-2">14</a></sup> 290</p>
+<p>“ Sixty-seven.”</p>
+<p>“ Seventy-seven.”</p>
+<p>sathathi.</p>
+<p>sathatari. !’• «&lt;TTf2 sat (that.</p>
+<p>U B tTC; satattar.</p>
+<p>satshatthi.</p>
+<p>^IfW rfPi; s0.t0.ttar.</p>
+<p>SJrTtffa; satshathi.</p>
+<p>?H T^frfT satastori.</p>
+<p>“ Eighty-seven.”</p>
+<p>“ Ninety-seven.” Skr.</p>
+<p>H nftf&lt;1 i saptOsitih.</p>
+<p>'B’fPTWfBi saptanavatih.</p>
+<p>^T rm ft satOsl satOnav e. m . s ra rtq s ft satyOnyshi.</p>
+<p>srarpsj% satyGnnave.</p>
+<p>satOsl satOsi.</p>
+<p>*frTT«I% satOnave.</p>
+<p>satOsl sattinaveh.</p>
+<p>sdtdsl s&amp;tOnabbai. O. Sf rm fV satOsl.</p>
+<p>^RTT^ftT satOnoi. The series of “ seven” and its derivatives belongs to the class of early Tadbhavas, in so far as it has everywhere lost its first member</p>
+<p>This is only natural; a numeral being, next to a pronoun, the most commonly used description of word, and hence not to be changed by authoritative interference, such as I have assumed in the case of modern Tadbhavas. The variations may thus be analyzed:—<sup id="fnref:p304-1"><a class="footnote-ref" href="#fn:p304-1">15</a></sup> Of these, ?TtT® is simply the assimilated form of the Prakrit period, which in the compounds modulates into a l°rra which is found even in Prakrit.</p>
+<p>This word is noticeable as the solitary instance in Hindi of a change of the initial ^ into W&gt; though in Panjabi the change is so common as to be regular (see Chapter III. § 66). 3JTctis the regular form of the early Tadbhava class, like and others.</p>
+<p>In *I&lt;TT we have rather a curious phenomenon which requires fuller analysis; the words are</p>
+<p>TTfTT^'fl'j ¥7TTfa &gt;</p>
+<p>, etc.</p>
+<p>In Prakrit we do not uniformly find the long d, e.g. sattavisatimo, “ twenty-seventh,” but satt&amp;nave, “ ninety-seven.”</p>
+<p>But there is a remarkable uniformity in all the seven modern languages.</p>
+<p>We find the long d in all of them for “ twenty-seven” ; in all but P. and S. for “ fifty-seven ” ; in all for “ eighty-seven ’’ find “ ninety-seven.” Judging at first from only, and the Hindi chiefly, I thought this abnormal long d arose from the rJ, of amalgamating with the inherent d of first from av (saptavinsati) into au (sattauh), and thus, according to the usual Hindi analogy, into d.</p>
+<p>But this suggestion broke down in two ways: 1st, Because the Marathi has both the long a and the v so also have the Sindhi and Gujarati: and 2nd, Because we have the long a in words where there existed originally no v to coalesce with it into an.</p>
+<p>The opinion I am at present most inclined to is that the presence of the long d is due to the accent of the Sanskrit. Saptan is undoubtedly oxytone, and though I have not been able to find in the dictionaries or other published works any instance in which, the accent of saptavtnsati is given, yet I have no reason to doubt that, as in Greek, the accent remains in the compound word just as it stood on each member when separate. In Greek the rule which forbids us to place an accent further back than the ante-penultima obscures the analogy ; but in 2 9 2 minor acoent on the penultima, and the major on the pre-ante-penultima, is quite possible. Assuming this, and seeing that the two last syllables ati have disappeared, the word would fall into the form of a paroxytone, and the accent on the syllable ia being the only one left, would assume such prominence as to insure its remaining long throughout the ages. We next come to the curious form ’ll? only found in “ thirty-seven ” and “ forty-seven.” In these two sets of numbers we find that all the odd numbers except, the first take this form in can, thus:— t a i n t l s.</p>
+<p>t a i n t d l n.</p>
+<p>p a i n t h.</p>
+<p>45 3 s a i n t t s.</p>
+<p>s a i n t a l u. The other languages offer only faint indications of similarity. P. has Wft, B.</p>
+<p>but none of the others. I think it has arisen from a sort of rhyming propensity some­ times observable in Hindi. Prom rT or the transition to % was easy, the insertion of the nasal in season and out of season, being a weakness of that language. In the word for “ thirty-five” they had at first panchatrinsat, which soon got altered into pancktis; but here they had a strong nexus, ^</p>
+<p>The therefore dropped out, and the resulting double rf was re­ duced to a single, and the preceding vowel compen'satorily lengthened, so that the form arose ; to make which rhyme with the word for “ thirty-three ” would be irresistible. So also the “ thirty-seven,” which was probably HTrftd, was dragged into the scheme, and became W&lt;ffaT • The form ^&lt;T is found in “ seventeen,” “ sixty-seven,” “ seventy-seven.”</p>
+<p>In “ sixty-seven” the word was originally saptashdshtih, with two accents close to one another^- the latter of which, so to speak, kills the former, so that when by the usual Prakrit process the first member is modified into mttci, the second a, being atonic, falls out; and though the first t also</p>
+<p>2 9 3 falls, yet, as it is in the beginning of a word with a heavy termination, no compensatory lengthening can take place. In “ seventy-seven” we ought to have HfTT&gt; and probably such a form did once exist, but was crushed into sat by the weight of the double tt of hat tar so close after it.</p>
+<p>Only Marathi retains a form satyahattar.</p>
+<p>Similarly the form for “ seventeen ” was originally sattarah, and is so still in Panjabi; perhaps some obscure idea of its similarity in sound to sattar, “ seventy,” may have operated in the minds of the people to shorten it. The G. forms with If are to be accounted for by the already described proclivity of dentals to turn into cerebrals; but why this tendency should exhibit itself in this particular instance it is difficult to say, the only thing at all cognate to it is the T in II.</p>
+<p>which would bo more correctly written ITglfA? in this place it is easy to see that the cerebral arises from the influence of the in I f G . has accordingly UNITS' What makes the matter more obscure is that the cerebral letter occurs precisely in those two series where we should least expect it, namely, ■ in those which begin with a dental, and where, accordingly, it would be natural that the rf of HTcT should assimilate itself to the following homogeneous consonant. It must be remembered that Gujarati has emerged from the position of a Hindi dialect closely akin to Mar war i, and that it still retains traces of its rustic origin in the sometimes inexpli­ cable irregularity of its forms. 76. Another rich class of examples of this nexus is formed by the words to which the preposition or ^3ft is prefixed. This word having a consonantal termination coalesces into a nexus with -the first consonant of the word following, giving rise to such forms as the following Skr. H?TPC “ spitting,” H.</p>
+<p>P. W w fW T. 'sarna and w *rpa, b . w t , o. Tatsama. 2 9 4</p>
+<p>Skr.</p>
+<p>“ going; up,” H. T 3 W (from RRiRT), »• RTJUPgrr and ’3HTRIT, S. Skr,</p>
+<p>“ heating," II., I*. 13RTR*II “ to boil over,” G.</p>
+<p>M. T O T , B., 0 . ^ S R R. Skr.</p>
+<p>“ unloading,” H. RiTTCRT, P. i d . and ^WCRT, S.</p>
+<p>. M• W f f c i', B. ^*RTTF, O. i d. Skr.</p>
+<p>“ arising,” H. ^3T-r*TT» and so in all. The noticeable point in this class of words is that, though they have universally rejected the double consonant which arose out of the assimilation of the first member of the nexus to the last, they have nevertheless not lengthened the preceding con­ sonant.</p>
+<p>Thus, ^sTHf would become in Prakrit THITT, and by rule should be in H.</p>
+<p>The reason of the absence of the usual compensatory lengthening is that in verbal nouns of the forms given above the accent rests on the syllable of the root; so in bharanam, jivalanam, etc., it would be on the first syllable, and consequently, when preceded by a preposition, the vowel thereof must needs be short.</p>
+<p>Hindi is excessively sensitive on this subject: vowels are shortened when followed by long or accented syllables, or by such as contain a heavy mass of con­ sonants, or they are lengthened when conditions the reverse of those occur. As a rule, Hindi, when rejecting one of two assimilated consonants, always, if it can, lengthens the pre­ ceding vowel.</p>
+<p>If it does not, we may be sure there is some cause for its not doing so ; and if this cause cannot be found in a succeeding long vowel or a heavy termination, it will probably be discovered in the accent. The other languages follow to a certain extent the same course as Hindi, Bengali, and Oriya; especially the former leaning towards long vowels, and Panjabi and Sindhi’markedly towards short ones. § 77. The Mixed N exus.—This nexus differs from the strong is in this important particular—that whereas in the latter , the first consonant is always assimilated to the last, in the former the weaker consonant of the two, whatever its position in the nexus, is assimilated.</p>
+<p>It is singular that the letters •which I have classed as weak, and which are really weak when they occur in a nexus, should, as shown in the last chapter, be, when standing alone, more tenacious of existence, and less liable to elision than the strong letters.</p>
+<p>The cause of this apparent anomaly has been suggested as lying in their comparative softness, which renders them less liable to be omitted from euphonic causes, as they do not stop the liquid flow of Prakrit words by any harsh or decided check, like the strong letters; and this very softness renders them more liable to be passed over or treated as merely strengthening the strong letter with which they are combined, just as has been pointed out in the case of modern Bengali pronunciation in Chap. I., § 26. This nexus must be treated in detachments, because each of the subdivisions vrhieh it contains, though following in its prin­ cipal features the general law laid down above, yet exhibits certain special peculiarities of its own, arising in the main from organic properties, such as the aspiration which lies hid in the sibilants, and the cerebral nature of the semivowel</p>
+<p>Such also are the volatile nature of the dentals and the extreme tenacity of palatals and nasals. It is interesting also to notice that all these letters when in a nexus exhibit the same organic tendencies as when alone; the peculiarities which I have mentioned above will strike the reader as being the same as those which he has just noticed in Chapter III.</p>
+<p>Thus, again, we get harmony out of apparent confusion, and grasp laws out of the midst of a seeming chaos. § 78. Nasals in a Mixed Nexus.—(a) When the nasal is the first member of a nexus it is generally elided, but the second 2 9 6 letter is.iiot doubled, as in a strong nexus.</p>
+<p>Instead, anuswara is inserted in the place of the lost nasal.</p>
+<p>It might at first, appear that this substitution of anuswara for the organic nasal was a mere compendium scriptures—a simpler form of writing introduced to avoid the necessity of using the clumsy and intricate Sanskrit letters, such as ^</p>
+<p>. , and it might further be urged in support of this view that as several of the languages have abandoned the characters</p>
+<p>’Sfj the only course open to them was to use the nasal dot. But this supposition is rendered untenable by several considerations. In the first place, as will be seen from the examples, the substitution of anuswara for the nasals of the several organs is almost always accompanied by lengthening of the preceding vowel, which is indicative of compensation for some loss. In B. and 0., where the Sanskrit method of writing with the compound consonant is still retained, there are often found two forms side by side,—the learned or Tatsama form with the compound character, preceded by a short vowel, and the vulgar or Tadbhava form with the single strong consonant, preceded by anuswara and a long vowel.</p>
+<p>Secondly, this anusw&amp;ra is in most languages pronounced as a distinct anunasika or noseintonation, as in the French bon, son; this is peculiarly the case in B. and 0., where both forms are in existence side by side. And, thirdly, in many cases the insertion of the anusw&amp;ra is purely optional, which would not be the case were it another way of writing the nasal; nay, in some instances it is entirely omitted. Examples: Skr.<sup id="fnref:p310-1"><a class="footnote-ref" href="#fn:p310-1">16</a></sup></p>
+<p>2 9 7 Skr. ^ F lT fW r “ hemp-plant,” H. *rNT&gt; and so in all. Skr. ^</p>
+<p>“ beak,” II. v f p l , O. Skr. iffTge5 “ thorn,” Pr.</p>
+<p>H. SfitZT, M., G., id., P. 3P5T, S. B iff , O. cfijZT, B. id. Skr. IlflS J “ ginger,” H. w f e , P. *j&lt;S, 8.</p>
+<p>B., O. i f ? , G. W 3, M. i j f a. Skr. ^ g ; “ moon,” Pr. ^</p>
+<p>, H. xTT^, and so in all, but P. ^</p>
+<p>, S . s f j. Skr.</p>
+<p>“ shoulder,” Pr. W f , H. SfipclT, P.</p>
+<p>O., B. BSP*. Skr.</p>
+<p>“ trem bling” Pr.</p>
+<p>H. SfilW T. P- B i W - S. G. gpftiw , M. cSttpii, B„ O. ^riXTST. Skr.</p>
+<p>“ rose-apple,” Pr. aj«£, H. HTJpT. P- id., G. H TB, M. WtBb S. IB ff.B . WTJT- In Marathi may be found very many exemplifications of the same process; thus, in words compounded with</p>
+<p>^riBP3&gt;</p>
+<p>B tB T , for Skr. * T fZ, *ri*T3, lt® r&gt; *rfg, *p^r, qrrg, Bfar, and IGBT; in all of which the change from the organic nasal to the anuswara is accompanied by a compensatory long vowel. It cannot be said that we have here an instance of the Prakrit tendency to pre­ serve the original quantity of the Sanskrit syllable.</p>
+<p>It is true that in Prakrit the syllable might have its vowel lengthened, and probably would have, if to the ears of those who spoke Prakrit it should appear that the removal of one of two con­ sonants following a vowel was likely to render the syllable a short one, seeing that having a short vowel it had previously been long only by position.</p>
+<p>But this is not the case here, as is evident from the fact that Prakrit does not lengthen the vowel, 298 but keels' it short, as iu</p>
+<p>WCTOT; and, moreover, the modern languages are not sensitive about keeping the exact quantity of Sanskrit words, as has been shown in Chap. II., § 40. It is not easy to trace the history of this process; the early Hindi writers belonged to the western portion of the Hindi area, and Chand especially, being a native of Lahore, is pecu­ liarly western in his pronunciation.</p>
+<p>In these old writers, therefore, there is a strong tendency to approximate to the Panjabi habit of retaining the short vowel. As there are no extant specimens of the speech of the eastern portion of Hindustan, or of Bengal, at that period, we can only guess from the general analogy of the languages that they, at least, used the long vowel. In the case of SHf it is not, as at first sight might appear, the «T which has dropped out in WF*}*L STfWj and but the cf, after absorbing the *T, has itself been softened into this is shown by the transitional forms 5Tr«J and ’SfN. This is just the reverse of the process explained in Chap. III., § 65, where JT is resolved into ^ ; here preceded by anuswara, has passed into *T. It is only one more instance of how cognate processes work backwards and forwards in these languages. The word cpWSRTT “ a potter,” is peculiar.</p>
+<p>It is in Pr.</p>
+<p>H. gfFfTT, P- id., 0.</p>
+<p>and and in vulgar Bengali they say</p>
+<p>Prakrit follows the general rule, and in this it is followed by the western languages M., Gh, and S., which all have</p>
+<p>H. goes a step further, and rejecting the organic portion of the H, according to rule (§ 68), retains only f ; the anuswara is then written as *T. This is a solitary instance, and may be explained by the existence of the Tatsama<sup id="fnref:p312-1"><a class="footnote-ref" href="#fn:p312-1">17</a></sup> In ^TfTT, the name of a caste in Bihar whose profession is wto carry palanqueens, and whose name is derived from the double together with the anuswara, has disappeared, leaving only the without any nasal at all.</p>
+<p>It is natural that such words as these, being in daily and hourly use in the mouths of the people of the lowest classes, should undergo abrasions and contractions of the extremest and most abnormal character. A striking exception to the general rule is afforded by a small class of words in Sindhi derived from Sanskrit words having ^ Skr. XWT “ widow,” 8. Skr.</p>
+<p>“ penis,” S. vf?J, P. Skr. FJTJg “ bull, ” S .^ r g. Skr.</p>
+<p>“ piece,” S. *sT*f, Old H. TpTT (written TfTTTT), B. WTf%- Skr. filler “ cake,” S. f * 3 - On the analogy of these words, S.</p>
+<p>“ a sword,” would be derivable from Skr.</p>
+<p>and not from *3! (see § 74).</p>
+<p>In all these words the cerebral letter has disappeared, and the nasal has been dentalized.</p>
+<p>There are, as noted, a few parallel in­ stances in other languages, though these words follow in the main the general rule, e.g.— pronounced R a n r , vulgarly spelt R a u r , and by our Skr. TTfjfT, H. countrymen sounded sometimes so as to rhyme with “ roar, soar ; at others so as to rhyme with “ hour,” “ sour ” (1). Skr.</p>
+<p>H. *rf? ( S a n r ). Panjabi has a little group of words somewhat analogous to the Sindhi list, in which it treats *1 by dropping the organic portion of the ^ and doubling the</p>
+<p>; thus, from Skr. V 6TOIK. H and ^t*ft*rTCT, p - has a n n h e r i l. Skr.<sup id="fnref:p313-1"><a class="footnote-ref" href="#fn:p313-1">18</a></sup> Skr.</p>
+<p>“ shoulder,” H. SfifVT, P. ^R*f - Skr. «t«ETiT “ binding,” H. 37*7*17, P. 3fpJT- Putting together this list, the Sindhi list in tEsl, and such. Hindi words as etc., there results a tolerably strong body of words which do not follow the rule which has been taken as the general one. These words are too numerous to he traced as mere exceptions, and their existence must be accounted for by the peculiar tenacity of the nasal, which, as we have frequently seen before, is a great favourite with the people, and is more often inserted where it has no business than elided where it ought to he so according to rule. (/3) When the nasal is the last member of a nexus, it is regu­ larly assimilated to the preceding letter, and in the moderns (except P. and S.) one of the two letters is elided with or without, but more often with, the compensatory vowel lengthening. Examples: Skr.</p>
+<p>“ fire," Pr. 3rf?3T, H. 3TR1, M., G. i d . , P. 3IT3T, S. 3rf*l — B. 'Wf3J«t, and O. anomalously ftjpSf. Skr. 5P3 “ attached,” Pr. 3TT*ft, H. 5PJT, 5TRT, and 5t3T, P- *PT&gt; M. WPT, and so iu the rest. Skr.</p>
+<p>“ naked,” Pr. Ttmft, H. 5(317, P. i d . , S. 513IT, «I33IX, B. «t£ t (n e n g t d ), 0. *131517 (diminutive). Skr. rfNttf “ pungent,” 1 Pr. frn o f, H.</p>
+<p>» and so in all, but P., S., and G. have the short vowel. It is not correct to suppose in the case of as Trumpp does, that there has been an inversion of the nexus from gn to</p>
+<p>The gn first becomes gg, and remains so still in one Marathi form, and in G., and the an us war a is subsequently inserted for the sake of euphony more than anything else. As there existed a long period in which the word was regularly<sup id="fnref:p314-1"><a class="footnote-ref" href="#fn:p314-1">19</a></sup></p>
+<p>301 spoken naggo, it is impossible that there should have remained H * . in the public mind any consciousness of the lost nasal, and consequently, not knowing of its existence, they could not insert it. Reference may here be made to the remarks in Chap. I. § 30, with regard to the immense interval of time which separates Sanskrit as a spoken language from the modern vernaculars, and it should be remembered that the lower classes ot India are not philologists; they are not constantly haunted by the pre­ sence of Sanskrit; the great panorama of change and develop­ ment is not spread out before their eyes as it is before ours, and they are in consequence not led by the clearness of the connexion between the various links of the great chain into forgetting the lapse of ages through which it rolls out its immense length. Tho word »TCT&gt; when resuscitated as a Tatsama in modern times, has not changed at all, and stands side by side with the ancient and «TT*j&gt; without interfering with them.</p>
+<p>Bengali in this word exhibits an archaic diminu­ five, which I have written in Devanagari characters *TZT, but this does not give the full force of the B. character *, which is a very strong nasal ng.</p>
+<p>In its own letters the word is written</p>
+<p>, and perhaps a more accurate transliteration into Nagari would be vtfZT, although this even is hardly quite satisfactory.</p>
+<p>The compensatory lengthening of the vowel has not been made in H., because Skr. nag nit is oxytone, and to preserve the accent the last syllable is lengthened, giving nangd ; where the long vowel following, according to regular practice, forbids the lengthening of the preceding syllable. In which is used as a postposition in the sense of “ near,” “'up to,” the excessive frequency of its use has probably resulted in its assuming shortened form, though here also lagna is oxytone, so that the first vowel should be short. P. has the verb “ to approach,” “ to pass by,” but no argument can be founded on this, as P. seldom lengthens a vowel as compensation. 302 5 79. The compound letter vT — demands separate notice.</p>
+<p>It most frequently occurs in the verb vTT “ to know,” and its numerous derivatives and compounds. Yararuchi has two rules on this subject. In iii. 5, he prescribes the regular course of assimilating the "51, as in savvajjo, ingiajjo, for sarvajna, ingitajnaj The commentator adds that this process is followed in all compounds of/«d, “ to know”; but in this he is certainly wrong, as the next illustration shows.</p>
+<p>In iii. 44, the elision of they is enjoined in all words having jn, and one at least of the instances is taken from the root jnd,—they are spjft, for yajna, vijn&amp;na.</p>
+<p>Further on (iii. 55) he adduces ^P57 for sanjnd, and directs that the n shall not be doubled when preceded by the preposition d, as in</p>
+<p>WTn’vfV for djnd, djnapti. From his xii. 7, it may be inferred that in the Sauraseni Prakrit, jn was inverted to IT nj, and examples are given sPWt for fa'ijj while in the next shtra (xii. 8) the above-quoted words sarvajna, ingitajna, preserve the n and reject the j, becoming</p>
+<p>, instead of, as in Maharashtri, mmajjo, etc. ^TITBIT- Lastly, in viii. 23, we are told that this very root UT becomes 51TW, as in WTYTT for WT»TTf7T “ he knows” ; this is nothing more than the usual substitution of for as in the special tenses in Sanskrit the form 51T is substituted for 'SfT , and the »T is merely the conjugational sign of verbs of the kri class. In the Saptasataka the root 'SJT is regularly 5TPH, and perhaps in one or two instances though this is doubtful.</p>
+<p>’SfTr} becomes and</p>
+<p>= fW nft-</p>
+<p>• The same treatment is observable in the Bhagavati. There are thus four separate processes in the Prakrits :— (1.) The Regular and common one of rejecting the ’f and<sup id="fnref:p316-1"><a class="footnote-ref" href="#fn:p316-1">20</a></sup> (3.) Single HT after 9 (4.) Inversion, peculiar to Sauraseni, into The change in the special tenses of 'SIT into WThF comes under 1, as it is a rejection of and the doubling of ^1 is precluded on account of its initial position. In the modem languages considerable diversity of practice occurs.</p>
+<p>In all but</p>
+<p>S., and M., this letter is regularly pro­ nounced gy, so that ’SUIT is sounded dgyd, ’STT'T gydn.</p>
+<p>and 0 . retain the spelling 'sb but H. and P. ■write as they pro­ nounce.</p>
+<p>M. pronounces dny, (i. as jn or cln. Examples:— Skr. W fH “ command,” H. ’WnSTT, P. Wf3p*T. S. Skr. ^ 5 “ sacrifice,” H.</p>
+<p>J|, Old H. 5J51, M., O., B. STt^t. P- WJ31, S. 51^1.</p>
+<p>“ sacred thread,” H.</p>
+<p>P. id., S. SToyj, G. Skr. M. 5(T«f^ • Not used in B. and O. Skr.</p>
+<p>“ queen,” Old H. Tqftpf t , H. XTsft- In the rest T P lft Skr. ,gfriI “ knowing.” (a) As a verb, “ to know,” H. WT*nTI, P- WPUMT. S-, G., M., O. sm il0, B. 5TR°. (/?) As a noun, “ knowledge,” H. ;RTR. P- i d ; B., 0. i d . , M., G. 5JH5, S. 3ITPJ. It would appear that the pronunciation gy is more frequent in Modern Tadbhavas, like dgyd., and that in earlier times either the Maharashtri rule of rejecting the n was followed, as in Old II. W t, and in</p>
+<p>^ir*T0, or the Sauraseni practice of rejecting the j as in</p>
+<p>So entirely, however, have the Prakrits abandoned their old geographical limits, if they ever had any, that we find Sauraseni characteristics .in Marathi, and vice versd.</p>
+<p>As to the time when, and the reason why, the pro­ nunciation gy arose, there is nothing certain to be said. would seem, however, from a passage in the Ain Akbari that the pronunciation jn had not quite died out in those days, for the writer, in mentioning the town of Jajpur, in Orissa (yflUC; 304 —“ cityysf sacrifice”) writes it jashpur, which, he adds, “ they also callj^J^^^- jashnapur.’' This note seems to indi-. cate that the town had begun to be called Jajpur (for I suppose lie means to indicate the softy, almost like a z, of Eastern India, by his ^ h), but that the older and more correct pronunciation, Jajnapur, was still retained by some.</p>
+<p>It is curious that the town should have retained the form jaj-, while throughout Orissa the letter is regularly and universally pronounced gy. The transition to this sound must have been in force much earlier in Western India, for Chand writes for TTWf two centuries and a half before Akbar.</p>
+<p>The pronunciation probably arose, as Chand’s word would indicate, from splitting the nexus, from the fact of the nasal being the palatal which seems always to have had the sound ny or Spanish n ; then followed the regular rejection of n and hardening of the remaining into 7?-</p>
+<p>The whole process, however, is one entirely without a parallel in any of the languages, § 80. S ibilants in a Mixed N exus.—It has been seen in Chap. III., § 66, that the sibilants when standing alone in a word are affected in two ways; on the one hand they are weakened into the aspirate, while on the other they are thickened into palatals. They exhibit precisely the same tendencies when forming part of a nexus; when they precede the other letter the transition to the aspirate is most frequently met with; when they follow it, that into the palatal. The first process, in which the sibilant goes into an aspirate, is not always in the moderns accompanied by the usual com­ pensatory lengthening of the vowel, inasmuch as the sibilant has not entirely disappeared, so that there is not that total loss of a letter which would demand compensation. Previous to disappearing, however, the letter which is in combination with the sibilant assimilates, in Prakrit, followed by P. and S., the sibilant to itself, attaching the aspiration to the last member; thus, and ^ result jn 35J kkh, ^ in</p>
+<p>1 and Jn the moderns, except P. and S., the double letter is resolved iftto a single, leaving</p>
+<p>1&gt;, and ^ , respectively, but often without compensatory vowel-lengthening.</p>
+<p>The dentals and cerebrals will be discussed separately.</p>
+<p>Weber, in his Prakrit studies, and especially in Bhagavati, p. 386, contends for the existence of a combination khk, derived from ksh and sk.</p>
+<p>But in spite of the arguments adduced by the learned writer, there is no reason to believe in this method of pronunciation.</p>
+<p>It has been noticed before that is an awkwardly shaped letter, as it closely resembles</p>
+<p>(ram) on the one hand, and by the addition of a slight horizontal stroke sva on the other.</p>
+<p>It is perhaps nothing more than a curious coincidence that in Zend kh regularly corresponds to Skr. ^ ; but, apart from this, it is probable that the character, which is stated to be common in all the Jain MSS., and which so closely resembles</p>
+<p>(raka) as to have been frequently so read, is nothing more than a simpler method of writing It will be observed that differs from =T only by having a little handle i on the right side; consequently having already the loop of the k in *1? nothing was easier than to attach a handle to it, and thus make a fair representation of kkh.</p>
+<p>That Yararuchi, xi. 8, should be read kshasya khkah is hardly possible, since this would militate against the analogy of other cases where a sibilant forms the first member of a nexus, and would besides be directly opposed to the custom of the modern languages. If we read kshasya kkhah, we should have the regular process about to be explained, though the ordinary reading skah is preferable to either, because pointing to an important elucidation of the modern treatment of W, as will be shown in the next section.’ Hemaehandra’s rule of substituting the jihvamuliya with 3i, giving perhaps :3R, seems to be founded on the analogy of forms like ^:*§, which, however, are quite foreign to the genius of Prakrit or the moderns.</p>
+<p>If the sound kh vox,, i. 3 0 6 were pronounced in ancient times as it is now, it would seem to be quite out of the question that there should ever have been such a group as khk, a combination of sounds which no Indian could ever pronounce.</p>
+<p>The only foundation for reading this group as khk seems to be the position of the qi at the right side, or that side which is read last; but this is no sufficient reason, as inversions of writing are common in the Indian characters. Thus, in Skr. we read f®R as hi, not ik, and in B. and 0., as well as in some of the Dravidian alphabets of Sanskrit origin, e and o, ai and cm, are written before and on both sides of the con­ sonant which they follow; thus, in B. (&#36;, are ke, lcai, ko, kau, respectively, and even in some Skr. MSS. we find this practice, HfiT standing for ko, and the like.</p>
+<p>In Western Indian MSS. we frequently find rnh written and hm as fig, and in Old Hindi MSS., as for instance in Chand, hhh is regu­ larly written or even</p>
+<p>Especially in manuscripts written with a thick pen, as so many of them are, we find the scribe very hard put to it to get all the elements of a nexus into some sort of manageable combination, and he frequently therefore makes up his group more according to fancy or convenience than with regard to the legitimate sequence of the letters. This seems to have been the case with the group now under discussion, and it is therefore unnecessary to consider it as any exception to the general rule; Weber’s transliteration khk being read wherever it occurs as kkh. Examples of the general rule:— Skr.<sup id="fnref:p320-1"><a class="footnote-ref" href="#fn:p320-1">21</a></sup></p>
+<p>Skr.</p>
+<p>“ dry,” Pr.</p>
+<p>q q ij, and</p>
+<p>H. W T . t . iJlRT.</p>
+<p>f ^ T , G. * n &#36;, S. JffSfit, B. ’SJqfiT, O. qfq|5fT.</p>
+<p>Skr. IfpeJi “ lump,’ Pr. qqs§, M. JTpcJ. Skr. q f g q “ west,” Pr. qfqj&gt;*T, H. qf^FT, G. TjqjH, O. t?qpq. Skr. ^fq p &#36; “ scorpion,” Pr. fqBSgqrt (for f^N?®), H, fqipHT. P. fensg:, S. fq^js G. fq3j&gt;, M. fq q , B., 0. fq^T. Skr. q j^ q “ touching:,” Pr. W t , qTPT, H. q ^ q i , P. id., S. qiqqj, G. qfq^. M. TRq^j. Skr. 4{(o^«| “ throbbing-,” Pr.</p>
+<p>H. qrf^qT . P. q it^q r, and so in all. Skr. qrq “ flower,” Pr. ip q ;, Old H. xjrfrq, H. TRq for qxfi- Skr. qT®T “ vapour,” Pr. qw jt, H. q jq ;, M. q p &#36; , G. id., S. qrqi; the form an® is also in use (see § 40). Ill some cases the aspirate, instead of being combined with the strong member of the nexus, is written before it, as in</p>
+<p>Chand has metri gratid for qt^TC- So also Skr. fqqrq is H. fq^q? P. fqfqqt, S. fqfqq, Marwari q%, accord­ ing to its common practice of softening h into the palatal or labial semivowel respectively after vowels of those organs. Sibilants preceding aspirated consonants, being unable further to aspirate them, disappear entirely, leaving no sign. Skr. W teqs “ boil,” Pr.</p>
+<p>(!), H. TfftqT, S. w f f , but in the rest xfpST- Thus also the immense collection of derivatives from the root to burst,” exhibits universally an initial qb</p>
+<p>It may be interesting to insert here a few of the derivatives of this root in one or two languages, to show how widely such roots are applied, and what intricate ramifications they have, and thus 7308 to adduce proof of the excessive copiousness and flexibility of the modern Indian vernaculars, which have unfairly been pro­ nounced by those who do not know them meagre and jejune, and unfit, for literary cultivation. Skr.</p>
+<p>also</p>
+<p>“ to burst,” H. XR3:«IT “ to burst” (intrans.), TgJVfT “ to break open,” TRt^rf “ to split asunder,” CfTTS^TT “ to tear,” “ break,” TRJ»IT “ to be torn,” TRT3 “ division of shares,”</p>
+<p>“ a gate,” TRP® XIT'TT “ to tear,” “ rend ” (as a wild beast), TRTvf “ a ploughshare,” tji3: “ odd ” (as opposed to “ even ”), “ unmatched,” TR^P “ arrogant,” “ overbearing,” TR£</p>
+<p>“ to burst with fat,” “ to be overgrown,” “ over­ worked,” etc., TR^cRiJT “ to winnow,” 1</p>
+<p>“ a stain,” Tfi^T “ a publichouse,” “ gambling-house,” “ o p e n h o u s e , ” f T O T t n “ to flutter,” “ flap the wings,” TRgeRffT “ to twitch convulsively ” (as the muscles in disease), “ to throb, a partition,” ^f^TT “ a pimple.” M. Tfi-J, TR2 cprj, TR-&lt;r cfi35 “ free-spoken,” “ abusive,”TRS^iT, XR^XRTTT, MiAd’i’Ct . tR3SJT ; tfTS “ a mart,” “ any open or public room or place,” "Cfpjg^f, tRgXR-g^i, TR^ft “ the hood of a serpent,” TR^JT “ a huckster”; TRT2, tRTCT£J, tRfZT “ arm,” “ branch,” “ subdivision of a subject,” tRJ-g, tRTW “ to tear,” “ rend,” TRf&#36; “ a lot,” “ quantity,” fXR^rjjj “ to get loose,” “ to come undone,” TR^J “ payment of debts,” or rather “ the state of having- been paid</p>
+<p>“to burst,'</p>
+<p>Tpsfi35, J O T ; )TOWT&gt; g ifh : “ worn out,” “ broken.” An equally large, or perhaps even larger, list might be made of derivatives from the root WTJj</p>
+<p>“ to tremble,” “ oscil­ late” ; these derivatives in general have the sense of turning, returning, as, for instance, the common adverb fhTT “ again,” and the like.</p>
+<p>The derivatives of WT&gt; or some of1 them, have been given in § 59, ex. 15, and more will have to be said about it “hereafter. • Sibilants are rarely found at the end of a nexus, except in conjunction with cfj and x*. From their nature, being surds,</p>
+<p>309 they can only combine with tenues; and in this situation they migrate into the aspirated tenuis W&gt; assimilating to themselves in this their altered form the previous letter, thus making ^S&gt;- Examples:— Skr.</p>
+<p>“ censure,” Pr.</p>
+<p>Not now in use. Skr.</p>
+<p>“ nymph,” Pr. ^TwgTT, Old H. ^ T ^ T, ^P^TT- The existence of the form ’STOWT shows that the sibilant first migrates of its own accord into §?, and thus a strong nexus arises, in which the first letter, though it remains untouched in S., in other languages is treated just as the first letter in a strong nexus always is, by being subjected to assimilation. § 81. The compound letter vT is composed of ^ and ^ , and requires special notice, as from its very frequent occurrence it has, like U, come to be considered in some of the modern ver­ naculars a distinct simple letter. This nexus has two treatments.</p>
+<p>In the first it, like and other similar combinations, becomes in Prakrit and in the moderns</p>
+<p>, preceded by the usual long vowel.</p>
+<p>In the second it becomes in Prakrit</p>
+<p>, and in the modern vernacu­ lars also preceded by a long vowel.</p>
+<p>As, however, the modern languages by no means follow the example of the Prakrit, but in many cases exhibit *3, where Prakrit has ^ (though instances are not found where Prakrit has ^ 3, and the moderns f?), it will be advisable first to give a table of examples to be analyzed and sorted subsequently. Examples:— Skr. ^<sup id="fnref:p323-1"><a class="footnote-ref" href="#fn:p323-1">22</a></sup><sup id="fnref:p323-2"><a class="footnote-ref" href="#fn:p323-2">23</a></sup> 3 1 0</p>
+<p>Skr. ^</p>
+<p>“ sugar-cane,” Pr.</p>
+<p>H. t-H , ^HS, B. '«[T3i, 0 . ^ 3, M. 3Tg (see Chap. III. § 58).</p>
+<p>Skr. Tsnr “ potash,” Pr. ^1T., H.</p>
+<p>and so in all.</p>
+<p>Skr. wNfWI “ fly,” Pr.</p>
+<p>P. XlcRff, S. n fu j, G.</p>
+<p>M. g f f f and ^TT^ft, B. ^TTWt. Kashmiri</p>
+<p>Skr. %■* “ field,” Pr. %rt, H. % n, %^T, P., B., O. %rT, G. % 3, S.</p>
+<p>Skr.</p>
+<p>“ belly,” Pr. cjfg^, II. ^</p>
+<p>G. g p f, S. y * f,</p>
+<p>Skr.</p>
+<p>“ south,” Pr. ^ fg ^ n ff, H.</p>
+<p>in Eastern H. also ^ f3 R , P ^SR5W. S.</p>
+<p>Kashmiri</p>
+<p>Skr. g g “ fortnight,” Pr. gg»f*, H. gg j, P., G. id., S. g t ; B., O. write g g , but sound pakho, Kashmiri g&lt;&#36;.</p>
+<p>Skr. ^TgT “ vine,” H. ^gig, P. id., S. g i g , Kashmiri ^qr.</p>
+<p>Skr. g i g “ a bear,” Pr. f g g f t , H.</p>
+<p>G. id., P. fg g g , S. fg ®, m. r f a.</p>
+<p>Skr..gp; “knife,” Pr. 1 ^ , H. ^ T , P., S. id., O., B. &lt;3|fT, M. ^ T f.</p>
+<p>S k r .g g r “ patience,” Pr. i p n , H. f lp n , P. fti?TT, S. id., G. ^TTT, M . lif lU f.</p>
+<p>Skr. f g f g “ earth,” P r .f^ fg , H. fg g ft, S. f ^ f g. The question now naturally presents itself for solution, which is the older and more regular of these two processes—that in which g becomes 3&gt;, or that in which it becomes *3? In discussing this point, the first thing to be borne in mind is that, according to the analogy of similar cases where the sibilant forms p&#36;irt of a nexus, it turns into an aspirate when preceding, and into a palatal when following, the other letter. Consequently we should expect that in the nexus gi + g , the sibilant being the last of the two letters would first become W&gt; and then, as in this condition g + q&gt; is a strong nexus, the g* would assimilate to the forming w?.</p>
+<p>In the next place,—though Vararuchi (iii. 29) gives 'the transition into 351 as the regular process, illustrating it by yaksha=jakkho, and treats that into ^ as an exception peculiar to akfthi and some other words,—yet that worthy’s views on questions of philology are frequently hazy, and occasionally even quite wrong.</p>
+<p>For one instance of a change to kkh, he produces twenty of the other process.</p>
+<p>In the other Prakrit works also, though both forms are in use, the transition to kkh and kh seems to be most frequent, as also in Pali.</p>
+<p>As the form kkh would arise more naturally from a nexus, in which the sibilant preceded, we are led to the supposition that in the mouths of the people the harsh and difficult ksh was frequently inverted into shk, and that the form kkh arose from this inversion.</p>
+<p>In favour of this supposition there are many arguments. First, Vararuchi places the transition of ksh into kkh in the same sutra as shk and sk; shkaskakshdm kha (iii. 29), which looks as if all three processes were to a certain extent homo­ geneous. Secondly, he distinctly admits the inversion in Magadhi, in the already quoted sutra xi. 8, kshasya shah, giving as examples laskase, daske, from JRdkshasa, dakshct.</p>
+<p>The change of ^ into ¥ in this case is only natural, as the former letter, though strictly speaking a cerebral, is euphonically. used even in Sanskrit in all positions where a heavy or harsh sibilation is required, IT being reserved for those situations where a light and clean utterance is appropriate, as after the simplest of the vowels a, and when it stands alone; when, however, it follows a heavy vowel, or another consonant, ^ is employed.</p>
+<p>Tjius, in the, present instance, when removed from the back to the front of the nexus, and preceded by a, the sibilation takes the form of had it been preceded by some other vowel, the t? would have remained, as in ijxq. Thirdly, the natives of India are very fond of inversions, and particularly of this one, inasmuch as sk and shk are much easier to pronounce than ksh; and though Yararuchi confines this practice to Magadhi, yet the various Prakrit dialects have so long left their ancient geographical limits, and spread them­ selves over the country, that it is not surprising to find a pecu­ liarity, which in his time was confined to Bihar, now prevalent all over northern India. Fourthly, the Kashmiri, of which I have secured a few instances, is a language which, from its early separation from its conquerors, and its long isolation, has preserved archaic forms with great precision; and it is noticeable that in Kash­ miri the change is always into c/ih. Marathi also, which in many respects has retained ancient forms with greater fidelity than Hindi and those languages which arose from it, regularly exhibits or If? which, as I have explained in Chap. III. § 58, is a softening of W • Fifthly, the form *3 occurs much more frequently at the beginning of a word in Hindi and its allied group; and as this is precisely the position in which the form ksh would be most difficult to pronounce, it is just in this case that the inversion might be expected to be most frequent. The accent also affords a means of judging of the comparative antiquity of the two forms; it is found that the majority of words in which the modern languages exhibit *i in opposition to a Pr. form in 3?, have not preserved the Sanskrit accent. Thus kshlrd, ikshu, kshdrd, and kukshi are oxytones, and if they were early Tkdbhavas would have retained the accentuated vowel, which they have not done in the majority of instances. The same is the case with kshetra. From a consideration of the above arguments, the conclusion seems inevitable—that the transition into W is the’older and more regular process of the two,—that the change into *3 rests on an inversion of the two members of the nexus,—and that although it is found in Prakrit times, it is even there the less</p>
+<p>3 1 3 original and less "universal process. The comparative frequency of its occurrence in Pali and the Jain texts rests on the change, which is admitted even from early times to have been charac­ teristic of Magadhi, from</p>
+<p>+ "Of into ^ + xsfi; that is to say, the above-named popular habit of inversion. § 82. When combined with dentals or cerebrals, the sibilants present some features peculiar to this combination, which justify the placing of them in a separate section. The only possible groups are those of which the dental and cerebral tenues form part—i®,</p>
+<p>S , H , and which latter is not in any way peculiar.</p>
+<p>In the first place, the sibilant being the first member of the nexus aspirates the other member, which then assimi­ lates the sibilant to itself; the resulting form is therefore W- In the modern period the &lt;f is rejected, and the preceding vowel, where possible, lengthened.<sup id="fnref:p327-1"><a class="footnote-ref" href="#fn:p327-1">24</a></sup><sup id="fnref:p327-2"><a class="footnote-ref" href="#fn:p327-2">25</a></sup><sup id="fnref:p327-3"><a class="footnote-ref" href="#fn:p327-3">26</a></sup><sup id="fnref:p327-4"><a class="footnote-ref" href="#fn:p327-4">27</a></sup><sup id="fnref:p327-5"><a class="footnote-ref" href="#fn:p327-5">28</a></sup><sup id="fnref:p327-6"><a class="footnote-ref" href="#fn:p327-6">29</a></sup> 3 1 4</p>
+<p>; the ^ being prefixed to assist the pronunciation. OldH. f?ffT'5fT.</p>
+<p>; P-rffanT, H.jrf.andt^JIT, and as alateTadbhava (ftift, or</p>
+<p>, fwT^fT, fe«Prr, f&lt;rasn, as also ^^rwtor s^r??rt, o. t w , o. frnO, friasr.</p>
+<p>Most of these forms are of the very lowest type, being pro­ duced by diminutive and familiar additions to the split-up and distorted elements of the original word, and as such can hardly be taken into consideration in searching for traces of a rule for the general treatment of the nexus.</p>
+<p>The P. forms (ifaft, etc., appear to have come from Skran ignorantly applied feminine of</p>
+<p>“ a husband.”</p>
+<p>. The numerous derivatives of the root WT, falling into the two classes which begin respectively with ’5? and 3&gt; have been exhibited in some detail in Chap. III., § 59, example 15. It is unnecessary to repeat them here.</p>
+<p>W has in other words also a tendency to migrate into the cerebral; thus:</p>
+<p>Skr.</p>
+<p>a rogue ’’(root '^7[ “ to conceal”),</p>
+<p>“ a rogue,” ^JJ«n “ to client,” and so in all, with many subsidiary forms. It is somewhat difficult to adduce instances of initial ^ without getting among derivatives of the root tffT; so wide­ spread is this sound in the sense of “ standing,” that almost every word in the language which contains it may be referred more or less directly to that root. In extreme instances, that is to say in words of very common use, the ^ of has undergone a further change into f,</p>
+<p>This occurs in a' few words only, mostly adverbs, pronouns, and the like hardworked material. Skr. rT?WT% “ there,” H. W ff, S. fflfi, G. rTTff. It is . however retained in P.</p>
+<p>M. ?f?f, B. TTVfTSr, and cerebralized in 6. ieTPC. (3.) H and</p>
+<p>These become, according to rule, ’jf, with the further change into 3. Vararuchi (iii. 10) treats this as a substitution, but he gives the process correctly, whatever he may think of its meaning.</p>
+<p>Thus, his examples latihi, dittju, for ymhti, drishti, are correct, as will be seen below.</p>
+<p>It did not apparently strike him that the sibilant on going out leaves behind it an aspirate, and as an aspirate cannot be the first member of a nexus, it is attached to the last member, thus producing f", and ultimately 3 only. Examples: Skr. ^</p>
+<p>“ stick,” Pr. w f t , H. W</p>
+<p>M. ST£ O. 9TT3 and tSTTZ. 8. tSffe. O., B. "TT^. H T t, with rejection of the aspirate and softening'of tenuis to media. Skr. f f g “ sight,” Pr. f^ F f, H.</p>
+<p>and HfS, P. S. perversely Skr.</p>
+<p>“ fist,” Pr. * f ^ , H. TT3, V3T, B. TT3T, G. g j f t , S. Skr.</p>
+<p>“ wood,” Pr. SfiTjft, H. TSRT3&gt; and so in all- Skr. '!35iS;st “ eight,” Pr-</p>
+<p>&gt; H. W 2f. and so in all, except S . ^ ; P.</p>
+<p>, Kashmiri</p>
+<p>Pushto ’SHff (if we may thus transliterate gj 1). Skr. ^fig “ sixty,” Pr.</p>
+<p>T S , M., G. i d . , S. B f j , P. o. wrftrtr, B. TG[T«C3- Skr. g® “ back,” Pr. tiff-, H. -q ^ . B. i d . , M. tJT3, G. ftT3, 4 ^, p . f &lt; T j , g j , s . g f e , o . f e r f e. This is one of the processes which date from very early times, and of which traces may be found in classical Sanskrit. Thus, tsttf “ a granary,” has also the allied dialectic form Wig “ a fort,” the idea of a safe or guarded place being common to both.</p>
+<p>From, the former comes a set of words denoting, in the first place,granary,” and by a simple transition, “ merchant’s house,” and as a diminutive, “ a room.” Thus, ^rtTf “ granary,” “ mercantile firm,” etc.;</p>
+<p>the same, also applied to the residences of English gentlemen, as they were originally mer- 3 1 6 chants, lining in “ factories.”</p>
+<p>Indigo and other factories are still called kotM.</p>
+<p>diminutive, means “ a chamber of a house.” From the latter comes the modern</p>
+<p>“ a fort,” and its P. diminutive</p>
+<p>In Chap. II. § 46, will be found another instance of this law in the case of 'tS T “ seated,” from UUfa'g.</p>
+<p>Similar in formation is the following:</p>
+<p>Skr. Trf%lfT “ to enter” (p.p.</p>
+<p>H. ^ T T , S. f x r f f , p.p.</p>
+<p>O. t r f w Which is analogous to its use of ^[f%WT, where II. has Of the words in the list above, StflJ and T?fs are oxytone; in the former the accent has preserved the final i, hut in the latter some languages have rejected it. This causes great confusion, especially to Englishmen, who generally fail to catch the very slight difference in sound between ifT?T = “ seven,” and “ sixty.”</p>
+<p>In these languages frequency of use has probably worn away the final i. The nexus TJ undergoes a further change in modern lan­ guages, of which there appears to be little or no trace in the Prakrits, by which the ~S- resulting from the absorption of the sibilant, is softened into its corresponding media 5 ; the same takes place with ¥ •<sup id="fnref:p330-1"><a class="footnote-ref" href="#fn:p330-1">30</a></sup><sup id="fnref:p330-2"><a class="footnote-ref" href="#fn:p330-2">31</a></sup><sup id="fnref:p330-3"><a class="footnote-ref" href="#fn:p330-3">32</a></sup> generally appear as M’S • also undergoes in one., instance a # similar transition Skr. SJlf% “ bone,” Pr.</p>
+<p>H. fjjft,</p>
+<p>P- f f t , M., G., B. and 0. fT?- What has here taken place is, that the f of Prakrit has been softened to the corresponding media j , the aspiration of which has been thrown back to the beginning of the word. Analo­ gous is the throwing back of the aspirate in Skr. ^fS, H. ’f tz “ lip.”</p>
+<p>and E were, even in Sanskrit, very closely allied, and in the careless style of the Lalita Yistara the two groups are used as equivalent to one another, as ’3T»Tf1®rT for follows the rule of Y1 and and becomes W and W '■ Skr.</p>
+<p>“ calf,” Pr.</p>
+<p>and so in the others- Skr.</p>
+<p>“ year,” Pr-</p>
+<p>’ not in modern use except as Tatsama. Yar. gives two exceptions to this rule, ussuo and ussavo for utsuka and utsava, neither of which are found in the modern languages.</p>
+<p>It is said that the name of the ancient town and fortress of Mahoba in Bundelkhand is derived from Mahotsava, 1. e. the “ great feast,” in which case there must have been an intermediate form mahossavo or mahossalo, and it seems highly improbable that the double s should have been entirely elided. The place was popularly known as Mahoba in a.d. 1184, when it was captured by Prithvi Raj, the Chohan King of Delhi, and, as General Cunningham places the date of the great feast at a.d. 800, a period of less than four hundred ye&amp;rs intervenes between the two forms.</p>
+<p>Now at the pace at which linguistic development proceeded in those centuries, the first beginning of the modern Tadbhava period, the total suppression of the double s certainly could not have occurred in so short a time. It is probable therefore that the name Mahoba has some other origin, and that the derivation from Mahotsava was invented to 3 1 8 support the legend of the divine origin of the Chandel race, whose capital it was.</p>
+<p>§ 83. The Semivowels in a Mixed N exus.—Only Y and *T can occur as the first member of the nexus. ^ and clearly cannot precede a strong letter; and as their treatment is com­ plicated by their close connexion with and respectively, they will be discussed in a separate section.</p>
+<p>(!•) T preceding is first assimilated and subsequently elided. In Prakrit the rule is universal.</p>
+<p>Yararuchi iii. 3 gives the brief rule sarvatra lavardm, including v.</p>
+<p>His instances are: of l,—ukkd, vikkalam, vikkavo, for ulkd, valkala, viklava; of v,— loddhao, pikkatn, lor lukdhctku, pa kivu ,* of /’,—ctkko, sakko, for arka, iakra. He takes no notice of other changes of these letters in a mixed nexus. In the second stage the vowel is lengthened or not, according to the position of the accent or the weight of the following syllables. In Prakrit the pre­ ceding long vowel of the Sanskrit is shortened before the double consonant which results from assimilation, tko length of the vowel being, however, restored, and an anuswara some­ times added over and above, in the modern languages, where by dropping one of the two consonants compensation comes into play. Examples:<sup id="fnref:p332-1"><a class="footnote-ref" href="#fn:p332-1">33</a></sup><sup id="fnref:p332-2"><a class="footnote-ref" href="#fn:p332-2">34</a></sup><sup id="fnref:p332-3"><a class="footnote-ref" href="#fn:p332-3">35</a></sup></p>
+<p>ikr. qif** “ mottled,” H. &lt;5FT^T, 3SBTT, P. W T , 8. qrfifft, G.</p>
+<p>Skr. Tjpn; “ date-palm,” Pi*.</p>
+<p>and so in all.</p>
+<p>Skr. 3T#*T “ roaring,” Pr.</p>
+<p>H. JlTW-dT. P. B^TTIT. 8. 3 ? ^, m. ^rraraf.^</p>
+<p>. jjft</p>
+<p>Skr. JT&gt;| “ womb,” Pr. B®*!, H.</p>
+<p>G., M. i d . , P. B®*T&gt; S. ajJJ, '</p>
+<p>Skr. ^ x i f t “ pregnant,” Pr.</p>
+<p>p . b s w t , s. ajfafrir, g., m. an*rcr&gt; b</p>
+<p>Skr.</p>
+<p>“ weak,”Pr. M., G. «gB3o, 1^3oT- B.</p>
+<p>Skr.</p>
+<p>“ g o at,” Pr. W &lt; t» « . spf^T, B., G., O. i d . , P. S. ^Tf^PfT’ M- T N T - Skr. 7TT^ “ road,” Pr. WT»ft, H. TTT^T,1 P., G. i d . , G. also BTB “ road,” M. i d. Skr. Trpfa “ asking,” Pr.</p>
+<p>H. B T W , P. BBTlf, 8. TPgrjj, b ., o. b i b b , m . btb^ , g. b i b # .s* Skr. *rnfcr “ rubbing,” Pr. B-55TTtr, H. B*BT, P- i d . , S. THWf, G. Bl^nj, M. BWf!f, B. BTfaffi. O. B T fW - Skr. 5(4 “ serpent,” Pr. *pxjff, H. B tb. O., B., lu., G. BTh. P. BW&gt; S .B 3. The anuswara is employed in this class of words with great frequency, especially in Hindi ; and in Sindhi it has been incorporated with the following consonant into the nasal letter of the organ in question, either ^ or B , hut it may be assumed that this is due to the eccentricity arising from? the as yet unsettled state of Sindhi orthography.</p>
+<p>It would, however, bo incorrect to deduce the inference that T passed over into anuswara.</p>
+<p>The latter did not come into use till many centuries after the existence of the former had been forgotten, and in some languages has never been introduced at all.</p>
+<p>it is a<sup id="fnref:p333-1"><a class="footnote-ref" href="#fn:p333-1">36</a></sup> peculiarity of Hindi to indulge in these nasal sounds in season and out cf season ; but their general insertion in words of this class does not seem to date further back than the fifteenth century, at least eighteen hundred years since such w ords as mdrga had been replaced in popular speech by maggo. In the matter of lengthening the vowel of the affected syllable by way of compensation, the general system is pretty accurately followed, the vowel being lengthened where possible, that is, in open syllables or before light terminations, but not in words where a heavy formative syllable follows, or one con­ taining a long vowel. T when the last member of a nexus follows the general rule. Skr. &lt;srrsr “ tiger,” Pr.</p>
+<p>H. PTW, and so in all. Skr. &gt;fTrfT “ brother,” H.</p>
+<p>and so in all, only in P. Skr.</p>
+<p>“ bee,” Pr.</p>
+<p>B. HTWTj nder this head comes the large group of words compounded with the prepositions P and</p>
+<p>In many, nay perhaps most, of these the ordinary rule is followed with this modification, that when P is the beginning of the word, it cannot be double in Prakrit, and consequently there is no necessity for compen­ sation in the modern languages.</p>
+<p>Instances of the ordinary rule are:— Skr. W * “ stone,” Pr. PW*;, H. TfiSR;. See § 82. Skr. P W P P “ sending,” H. P gR T . B. PTSTP, O. PgT?WT, M. PTTfp^, G. PTCPP, 8. pgTJJ. The I of H is, however, not unfrequently separated from the P&gt; and thrown forward to the next consonant, especially in Hindi and Panjabi.</p>
+<p>Thus the common names of men TfPiTSr, PrTTP, TTOW are pronounced PPT^I' P&lt;fTP, P?&#36;P, Pargash, Partab, Parsan, and the like.</p>
+<p>Other instances are—</p>
+<p>3 2 1</p>
+<p>In the same manner TTf?I seems at an early period to have become in common speech Hfn parti.</p>
+<p>We do not find any instances of it in this form, but it is only through such a form as this that the Prakrit trfg, which is the regular equivalent for Skr. TTfTT, could have arisen.</p>
+<p>Prakrit examples are padisiddhi, padkaro, padivaddi, padivao, for pratispardhi, pratisara, pratipatti, and pratipad respectively.</p>
+<p>In the modern languages the X is generally, if not universally, dropped, and *R remains. This is also in H., P., B., and all but the three Western lan­ guages, often written RT through carelessness, as the sound of U in the middle of a word is so closely similar to that of T. Thus:— Sl:r. TTfrfqwt “ neighbour,” Pr.</p>
+<p>(also q-?;0), and so in all. Skr. -JTfTti^TSrr “ ‘Mage.” reflection,” H. qTWT^, RW PTf. T O t, “ the shadow of a person or object.” M.</p>
+<p>G* V s 9? I *Tl &gt; B. tj#TErr- Skr. TTfTI^rT “ catarrh,” M. v i % Skr. trffffqrqT “ mutual help,” M. tR^RT- Skr. irffTfstST “ uvula,” M. TRwtif. Skr.</p>
+<p>“ rejoinder,” G. t R 3 tIT • In connexion with this tendency of T to detach itself from its consonant, and change it's place in a word, either going for­ wards or backwards, may here be introduced the method common in Old Hindi of writing such words as</p>
+<p>&gt; etc. Chand has</p>
+<p>W«T, B W , SB , WIRT for BB, *PB, always, and TIB&lt;T&gt; for q#r[&gt; B*T§,</p>
+<p>1PB,</p>
+<p>Bitf occasionally, where his rhythm requires it. ■ This method of pronunciation has not wholly died out in the rural parts of Hindustan ^Proper, and may still sometimes be heard in Bhojpuri, and probably in other dialects also.</p>
+<p>It is owing perhaps to this that H. makes from BBj the modern word B^, and not</p>
+<p>VOL. I. 3 2 2 fot “ all.” Had the ^ remained attached to the its absorption would have induced a compensatory lengthening of the vowel; but as it had previously been transferred to the no compensation could take place, because it will have been noticed, though not specially mentioned, that it is the preceding vowel which is lengthened in compensation in order to preserve the original quantity of the syllable, and never the following one. In some cases it is observed that when T, as the first member of a nexus, disappears under the influence of the usual processes, it leaves behind it a trace of its presence by aspirating, some­ times the preceding letter, sometimes that with which it was combined. This process is mainly confined to the three western languages, and more particularly to Sindhi. In the cases where the preceding letter is aspirated, the L before being absorbed has probably, as in the early Hindi words just quoted, trans­ ferred itself to that letter; and the whole transaction rests on the connexion between Tf and</p>
+<p>; not so, however, that T has ever been deliberately changed into in the combinations in question, but that it partakes with the sibilants of a sort of harsh utterance closely allied to the aspirates, an alliance which underlies the Sanskrit changes from visarga I into ?T and T, and the Latin forms arbos, arbor; flos, floris, and the like, as also the German war, English was, and many other old Indo- Germanic transitions.</p>
+<p>Instances of the process are— Skr.<sup id="fnref:p336-1"><a class="footnote-ref" href="#fn:p336-1">37</a></sup><sup id="fnref:p336-2"><a class="footnote-ref" href="#fn:p336-2">38</a></sup><sup id="fnref:p336-3"><a class="footnote-ref" href="#fn:p336-3">39</a></sup></p>
+<p>3 2 3 Skr. W rih fN t “ November-December,” 8.</p>
+<p>P. *f7Vn;» In theother languages this month is called by names derived from the asterism WfTSnU' (but see § 91).</p>
+<p>when preceding is elided, according to rule.</p>
+<p>It is of rare occurrence:</p>
+<p>r . “ rein,” H.</p>
+<p>and so in all. When following it is also assimilated Skr. ^Kf “ light fortnight,” H.</p>
+<p>but oftener and In one or two instances this letter is thrown forwards in the same manner as T in the positions noticed above.</p>
+<p>Thus: Skr. sftfT “ spleen,” H. fxpyfT and</p>
+<p>B. xflsTT, O. ftp rlW • To this tendency may be ascribed the Skr.</p>
+<p>“ island,"’ from JRfW«T&gt; retained in M. and B. to signify one of those small islands or alluvial formations more usually called “ chars," which so often appear in the large Indian rivers; the idea of “ swimming” involved in has been, by a metaphor, transferred to these islands which, as the Roman poet says, “ apparent nantes in gurgite vasto."</p>
+<p>is, however, far more frequently allowed to remain and separated from the other member by that process of splitting which has already been mentioned, especially in Chap. II. § 45. There is a certain hardness about this letter which, when its frequent connexion with the nasal in Bengali or Oriya is also taken into account, preserves it from elision or assimilation. Trumpp’s remark,1 that a long vowel preceding or following renders assimilation impossible, does not appear to be borne out by facts, because even in Prakrit the long vowel is shortened, as in maggoK ratti, for m&amp;rga, rdtri; and in the modem lan­ guages it is again lengthened as compensation for the loss of<sup id="fnref:p337-1"><a class="footnote-ref" href="#fn:p337-1">40</a></sup> 3 2 1 § 81. 'The semivowel ^ when attached to a strong consonant in the first place drops out without compensation; as— Skr.</p>
+<p>“ fit,” Pr. aftTjft, H., P. B tB , S. B tB , all the restB^f- Skr. - m “ to fall,” H. «|BT, P. BtWT&gt; S.</p>
+<p>M .V |cR t, B. 0. stJX°n (M. and B. are causal forms). In other cases it is resolved into i, and thus also finally disappears. Var. iii. 66 gives one instance: WT “ a bowstring,” becomes wHlT, with long i.</p>
+<p>Chand has BlfB for BJ3J, which is, however, a weak nexus. Skr. BTR “ abandoning,” H. frHUB, ffPSlBBT. P. id., M. . This latter process is more frequent in the weak nexus, where it will be discussed fully.</p>
+<p>Example of the usual elision is— Skr. qgi “ ripe,” Pr. f t ^ , H. tr^T, P., M., O. id., G. BIBS, B. TJTB5T. Of softening into the corresponding vowel, parallel to the treatment of ^ just noticed, examples are Skr. csrftci “ quickly,” Pr. B f ^ , H. B&lt;B, P. id., S. Bfjl, G. BXB, M. B ^ B. Skr. f|[ “ two,” Pr. &lt;p, In two cases, however, it is treated as b, and consequently the nexus becomes a strong one, in which the first letter goes o u t: Skr.<sup id="fnref:p338-1"><a class="footnote-ref" href="#fn:p338-1">41</a></sup><sup id="fnref:p338-2"><a class="footnote-ref" href="#fn:p338-2">42</a></sup> Though it may bo at present beyond our power to trace in all cases the distinction between 3T and yet the example of the Western languages of the group shows that in that part of India at least a distinction did always exist, and the sweeping asser­ tion of Prakrit scholars, that b and v are the same, cannot be accepted; and even if it were, it would not be correct to write both, as Cowell does, as v, but rather as b.</p>
+<p>Indeed v should almost be banished from Indian transliteration, and the two letters w and b should be used for the soft and hard sounds respectively.</p>
+<p>As the last member of a mixed nexus, the soft sound would in most instances be the correct one, and we should in such positions write ^ and pronounce to; thus, jwalayati, and not jv.</p>
+<p>W is kwa and not km; at least, when listening to the pronunciation of natives, the former is a nearer approximation to the sound heard than the latter. § 85. We now come to that class of mixed nexus formed by . the junction of a dental consonant and a semivowel, where the ordinary rule of the absorption of the weaker letter does not hold good, or rather a treatment occurs which is perfectly in accordance with the general system, though its real nature is apt to escape detection.</p>
+<p>This treatment varies in the three semivowels tff does not present any peculiar features in this combination; being itself a dental semivowel, it can effect no change of organ, nor are there, as far as I know, any instances even in Sanskrit of such a combination as &lt;1 or ^ with *T following. The process about to be noticed is organic or .qualitative, whereas the previously explained changes have been rather positional or quantitative.</p>
+<p>It consists in this, that each of the three semivowels, though disappearing under the operation of the ordinary rule, has previously dragged over the dental into its own organ : ^ into the palatal; T into the cerebral; and ^ into the labial, though more rarely than the others. # 3 2 6</p>
+<p>(1.) TST.—The change which occurs is absolutely regular as regards cthe grades -of the organ; thus:</p>
+<p>Smooth tenuis &lt;T + TSf = smooth palatnl tenuis wj,</p>
+<p>Rough tenuis VH-TJ — rough palatal teuuis sg.</p>
+<p>Smooth media</p>
+<p>= smooth palatnl media 3?.</p>
+<p>Rough media</p>
+<p>-f ^ = rough palatal media fq. Here it would at first sight seem as though the palatal semi­ vowel T{ had held its own against the dental; but what has really happened is that the 'ST has evidently from the earliest times beer, pronounced with a stronger palatal tone than in European languages (except Spanish), a larger portion of the tongue’s surface being brought into contact with the fore-palate, resulting in a sound which approached nearer to a 31;1 so that in a form «^+T5T the spoken equivalent was nearly</p>
+<p>+ 3! in sound; that is, a strong nexus, in which case the first letter would go out according to rule.</p>
+<p>In &lt;3[ +</p>
+<p>(/3T), both letters being in the same grade, the former leaves no trace of its in­ fluence, but in the other cases the dentals, though they dis­ appear, leave behind them an influence, shown by the exact change of into the grade of the absorbed letter: rf producing ■xT; V , W; and In Pali and Prakrit the above combinations are respectively JET, and which reveals the fact that the dental before absolutely expiring had assimilated itself to the palatal. So that the steps are as follows in historical order:<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">43</a></sup><sup id="fnref:p340-2"><a class="footnote-ref" href="#fn:p340-2">44</a></sup><sup id="fnref:p340-3"><a class="footnote-ref" href="#fn:p340-3">45</a></sup></p>
+<p>3 2 7 of the language to allow the aspirate to stand first; consequently the necessary inversion has taken place. Examples:</p>
+<p>7T + q. Skr. 3f&lt;q “ true,” Pa., Pr.</p>
+<p>H. R q , P.</p>
+<p>(and RR), M., O. w m , S. R ^ ft, B., O. B qT. Skr. «|gl “ dance,” Pa., Pr. R R , H.<sup id="fnref:p341-1"><a class="footnote-ref" href="#fn:p341-1">46</a></sup><sup id="fnref:p341-2"><a class="footnote-ref" href="#fn:p341-2">47</a></sup><sup id="fnref:p341-3"><a class="footnote-ref" href="#fn:p341-3">48</a></sup> 3 2 8 Skr.</p>
+<p>“ teacher,” P a .x y q ^ u ft, Pc W ^ T T ^ t. H. ^ 5 J 7.</p>
+<p>(Var. iii. 56), H. B tfh B- and M- i d Skr.</p>
+<p>“ evening,” Pr.</p>
+<p>S. OTfft: but Gan(1 » M- form are also in use. Under this head must he noticed a class of causals in which, though a vowel intervenes in Sanskrit between the dental con­ sonant and the palatal semivowel, the treatment is the same as though there had been no vowel. Examples: Skr.</p>
+<p>“ to sound,” H. WT3RT “ to play,” and so in all with slight modifications. Skr.</p>
+<p>“ to separate,” H. 5fcr»TT “ to send,” P. i d. Skr.</p>
+<p>“ to excite,” Old H.</p>
+<p>“ ardour,” M. In these cases the vulgar pronunciation probably dropped the short vowel and produced ^T3T»t&gt; etc. There is also a considerable class of verbal roots ending in ** which reappear with the termination SJ, and which must be referred to this head. As examples may be taken— Skr. spj “ to understand,” Pr.</p>
+<p>H. ^ T T , P. fPJfWT. »•</p>
+<p>G- f S ^ - "* Skr.</p>
+<p>“ to bind,” S.</p>
+<p>, H. ^3RT “ to be ensnared.” Skr.</p>
+<p>to fight,” Pr.</p>
+<p>P. 5J3PJT, 01d H- fW ’U - Skr. ^</p>
+<p>“ to purify,” Pr.</p>
+<p>fSGPlT, s - The difficulty in this, as in the last class, is that the existence of the ^1 and of necessity supposes forms ^ + N and V + N; but the received theory is that the infinitive in Hindi, Panjabi, Sindhi, and Marathi is derived from the Skr. verbal, noun in anai Now although in the present tense of the Skr. verb we have the required forms with N, as vddayati, budhyate, yet this conjugational characteristic does not appear in the verbal noun, which would' be vadanam, bodhanam.</p>
+<p>It must, I apprehend, be admitted that in the speech of the vulgar there existed forms vadyanam and budhyanam; in many instances the Hindi entirely ignores the existence of a guna vowel in the verbal nouns, and forms its infinitive with the same quality of vowel as exists in the base or in the present tense. Another way of explaining the matter is that adopted by Lassen (p. 249), namely, that, the present tense came first into use, thus, from 'pqfo; and that the verbal noun was formed on this model TtfWH, though the Sanskrit verbal noun and contains no *1.</p>
+<p>This view, however, assumes that the Prakrit was regularly formed by derivation from the Sanskrit, whereas modern researches have led us to believe, on the contrary, that the Prakrits are of equal antiquity with Sanskrit, in many cases at least ; and in the light ot this opinion it would seem more natural to suppose that even in times when Sanskrit was spoken the vulgar ignored the dis­ tinction between conjugational and other tenses and said just as they said In the causal in H. we have ^HTT, which corresponds to a Skr. form</p>
+<p>; here the accent lies on the short vowel intervening between the V and the and we cannot, therefore, suppose the U to have arisen from a junction of these two letters; moreover the ^ of the Skr. causal is represented by ^ in the Old H. and Mod. H. dialectic forms «J¥JT3*TT:&gt; f*4iAi nJI*f i, and the like; or by in the forms ^AT^l*rT&gt; (for fiawsrsn); or by T in the 0.</p>
+<p>W T ^T - We must therefore suppose that the simple verb having re­ ceived the form in ST, as the causal was formed from it by lengthening the penultimate vowel, without regard to the causal form of the Sanskrit (see Chap. III. § 60).</p>
+<p>This semivowel follows the same rule as though the instances which I can adduce are not so numerous or so clear as in that letter. Just as ^ is hardened into 5!, so is 4 into ^ ; so that when preceded by a dental it forms a strong nexus, the natural result of which is that the dental goes out, but leaves behind a .trace, inasmuch as it changes the into its own grade. The principal instance is—</p>
+<p>Skr. w a n : “ self,” Pr.</p>
+<p>H. W T, “sirq, etc., o„ m. id., s. •qruj- Here the has first become *T, as in Yfa = *TT»T&gt; -TT^f = •TTJT • This W in pronunciation becomes which by the influence of the preceding rf is hardened into *7; and the strong nexus thus obtained, 7*T,—which actually occurs in the form ,37Trq«ft on the Girnar rock inscription,—regularly changes to tUb and subse­ quently to with a long vowel preceding.</p>
+<p>See Yararuchi, iii. 49, where become Y12!?</p>
+<p>having been first ^ t l , etc. To this law is to be referred the Skr. termination FT, which becomes</p>
+<p>, and then 'cq*!, lastly tj*f and YT; thus: Skr.</p>
+<p>“ old age,” H.</p>
+<p>P. ^CRT. S.</p>
+<p>etc., G. ^ t f r , B. ^TqTTTT and ®tn. In Sindhi this termination is very common and takes in addition to the full forms 'tPJj W tj those also of tft, e.g. MitfT,</p>
+<p>“ youth,” from</p>
+<p>“ young” (Skr. “ son”); irY ,7 “ wisdom,” from f l f t “ wise ”;</p>
+<p>“tft, °qt “ watching,” from THf! “ a watcher.” In Bengali and Oriya it is not much in use, the Tatsama form being still generally retained. In Panjabi the form is</p>
+<p>; the influence of the labial con­ sonant having force to change the a into u,1 e.g. “ childhood.” I would hazard the suggestion that the Skr. affix is itself a relic of</p>
+<p>If it be so, we see here a proof of what T have said above, that the changes into 3 before being hardened to *I-</p>
+<p>!j Trumpp, Zeitachrift D. M. G., vol. xvii., pp. 166, 167. instances of ^</p>
+<p>^ ares. ej. S k r.fg ; “ two,” G. ’ Skr.</p>
+<p>“ second,” G. tf ts f t, S. ? { ^, cf. Latin bell-um = duellum and viginti = dviginti, Skr.</p>
+<p>for Throughout the numerals^ in fact, the d of dvi is dropped in all cases: “ Twelve,” Skr.</p>
+<p>P- ^TTTt. S.</p>
+<p>G. RTT, M. *rTTT, B. ETTft. O. ^T T - “ Twenty-two,” Skr. n f ^ t T , H.</p>
+<p>P. s n t&gt; s - ^trFNt, m . w n fta r. b . m x n &gt; o. “ Thirty-two,” Skr.</p>
+<p>H . ^furffa, P- ^ r f t , 8.</p>
+<p>, M. as H., B. as G., 0 . ^ f r f f R J. “ Forty-two,” Skr. i niftWftf f G. %FPsftSL M. %^735fa- B. as H., O. “ Fifty-two,” Skr.</p>
+<p>H . R R » f, P- ^ 3 W f, 8. g R a fT ? . # • as H., M. id., B. *TRW , O. * R R - “ Sixty-two,” S k r .^ R f ® , H.W W Rf. P- *It f S . 8. * T S f&#36; » G. M. WTCR, B. W T^rff, 0 . S f R f 3 - “ Seventy-two,” Skr. S PW flfn, H . ^ T I tTC, P. W rP (;&gt; »• * W fK &gt; G. ^ tfrW T , M. as H., B. id., O. “ Eighty-two,” Skr. g n fffrf, H. fsR IT*ft, P., S. id., G. W tO i, M.</p>
+<p>B. fiR T W t, O. “ Ninety-two,” Skr. f T R f iT . H. ^ R f , P.</p>
+<p>. 8. f i R R ^ , G. s r r ^ , M. 53TRR, B.</p>
+<p>o . id. Instances of Ef + ’f and V + *1 producing 15 and V I have not found; it would seem, however, that we may adduce here the words gR “ flower,” and 'STIR “ steam,” from ’the roots g1? and •IR .1 Thus, gUf + R and ^ R + ^ would become *R + R and<sup id="fnref:p345-1"><a class="footnote-ref" href="#fn:p345-1">49</a></sup><sup id="fnref:p345-2"><a class="footnote-ref" href="#fn:p345-2">50</a></sup> Some confusion appears to have existed amongst the semi­ vowels thpmselves when appended to dentals, as we find modern words in ?T which cannot he derived from M + but point distinctly to roots having and even 'WT-</p>
+<p>As early as the Gatha period, whenever that may have been, this confusion seems to have been prevalent. Thus, we find for Skr. Wlfarf, probably in order to produce a sort of alliteration, as in the same line there is also for MTfWrft, so that the latter half of the line thus corrupted runs : WT«r for WT*T vjrrftm %^-pFRT rT. This peculiarity may be connected with the custom, mentioned in § 25 as pre­ valent in modem Bengali pronunciation, of scarcely sounding a weak letter when forming the last member of a nexus, its presence being indicated by a sort of dwelling on the preceding letter, so that dhm, dhw, dhy, would all sound as dh with a slight stress on i t ; the change from one weak letter to another would thus be very easily oflected, and the preference shown to y would result from its being easier to pronounce in such a position. By means of this process certain modern words in ?T may be explained ; as fj</p>
+<p>“ fringe,” fUJvPn “ tattered bedding,” fsprfww “ a hanging shutter,” ^r*!T “ to swing,” child’s swing," STvf “ a loose trapping” for elephants, dogs, etc., ?frvTT “ a wallet,” M. and G. sflctel; all of which may be referred to the root gvT (originally ^ 3 ) “to shake” or “swing,” which, even in Sanskrit, has passed into in such words as sftf^RT “wallet,” which seems to come from this root, and not, as hitherto1*suggested, from ’sflUT “ a betel-nut tree.”</p>
+<p>Jhoda has all the look of a non-Aryan word, and though a small wallet to carry betel-nut is a very common appendage to native costume, it seems more in accordance with analogy to derive it as above. (3.) T- This semivowel differs from the other two in so far that the action which it exhibits takes place both when it pre-</p>
+<p>333 cedes and when it follows the dental.</p>
+<p>In fact, it will, presently be seen that in some respects the cerebralization of the dental takes place more regularly and frequently when T precedes than when it follows.</p>
+<p>Sindhi indeed forms an exception to this remark, as it adopts the cerebral almost uniformly in both cases, but this is due to the already explained partiality of that lan­ guage for cerebral letters, and in many cases the actual pro­ nunciation retains a slight r sound together with the cerebral. Thus, from Skr.</p>
+<p>“ son,” S. has *T&lt;T, pronounced jputrii; Skr. f»|^[ “ friend,” S. fRZ mitru. In Prakrit rt regularly appears as «£, the rule “ rtasya tah (Yar. iii. 22) being of almost universal application.</p>
+<p>He gives, however, no rule for rd; though he quotes in iii. 26 a tew words in which this nexus migrates into d, yet he seems to regard these as special instances.</p>
+<p>In the modern languages the transition to cerebrals takes place in every grade of the organ, and is tolerably frequent, though by no means universal.<sup id="fnref:p347-1"><a class="footnote-ref" href="#fn:p347-1">51</a></sup><sup id="fnref:p347-2"><a class="footnote-ref" href="#fn:p347-2">52</a></sup><sup id="fnref:p347-3"><a class="footnote-ref" href="#fn:p347-3">53</a></sup> /" 334</p>
+<p>Skr.</p>
+<p>“ striking,” H. 7TTSRT, and so in all but 8. (In Skr. tins process has,already taken place, giving rise to a secondary root ff^)</p>
+<p>B., O. id., G., S. «fT3&gt;, M. e f^</p>
+<p>Skr. ^r&gt;5f^R “ carpenter,” H.</p>
+<p>By way of contrast, another and longer list is now given of words in which the semivowel does not cerebralize the dental:</p>
+<p>Skr.</p>
+<p>“ rogue,” Pr.</p>
+<p>H. ^prTT, G.</p>
+<p>also</p>
+<p>Skr.</p>
+<p>“ wick,” “ candle," Pr.</p>
+<p>H. W l , M., P. id., B. WTrft, g., o. sjfw&gt; s. *rfa:.</p>
+<p>Skr.</p>
+<p>“ news,” Pr. W T . H. ^TcT “ a word," P., M. id., G. ifR, s. g-rfa.</p>
+<p>Skr.</p>
+<p>“ scissors,” Pr. SSrlTt, H., P. . gmfx, b. witt, o. ^sgxT.</p>
+<p>Skr.</p>
+<p>“ mud,” H. cfiT^t, G. cfiT^q, O.</p>
+<p>B. cffT^y.</p>
+<p>Skr.</p>
+<p>“ October-November,” Pr. oRf^tT^R, H.</p>
+<p>P. gTrl^,</p>
+<p>Skr.</p>
+<p>“ leaping,” Pr. gr^Tjf, II.</p>
+<p>G. g s^ f, M.</p>
+<p>«• ff^TT, B. grqpr. s. only Skr.</p>
+<p>“ fourth,” Pr. x|XR«ft, H. xffan, P., M. id., G., S .’rW ’T. Skr.</p>
+<p>“ fourteen,” Pr. T O ( f , H.</p>
+<p>P. Wt^T, G. XT^,</p>
+<p>“ frog,” II. ^Tf?;, G., P. id., 8. Skr. In addition to the first four examples, which are from Var. iii- 24, that author also gives the following instances, which do not occui in the modern languages : kittl =</p>
+<p>“ fame,” mttam&amp;nam =</p>
+<p>“ present,” avatto =</p>
+<p>“ whirlpool,” samvattao — a name of “ Baldev,” nivattao — f*TXB3(i “ returning,” atto—</p>
+<p>" hurt,” mutti—</p>
+<p>“ form.” The transition of this nexus into a single cerebral letter occurred more frequently in ancient than in modern times, because the distinction between the two groups of the lingual series was not so clearly marked in those days as it was subse­ quently j but as instances are found in the Prakrit period of this transition, it may be advisable to point out that in several of Vararuchi’s instances the original word probably had an W instead of an T- Thus,</p>
+<p>“ a wick,” may be derived from ^rfFTSTT, for from the root W * “ to burn.”</p>
+<p>The facility with which of is thrown away in this particular root has been pointed out in the beginning of this section.</p>
+<p>may be compared with the Latin culter, cuttellm.</p>
+<p>is a sort of adjectival formation from ^ “ to be crooked,” which is only another form of the original of the root is «jfi, the presumably older form of which would be faPSt, which may be compared with Greek KeXofuu, KaXew, icXew, «Aio?, and Latin cekber. Similarly with the group of words containing the root W , though, on the one hand, connected with many roots in the cognate languages containing the r, yet, on the other, it is allied to with its relations volvo, wdlzen, etc. The nexus It seems to be in some way disliked by Sanskrit, as it seldom or never occurs, and appears to have been changed in most cases into r t; but if in some cases the Prakrit word were formed direct from the older word which contained the vf, it would still exhibit the dental t, merely by dropping the vt according to the usual custom.</p>
+<p>The modern languages having got these words as early Tadbhavas through the Prakrit natu­ rally retained the dental.</p>
+<p>But the practice of not changing the dental to a cerebral got more frequent as time went on, and muscles got lax, and the softer and more languid dental utter­ ance came more into favour; and thus we see that in some cases, though the Prakrit gives the cerebral, the modern lan­ guages reject it and employ the dental instead. * Thus:</p>
+<p>H. W T (for</p>
+<p>P. id. and Skr.</p>
+<p>ass,” Pr.</p>
+<p>(dim.), B. 3TTOT, O. 3TOT; but M.</p>
+<p>, inverted* from ’T im.</p>
+<p>S., as might be expected, 3 3 6 I'he Z arising from &lt;T is further softened into U in the following: Skr. 3T&lt;&#36; “ ditch,” Pr.</p>
+<p>H. ITS “ boundary,”</p>
+<p>( g a r b a . r ) originally applied to earth dug up and left in uneven heaps, hence anything in a tossed and tumbled state, topsy-turvy, higgledy-piggledy: also said of affairs in an unsettled state; it is the common equivalent for our word “ muddle.” TTT^T “ a ditch.”</p>
+<p>STTS^T “ to bury,” “ to conceal treasure in the earth.” HTST “ low land.” p - ’ifWT. s. *rrztg, o. * n ^ i. m.</p>
+<p>“ to be buried,” metaph. “ to be absorbed in study or business.”</p>
+<p>“ sound ” (sleep), “ thick ” (darkness), “ dense ” (forest) ; also “ buried,” “ sunken,” “ lost,” and as a subst. “ a quarry” or “ pit.”</p>
+<p>“ to bury treasure in the earth.”</p>
+<p>“ confusion.” “ to be in a muddle,” with derivatives</p>
+<p>, etc. “ to bury.” B. 3TS “ moat of a fort.”</p>
+<p>“ to dig,” hence “ to carve,” “ fashion,” “ fabricate.”</p>
+<p>“ an artist,” “ artisan.” fabricate,” “ to cast metal,” “ to roll.”</p>
+<p>“ confusion.” 7fJtg&gt;T “ to bury.” 3n'gT “ pit,” “ hole,” O.</p>
+<p>etc. Similar to this is the treatment of Tlf?T==tlf5?=='tlfz, men­ tioned in § 83 (1)—though in this case, owing to its always occurring at the beginning of a word and being, therefore, pressed upon by the weight of the following syllables, the H is not doubled, as in the case of When T follows the dental, it cerebralizes in some instances, as in the following Skr. fW-f " spotted,” H.<sup id="fnref:p350-1"><a class="footnote-ref" href="#fn:p350-1">54</a></sup></p>
+<p>Skr.</p>
+<p>“ young.” B.</p>
+<p>“ father’s younger brother,” 0. W3T.T-</p>
+<p>Skr. ^</p>
+<p>“ to fear ” (p.p. W ) , S. ’But more frequently, especially in the class of words ending in ^T, the 1 simply disappears, and the rf remains unchanged. Thus</p>
+<p>Skr.</p>
+<p>“ field,” Pr.</p>
+<p>H. %?T. See § 81.</p>
+<p>Skr. a m “ limb,” Pr. 3Tvf, H. 3TT7T, M. i d . , S. 3fTZ (“ neck ”). Skr.</p>
+<p>“ family,” Pr. aflvt, H. a ftl; so in all, but S. sft£. Skr.</p>
+<p>“ son,” Pr. W t , q?f,</p>
+<p>H. Urf, M. qcft, O. q^SJ, 8. TJZ. Skr. TCTf% “ night,” Pr. ^ f ft,</p>
+<p>H. •^71, B., O. TqfcJ, M., G. THT. P. TW, TTfT, and in this case even S. has TTflT with a dental. Skr.</p>
+<p>“ three,” Pr. M l , H. Tfhr, M. i d . , B., O. f m , P. f iw, G. cTW, S. Skr. tjq “ thread,” Pr. ajvf, H. 5FT?T, O., B., M. id., P. W = x{ and W S. B2T. Skr. 'ijr “ moon,” Pr.</p>
+<p>and so throughout, except P. Skr. fl^TT “ sleep,” Pr. fqr^T, H.</p>
+<p>P. i d . , G.</p>
+<p>8. f ip f. Skr. Ifyf “ vulture,” Pr. far#t, H.</p>
+<p>B. i d . , M.</p>
+<p>P. f i w , s. fir^. Sindhi hero in all but two instances adheres to the cerebral, which, as noted above, bears the sound of tr.</p>
+<p>There is almost complete unanimity between all the other languages. The class of words now under discussion affords additional confirmation to the already mentioned theory, that the tendency towards cerebralizing the dentals under the influence of T j&#36; one which was much stronger in ancient times than in modern, and that the tendency in question has been gradually growing weaker and weaker as time went on.</p>
+<p>These words are all, or nearly all, modern Tadbliavas. %H shows itself to be modern by many v o l. i. signs: first, it has the change of vl into *3, which5, we have shown ifi § 83 to he a later process than that into W; secondly, it has lost the accent; and, thirdly, there exists an older word %3T k/ierd, which, though now used to signify “ a mound of ruins,” “ the site of an ancient town,” undoubtedly originally meant “ a field” or “ spot.” The signification of “ a site,” now attri­ buted to kherd, agrees with the original Sanskrit meaning of the word, which was not, as in modern times, so much “ a cultivated plot of land” as “ a possession,” “ an estate” ; hence “ a definite locality” or “ site.” The word khet is hardly a regular peasant’s word to this day.</p>
+<p>The peasant uses a dozen other words to express his cultivated land.</p>
+<p>In Gujarati, which has preserved a great many archaic Hindi forms, we have the analogous W5is a regular formation through tfZT,1 where the dental is duly cerebralized, and subsequently softened to its media, and the last syllable with its long vowel preserves the oxytone type of the Sanskrit. t|rf, on the other hand, appears to have arisen from separating the nexus and writing PlTHi, a form still pre­ served in P. and O.,2 as also ■Hrl'C. Similarly we have in G. “ a loin cloth,” Skr.</p>
+<p>H. ’tftrft. In the combinations derived from f f “ three,” we see the same process at work, though the X has in most instances been elided.</p>
+<p>became a form which still survives as a proper name.</p>
+<p>In Kashmiri there occur several forms, as TfirPC “ urine,” Skr.</p>
+<p>, Modern H. Wd - Thus, the conclusion to be arrived at is this, that the words of the form %¥T, WT, etc., are early Tadbhavas, and those of the form %T are modern Tadbhavas.</p>
+<p>It does not militate against this theory to urge that in Prakrit also the T is assimi­ lated, producing "rf , from which the single 7! of the moderns might regularly have arisen, because such forms as %dT, which<sup id="fnref:p352-1"><a class="footnote-ref" href="#fn:p352-1">55</a></sup> reveal a consciousness of the existence of the T, could not have come through the Prakrit, which has altogether lost th&#36;t letter. § 86. The last form of nexus remains to be considered.</p>
+<p>The weak nexus, as I have called it, consists entirely of weak letters, the nasals, semivowels, and sibilants, together with ?.</p>
+<p>From the nature of its component parts, this nexus requires to he treated even more in detail than the mixed nexus, because, though both its elements are weak, yet they are not equally so. It is frequently found that one of them yields to the other, and is, as in the other classes of nexus, assimilated in Prakrit and rejected in the modern languages.</p>
+<p>An interesting and important inquiry thus arises as to what is the comparative strength of the various classes.</p>
+<p>Is the nasal stronger than the semivowel, for instance, or weaker? To answer this it will be necessary to go through each description of combination sepa­ rately. There are the following descriptions, exclusive of f</p>
+<p>(1.) Nasal combined with nasal.</p>
+<p>(2.) Nasal with semivowel.</p>
+<p>(3.) Nasal with sibilant.</p>
+<p>(4.) Semivowel with semivowel.</p>
+<p>(5.) Semivowel with sibilant. The Combinations of s£ will form a separate section, for reasons hereafter to be given.</p>
+<p>In the above list, numbers 2, 3, and 5 include their respective opposites; thus, under 2 are included combinations in which the semivowel precedes, as well as those in which it follows, the nasal; because in the weak, just as in the mixed, nexus the relative position of the elements has no influence on the treatment, except in number 4, where in some cases the two semivowels appear to be of equal strength, and the question which of them shall be assimilated to the other is at times decided by position.</p>
+<p>In such cases, however, in accordance -with the general principles of the seven languages, the stronger of the two elements holds its place, or rather has a tendency to do so, and the weaker inclines to be assimilated, and subsequently disappears. In this nexus, moreover, there are two further sources of irregularity; the first, that the semivowels y and v, as usual, oscillate backwards and forwards, appearing at one time hardened into j and b, at another relaxed into i and u ; the second, that this form, of nexus is more liable than any other to be dissolved by the insertion of a vowel between its com­ ponent parts. W e shall now go through the various descriptions of weak nexus seriatim in the order given above. § 87. N a sa l w it h N a sa l.—This combination is from the nature of the case very rare.</p>
+<p>It is of course impossible in Sanskrit for two nasals of different organs to be joined:</p>
+<p>and HT could not combine.</p>
+<p>Therefore the only combinations which, as far as I am aware, actually occur are *T + and *t + *t. W ith regard to the former of these, Yararucbi directs the assimilation of the preceding to the following letter:</p>
+<p>becomes and by a curious set of changes</p>
+<p>(iii. 43).</p>
+<p>The latter word does not occur in modern times save as a Tatsama. is always dissolved into and is in this form a very much used word.</p>
+<p>P., however, has in addition the curious variations ajTT, which is the Prakrit form above, and as also the vulgarism in the spoken language.</p>
+<p>Such formations as might be expected to occur from the addition of the formative syllable JPIto roots ending in ^ do not survive to modem times, because the modern languages in the vast majority of Tadbhavas retain nothing of the Sanskrit elements beyond the root, and form their secondary words by additions of a different type. Boots like ft5!? *T*T, occur often as the basis of modern words, but with entirely modem afformatives.</p>
+<p>Similarly in the case of the nexus ^ I have not found modem instances, “ below,” is used in B. and O., but as a Tatsama.</p>
+<p>Tbe name becomes, according to Yar. iii. 44, tpsspft, but when used in modern or middle age religious poems, it is written as , a Tatsama, or divided, as Tfipfvf, according to the caprice of the writer.</p>
+<p>That the nexus itself is easily pronounceable by modern organs is shown by the fact that the river in Skr. VjjpJT is now ordinarily known as the Jamnn, a word which would be correctly written W*XT, though in writing the old spelling WJJ’IT is generally adhered to. § 88. N asal with Semivowel.—In this form of nexus the nasal is as a rule the stronger, if strength be measured by tenacity.</p>
+<p>The combinations that occur with XT, the first semi­ vowel, are XX,</p>
+<p>, and</p>
+<p>No combination of this semivowel with the nasal *1 of its own organ is met with.</p>
+<p>Examples of and &lt;ssj are as follows w +xr- Skr. UX*® “ desert,” Pr. XXf, H. X*B S. fxW , X N , G. XT*T, M. id. Skr. W X ^ “ wild animal,” H. WXWI “ wild buffalo,” P. WXWT, B., O, id.</p>
+<p>*r + xr. Skr. KPU “ other,” Old H. Skr. y*tJ( “empty,” H. Ijn and IPffT, M.</p>
+<p>P. HXT, G. IffM, S. W 5ft, 0., B. XRf. Skr. n sjf “ grain,” H., P. VT^f “ rice,” O., B. id. and v n X , M., Q. v r r * r , s . r r g. Skr. 1 X 1 “ maiden,” Pr. XvSTT, H. and the rest Tatsama. s . x r s n . • Skr. w m “justice,” H. 5ETTX, P. fxn?rp3,</p>
+<p>S. id., B. Tatsama and Yararuchi (xii. 7) mentions a Saurasoni transition into fT in 342 WW^f = ffiglftf, or which is so natural a transition that one is surprised not to find it more frequent. No similar in­ stances have, however, met my notice.</p>
+<p>The general treatment is to resolve the 'Sf into tf, as in and then to reject it entirely, leaving only *f; P. often stops short at the first of these two stages.</p>
+<p>S. by virtue of its peculiar sound, expressed by ’Sf, is able to retain the original pronunciation unaltered; «PTT sounds kanyd, identical with With regard to «T, we have instances only in the Prakrit period, where it goes into as in also written W ^T, etc., for W rT , W P T (Yar. ii. 7). It also (in iii. 2) changes into for</p>
+<p>The latter of these changes is more in harmony with modern practice, and the word itself probably reappears in M.</p>
+<p>“ trickery.”</p>
+<p>There do not appear to be any other well-authenticated instances of this nexus in the modem languages.</p>
+<p>Such Sanskrit forms as *rT*ar are represented by and the like, where it is doubtful whether the ^ is really derived from the *1, or is a modern independent formation; most probably the latter is the case. 7; is attached to ^ in two instances: Skr. ’31T5J' “ mango,” Pr.</p>
+<p>and ’S R , B., O. id., P. S. SRq; also in M r W t , w f t , M. ifa T , «• Skr. rfrer “ copper,” Pr. t 4 , H. rlt^T , P. id., S.</p>
+<p>G. &lt;TTf, M. rfR ,o . rn?^i,B. ?rr*rr&lt; Here the semivowel disappears, and in some cases the nasal is thickened into the media of its organ with anuswara. For the nexus ^ , the only nasal combination into which W enters, the instance of</p>
+<p>“ tamarind,” may be referred to. (Chap. II. % 34.) «T and FW occur respectively in</p>
+<p>“ yeast,” S. faR^f.and the name of a Rishi.</p>
+<p>The gentleman seems to have been forgotten in modern times. From the comparatively barren ground of that form of nexus</p>
+<p>343 in winch the nasal precedes the semivowel, wo now pass to a more fertile field. The semivowels T and vf precede TJ, ’•T, and -R j and the first of these combinations is exceedingly common:</p>
+<p>Skr. =firrf “ wool,” Pr.</p>
+<p>H. ^3R , P.</p>
+<p>S .^ r ,G . i d.</p>
+<p>Skr. qfjlif “ear,” Pr.</p>
+<p>H. cRTR, and so in all except P. s . t p - T .s*</p>
+<p>Skr. xnwtt “ guest,” Pr. Tmrtlft, H. tJTFRT, G. RtufT, M. tn¥!TT, trrfrojT-</p>
+<p>P. id.,</p>
+<p>Skr. JBRnij “ gold,” Pali und s. w f y , g . tftg , m.</p>
+<p>b . Htrrnr, o. gvn- Skr. Tp§ “ leaf,” Pr. ptlfY, H. TJT«f&gt; restricted to the signification of betel-leaf used for chewing, and so in all, except B. and O., which liuve trrur. Connected with the word BI yt!i is the common verb II. TvNRT, P. W W , S.</p>
+<p>“ to arrive,” G. iffa*. M.</p>
+<p>; though I am not sure where the ^ comes from. The general rule, it will be seen, is assimilation, and subse­ quent elision of the T ; but there are certain exceptions to be noticed: Skr. &gt;gjf “ powder,” H. rj^T, P. HT, S. VJT?T, G.</p>
+<p>M. tR;, B. ’f T j °* !fT T - Skr. tjtff “ full,” H. ^ T , P- id., S. Tjft, G. g f t , M.</p>
+<p>B. TTO, O. id. In these two words it is the nasal which .has. disappeared, if the derivation be correct.</p>
+<p>There is room, however, for doubt on this beach The modern languages so constantly form their words in a way of their own, taking nothing from Sanskrit but the root, that it may fairly be assumed in the case of these two words that they are derivatives from roots and U , and 3 4 4 have noting to do, beyond a community of origin, with the two passive participles above given. This is confirmed by the fact that there is also in existence a very common word in all the languages which is derived from ^Thf, according to the or­ dinary rule of assimilating the semivowel. This word means “ lime,” and is as follows:</p>
+<p>p. sjirr, ^ F t, s.</p>
+<p>g . xpft, m . ^ r r , b „ o. id. Unfortunately no light is thrown on the matter by the other past participles of roots in all of which take this form in Sanskrit, as they are only used, if at all, as Tatsamas; showing how rarely a Sanskrit inflectional form is preserved in the modern languages.</p>
+<p>From the roots of this class V * * derivatives in abundance may be found, but of words specially derived from the past participles and the rest, it would be difficult to adduce any examples. I am, therefore, of opinion that and '3X1 should be referred merely to the general root, and not to the participle, while T " is derived from the participle, not regarded as a participle, but as a noun, into which latter phase it had already passed in Sanskrit. A somewhat similar argument may be applied to a class of words of a double form derived from the root ^ 1“ t° revolve.” These are (a ) H . EJT7T7, etc., P . id ., S - T</p>
+<p>, etc., « • T O o. id. ( f t) H. T J W , w s t - etc., P . id., 8. TTOtJ, V j f W t , G.</p>
+<p>0 . id. In the first set of words we have both the r and n preserved by splitting, and the form ^fh»n has probably arisen from Skr.</p>
+<p>through an intermediate stage IJThpff, one n being rejected. That this word has been long in use and lost much of its old character is shown by the fact that its meaning has</p>
+<p>3 4 5</p>
+<p>CHA N G ES O F COMPOUND CONSONANTS. altered from the primitive sense of turning round into a variety of secondary senses, such as “ to stare at ” (m . “ to roll the eyes”) and the like. This form is all plain sailing, but there is much difficulty in the second form which is of much more frequent use in the sense of revolving, means giddiness, and there are several derivatives with the sense of reverberating, roaring, etc.</p>
+<p>I can only account for the pre­ sence of the by supposing that after the absorption of the \~K, the influence of the labial vowel has been strong enough to draw over the nasal into its own organ.</p>
+<p>This explanation is not altogether satisfactory.</p>
+<p>Prakrit takes as its base ^dl &gt; a dialectic form of 1Ens^, and changes the into 9T&gt; making its verb ^ft^TST (Yar. viii. 6); the form in the moderns must therefore be post-Prakri tic, that is, a Into Tadbhava. Of the nexus 3&#36; a few examples will suffice, as it is perfectly regular: Skr. qptf “ work,” Pr.</p>
+<p>H. ERPR, and so in ail, except, as usual, P. 3RWJ and S. tRTf. Skr.</p>
+<p>“ skin,” Pr. -qwff, H. ^T*T, and so in all, except, as usual, P. ’^Rf and 8. sp j. In the latter of these words by far the most common form in use is H. WFST, P. id., M.</p>
+<p>B. WRIT, O. id. Inasmuch as early Hindi authors are very careless about the sK, when it has the sound of r, often writing it X, this word is sometimes seen in the form and this has apparently misled grammarians and others into considering that we have here a case of inversion of the two letters T! and JT; but inde­ pendently of the consideration that this does not account for the final long d, which has no business there if the word is merely a reproduction of</p>
+<p>&gt; a word accented on the penultimate, it seems so obvious as hardly to need explanation that</p>
+<p>, like dozens of other words of similar form, is a diminutive, the syllable "ST or lift having that import in all the modem lan- 3 4 6</p>
+<p>CHANGES O F COMPOUND CONSONANTS. guages, and the long a of the primary word has been shortened? according to custom, on receiving a heavy affixed termination. The same process takes place when is the first word in a compound, as in</p>
+<p>“ worker in leather.” II. ^3Fnr, and so in all except Bengal, which, with its usual regardlcssnes*s of quantity, writes but pronounces the first syllable in such a way that no one could tell whether it was long or short.</p>
+<p>M. has an altogether irregular form</p>
+<p>5 which probably owes its f to some fancied similarity or f HTT “ a potter”</p>
+<p>Analogous to WPC is '&lt;*•»{f&lt;. “ a blacksmith,” which even in Sanskrit times had been shortened from cfi&lt;fcfiTT into unless indeed we prefer to regard it as derived from 3iY “ hand,” and TTTT or</p>
+<p>“ smiter,” a derivation which does not commend itself to my judgment at least. Another word of the same class is</p>
+<p>- a sort of acid fruit, from Skr.</p>
+<p>• It is needless further to dwell on this simple and regular nexus, and there is in like manner very little to be said of W- The commonest instance is the following Skr.</p>
+<p>“silk-cotton tree,” H.</p>
+<p>P. f%»R3o, f¥WT35, M. StspC, B. ftfJJW, 0. id. and fufafST, where the vf disappears, and other corruptions of a varied and complicated nature arise, which need not be here discussed. Combinations in which «T precedes any other nasal than JT are not to be found. § 89. Nasal with Sibilant.—The forms in use are Tnj,</p>
+<p>T*T, in all of which the sibilant precedes the nasal. When the nasal comes first, it generally, if not always, takes the form of anuswara in Sanskrit, and universally so- before every .sibilant in Prakrit (Yar. iv. 14, and note).</p>
+<p>There is nothing - peculiar therefore or that need detain us in this par­ ticular, and we may pass at once to the nexus in which the sibilant precedes. The general rule is that the sibilant dis- &gt; XXr*,. llAX / appears, leaving behind it f , which is put after the nasal.</p>
+<p>The following are examples</p>
+<p>’Jf + sf. Skr. J(V3[ “ question,” Pr. T jtjyt. 'I Not in use, except ns Tatsarnas, in<sup id="fnref:p361-1"><a class="footnote-ref" href="#fn:p361-1">56</a></sup><sup id="fnref:p361-2"><a class="footnote-ref" href="#fn:p361-2">57</a></sup><sup id="fnref:p361-3"><a class="footnote-ref" href="#fn:p361-3">58</a></sup><sup id="fnref:p361-4"><a class="footnote-ref" href="#fn:p361-4">59</a></sup><sup id="fnref:p361-5"><a class="footnote-ref" href="#fn:p361-5">60</a></sup><sup id="fnref:p361-6"><a class="footnote-ref" href="#fn:p361-6">61</a></sup> 3 4 8 Skr.</p>
+<p>“ rein,” H. VCTB, G., B. i d. Skr. ofiT;3Fr^r “ weak,” H. epfFTFT “ to wither.” Skr.</p>
+<p>“ Kashmir” ; in all or&gt; owing to Persian in­ fluence, 5*TT*ftT&lt; Skr.</p>
+<p>“ beard,” Pr.</p>
+<p>(See Chap. II. § 34.) Skr.</p>
+<p>“ burning ground for corpses,” Pr. WHlJ, H. T O, p., g. w r m , s.</p>
+<p>b . irsrpfr, o. ^ - n j. In the above list are grouped together both those words which observe the rule and those which deviate from it. will be seen that, while Prakrit exhibits in a majority of cases the combinations *If and the modern languages as a rule reject the U. M. is closest to the Prakrit in this respect. In H.</p>
+<p>we have perhaps a derivative not from itself, but from some cognate form, such as Tpn. In M.</p>
+<p>inversion has taken place from an older form rffTT, just as we have in the same language for and the like.</p>
+<p>probably preserves the two elements in consequence of the difficulty of pronouncing one f so soon after the other;</p>
+<p>would be a very awkward word to utter. In *P9^and WEfTF the rejection of the ? has begun as early as Prakrit; and XJB from is alto­ gether irregular.</p>
+<p>FfTT, though put down under the head of B + *f, is really an example of tf + t!f, because there must have been a metathesis into BWT to produce the Pr. form *JY«l£T. Had no such metathesis taken place, the Prakrit form would have been or HWBI; from whioh comes used in some rural dialects of Hindi, and vjF Sindhi. § 90. S emivowel with Semivowel.—(1.) F can cnly follow another letter ; it cannot take the first place in the nexus. It can bo preceded by the other three semivowels, giving the combinations</p>
+<p>Ft, and "if. The fight is nearly equal between the two letters; some­ times one yields, sometimes the other.</p>
+<p>Examples Sbr. ^iTEt “ business,” Pr. cfi^ (Maharashtri), q i4 (Magadhi), qi^ (Pais'achi), h. qrrsi, wn?*. p * i d -&gt; s. ^rr^* M* (pronounced k &amp; r j y o ). Skr. tr#^i “ bed,” Pr. q«|4t. H. q^tq, and so in all. P. qqiEf, probably by an error of the dictionary writer, for q&lt;?j if, like all the rest. Skr. qsiTW “ saddle,” Pr. q^rptf. H. q^nq, qT^TTH. *’• q^TW. S. qqrr^. M. qT^rnSf and qqrptf, G. qqfTO. WTOfl-. B- 'TTWTOr. °- qqnw- Skr. xft?t “ theft,” Pr. 4 t f ^ &gt; H.'qt’ft. and so &lt;n all. Skr. * 4 “ sun,” Pr.</p>
+<p>and H W t, H. T4T51, P. i d . , S. JJTqi, HT, M., B., and 0. Tatsama. Skr. h4 “ trumpet,” Pr. HT, H. H^Ft, Skr. " q fg4 “ wonderful,” Pr.</p>
+<p>H. q j q P . , S., G. i d. Prakrit has other instances not found in the modem lan­ guages. These are d h i r a m , m n d c r a m , p e m</p>
+<p>, for d h a i r y a m, n t a m s a n n d n r y a m , and p a r y a n t a.</p>
+<p>Also v i r i a t n , for s o n a n t, s a i i r y a, v t r y a ; and the word s o a m a l h m for s a u k u m d r y a.</p>
+<p>We also find such forms as a jjo for A r y a.</p>
+<p>Of these and the modern words it is somewhat difficult to speak with confidence. On the whole it appears that in words where the T is the last letter of a root and the initial of a mere formative syllable, the latter is softened to a vowel which is in Prakrit short but generally in the modems t long. This process is seen in z h a u r y a , Pr. c h o r i a m , modern</p>
+<p>Secondly, in words which, though c h o r l. originally formed in the same way t the first class, have got into genexal use as simple nouns, whose participial or secondary character has been forgotten, the modem languages generally split the nexus and harden the H to W</p>
+<p>This is the most common method of treatment, and is exhibited in a great number of words, as siiryci — fturaj, kdrya — kdraj, bhdryd — bhdrajd, many Ada—marcjdd. The words of this form are late Tadbhavak, which must have come into use in the tenth century Belonging to this class are a few early Tadbhavas which retain the Prakrit practice; namely, they consider the ^T as 51, and thus obtain a mixed nexus in which, of course, the "&lt; is assimilated, as in kdrya=kajjam—kdj. Thirdly, in one or two exceptional words the T changes to wT, and thus preserves itself and absorbs the H ; in consequence of which absorption the &lt;3T is doubled, as in pallanko for paryanka.</p>
+<p>Of course the double ST is reduced to a single in the modern languages, but the pre­ ceding vowel is not generally lengthened, owing to the weight of the following syllable. In the form tTr^TTW the influence of the Persian is traceable, the first vowel being long in that language. For those cases in which the '2f, having first been softened to exercises a retrospective effect on the preceding vowel, as in achchheram, sunderam, etc., reference may be made to Chap. II. § 34, The treatment of the word</p>
+<p>“ crooked,” is peculiar. It becomes H. ZZJ, P, id., S. M. ffar, ffT3T, 7T3T, 0.</p>
+<p>B. ZSJ, flfaT, and TTWT.</p>
+<p>Here the has disappeared, and the T has changed in some cases to 'J, and in all but M. and B. even the initial 7f has been drawn into the cerebral organ. This strangely distorted word stands alone in the processes it has undergone, and I am almost tempted to look on it as a non-Aryan word, which has been Sanskritized into f&lt;T£l3i, while its older and rougher form has remained in popular speech. Or if it is Aryan the last element, may not have entered into the composition of the modern word, which perhaps represents only fflTBb In any case the word is an enigma.</p>
+<p>Examples: Skr.</p>
+<p>“dawn,” Pr. qitf, H. cfiUrf, ofiSf, P.</p>
+<p>, G„ M. tfiTtfT, O. cfiTf^r, B. i d also</p>
+<p>These words mean</p>
+<p>3 5 1 “ to-nior&gt;i.ow,” also “ yesterday ” ; in B. and 0 . the word 3TTT or 3TWT “ gone,” is prefixed when the latter meaning is intended.</p>
+<p>Skr. Hvff “ equal,” H. tJ5T, P.</p>
+<p>&gt; 8. rp&gt;T; the othern have the Tntsama.</p>
+<p>1 “ price,” H. *rtal, P. Wgf, 8- IJwSr, M., G. *ft*r, B. id .,</p>
+<p>Skr.</p>
+<p>Skr.</p>
+<p>O. Tjyf.</p>
+<p>In these instances the retains its place, and the 1EI either disappears altogether, or is changed into or is softened to</p>
+<p>In no case does the *1 prove stronger than the nor have I found any instances of its being preserved by hardening into m, as in *t- 3J. In this nexus the 3 universally becomes ^ , thus forming a mixed nexus, so that the is inevitably absorbed, or at best remains in its vowel form</p>
+<p>A few instances will sufllco: Skr.</p>
+<p>“ division,” H.</p>
+<p>P- 3e§W T. 8. f^fnT. Skr. 5SlT5r “ tiger,” H. «nW&gt; and so in all. Skr.3JR?|&lt;&lt;r “ passed,” H.tarRT, P.tarftW T , O .fata^T , G .^ jsj.</p>
+<p>« frog,” H. %Vf, B., O. id ., G. B3i (?). Skr. Skr.</p>
+<p>“ merchant,” H. %Tpft, %3TAt, SSTRTTt, M., G., B., O. id. Such words as</p>
+<p>“ raw flesh,” '£*1 “ thing,” *131 “relating to a cow,” do not occur in the modem languages, except as Tatsamas. In the old poets such forms as</p>
+<p>, however, are occasionally met with. (2.) T- This semivowel can both precede and follow. Thus we have the following combinations,</p>
+<p>^ ^ ; the first of which has been discussed above; also W and vjj, though the combina­ tion of with X does not to my knowledge take place.</p>
+<p>3 is usually treated as if the 3 were 3 , and the T is consequently assimilated. Instances are: Skr.<sup id="fnref:p365-1"><a class="footnote-ref" href="#fn:p365-1">62</a></sup> S. *J»J. ^ 3 is used, but rarely, in Q. and B., though the Tutsama is common ii&gt; both, and in M., 0. ^TM- Skr. ’qipir “ chewing,” Pr. xflfttf, H. ^T3*n&gt; P- ^WWT&gt; S. 5ET3“tjl, 0. ^ 3 3 , M. w m , B.</p>
+<p>O. ’SpRTC^E Eut in late Tadbhavas both letters are retained by splitting the nexus,' a s: Skr.</p>
+<p>“ festival,” Pr.</p>
+<p>H. XPC3, P. i d . In the rest as a Tatsama Tpf, but S. has a form ftfaj as well. Skr. U# “ former,” “ east,” Pr. U f , H. T j^ l, P. i d . In the rest as a Tatsauia t f * sf is not a very common nexus, and is generally treated as</p>
+<p>In late Tadbhavas initial 3 is split, &lt;3' becomes 3 , and the X is sometimes joined to the following consonant, just as we saw was the case with 3 (see § 83).</p>
+<p>Thus: Skr. 3[ff “ vow,” H. cSf^rf or</p>
+<p>In the rest Tatsama. In cases where the nexus is followed by a long vowel, the T is not joined to the following consonant, as in 3T3 “ marriage procession,” H.</p>
+<p>and so in all. 3*1 “ a cow-pen,” is in II. often pronounced and written 3T5f, also fM , and so in most languages.</p>
+<p>The 0.</p>
+<p>“ a pan-garden,” is also probably from the same word, in the general sense of " an inclosure.” Skr. &lt;fl3 “ sharp,” is only used as a Tatsama. It is unnecessary to go further into separate notice of 3 and Uf, as they have already been spoken of under 3 and</p>
+<p>The question that arises is, which is the strongest of the semivowels ? To this it may be replied, that 3 from being so constantly con­ founded with 3 becomes virtually the strongest; it would, how­ ever, be the weakest but one if it did not do so, as in the other direction it;would soften to 3 . 3 in like manner when hardened to 3 is, more tenacious than the two remaining semivowels, T and 31- These latter cannot harden or soften in any way, and</p>
+<p>3 5 3 hold therefore a middle place.</p>
+<p>The order of strength of the semivowels stands consequently as follows:</p>
+<p>(1.) ^ when regarded as</p>
+<p>(2.) H when regarded as 31.</p>
+<p>(5.) q when softened to ^3.</p>
+<p>when softened to</p>
+<p>Instances of number 5 in a weak nexus are rare, if they exist at all.</p>
+<p>Words like</p>
+<p>“ womb,”</p>
+<p>“ abundant,” might supply examples if they were in use.</p>
+<p>The mixed nexus illustrates what is meant, in such cases as f9[ = «ft, etc. When the two rtiembers of the nexus are of nearly equal strength, the problem is solved by splitting them asunder and inserting a vowel. § 91. S e m iv o w e l w it h S ib il a n t .—W ith the semivowel pre­ ceding, which is less frequent than the reverse order, we have with P the combinations ^ and Tf.</p>
+<p>On the analogy of the general treatment of the sibilants in Prakrit and the early Tadbhava period, we should expect to find both these kinds of nexus result in but this form does not generally, if ever, occur, q is so constantly regarded in the modem languages as that it necessarily introduces some confusion into the develop­ ment of those groups, whether of the mixed or weak nexus, in which it occurs. Of the early Tadbhava period perhaps the best example is— Skr. qigiq “ dragging,” H. ^T?*rT (kM ind), P.</p>
+<p>S. 3RSTIJ, G.</p>
+<p>b. grr^.o. qrrff^iT. In this case it would appear that the ’q had in the first in­ stance migrated into f , producing but that the cerebral nature of the sibilant had led to a change of the liquid T into which combining with ^ produced</p>
+<p>VOL. I. 3 5 4</p>
+<p>Put oven in this class of words there are found cases where the ^ changes to and absorbs the T, as—</p>
+<p>P. id., S. f w t , G.</p>
+<p>Skr.</p>
+<p>“ head, Pr. f%Wt and ^ h f, M. sflfa and Similar to the last instance but one is the following: Skr. fspzfitfltr “ taking out,” Pr. fsj^rar, but Pali</p>
+<p>(Mahftvanso, p. 26), II. fajffn-TCT and fspSRTW, P. fsf^ W T , f t g n w. f*rwran&gt; fw r a s u n , etc., S. f^TTCj, flfapqg, fWSRTTt^, G. t%^iT3o^,</p>
+<p>, M. fW Z tti, etc., B., O. not used. These words are extremely common.</p>
+<p>Of the two sets of forms that whose root ends in do and «T has been formed by carrying the process of 'F13'*TT a step further, and modulating the S into &lt;£ and vf, as in so many other cases (see Chap. TIL § 60); while that ending in is produced by the same process as ’€ ta , namely, by assimilating the r. In Sindhi the *1 of the other languages has been changed into T, in accordance with the usual custom of that language (see Chap. III. § 61).</p>
+<p>The derivation sometimes given from faWRT fails to satisfy the requirements of the case, as it does not account for the cognate forms in 5f, etc., though it may be urged that the two forms arc separate: that in being from while that in PT is from fW T O - Another case of assimilation of the is S. Wnj “ to rain,” Skr.</p>
+<p>but in this instance S. stands alone, as will be shown presently. Opposed to this is the rejection of the sibilant in— Skr.<sup id="fnref:p368-1"><a class="footnote-ref" href="#fn:p368-1">63</a></sup></p>
+<p>3 5 5</p>
+<p>In tiro late Tadbhava period this nexus is treated by splitting, being as usual changed to XT.</p>
+<p>Thus: ^Skr. cjtf “ the rains,” Pr.</p>
+<p>H. SfWT, sRXTTff.* ^T&lt;^T^rT “ to tain,” and so in all; P. ^TfT and</p>
+<p>Skr.^pfo “ mustard-plant, ”</p>
+<p>s.xrgf, G.^PCf%^, b . xrfiTr, o. gxffr. *ftfxTT-</p>
+<p>XT1? takes in modern times the meaning of “ year ” (just as we say, so many summers or so many winters), and then becomes H. &lt;sfXXTj P. id., so in B., 0 .; S. has</p>
+<p>In the others it occurs as a Tatsama only. II. has also a form in the sense of “ rain,” and ^X*§ among the rustics for “ year.” So also Q-. «TX% adv. “ yearly,” P. id., also ^fX^TXT! “ rainy season.”</p>
+<p>These forms arise from the change of ^ to *I&gt; and a similar case is II.</p>
+<p>“ to rejoice,” Skr.</p>
+<p>where, however, S. has 5fTXft for W X#f = Skr. An isolated case of absorption of X and change of ^ to is afforded by the early Tadbhava Skr. 3rP?TW a certain “coin” or “weight,” Pr. W f-ppjt, H.</p>
+<p>“ sixteen pans” (or 1280 kowrees), O.</p>
+<p>itlf, B. ^rngHT.</p>
+<p>The word does not seem to be in use in Western India. i f is treated like the more regular developments of that is to say, in the early period X is absorbed, in the later the two elements of the nexus are split; in the first instance anuswara occasionally replaces the lost X- Examples are—Of the earlier treatment: Skr. trni “ beside,” H. T R , P. i d . , 8. t n f , tfr^T (subst. = t*p |), G. i r t , m. This is the same process as that in ifftf = xfaf. " Skr.</p>
+<p>touching,” Pr. W f , (1) II. rhTJVTT and tfeUHT, M. G. TTOef, S., P. i d . — “ to stick in the mud,” etc.; (2) H. TRflRV, and in all the rest, P., 8. also w l = “ to hang.”</p>
+<p>Of the later treatment: Skr. -^rit “ touching,” H.</p>
+<p>tJTT*r&gt; V K * W t &gt; P. i d . , G. tTRTJ, M.</p>
+<p>etc. In the second of the two groups the aspirate tfi shows that an '81 has been rejected from the beginning of the word, and we are thus compelled to go back to the root W7, and not, as some would prefer, to the Skr. *Tnif “ a noose.” With the sibilant preceding there are many combinations, as,</p>
+<p>'Sfj</p>
+<p>*3- As far as the sibilants are concerned, they may all be treated under one head, there being no difference between them. Wj 'BTj *?l.—The last two are rare, and the former is more frequent as an initial. The disappears entirely; in no case leaving any sign of its having gone through the vowel stage:<sup id="fnref:p370-1"><a class="footnote-ref" href="#fn:p370-1">64</a></sup><sup id="fnref:p370-2"><a class="footnote-ref" href="#fn:p370-2">65</a></sup><sup id="fnref:p370-3"><a class="footnote-ref" href="#fn:p370-3">66</a></sup><sup id="fnref:p370-4"><a class="footnote-ref" href="#fn:p370-4">67</a></sup><sup id="fnref:p370-5"><a class="footnote-ref" href="#fn:p370-5">68</a></sup><sup id="fnref:p370-6"><a class="footnote-ref" href="#fn:p370-6">69</a></sup><sup id="fnref:p370-7"><a class="footnote-ref" href="#fn:p370-7">70</a></sup></p>
+<p>357 In tHIs last word the Panjabi is the only language which retains the palatal final vowel, probably softened from the M of the Skr. This has in Sindhi undergone a regular process which is not found in other examples. The M hardens into M, and the M passes into ?, as usual in Sindhi, and the two letters then coalesce into ?f.</p>
+<p>It has been suggested that the termina­ tion of the genitive case in Marathi, MT, Ml, etc., is derived from the termination of the Skr. genitive of nouns ending in -a; this is not improbable, and will bo discussed in its proper place when treating of the case-endings of nouns. sg, Mf.—-In the word</p>
+<p>“ beard,” which has been already quoted, the final M has altogether disappeared, and the If hardened into W, while the vowel has leapt over into the pre­ ceding syllable, thus resulting in Ml? and the like. In the majority of instances the M disappears and the If is changed to M, as in the following words Skr. M m “ July-August,” H. MIMM P. MTW, S. M m , M„ O., B. Tatsamn. Skr. M m “ hearing,” Pr.</p>
+<p>H. MMT, P. MUMT, S. IpTM, O. MfiuMT. Both elements are sometimes preserved by splitting, ii*-- Skr. MTM^l “ refuge," H. MTM77, and so in all. Skr. faM Brahman’s title, H. f«MT&gt; P- fiTOTT. S.</p>
+<p>in the rest ns a Tatsama. In a few words the rejection of M is compensated by anuswfira. Thus: Skr.<sup id="fnref:p371-1"><a class="footnote-ref" href="#fn:p371-1">71</a></sup> 358</p>
+<p>CHANGES OF COMPOTJND CONSONANTS.</p>
+<p>13T is a rare nexus; the commonest instance is 1TI3T “ praise,” II., P. ^TTlipTT, where, as usual with 31, it is treated by splitting.*</p>
+<p>Ha *3 -—In both those combinations the 3 generally disap­ pears, but its influence often suffices to change the following vowel into "3 or "3T ■ Examples:</p>
+<p>■&#36;i0r jjfflfc' Skr*</p>
+<p>V ^ (i father-in-law,</p>
+<p>€tfT T , S. W T t, M. ^PEPCT.O- i d.</p>
+<p>Skr. ^ 3 “ mother-in-law,” II. 5 ^ , I&gt;.</p>
+<p>b. irrcr, o. Skr.</p>
+<p>“ God,” H.</p>
+<p>, P. i d . ; more generally used as a Tntsairiu. Skr.</p>
+<p>“ Lord,” II. 3 1 &#36; (see Chap. III. § 63).</p>
+<p>Skr.</p>
+<p>“ sleeping,” II. ?fT3T (see Chap. III. § 52).</p>
+<p>Skr. ^3|i “ own,” “ akin,” H. *PTT, P. ^njT, S. *pft, M. 5fI3T, r “ mimicry,” H. *rf*L P. i d . , S. HT3, M., G. H t3. § J»2. f is found only in the weak nexus, because if it enters into the mixed nexus it merely aspirates the strong letter, and docs nptdretain any separate existence. Tn IBpskrit the t| precedes the nasal in some instances; in this case it is in Prakrit and the modems placed after the nasal. Prakrit instances are 331ft, WHM- for 3f|? &gt; 3rj|. Tho principal modern example is— Skr. f%rjr “ mark” Pr.</p>
+<p>H. ftp fT . P. f 3 f 3 , a In all these languages the inversion takes place, except in P. and S., where the nexus is split.</p>
+<p>The Prakrit form is peculiar, and does not occur in modern times.</p>
+<p>359 When combined with the semi vowels II or the latter take their respective consonantal forms and W, and a mixed nexus thus arises in which the f merely aspirates the strong letter. Thus: Skr. JJU “ secret,” Pr. jp ifr</p>
+<p>M. *J3f„ S. T^ft. O. Vpl, P. Skr.</p>
+<p>“ outer,” Pr.</p>
+<p>“ without,'’</p>
+<p>Iff?!, ^T?ff, id. Skr. f5T|TT “ tongue,” Pr. 5fV?T, H. affil, and so in all. Skr. fcfgWT “ agitated,” Pr. %S*p5ft, H. ^ and 55 are generally preserved, as they occur only in a tow Tatsamas, as the proper name now written § 93. To close this portion of the work, it remains only to offer some observations as to the relative strength, as tested by their tenacity in resisting absorption, of the weak letters. First of all come the nasals, which are very seldom, ifcjgyer, assimilated, and may be classed in order of strength t ^ p : *T, TTf, »r. The other two nasals, T and are always tf^ ^ .Ja s anusw&amp;ra, and do not occur in the weak nexus. Tho question between the semivowels and sibilants mjjjpro difficult to decide.</p>
+<p>On the one hand the latter f|)g!raHfc vanish into 5, while on the other, when preceding^ P they absorb those lotters, as they do also T in such wards' as and others.</p>
+<p>The total disappearance of a sibilant from a weak nexus is rare and exceptional, they seldom get further than the change to ’5, so that perhaps upon the whole it may be said that the sibilants are more tenacious than the semivowels, inasmuch as they never, like the latter, entirely 3 0 0</p>
+<p>TJius the whole of the weak ^letters, as arranged in order of strength, would stand as follows:</p>
+<p>First, the nasals HJ.</p>
+<p>Second, the sibilants 'll, 1 , &lt;S|, and t?</p>
+<p>(these are equaRnu-ing themselves).</p>
+<p>^T, when equivalent to</p>
+<p>Third, the semivowels ^ * when softened to ‘'3. As regards the modem languages, there is little or no differ­ ence between them in this respect. In all of them early Tadbhavas are prone to absorption, late Tadbhavas to retention of both letters by splitting. Thus, we have on the one hand</p>
+<p>^ the other and ^TT.W. Words of /ho latter tyjjc- are frequent in literature from its earliest period, but it must hemembored that the earliest works in modem litera­ ture trJbontemporaneims with the rise of the modem Tadbhava P ^ y &amp; nd that the older words which ^exhibit the Prakrit sJ®t^ ^ absorPtion. were in .aU probability, if not certainly, iurii-. in the mouths oFtho people all the whikQ</p>
+<p><em>Scan pages 292–374 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Comparative_Grammar_of_the_Modern_Aryan_Langu.../nid=242765">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p292-1">
+<p>Caldwell’s Dravidian Grammar, p. 139.&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-1">
+<p>P. 60, ed. Sweet, Early English Text Society, 1871.&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-1">
+<p>Portions,of'thia section on the strong nexus appeared in the Journal of the Royal Asiatic Society, vol. v. p. H9.</p>
+<p>Having, however, been led by tether research, to modify some of the views which I expressed in that article (wri. sen in 1868), I have had to remodel a great part of it, so that the actual reprint includes very little more than the examples.&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-1">
+<p>He attacked, raising- sword in hand”; 2nd, *37 [Skt.] (but only used for the horn of the rhinoceros, for which also TfSf is used); 3rd,</p>
+<p>(kharag); 4tli,</p>
+<p>(khdnd).</p>
+<p>M. 1st, W Z (rare)2rld, T O ; 3rd, W gT -</p>
+<p>P- deest, S.</p>
+<p>deriv.&#160;<a class="footnote-backref" href="#fnref:p299-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-2">
+<p>swordsman.”1&#160;<a class="footnote-backref" href="#fnref:p299-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-3">
+<p>The forms Idt 2 and the like are probably connected with</p>
+<p>We cannot consider them as derived from&#160;<a class="footnote-backref" href="#fnref:p299-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-1">
+<p>boiled rice,” P. [Skt.] £,&#160;<a class="footnote-backref" href="#fnref:p300-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-2">
+<p>expressed sugar-cane.”&#160;<a class="footnote-backref" href="#fnref:p300-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-3">
+<p>Erroneously in all the dictionaries as a kidney-bean, which it in no way resembles; it is a sort of millet. difference.” B T R saptan, (oxyton e),1 “ seven,” Pr. B r f t , H . BT?f&gt; M . and G . BTfT&gt; B . and 0 . B T d (pronounced shSto), S . HrT, P . B t T- B . and M . also T atsam a, but rarely used.&#160;<a class="footnote-backref" href="#fnref:p300-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-1">
+<p>But see Bopp, Vgl. Acc. System, p. 45, [Skt.] 29; the modern languages appear to have treated it as paroxy tone.&#160;<a class="footnote-backref" href="#fnref:p301-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-1">
+<p>Seventy-one.”&#160;<a class="footnote-backref" href="#fnref:p302-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-2">
+<p>Seventy-two.” Skr. TJefiBTTfrf: ekasaptatih. ^ i g T n ; iff + hattar.</p>
+<p>B ? t [Skt.] bahattar, and so on. P W f B T ekd + hattar.</p>
+<p>B 7f xlT M hattar, etc.</p>
+<p>ik + oter.</p>
+<p>B tiftB T bohoter, etc. T[3nifrlfT eka +- hatari.</p>
+<p>sfT S B ft bbohatari, etc.</p>
+<p>ik + hattar.</p>
+<p>B frT T bahattar, etc. TjqfiTrf^ ek -f attar.</p>
+<p>BT^It PC bdhdttar, etc. TjefiWtfk; eka-stori.</p>
+<p>B T B ftft bdstori, etc. f R T R H sarsath. B tffv P C sathattar. UETrnSra satsath. BSlRvfT satydhattar. M. BOR'S satsasht. B lf le f sadseth. R fa ftR T sttater.&#160;<a class="footnote-backref" href="#fnref:p302-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-1">
+<p>Bengalis and Oriyas pronounce the R as sh, so that sMtdis would be perhaps a better transliteration, and so throughout the series.&#160;<a class="footnote-backref" href="#fnref:p303-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-2">
+<p>or Biw fsni-</p>
+<p>[Skt.] I. *TrT° satta-, in the words “ seventy,” “ seventieth.” BTr?° sOt-, in the words “ seven,” “ seventh.”&#160;<a class="footnote-backref" href="#fnref:p303-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-1">
+<p>satd-, in the words “ twenty-seven,” “ fifty-seven,” “ eighty-seven,”&#160;<a class="footnote-backref" href="#fnref:p304-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-1">
+<p>bracelet,” Pr.</p>
+<p>P., G., M[. ^THTT, 8. , B. wfar*T, o. id. Skr. W f T " l e g , ” Pr. id., H . * r f a , P., S.</p>
+<p>G., M. W</p>
+<p>, B . w M O. Tatsama.&#160;<a class="footnote-backref" href="#fnref:p310-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p312-1">
+<p>a pot ” ; there would naturally be a desire to assimilate the two words, which would lead to the retention&#160;<a class="footnote-backref" href="#fnref:p312-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-1">
+<p>a hole,” H .lf a , P.&#160;<a class="footnote-backref" href="#fnref:p313-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-1">
+<p>For our present purpose 3f must be regarded as equivalent to 3U.&#160;<a class="footnote-backref" href="#fnref:p314-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p316-1">
+<p>doubling the 51 • (2.) Rejection of 51, change of</p>
+<p>to T!​[, and doubling it. 1I df</p>
+<p>t d t</p>
+<p>t thi&#160;<a class="footnote-backref" href="#fnref:p316-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-1">
+<p>shoulder,” Pr.</p>
+<p>M. *lt£T.</p>
+<p>Skr. W</p>
+<p>X “ pond,” Pr.</p>
+<p>B. q^T.&#160;<a class="footnote-backref" href="#fnref:p320-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-1">
+<p>eye,” Pr.</p>
+<p>. H. 'q fa , P.</p>
+<p>B., O. -wf^T, Kashmiri W -&#160;<a class="footnote-backref" href="#fnref:p323-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-2">
+<p>milk,” Pr.</p>
+<p>, and so in all.</p>
+<p>Skr.&#160;<a class="footnote-backref" href="#fnref:p323-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-1">
+<p>Thus:—</p>
+<p>H . fT O , G. id., P. [Skt.] S- Skr. fTrT “ hand,” Pr. and B.</p>
+<p>with their usual disregard of aspiration.</p>
+<p>O. also Skr.&#160;<a class="footnote-backref" href="#fnref:p327-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-2">
+<p>elephant,” Pr.</p>
+<p>H. fT a ff, S., G. id., P. O .fTrTt Skr. V W K “ stone,” Pr.</p>
+<p>H . tftVPC. P., M., G. id., S. W * * , O. tro r, [Skt.] w Skr.&#160;<a class="footnote-backref" href="#fnref:p327-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-3">
+<p>book,” H. x fftft, and so in all.&#160;<a class="footnote-backref" href="#fnref:p327-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-4">
+<p>head,” Pr. THW#. H.&#160;<a class="footnote-backref" href="#fnref:p327-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-5">
+<p>forehead,” M., G., B. id., Skr. S. * E fr, P.</p>
+<p>O. W T -</p>
+<p>H. V fa, W T ^ T , 'SjH, P-, G. id., S. *j»J. Skr. W H “ post,” Pr. The Pr. form is, however, common in all. Skr. [Skt.] “ teat,” H.</p>
+<p>, P. [Skt.] S.</p>
+<p>G. [Skt.] M. Vf^T, O., B. S R. The word w t “ woman,” undergoes so many changes that it will be well to give them all in detail: Skr.&#160;<a class="footnote-backref" href="#fnref:p327-5" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-6">
+<p>woman,” Pr.</p>
+<p>Sauraseni (Var. xii. 22),&#160;<a class="footnote-backref" href="#fnref:p327-6" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-1">
+<p>Thus: Skr. [Skt.] “ an inclosure,” II., P. ifer “ a hedge,” M. if O. [Skt.] and 5P3T, B.</p>
+<p>Skr.&#160;<a class="footnote-backref" href="#fnref:p330-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-2">
+<p>leprosy,” H. cfitf ( k o r h ) , P. i d . and ip n f , 8.</p>
+<p>and</p>
+<p>M. i d . , 0.</p>
+<p>B- g»fs- Skr. Tfg “ angry,” H.&#160;<a class="footnote-backref" href="#fnref:p330-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-3">
+<p>harsh.” This rule also accounts for such forms as</p>
+<p>, from ^rfsfafiT &gt; see [Skt.] 59, example 3.</p>
+<p>In this case the process has begun in Sanskrit, in which there is the form One of the few Prakrit instances is the root ^T, quoted above, which, though it frequently takes the form [Skt.] , yet does more&#160;<a class="footnote-backref" href="#fnref:p330-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-1">
+<p>Skr. 'Srfq, “ flame,” H. 'SSffa, and so in all except S. and P. Skr.Hjife “ crab,” I'r.</p>
+<p>O.,B. qrfejrgT- (The nasal reminds us of Lat. c a n c e r . )</p>
+<p>and gjcjrft, P. id., S. eJifgrft, Skr.&#160;<a class="footnote-backref" href="#fnref:p332-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-2">
+<p>cucumber,” H.</p>
+<p>O. SRTcjFfft, B. id. Skr. 3RTr&lt;J “ rag,” Pr.</p>
+<p>(?), H. qimjT “ cloth,” sometimes ^i"PTYT, P. ^TCRT, 8. qrrtf^t, G., M. qmr?, O., B. id. Skr.&#160;<a class="footnote-backref" href="#fnref:p332-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-3">
+<p>cotton,” Pr. tfiTHTS, H. W R?, P., S. cfiPTf, M., G. grrro, o. w , b . ^rqpFf.</p>
+<p>“camplior,” H. ifiUT, P., S., G. id., M. SRTg^, 0.,B. t*tnr. Skr.&#160;<a class="footnote-backref" href="#fnref:p332-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-1">
+<p>In the sense of “ the parting down the middle of the hair ” in women. e j Skr. PPTf “ a country,” H. p p p i or P T W I , and so in all. Skr. PPn vfV “ a drain,” H. PPT5TT, P., G. id., M. p y u rra ft&#160;<a class="footnote-backref" href="#fnref:p333-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-1">
+<p>sugar,” M.</p>
+<p>Skr. *p=T “ a l l,” S. * T H. Skr. apf ditch,” S. Skr.&#160;<a class="footnote-backref" href="#fnref:p336-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-2">
+<p>d r a g g i n g ,” S. W</p>
+<p>C J , T ^ P T. In S., even where the X is not elided, this process occa­ sionally occurs, as in</p>
+<p>and&#160;<a class="footnote-backref" href="#fnref:p336-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-3">
+<p>a festival,” Skr. tJ^*I,H.</p>
+<p>vV “ a bud,” Skr.</p>
+<p>where the</p>
+<p>has first been changed into T! &gt; which then exercises its aspirating influence. the first consonant.&#160;<a class="footnote-backref" href="#fnref:p336-3" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p337-1">
+<p>Article on Sinuhi in Journal D. M. G., vol. iv .,p . 710.&#160;<a class="footnote-backref" href="#fnref:p337-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p338-1">
+<p>to kindle,” H. [Skt.] (for B5TRT) P. BPSPOTb S. B T T f •</p>
+<p>Skr.&#160;<a class="footnote-backref" href="#fnref:p338-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p338-2">
+<p>fever,” S. BX- The forms Sl^TBT and [Skt.] are also, however, in common use in all the languages.&#160;<a class="footnote-backref" href="#fnref:p338-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-1">
+<p>+ TET= 7T + 3f = [Skt.] +</p>
+<p>T-T-2 In the combination TSf + W it would be contrary to the spirit&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-2">
+<p>Tf is regularly pronounced as 31 in B. and 0., and Skr. words containing [Skt.] are written with 3f in H., P., M., etc.; as they are also in most Prakrits and in Pali.&#160;<a class="footnote-backref" href="#fnref:p340-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-3">
+<p>The rejection of the first letter of the nexus is sometimes compensated for by a long rowel, as in</p>
+<p>; and sometimes not, as in TJxf =&#160;<a class="footnote-backref" href="#fnref:p340-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-1">
+<p>and so in all. Skr. fstctf “ always,” Pa. f* f ^ , Pr- f W - Skr. R fq “ death,” Pa., Pr. f * P [Skt.] Old H. Skr. U3} “ done,” Pa., Pr. fq fR , Pa. also Skr. fTTWT “ false,” Pa., Pr. f v ^ T , Old H., B. fR ^ T , 0. Skr.&#160;<a class="footnote-backref" href="#fnref:p341-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-2">
+<p>road,” Pr. T W f. Skr.&#160;<a class="footnote-backref" href="#fnref:p341-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-3">
+<p>proper,” Pr. q ^ f. Skr. q jR “ to-day,” Pa., Pr. [Skt.] H., M., G. q p if, B. W f^ fi O. id., P. qpST, S. "-qgj.</p>
+<p>In this word the i must be taken as a trace of the in which case the semivowel is doubly represented. Skr. R&lt;q “ wine,” Pa., Pr. SP35TT- Skr. f=T?n “ knowledge,” Pa., Pr. fq W T , S. 1 w r. Skr. fq q p t; “ lightning,” Pa. f q S p f T , Pr.</p>
+<p>H., P., and B. f q g js f t. M. id. and c ffa . G. f q q i a ^ , 0 . f q q ijf t, S. f q q. Skr. Rt2J “ middle,” Pa., Pr. R3?T, H. R ^ J,</p>
+<p>etc-. 8. etc., P. B ?f, M. [Skt.] B. id., O. R f ^ - Skr. t q H “ reflection,” Pa., Pr. 3JTB, H. in composition RRfJTTCT “ to understand,” and so in all. Skr. q s s n “ barre.u woman,” Pa., Pr. q ’SfJI, B. BT^TT. M. q t y . Oq f a p f t . 8. q fS f, Marwari&#160;<a class="footnote-backref" href="#fnref:p341-3" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-1">
+<p>^ T g + r t t , and subsequently g R &gt; *ilR &gt; giving Pr. g R i , W R &gt; and H . g ^ T , gW ; and 3 R i or ^ R -&#160;<a class="footnote-backref" href="#fnref:p345-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-2">
+<p>The usual root is *rr “ to blow,” hut we may assume a root e fR intermediate between ^TT “ to blow," and T R “ to be fragrant.”&#160;<a class="footnote-backref" href="#fnref:p345-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-1">
+<p>Examples:</p>
+<p>Y+7T Skr. ofipfiT “ catting',” Pr.</p>
+<p>, H. [Skt.] &lt;i«n&gt; P- SfTOT, 0.</p>
+<p>(rare). Skr. Eflfa “ road,” H. [Skt.] and</p>
+<p>in all. Skr.&#160;<a class="footnote-backref" href="#fnref:p347-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-2">
+<p>a quail,” Pr.</p>
+<p>. P- id., B„ O. id., 8. Skr. J fffp n “ earth,” H. fflf!', TTft, P. i d . , G. THTt,</p>
+<p>0. i d . , but M. TRTcft- Skr. ’ETtpS “ fourth,” B. =qt3T, 0.</p>
+<p>i ‘be rest have Ef, see below. This nexus generally drops the r without cerebralizing the dental: Skr.&#160;<a class="footnote-backref" href="#fnref:p347-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-3">
+<p>cowrie,” H.</p>
+<p>see [Skt.] 52 (2).&#160;<a class="footnote-backref" href="#fnref:p347-3" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p350-1">
+<p>chintz,” M. i d . , S.</p>
+<p>G. g ffj. Skr. ‘JZ “ to break,” H. «JZ»TT&gt; and so in all, except M. rnjqf. Skr. [Skt.] “ cloth” (already in Skr. t(g,</p>
+<p>H. TfTZ. tTgl-</p>
+<p>etc., a lrihge group of words, and so in all. Skr. *i^ft “ goer” (fem.), H. *TPZt “ cart,” M., O., B. i d . , G. ^TTSf , P. si^t, s. nrrst-&#160;<a class="footnote-backref" href="#fnref:p350-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-1">
+<p>is found in Skr. in the sense of “ a village,” where it is evidently a dialectic or Prakritized form of [Skt.] *r. s Thus, the tract of country round the temple of Jagannath at Puri is known as</p>
+<p>vulgo P u r m t a m Khetar, or Siri Khetar.&#160;<a class="footnote-backref" href="#fnref:p352-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-1">
+<p>Skr. fipgf “ penis,” Pr. f F p r ^ . j the modern languages. Skr. gnuj “ K rishna,” Pr. efiTtft. H. q R * f. (See [Skt.] 43.) Skr.</p>
+<p>Cifj “ Vishnu,” Pr.</p>
+<p>. As a Tatsam a in moderns. B. O. id., M. f=rg*Sf. Skr. xj tty “ warm,” Pr. T3TIft. M. ST*?, S.&#160;<a class="footnote-backref" href="#fnref:p361-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-2">
+<p>thirst.” Skr. g n jf “ thirsty,” Pr. [Skt.] O ft. H.</p>
+<p>P- fiT?T, S- f e f , M. B fR. Skr. WI*I “ bathing,” Pr. XffTtj, H. *fTWT, P- ''CT^WT, G. ^ M. id. and W lf W • Skr. ^ r r t “ daughter-in-law,” Pr. ^fftrgT , M. W«T- Skr. [Skt.] f “ friendship,” Pr.</p>
+<p>, H. [Skt.] f, P. id. Skr. [Skt.] “ oily,” Pr. f ^ f W f • Skr.&#160;<a class="footnote-backref" href="#fnref:p361-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-3">
+<p>remembering,” Pr.</p>
+<p>G -W T q f- Skr. [Skt.] “ memory,” H.</p>
+<p>P. id., S. Skr.&#160;<a class="footnote-backref" href="#fnref:p361-3" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-4">
+<p>surprise,” P. fS fF jpS f. Skr.^ftiSg “ hot season,” P r .f j l ^ f t , Old H.</p>
+<p>, M. T f to .f 1!*2? -&#160;<a class="footnote-backref" href="#fnref:p361-4" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-5">
+<p>hot season,” Pr. ^ f t , M. ■■gyffifc'-1 Skr. Skr. t} ^ l “ eyelash,” Pr. TPR?&gt;.&#160;<a class="footnote-backref" href="#fnref:p361-5" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-6">
+<p>With the secondary senses of qualmishness, caused by heat of stomach, or of sm ilin g and inflammation from a bite or sting; also of fr u its ripening fro m h ail, etc.&#160;<a class="footnote-backref" href="#fnref:p361-6" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-1">
+<p>alb” Pr. * f t , Old H.</p>
+<p>P. SW,&#160;<a class="footnote-backref" href="#fnref:p365-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-1">
+<p>November-December,” O. STR’jfHh</p>
+<p>volgo</p>
+<p>(for P. and S. here characteristically change the ^ into f • ssjp!:</p>
+<p>iff '&#160;<a class="footnote-backref" href="#fnref:p368-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-1">
+<p>Skr. T O “ black,” H. W T f l , P. 1^ Skr. WTTP5T “ swarthy,” H.</p>
+<p>(sec [Skt.] 65), B. 'jpnRTT. Skr. ^rrar or ^rr^r “ brother-in-law,” H. ITvTT. P. [Skt.] S., G. BTwft. G. also *TT35Y, M. ^T3oT, B. ^</p>
+<p>1, O. Tatsama. Skr.&#160;<a class="footnote-backref" href="#fnref:p370-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-2">
+<p>wife’s sister’s husband,” H.</p>
+<p>P. i d . , S. &#36; 2 , G. VT5. M i d . , and «TL’ Skr. T O W&#160;<a class="footnote-backref" href="#fnref:p370-2" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-3">
+<p>Iioar-frost,” “ dew,” H.&#160;<a class="footnote-backref" href="#fnref:p370-3" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-4">
+<p>dew,” P., G. id., B. Skr. xffqjj J</p>
+<p>M. Tatsama, B.</p>
+<p>O. TJXf. Skr.&#160;<a class="footnote-backref" href="#fnref:p370-4" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-5">
+<p>bell-metal,”2 H.</p>
+<p>P- ^ ii# , S. ^ f t , G. cfiTH, M. SfiTB, B. [Skt.] O. i d.&#160;<a class="footnote-backref" href="#fnref:p370-5" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-6">
+<p>This is the only way I can think of for putting the Panjabi word into Devanagari. B with a little loop at the bottom, meant to represent if, is the-regular way of writing’ sk in the Gurmukhi character.&#160;<a class="footnote-backref" href="#fnref:p370-6" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-7">
+<p>Not " brass,” as stated in some dictionaries; it is, I believe, a compound of brass and tin.&#160;<a class="footnote-backref" href="#fnref:p370-7" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-1">
+<p>tear,” Pr.</p>
+<p>H. [Skt.] P. M?l, O.MfM, S.</p>
+<p>where the palatal sibilant has changed into the media of its organ in P-, O., [Skt.] S. It is unnecessary to give examples of M, as they MIow the same rule.</p>
+<p>lUi,&#160;<a class="footnote-backref" href="#fnref:p371-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="changes-of-single-consonants.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. CHANGES OF SINGLE CONSONANTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. CHANGES OF SINGLE CONSONANTS
+</div>
+</div>
+</a>
+<a href="../lib-ic-243216-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
