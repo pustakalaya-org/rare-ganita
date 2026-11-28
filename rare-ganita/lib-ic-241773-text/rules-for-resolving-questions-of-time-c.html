@@ -1,0 +1,615 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-241773-text/rules-for-resolving-questions-of-time-c.html">
+<link rel="prev" href="description-of-the-surya-siddhanta.html">
+<link rel="next" href="calculation-of-lunar-eclipses.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. Rules for resolving questions of Time, &c. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-rules-for-resolving-questions-of-time-c" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. Rules for resolving questions of Time, &c.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu Astronomy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aryan-migrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Aryan Migrations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="early-hindu-periods.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Early Hindu periods
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hindu-ecliptic.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Hindu Ecliptic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rishis.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Rishis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="soma-early-hindu-astronomers-and-observations.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Soma Early Hindu Astronomers and Observations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="period-from-brahminical-restoration-to-brahmagupta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Period from Brahminical Restoration to Brahmagupta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="solar-months.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Solar Months
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="description-of-the-surya-siddhanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Description of the Surya Siddhanta
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. Rules for resolving questions of Time, &c.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="rules-for-resolving-questions-of-time-c.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. Rules for resolving questions of Time, &c.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-rules-for-resolving-questions-of-time-c" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 Rules for resolving questions of Time, &amp;c.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="calculation-of-lunar-eclipses.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Calculation of Lunar Eclipses
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-conjunctions-of-the-planets-called-graha-yuti.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. On conjunctions of the Planets called Graha-Yuti
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-astrological-interpretations.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XI. ASTROLOGICAL INTERPRETATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-rules-for-resolving-questions-of-time-c" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 Rules for resolving questions of Time, &amp;c.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-rules-for-resolving-questions-of-time-c">Chapter 9: Rules for resolving questions of Time, &amp;c.<a class="headerlink" href="#chapter-9-rules-for-resolving-questions-of-time-c" title="Permanent link">&para;</a></h1>
+<h2 id="91-rules-for-resolving-questions-of-time-c">9.1 Rules for resolving questions of Time, &amp;c.<a class="headerlink" href="#91-rules-for-resolving-questions-of-time-c" title="Permanent link">&para;</a></h2>
+<p>periods of the same three signs at the equator, and the remainders "ill be the rising periods in Pranas at the given place. J'or the next three signs, their Chara-Khandas are added in a inverse order to the corresponding rising periods at the equator, and Ibe sums will be the rising periods of these signs at the place. the rising periods of the six signs thus found, taken in an inverse order, answer for the remaining six. fo make the subject more easily understood, let us assume the latitude of the place to be 22° 30" north, then the ascensional differences D,, Da and D3 are 297', 541’ and G42'. Ihe Chara-Khandas are, therefore, 297', 244' and 101', either minutes of arc or pranas of tim e; and the accompanying table shows the rising periods of the twelve signs at the equator, and at places whose latitude is 22° 30', together with the ascensional differences, respectively</p>
+<p>A sc e n sio n a l</p>
+<p>T im e s oi‘ ris in g d ifferen c e s in</p>
+<p>T im e s of ris in g a t th o e q u a to r s id e re a l tim e in s id e re a l tim e in s id e re a l a t p la c e s in a t p la c e s 22 tim e.</p>
+<p>n o r th la titu d e n o r th la titu d e.</p>
+<p>22J°.</p>
+<p>Aries<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">1</a></sup><sup id="fnref:p293-2"><a class="footnote-ref" href="#fn:p293-2">2</a></sup> ^ 1 ^ ''L ag n a, or Horoscope; the point just setting is the Asta-Lagna; and the point on the meridian, the culminating point of the ecliptic, is called the Madliyama-Lagna. The Udaya-Lagna is tfee point on which depends the-casting of a nativity, or the construction of a scheme of the heavens, at the time of a birth. It is of much importance for finding the Nonagesima point, and toi other purposes in the Hindu method of calculating eclipses. The operations on which rules (4.5), (46) and (47) of this, third Chapter of the Surya Siddhanta, depend, are founded upon the foregoing rules relating to the rising periods of the signs, at a given place. Rule (45).</p>
+<p>From the sun’s longitude ascertained at a given time, find the Bhukta and Bhogya times in Pranas.</p>
+<p>(Multiply the numbers of the Bhukta and Bhogya degrees (of the sign in which the sun is at the time) by the rising period of that sign, and divide the product by 30.</p>
+<p>Rules (46), (47).</p>
+<p>From the given time in Pranas subtract the Bhogya time in Pranas, and the rising periods of the nest signs (as long as possible, till a sign is arrived at whose rising period can no longer be subtracted; this sign is called the Asuddha sign or the sign incapable of subtraction).</p>
+<p>Multiply the remainder, that is found, by 30, and divide the product by the Asuddha rising period; add the quotient, in degrees, to the preceding signs reckoned from Aries. The result will be the place of the horoscope at the eastern horizon.</p>
+<p>If the time at the end of which the horoscope is to be found be given before sunrise, then take the Bhukta time and.the rising periods of the signs preceding that which is occupied by the sun, in a contrary order from the given time.</p>
+<p>Multiply the remainder by 30, and divide the product by the Asuddha rising period.</p>
+<p>Subtract the quotient in degrees from the signs; the remainder will be the place of the horoscope at the eastern horizon. llie following is an example of the method of calculating the horoscope in accordance with these rules:— Suppose the latitude of the place to be 22° 30', which is about 5' f^outh of the ancient city of Dliar, in Malwa, and 41' south of Ojein, for one of which places the table of the risings of the signs given above may have been intended; and let the sun’s place at a given tllne&gt; sa}' 5 hours 15 minutes reckoned from sunrise, be eight signs -0 , supposed to be calculated from tables, or rules of the Second Chapter for the given day and hour. Then, his place would be 20° in the sign Sagittarius, and would di ide that sign in the proportion of two to one. These parts are named in the rules the Bhukta and Bhogya degrees, and the rising poiiod of Sagittarius, from the table is 2033 Pranas, which, divided, 111 the proportion of two to one, gives 1,358&#36; Pranas and 679&#36; Pranas fin. Bhukta and Bhogya times. 7h&gt;w the given time from sunrise being 5 hours 15 minutes, or 18,900 seconds, and expressed in Indian form, we have—</p>
+<p>P ra n a s. 1 he given time from sunrise</p>
+<p>= 4,725 Subtracting from this the Bhogya tim e..</p>
+<p>679&#36;<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">3</a></sup><sup id="fnref:p295-2"><a class="footnote-ref" href="#fn:p295-2">4</a></sup> Or the Lagna is = 12° 15' 1" from the beginning of Pisces, or 173 45' from the Equinox. The calculation from the Lagna, or Horoscope, was of great importance in the Hindu theory of a solar eclipse; it was used also in the rules of computing the conjunctions of planets, and in those of their heliacal risings and settings.</p>
+<p>It is also obvious that the nonagesimal point of the ecliptic, which is at a distance of 90°, measured on that circle from the. point of it which is the momentary horoscope, is at once found when the Lagna is known.</p>
+<p>The Azimuth of the nonagesimal point, is likewise found at once from the amplitude of the Lagna, by the addition or subtraction of 90° measured on the horizon, all involving less labour than the more complex rules given in our works on Astronomy of about 150 years ago. The time being given, as assumed in the preceding rules, and the. pltice of the sun being found for that time, rule (48) indicates the method of finding the Madhya-Lagna, or the point of the ecliptic then on the meridian, ?.e., the point commonly called the culminating point of the ecliptic. First, the hour angle from noon is to be found and its equivalent in Pranas of equatorial tim e; and the rising periods of the signs, with their Bhukta and Bhogya time, corresponding to this horary angle, are to be estimated by a method similar to that employed lor the horoscope.</p>
+<p>Then the arc of the ecliptic in signs, degrees, etc., indicated by this estimated time, is to be added to the place of the sun, or subtracted from it, as the case may be, for times before or after noon.</p>
+<p>The result of this process gives the place of the cul­ minating point, of the ecliptic. Rule (49) is a converse rule to that for finding the Lagna.</p>
+<p>'I he object, is to find the time from sunrise, when the place of the hero­ scope and that of the sun are assumed to be known. The text of the rule is : “ Find the Bhogya time in Pranas of the less (longitude), and the Bhukta times of the gi'eater, add together these times and the rising periods of the intermediate signs (*.«., between the two given longitudes, or places of the sun and the horoscope) and you will find the time.” Rule (50) states the various cases that may occur in the foregoing rule. “ When the given place of the horoscope is less than that of the sun, the time will be before sunrise ; but when it is greater, the time will be after sunrise.</p>
+<p>And when the given place of the horoscope i&gt; greater than that of the sun, increased by sis signs, the time found from the place of the horoscope and that of the sun added to six signs, will be after sunset.” Rule (50) which determines the time for sunrise (when the place of the sun, and that of any point of the ecliptic just rising on the eastern horizon, are both given), reckoned from either equinox, is in a great measure applicable to the risings of the five planets, whose latitudes are generally small, and which may have their places at any degree of longitude.</p>
+<p>C H A P T E R IV.</p>
+<p>ON TH E HINDU</p>
+<p>METHOD OF CALCU LATIN G TH E OCCURRENCE OF</p>
+<p>T H E ECLIPSES OF TH E MOON. The day on which a Lunar Eclipse will happen is to be found by comparing the places (or longitudes) of the moon and her node on the day of the moon’s opposition with the sun, when it is presumed the eclipse will take place, and if at the moment of the opposition the difference of the longitudes of the moon and her node be within about degrees, there will be an eclipse. In Chapter IV. the sun’s mean diameter is assumed = G,500 Yojanas, and the moon’s mean diameter is assumed — 480 Aojanas. On account of the variable distances of the sun and the moon, their apparent diameters are greater when, near than when more remote, and a correction is applied on the hypothesis that the apparent magnitudes vary with the daily motions, which also are in the inei&amp;e ratio of the distances. The mean daily motions of the sun and the moon are found by dividing the revolutions made by each in a Maha-Tuga by the number of days in the same Yuga, taken from Table 1. of Chapter I. of the Siddhanta.</p>
+<p>4,320,000 Thus, the mean daily motion of the sun = ^ 577^ 7^</p>
+<p>8’ tbla reduced to minutes — 59‘13(J16', and</p>
+<p>57,753,330</p>
+<p>The mean daily motion of the moon == The daily motions of the sun and moon on the day of the eclipse ftrtj1 culled idioit (1116 dally Rub* (-2) is that. •• The diameters of the sun and moon multiplied by their true diurnal motion:, and divided by the mean diurnal motions, bceomu tip S|»lmf t or rectified diameters/’ If n and v- be taken to denote the true diurnal motions of the sun and moon in m inutes on the day of the eclipse, then</p>
+<p>The sun’s rectified diameter = m all(f on- loo to</p>
+<p>The moon’s rectified diameter —</p>
+<p>190-o6 Rule (3).</p>
+<p>“ The rectified diameter of the sun multiplied by his revolutions (in a Maha-Yuga) and divided by the moon’s revolutions in that Y. uga, or multiplied by the periphery of the moon’s orbit and divided by that of the sun, becomes the diameter of the sun at the moon’s orbit.” Hence, after reduction of the large numbers here employed, The diameter of the sun at the moon’s orbit =</p>
+<p>Yojanas</p>
+<p>— 8-222X ff • The circumference of the moon’s orbit is reckoned to be 324,000 Yojanas, and the number of minutes of arc in the same circum­ ference being 21,600.</p>
+<p>Therefore, Id Yojanas correspond with one m inute of arc, and the above diameter of the sun, divided by 15, gives Thd apparent diameter of the sun’s disc in minutes of arc</p>
+<p>= •54813X&lt;r The mean apparent diameter of the sun's disc</p>
+<p>= -548X3 X 59-13616 = 32-3943' nearly. The rectified diameter of the moon, divided by 15, gives The apparent diameter of the moon’s disc in minutes</p>
+<p>- nearly = -04048X /*■</p>
+<p>790-ot) X lo And the mean apparent diargeter of the disc _ mjmites.</p>
+<p>of the moon ) For the diameter of a section of the earth’s shadow at i lie moon is found by rules (4) and (5). “ Multiply the true diurnal motion of the moon by the earth’s diameter, and divide the product by her "lean diurnal motion ; the quantity obtained is called the Snchi."</p>
+<p>'I hr rat Ill’s diameter is estimated to be 1600 Yojanas.</p>
+<p>• Yojanas as 2-024 X /&lt; nearly.</p>
+<p>The Suchi = 256 The calculation then proceeds, in rule (4): “ Multiply the difference between the earth’s diameter and the rectified diameter of the sun, by the mean diameter of the moon, and divide the product by that of the sun.-’ The operation is indicated by—</p>
+<p>( 6500 x °</p>
+<p>) 480</p>
+<p>159-13616</p>
+<p>1600 ) 6500 lojanas- This amount is then to be subtracted from the Suchi, and the remainder is the earth’s shadow at the moon in Yojanas</p>
+<p>_ 1600 X</p>
+<p>( 6500 X "</p>
+<p>790-56</p>
+<p>I 59-13616</p>
+<p>1 J°° j 6500 ^ °Janas’ and dividing by 15 to convert the Yojanas to minutes: The diameter of the earth’s shadow at the moon in minutes of Arc, becomes = 106* X ~</p>
+<p>- 32 X — p + 7 f If we make</p>
+<p>= 790-56' and ° — 59-136', the mean motions of the sun and moon. The mean diameter of the earth’s shadow reduces to lOO-jSj + 7-g- — 32 = 82 minutes nearly. Rule (6).</p>
+<p>“ The earth’s shadow is always six signs from the sun. When the place of the moon’s node is equal to that of the shadow, there will be an eclipse, or, when the node is some degrees within, or beyond, the place of the shadow, the same thing will take place.” Rules (7), (8). The longitudes of the sun and moon being com­ puted for the midnight preceding, or after coDjuneton or opposition, proportional parts are to be applied for the changes of their places in the interval between. Rule (9). ‘- The moon being like a cloud in a lower sphere, covers the sun in a solar eclipse; but in a lunar eclipse the moon moving eastward enters the earth’s shadow, and the shadow obscures her disc.” To iind the magnitude of an eclipse : Let D be the diameter of the coverer, d the diameter of the body eclipsed, * the latitude of the moon at the time of Syzygy. Rules (10), (11).</p>
+<p>The quantity of the eclipsed part of the disc will be == i (D + d) — *■ If this quantity be greater than the diameter of the disc of the body undergoing eclipse, the eclipse will be total; otherwise, it will only be partial. But there will be no eclipse if * is greater than -—i —” Rule (12.) “ Find the halves, separately, of the sum and difference oi the diameters of that which is to be covered and that which is the coverer. “ Subtract the square of the moon’s latitude from the squares of the half sum and the half difference and take the square roots of the results.” Rule (13.) “ These roots, multiplied by 60 and divided by the diurnal motion of the moon from the sun, give the Sthity-ardha, the half duration of the eclipse and the Mard-ardha, the half duration of the total darkness, in Ghatikas (respectively).’’ If these be denoted by S and M and the daily separation of the moon from the sun by l,</p>
+<p>Then S = y X V</p>
+<p>- x2 and lo illustrate the method of calculation bv a figure :— Ret the. line H, E N represent a portion of the ecliptic, and M, ^ -s' a part of the moon’s path interesting the ecliptic in the ascending node N. If E and M be supposed to be the centres of the earth’s shadow, and of the moon, at the instant of opposition, that is, at the time of the full moon, then E M will represent the latitude of the moon, at that time (which may be denoted by T), and E M will be = *. Again, let II and M, be the places respectively of the centres of the shadow, and of the moon, at the beginning of the eclipse, or the moment of the first contact of the moon with the shadow, then H j II is the difference of the moon’s longitude from her place at the first contact, and her place at full moon. The arc II l II is found approximately by assuming the moon’s latitude, *, to remain for a short time unchanged and that in the triangle M, ZVI E</p>
+<p>M, E 2 = E M2 + M M , 2, But M, E =</p>
+<p>E M — * and M, M — H , H nearly, orH H, = V (-- p</p>
+<p>) ‘ — x2, but l being the assumed daily relative motion of the sun and the moon and S, the half duration of the eclipse</p>
+<p>H I I t or S = - j - X V ( I)- ^ ~ ) 2 - *2</p>
+<p>From the daily motions of the sun, the moon and the node, proportional parts of their longitudes are to be computed for changes in them, during the time S ; these are to be applied by subtraction from the places found for the sun and moon at the time of the opposition, but by addition to the place of the node at that time.</p>
+<p>Then by means of the corrected places of the moon and her node, the moon’s latitude is to be computed, and this being substituted in the above formula a nearer approximation is obtained for S.</p>
+<p>The process is to be repeated until the value obtained for S is the s a w i" each repetition.</p>
+<p>This value of S is called the exact first Stbity-ardha.</p>
+<p>J-o lind the second Sthity-ardha, or that for the end of the eclipse, ie piopoi tional changes in the places of the snn and moon are now 0 he added to their place at the opposition, but the change in the l'lace of the moon’s node is to be added to the place at the opposition.</p>
+<p>I &gt;om these corrected places, the moon’s latitude is again to be computed and substituted for in the above formula, for a nearer talue of S, at the last contact.</p>
+<p>fhe same process is to be repeated until the exact second 'Stliity-ardha is found.</p>
+<p>Iti like manner, the first and second Mard-ardhas are determined b repeated calculations.</p>
+<p>d he middle of the lunar eclipse is leckoned to occur at the time of the full moon. ft this time be denoted by T, then J —1st 8 is the time of the first contact- with the shadow and T + 2nd S ’s the time of the end of the eclipse, also</p>
+<p>T — 1st M and T -)- 2nd M are the times of the beginning and end of the total darkness. io determine the amount of obscuration at a given rime durum the continuance of an eclipse :— the quantity of the eclipsed part gradually increases to the middle °t 1 he eclipse, and it is determined at any moment, bv the time elapsed from the beginning, or first contact, which may here be denoted by m. ■A proportional part of the variation in longitude is to be computed minutes of arc for the tinm S —</p>
+<p>S as before being the 1st thftjr-ardba, or half the duration. If the relative daily motion in longitude hi' denoted bv /, the Ibleienee in longitude at the moment, from that at the middle of eclipse would be in minutes of arc</p>
+<p>05 —rn)</p>
+<p>tit) ' This difference is called the K oti; the perpendicular of a right angled triangle of which the base is the moon’s latitude, and the hypothenuse is the distance in arc between the centres of the moon and the earths shadow in the lunar eclipse, and between the centres of the moon and the sun in the case of a solar eclipse.</p>
+<p>The eclipsed part in minutes = ^</p>
+<p>‘ — y' Koti2 + xT liule (21).</p>
+<p>A similar method is employed for calculating the eclipsed part at a given time between the middle of the. eclipse an 1 the end, in which case the second Sthity-ardha is used for finding the Koti or perpendicular of the right angled triangle. Kules (22—23).</p>
+<p>In these rules the converse of the above proposi­ tion is propounded. The quantity of the eclipsed part is supposed to be given in minutes of arc, for which the corresponding time in Cfhatikas is to be iound by a method similar to that in rule (13); the process being repeated when a nearer approximation is desired. If n denotes the minutes of arc of the eclipsed part of a lunar eclipse, then</p>
+<p>Koti = J and in a solar eclipse</p>
+<p>The Koti</p>
+<p>Mean Sthity * v V 2 From the Koti the time is found in (Ihaticas, as in the method of finding the Stliity-ardha.</p>
+<p>ON THE VALANAS. It is remarked iu the Surya Siddhanta that the phases of an eclipse cannot be exactly understood without their projection, and the Hindu method of projection is explained iu Chapter VT. Here, however, two rules (24 and 25) are given for finding what are termed the Valnnas, two angles whose sum or difference consti­ tutes the so-called rectified Valana, or “ variation of the ecliptic.”</p>
+<p>an en^ re variation, it is equal to the angle between a circle of latitude through the place of a body on the ecliptic, and the circle of position through the same place; the circle of position being defined as the great circle, passing through a planet, and through the north and south points of the horizon.</p>
+<p>1 o find the Valanas by</p>
+<p>Kulc&gt; (04 anc| 25).</p>
+<p>Find the zenith distance of the circle of position passing through the body, multiply its sine by the sine of 1 he latitude of the place, and divide the product by the radius.</p>
+<p>Find whose sine is equal to the quotient; the degrees contained in thu arc are called the degrees of the Aksha, or latitudinal Valana • the aie north or south, according as the body is in the eastern o r western hemisphere of the place.</p>
+<p>1 mm t he place of the body, increased by three signs, find ‘he ' “nation (which is called Ayana or solstitial Valana).</p>
+<p>Find the sum or difference of the degrees of this variation and those of the al Galana, when those are of the same name or of contrary mimes ; (he result is called the Sphnta or true Valana. “ The sine of the true Valana, divided by TO, gives the Valana 111 digits.” In 0rder lo exPll,;n the above two rules, let R / P N represent the meridian of the place, Z the zenith, P the pole of the equinoctial, N the north point of the horizon R E N, Z II E the prime vertical. Also suppose S to be the place of the body to be eclipsed, and through S the circle of position N S E to be drawn passing through the north and south points N and R of the horizon. Then the object of the ValaOa is to determine the position of a short arc of the ecliptic « S c, as it would appear to an observer at a given place, if visibly traced on the disc of the sun or the moon. Now if K be the position of the pole of the ecliptic at the time of the eclipse, and P the pole of the equinoctial, it is obvious that the small arc i Sc will be at right angles to S K, the circle ot latitude through S ; and the rectified Valana would be the angle K S N between the circle of latitude S K and the circle of position S N, or the angle K S N. But in many respects, it is more convenient to calculate separately, the two angles composing it, namely, P S N, the Akslia A alana, and K S P called the Ayana Valana, and from these to form the true Valana by addition or subtraction as may be found necessary. First. In the spherical triangle P S N Sin P S N = sm P but angle P N S k measured by oiu sin S P Z H = N suppose, P N = the latitude = l and S P = the c o m p le m e n t of the declination.</p>
+<p>Sine of the Aksha or latitudinal Valana j cos d.</p>
+<p>sin N sin l In the text we have the Sin Aksha = ----—g In which R here is to be understood, as the radius oi the suns diurnal path, on the day of the eclipse, and consequently, the sun basing a supposed declination d, the cosine of the arc d would be tbo radius of the diurnal circle. . Secondly. For the Ayana Valana the rule only directs it to be found from the place of the body increased by three signs, or longitude Ji + 9d°. Calculation of L unar Eclipses.</p>
+<p><em>Scan pages 293–306 of the <a href="https://www.indianculture.gov.in/rare-books/title=Hindu_Astronomy/nid=241773">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p293-1">
+<p>1070</p>
+<p>297 ^</p>
+<p>1373</p>
+<p>1793</p>
+<p>241</p>
+<p>1549</p>
+<p>1937 — 101</p>
+<p>1830</p>
+<p>193.7&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-2">
+<p>1 0 1</p>
+<p>2038</p>
+<p>Leo</p>
+<p>1793</p>
+<p>244</p>
+<p>2037</p>
+<p>Virgo</p>
+<p>1070</p>
+<p>297</p>
+<p>1967</p>
+<p>Libra</p>
+<p>1070</p>
+<p>297</p>
+<p>1967</p>
+<p>1793</p>
+<p>244</p>
+<p>2037</p>
+<p>Sagittarius</p>
+<p>1937</p>
+<p>+. 101</p>
+<p>2038</p>
+<p>Capricorn</p>
+<p>1937</p>
+<p>101</p>
+<p>1830</p>
+<p>Aquarius</p>
+<p>1793</p>
+<p>244</p>
+<p>1549</p>
+<p>Pisces</p>
+<p>1070</p>
+<p>297</p>
+<p>1373</p>
+<p>In the 13th Chapter of Surya Siddhanta, the point of the ecliptic JU6t rising in the eastern horizon at any time is called the l Tdaya-&#160;<a class="footnote-backref" href="#fnref:p293-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>remainder becomes the time when the first Capricorn Again, subtracting from this remainder the rising period Ve have time since the rising of first Aquarius</p>
+<p>= 2,109&#36; f ben subtracting the rising period of Aquarius..</p>
+<p>= 1,549</p>
+<p>Cme since the first of Pisces rose</p>
+<p>560&#36;&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-2">
+<p>ut the vising period of Pisces can pot he subtracted from the abmo remainder; Pisces, therefore, in this case has the name of the Asuddha sign. to determine the proportional part of the sign itself, we have—</p>
+<p>losing period of Pisces { 500&#36; ;;30 : proportional part.</p>
+<p>560?</p>
+<p>.. in'oportioual part of Pisoes above the horizon * [37aXcU’&#160;<a class="footnote-backref" href="#fnref:p295-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="description-of-the-surya-siddhanta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. Description of the Surya Siddhanta">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. Description of the Surya Siddhanta
+</div>
+</div>
+</a>
+<a href="calculation-of-lunar-eclipses.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. Calculation of Lunar Eclipses">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. Calculation of Lunar Eclipses
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

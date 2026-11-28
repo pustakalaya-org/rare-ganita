@@ -1,0 +1,516 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-239683-text/on-the-accent-in-sanskrit.html">
+<link rel="prev" href="bell-s-visible-speech.html">
+<link rel="next" href="on-the-lunar-zodiac-of-india.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. ON THE ACCENT IN SANSKRIT - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-on-the-accent-in-sanskrit" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. ON THE ACCENT IN SANSKRIT
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Oriental and Linguistic Studies (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oriental-and-linguistic-studies.html" class="md-nav__link">
+<span class="md-ellipsis">
+ORIENTAL AND LINGUISTIC STUDIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-british-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE BRITISH IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="china-and-the-chinese.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHINA AND THE CHINESE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="china-and-the-west.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHINA AND THE WEST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muller-s-chips-from-a-german-workshop.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MULLER'S CHIPS FROM A GERMAN WORKSHOP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cox-s-aryan-mythology.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. COX'S ARYAN MYTHOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="alford-s-queen-s-english.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ALFORD'S QUEEN'S ENGLISH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-shall-we-spell.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. HOW SHALL WE SPELL?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-elements-of-english-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE ELEMENTS OF ENGLISH PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-relation-of-vowel-and-consonant.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE RELATION OF VOWEL AND CONSONANT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bell-s-visible-speech.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. BELL'S VISIBLE SPEECH
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. ON THE ACCENT IN SANSKRIT
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-the-accent-in-sanskrit.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. ON THE ACCENT IN SANSKRIT
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-on-the-accent-in-sanskrit" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 ON THE ACCENT IN SANSKRIT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-the-lunar-zodiac-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ON THE LUNAR ZODIAC OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-on-the-accent-in-sanskrit" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 ON THE ACCENT IN SANSKRIT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-on-the-accent-in-sanskrit">Chapter 11: ON THE ACCENT IN SANSKRIT<a class="headerlink" href="#chapter-11-on-the-accent-in-sanskrit" title="Permanent link">&para;</a></h1>
+<h2 id="111-on-the-accent-in-sanskrit">11.1 ON THE ACCENT IN SANSKRIT<a class="headerlink" href="#111-on-the-accent-in-sanskrit" title="Permanent link">&para;</a></h2>
+<p>By accent, as every one knows, we mean a certain prominence given to one of the syllables of a word, distinguishing this above the other syllables, Whatever its origin — whether historical, as representing the emphatic element in that aggregation of monesyllabie radicals of which words were made up, or euphonie, as breaking monotony, and giving movement and measure to words — it is an almost or altogether universal characteristic of language, and has borne an important part in governing the phonetic history of languages. But in different tongues it is of different character and efficiency — and this to a degree and within limits which are still to be investigated. The subject is one of nota little intricacy and difficulty, and only the most recent phonetic science is developing the capacity to deal with it in a satisfactory manner.' I shall attempt here only a slight and unpretending contribution to its discussion, by setting forth and putting within reach of a larger number of inquirers the most important facts relating to the comparatively uufamiliar matter of the Sanskrit accent.</p>
+<p>How the prominence and distinction which constitute the accent are given to the accented syllable is not to be<sup id="fnref:p328-1"><a class="footnote-ref" href="#fn:p328-1">1</a></sup> simply and briefly defined, because even in the same language il varies considerably under varying circumstances. We ourselves, though we call our accent a stress of voice, suffer it to find expression in different ways: by higher pitch, by prolongation, by increased force, by superior completeness and distinctness of enunciation — any one of these, or two or more of them combined. Taking the language word by word, the first method, elevation of pitch, is the prevailing one. Choose a specimen word of more than one syllable, read a list of words, and the accented syllable will have every time a higher tone; to mark it otherwise will either seem unnatural and affected, or will give the impression of saying something, of using the word as an abbreviated sentence, with the context omitted. For, in uttering a sentence, the modulation of voice belonging to the expression of the sentence predominates, throwing the proper word-accent into a wholly subservient place, as regards pitch of voice, and compelling resort te the other means of distinction: even, in certain cases, reducing or annulling the accentual distinction. Give out Jénathan as a word to be spelt, or mention it as specimen of a proper name, and the first syllable will be raised above the others 3 and so also when it answers a question like * who is here?” But make a question of the word itself, and the relation of pitch is reversed ; utter the syllables in monotone, and astonishment or reproach may be conveyed ; and the same monotone will be the effect of putting it after a strongly emphatic word: and each combination of tones may be shifted up and down the scale through considerable intervals, to satisfy the higher needs of expression. If we cnunciate a whole sentence together, the same subordination of the word-stress or accent to Che sentence-stress or cniphasis — most markedly in the element of pitch, yet not in that alone — will be clearly apparent; the accent no more notably makes the unity of the word than does the emphasis that of the phrase or sentence; to utter each word as if we were pronouncing it alone would be insuffcrably monotonous and tedious, would destroy the life and soul of speech.</p>
+<p>There is hardly another language in which this postponement of the claims of accent to those of emphasis can be expected to prove more complete than ours; for English is so prevailingly monosyllabic! that accent proper has scant opportunity left to manifest itself at all. But in our treatment of the longer-worded Latin and Greek, or in the utterance of German,? the same two leading principles may be observed: the raised tone of the accented syllable when each word is given by itself, and the annulment of this relation. to a great extent, or its reversal, before the more commanding needs of sentence-expression. These are facts which we need to bear carefully in mind, when inquiring into the mode of accentuation of those ancient languages respecting which we cannot derive information by listening to their speak- For the three ancient languages, indeed, which we deer of most importance, and to which we devote most study — namely, Latin, Greek, and Sanskrit — we have quite full and detailed information respecting the nature and place of their accent from grammarians to whom they were native ; besides, for two of them — Greek and Sanskrit — abundant accentuated texts. And the information given is strikingly accordant for all. In each of them, the ordinary accented syllable is described as one . uttered in a higher tone than the rest. In each one, more-<sup id="fnref:p330-1"><a class="footnote-ref" href="#fn:p330-1">2</a></sup><sup id="fnref:p330-2"><a class="footnote-ref" href="#fn:p330-2">3</a></sup><sup id="fnref:p330-3"><a class="footnote-ref" href="#fn:p330-3">4</a></sup> over, is recognized a second accent, a “ circumflex,” which is defined as a combination of higher and lower tone within the limits of the same syllable, a downward leap or slide of the voice! This double-pitch accent, as might be expected, is of somewhat restricted use, as regards both the character and the place of the syllable receiving it: in Latin and Greek, it can rest only upon a vowel which is naturally long and so gives space for the slide or leap of the voica; in Sanskrit, it is almost confined to syllables in which a semivoealic y or w sound precedes the vowel, and takes the first stress of voice. So far as the Latin and Greek are concerned, this simple mention of well-known or easily accessible facts ® issufficient ; we pass to amore special consideration of what the Hindu grammarians hold and teach about their accent. The great Panini, supreme authority to the Hindus in all that concerns their ancient and sacred language, is clear and intelligible in his statements as to accent; and upon the foundation of his work and its commentaries alone, without access to pry accentuated texts, Bohtlingk gave in 1843 4 an acute, iutelligent, and surprisingly correct account both of the theory and of the main facts of Sanskrit accent, one which in many respects has not been surpassed or superseded by anything that has since appeared. But the brevity of PAnini is acceptably supplemented by the more detailed treatanent of the subject in the Pratigakhyas. These are treatises which attach themselyes each to a single Vedic text, as phonetic manual of the school to which that text belongs. They deal with<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">5</a></sup><sup id="fnref:p331-2"><a class="footnote-ref" href="#fn:p331-2">6</a></sup> all the elements of articulate utterance: with the mode of production and the classification of articulate sounds, with accent and quantity, with rules of euphonic combination, and so on; and they prescribe how the various forms of text. in which their Veda is preserved are to be constructed, cataloguing its slightest irregularities of form, and endeavoring to fix its readings beyond the reach of question or change. Four such treatises have come to light: one belonging to the Rig-Veda, one to the White Yajur-Veda or Vajasaneyi-Sanhité, one to the Black Yajur-Veda ov Taittirfya-Sanhita, and one to the Atharva-Veda; for the Sfima-Veda alone none has yet been found, All have now been edited_in full.1 Prior to the publication of any of them, the teachings of the first three with regard to accent were summarily presented by Roth (who was the first to call the-attention of scholars to this class of works), in the introduction to his edition of Yaska’s Nirukta (Gottingen, 1852), The information derivable from, these various sources is full enough, not only to let us see pretty clearly the views held by the ancient Hindu students of their own tongue (their age, unfortunately, is not ascertained, but is generally believed to have preceded by some centuries the Christian era), but also to enable us in some measure to trace the development of their accentual theory, and to criticise it in its details. for, though we cannot help admizing and respecting, and that in a very high degree, the acuteness and sagacity of those oldest known phonologists, we cannot accept for truth all that they give us, without first carefully questioning it, and testing it by fact and by theory. Sharpness of distinction, skill in combination, and elaborateness of systematization, have been characteristics of the Hindu workers in every department of science to which they have turned their hands; but they are not equally to be commended for modera~ tion, nor is their soundness and accuracy to be trusted to the very end. They never knew where to stop; and their systems always tended to take on a prescriptive character where they were meant to be descriptive only, putting violence upon the facts which they set out simply to examine and classify. We may probably enough meet, at one and another point in their treatment of the accent, their national and distinctive weaknesses, and feel compelled to modify and amend their-doctrines. The word used in defining the accents is avara, ‘tone.’ In virtue of its proper meaning, it is applied to designate also other things than accentual tone. Thus, it is the ordinary name of a ‘vowel,’ as being a tone-sound, an utterance in which the element of tone predominates over that of oral amodifieation ; and it isin the Priticikhyas used a dozen tintes in this sense to once in any or all others, Again, by a usage closely akin to: its accentual one, it signifies the ‘tones? or musical notes which compose the scale. We are informed, then, that a syllable is, in respect to its tone, either uddtta, anuddtta, or svartta. The term addtta means literally ‘taken up, raised, elevated.’ And the description of the tone by all the authorities corresponds with this title; that syllable is uddtta which is uttered uwcedis, ‘on a high pitch.’ Ordinarily, one fixed syllable in every word is addtta, as one in Latin or Greek is acute. The udd@éta, then, is the correspondent, in character and value, of the Latin and Greek acute; it is what we call the usual accented syllable of the word.<sup id="fnref:p333-1"><a class="footnote-ref" href="#fn:p333-1">7</a></sup> The remaining syllables are ordinarily anuddtta, This is the sume word with the negative prefix, and so means ‘not raised, unelevated.’ The authorities define it as belonging to a syllable which is uttered ntedis, ‘on a _low pitch.’ This lowness of pitch does not, of course, -imply a fall below the ordinary level of voice; the tone is low as compared with uddtta ; the term is a purely negative one, denying that uplifting of pitch which marks the positively accented syllable. The name of the third tone is svarita, and the tone itself is uniformly explained as consisting in u combination of the other two, a union of higher and lower pitch upon ‘the same vowel, or within the same, syllable. As regards the distribution of the time of the syllable between the tavo tones, Panini, for example, says (i. 2. 82): “ Half [the quantity of] a short vowel at the beginning [of a svarita] is uddtta;” the Atharya-Praticdkhya CG. 17), “half the quantity of a svarita, at its beginning, is uddtta;” the Vajasancyi-Pratigikhya Ci. 126), “at its beginning, half the quantity of the vowel is uddtta.” The other two Pratieikhyas complicate the definition with a further development of the accentual theory, to be explained hereafter ; but there is no discordance whatever as to the essential nature of the tone, as being a union of higher and lower pitch in the same syllable. No hint of an intermediate or ‘middle tone ” is given, nor do we discover traces of the former prevalence of any other view, crowded out and replaved by this. Of the name svarita, however, no satisfactory explanation has yet been found. The word is probably a quasi-participial formation from svara itself, and means *toned;’ possibly, it was applied to such syllables as showed most conspicuously the element of tone, their change of pitch giving them a cadenced or sing-song effect. What is unmistakably clear is the view which the Hindus unanimously held as to the nature of the tone thus designated; and any interpretation which we may try to put apon svarita must be subordinated to this: we have no right to conjecture an etymology for the name, and then to force it into a definition of the thing named. The accordance of the three Sanskrit tones, as thus defined, with the acute, grave, and circumflex of the Greek, - appears to me to be placed beyond all reach of successful question; and we are justified in setting aside, when speaking of the Sanskrit accent, the outlandish Sanskrit terms uddtta, anuddtta, and svarita, and employing in their place the equivalent: designations with which every one is familiar, These were used by Béhtlingk, in the essay which (as above pomtedeut) first opened the knowledge of the Sanskrit accent to Europe; and the more the subject is understood, fhe more generally will they be adopted.? The correctness of the Hindn theory as to the nature of the acute and circumflex tones is strongly supported by the phenomena of origination and occurrence of the latter. ‘The circumflex in Sauskeit is a far rarer and more secondary accent. than in Greck. Only a very small class of words lave it as their proper accent at all; and it arises chiefly in the course of combination of words into phrases, by the peculiar euphonic system of the Sanskrit -— which, as is generally known, does not leave its words side by side in their imtegrity of form, but adapts together their final and initial elements, avoiding the hiatas and any collision of incompatible consonants.?<sup id="fnref:p335-1"><a class="footnote-ref" href="#fn:p335-1">8</a></sup><sup id="fnref:p335-2"><a class="footnote-ref" href="#fn:p335-2">9</a></sup> “The first cluss of circumflexes arises when an accented or acute 7 or ¢, or u, is converted into y or v (i. é. our w) before a grave or unaccented dissimilar vowel. ‘Thus vf and evd are combined into vyéud 5} nadi and asya, into nadydsya ; apst and agne into apsedyne. That is to say, the single syllable into which the higher and lower tone are combined still retains the double pitch belonging to its constituent parts. One of the most peculiar and problematical processes in the whole euphonic system of the Sanskrit is that by which a final ¢ or o absorbs or elides an initial short a of the word that follows; though only an occasional license in the older Vedic language, it lias become the rule of combination in the Jater or classical Sanskrit. Wherever, now, the e or a is acute and the a grave, the accent of the former after the absorption of the latter is made circumflex. Thus, ¢é abravan becomes tébravan; sé abravit becomes sdbravit. Here, again, the acute and grave tones of the constituent elements are evidently both preserved to the syllable which results from their combination. If, however, two vowels are fused together into a single vowel or diphthong, then, if either was acute, the resulting combination, as a general rule, is also acute: that is to say, the aente element is powerful enough to assimlate the other, raising the whole syllable to the higher tone. Thus, sd’ and asfi become sd'sti, sd’ and &amp; become aét, stha and t'rjam become sthérjam, and so on. Panini, indeed (viii. 2. 6), also permits the result of combination of a final acute with an initial grave to be circumflex: that is, he allows sd’ ast? to become either sd'sti or sdsti, and so on, Of course, considering the nature of the circumflex, this is just the exception which we might expect to see made; and’ that it is not universally made<sup id="fnref:p336-1"><a class="footnote-ref" href="#fn:p336-1">10</a></sup> in Sanskrit usage indicates the very different place which the circumflex accent takes in Sanskrit as compared with Greek: the latter language has a predilection for it, and lets it appear in innumerable cases where it has no etymological oceasion; the former language has an aversion to it, and exhibits it only where, as it were, compelled to do so. By a peculiar and quite rare exception, most of the Vedic texts make circumflex a long ¢ arising from the fusion of two short 7s, the first acute, the second grave. Thus, divi iva becomes distea, abht ihi becomes abhithi. The ‘TAittiriya-Sanhitd, however, denies the circumflex to such an é, but gives it to the much raver é@ of like origin: combining, for‘eximple, mdst ut- into mdsi't-. Besides these cases, in which « circumflex arises by the combination into one syllable of a preceding acute and a following grave clement, there remains a limited class of words which show the cireumfex as their original and proper accent: such are sd, theaven,’ hed, ‘ where,’ tunvam, ‘body’ Caceus, sing.), kanyd, ‘gicl, budhayd, ‘fundamental,’ nadydsy-* streams’ (nom. pl.), and so on. But every word of this cluss contains a y or v before the vowel of its accented syllable; and it is obvious that the circumflex here is essentially of the same kind with that of the class first described above, its origin lying merely a step further back, hat is to say, that tanvadm and nalyds are for tand/-am and nadi’-as, and made by a combination of the aente final of the theme with the prave initial of the ending, there being no essential difference between xadyés and the more fortuitous nadyasya, instanced above; that sedr is for an earlier séar, kod for kaa, and so on. And the Vedie verse clearly shows that the fusion of the two syllables into one, with consequent circumflex, is a fact not yet accomplished in Vedic times: such syllables are more often to be read as two than as one — kd, for example, becoming dissyllabie, and kanyt trisyllabic. Indeed, the TAittirfya-Sanhita, which has a peculiar orthographic usage with regard toa part of these words, regularly writes sévar instead af svar, tanivam instead of tanvdm, etc. So far, there is nothing difficult or questionable either in the theory or in the practice of Sanskrit accentuation, and all the phenomena are of a nature to favor and establish the truth of that description of the nature of the svarita which is given by the grammarinns. But we have next to consider a more problematical addition to the theory. The authorities, namely, teach with one voice that a syllable naturally grave becomes circumflex if an acute precedes it,.either inthe same or in another word. So, for example, the Rik-Préti¢ikhya says (iil. 9): “A grave syllable preceded by an acute is civeumfiexed, whether separated from ib by a hiatus or by a consonant.” ‘The final of iti; then, is not grave, but circumflex; and so is the initial syllable of the toneless iva in sé wa. The virtual meaning of the doctrine must, it seems, be understood somewhat thus: the voice, when once raised to the higher pitch of acute, does not ordinarily descend to the general level of utterance between the acute syllable und its successor, but leaps or slides down in the course of the latter; it occupies a syllable in its descent. This kind of circumflex, since it is a subordinate accompaniment of the acute, is conveniently distinguished by European grammarians from those which have been described above by being called the “ dependent” or “enclitic ” circumflex: the term, however, has no correspondent in Sanskrit, nor do the Hindu grammarians, by description, classification, or designation, intimate a recognition of any difference in character between the enclitic and the independent varieties of this accent. The Pratigikhyas divide the former, as they do the latter, into sub-varieties, with abundant nomenclature; but the distinctions are not of consequence enough to deserve notice in a sketch like this! One essential difference in practical treatment separates the two: if the independent circumflex comes to stand before an acute or another circunflex of its own kind, it maintains itself, as in apsvdntdr; buat the enclitie under the same circumstances is changed to grave, and so the ea which was cireumflexed after yd, in yé ea, recovers its character as grave in yé ca té, or yé ca svar, It is not well possible to accept the teachings of the Sanskrit authors respecting the enelitic circumflex with the same implicit trust as those respecting the independent circumflex. It seems next, to incredible that a language which, as we have seen, has so little inclination to this tone as to admit it only very rarely, as proper word-accent, upon even a long vowel ora diphthong, should allow its development enclitically in syllables of every variety of quantity, by the mere antecedence of an acute. The Taittirfya-Praticdklya is ingenuous enough to inform us (xiv. 33) thato some authorities rejected in tote the doctrine of the dependent circumflex, If we do not carry our own skepticisnrso far as that, we shall perhaps take refuge in the theory of a “middle tone,” such as some have assumed? in order to explain the peculiarities of Greek and Latin accent. This would imply that the enclitic tone which was perceived to lead down from acute pitch to grave was in reality an intermediate step, and was hastily and imacearately apprehended by the Hindu grammarians as a combination of the two, or ¢ slide, and so identified with the independent circumflex, of which the origin and character were too clear to admit of any doubt or question.</p>
+<p>A theory like this, unwilling as we may be to resort to<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">11</a></sup><sup id="fnref:p339-2"><a class="footnote-ref" href="#fn:p339-2">12</a></sup><sup id="fnref:p339-3"><a class="footnote-ref" href="#fn:p339-3">13</a></sup> are other paris of the complete Hindu accentual system which we find exceedingly hard to explain satisfactorily and to accept. They cannot be suitably expounded and discusseil without much more space than can be spared them here, and it will be necessary to pass them by with hardly more than a mention, In marking their three tones, the Hindus, strangely enough, leave the principal one, the raised or acute (udétta), without a sign; the grave that precedes the acute has a short horizontal stroke beneath; the enclitic circumflex that follows it (as also the independent circumflex, which then has usually the sign of grave immediately before it) has a short perpendicular stroke above — both strokes being uniformly added in red ink in the manusevipts. If, after it has been sent downward by the circumflex sign, the voice runs on through a series of grave syllables before the next acute, only the last of these graves is marked with the borizontal stroke; the rest are left unmarked, as are the acutes under all circumstances. And these unmarked grave syllables are called pracita, ‘aceumnalated, apparently because they often occur in no small number in succession. I conjecture it, now, to be a later addition to the original accentual theory that the pracita syllables are by all the Priticikhyas (not by Panini) declared to have, though really grave, a tone equivalent to acute. And then follows, in two of the Pratigakhyas (in one of them, not without abundant quotation of dissenting views), the further resulting doctrine, that the circamflex leads, not from acute down to grave, but from a pitch higher than acute down to acute. T cannot work these doctrines in as part of a consistent and intelligible system of accentuation, and am As a general rule, in both Greek and Sanskrit, the graummarians and their systems of written signs take notice only of the word-accent, and not also of its modification by the sentence-accent, or emphatic variation of tone; they denote only the raised or the cireumflexed syllable of aach word taken as an Independent unconnected vocable, To infer from this, however, that there was no rhetorical modulation of the sentence, dominating the word-accent, night be a somewhat questionable proceeding. For my part, should not dare to draw such an inference. The tedious monotony which would be the result of a tone swinging and sliding back and forth only between the narrow limits prescribed. by the accentual theory, and in strict observance of grave, acute, and circumflex —- who will ascribe this to the lively and impassioned Greek ? Think of Demosthenes, for example, swaying his audiences with such a style of oratorical delivery! That there may have been a difference between his language and ours as regards the degree of domination of the one element and subordination of the other, that more of the uplifting of tone belonging to the accent of the separate word may have been saved by the Greek in connected utterance, I would by no meats lightly deny; but the recorded accent observes silence as to the whole matter; we may expect to arrive at some competent and confident opinion about it when the accent of many or most living languages shall have been examined with the thoroughness and scientific method which belong to the modern school of phonology. To allow any measure of unrecorded modulation would be to assimilate so far those ancient modes of accent to onr own, would imply an essential sameness of character in them all, and would show us in the Modern Greek accentuation — which is the genetic descendant and representative of the ancient, distinguishing the same syllable of every word, and yet: is in no marked manner different from ours — only an admissible change of style, and not a violent transformation. As for the relation of accent and quantity in the construction of verse, and the preservation of both elements to the ear in reading, that is another and a far harder question. But the peculiarity of measured verse appears to have depended much more upon the different apprehension and appreciation of the element of quantity than upon difference of accentuution, and its style of utterance to have been very unlike that of prose. ‘The metres were really measured off, with a musical movement, and an elaborate delivery quite in contrast with the almost conversational one which we affect in our poetic reading or recitation ; it was a kind of. sing-song or cantilena. This structure of verse was as natural to the Sanskrit as to the Greek ; both the hymns of the Vedas and the poetry of the later language are governed by quantity alone, without any the. slightest consideration of accent, and also with the same recognition of the length Cor “ heaviness,” as the Hindu grammarians, by a convenient and useful distinction, term it) of a syllable by “ position,” as equivalent to length by quantity of vowel. Dr, Haug has heard and studied, and he describes with some fullness,! the delivery of the Vedic hymn-texts as practiced by the learned priests of the present day. It has been somewhat altered from what it must have been at first ; the proper measure has been hidden under an exagverated rendering of the modulation of the word-accent, as it has been claborated in the schools and marked in the written texts, But neither in Greek nor in Sanskrit is there a total<sup id="fnref:p342-1"><a class="footnote-ref" href="#fn:p342-1">14</a></sup> absence of endeavor to mark the accent of words as affected by the combinations of connected discourse ; only it is confined within narrow limits, and does not at all extend to the general expression, the rhetorical modulation, of the sentence. Thus, in Greek, there are words which -—— like our articles, auxiliaries, prepositions ef and to, wud their like-—~ are uniformly unemphatic, pronounced without stress of voice; such are without accent, being reckoned either as “ proclitics” or ‘ enclitics 5°? and before the latter, the final of a preceding word takes often an additional stress or elevation. And the final acute of a word followed by others (not enclitic) connected in construction with it has its accent-mark changed from “acute” to “grave 2” precisely what alteration of tone this signifies is quite obscure ; probably} a depression of pitch, though not so far as to the general level of the voice. The Sanskrit has no enelitics, in the Greek sense of the word, as exercising an Influence upon the accent of the word that precedes them ; nor proclitics, as leaning forward upon a fully accented avord, and able to stand before it at the head of a sentence, But it las a considerable class of accentless words — pronouns and particles — and a smaller class that are sometimes accented and sometimes not, according to their situation and their importance in the sentence (though this last item is not always easy to appreciate). Apart from these, the effort to mark the influence of connected discourse on the word-accent expends itself upon vocatives and wpon the personal forms (exeluding participial and infinitival words) of verbs.</p>
+<p>The Sanskrit vocative, whether of noun or adjective, is always accented on its first syllable, if it is accented at all. But it receives an accent only when it stands at the head of the sentence ; if interjected, put after any part or all of the sentence of addvess, it is toneless. It does not seem hard to recognize in our own usage what might<sup id="fnref:p343-1"><a class="footnote-ref" href="#fn:p343-1">15</a></sup> have been the basis of a treatment like this. If, in calling to a person, the name be put first, the design is to attract attention, and the full accent is given to the word; but the same name inserted parenthetically, after the address is begun, is for a very different purpose, and is given with very different effect, being ordinarily dropped to a lower monotone. Any one, it seems to me, may find or make an example of this in his own usage: I will suggest only “Friends! countrymen! lovers! hear me for my cause ;” and “ Hear me, friends and countrymen, for my cause.” ‘The effect may not be necessarily and always of this character ; but the [lindus, having once recognized and established the principle, have-consistently carried. it out everywhere, with that same disregard of the detailed modulation of the yoieo in sentence-cexpression which is shown in their general treatment of the word-accent.} As for the verb, the general rule is that, if not standing at the head of its sentence or clause,” its personal or finite forms are unaccented in independent construction, but accented in dependent. Thus, we should read té bruvanti, * they speak,’ but yé té dbruvdnti, ‘they who speak,’ ydd bruvdnti, ‘what they speak,’ yddi bruvdnti, ‘if they speak,’ and so on: also bruvdnti, or bruvdnti té, ‘they speak.’ ‘The prepositional prefix, if the verb be unaccented, itself has the accent, as t¢é prdbruvanti, * they proclaim ;’ if the verb receive the accent, the prefix loses it, provided it immediately precedes, as in yé prabruvénti, ‘who proclaim ;’ if (as is frequent in Vedic, though not in later Sanskrit) other words are interposed between prefix and verb, the assumption of accent by the latter<sup id="fnref:p344-1"><a class="footnote-ref" href="#fn:p344-1">16</a></sup><sup id="fnref:p344-2"><a class="footnote-ref" href="#fn:p344-2">17</a></sup> has no influence on the former; and we read, for example, prd yé téd bruvdnti, ‘who proclaim that.’ This difference in the accentual treatment of the verb, according as it is found in an independent or a dependent eluase, is the most peculiar feature in the whole Hindu system, and has yet to find a satisfactory explanation.’ There are a few other cases in which the verb in Sanskrit is allowed to retain its natural accent: certain particles, having a more or less illative force, cause its preservation ; and where there is a distinct antithesis between two clanses, as introduced by both—and, by either -— or, by the one — the other, and so on, the verb of the former clause is often accented. These are, how ever, matters of detail, into which we have no need here to enter.?</p>
+<p>To render this sketch mote complete, it may be worth while to add a few words as to the position of the syllable on which the accent falls ina Sanskrit word, The accent of the various members. ofthe Indo-Kuropean family is in this respect governed by very different rules. In the Latin, the stress of voice ds daid. on either the penult or antepenult of a polysyllable, and the choice between them is strictly determined by quantity. In the Greck, it rests on one of the last three syllables, and is only in part fixed 1] myself, many years ago (Journ. Am, Or. Soe, v. 215, 1856), compared it with the different (reatment of the German verb, as regards position, in the two kinds of clauses (the verb folowing next after its subject man independent, but being put off ta the end of a dependent clause); but unfortunately the analogy, though not without interest, is one that explains nothing, Delbriick, in his Gebrauch dea Confunetivs wal Opiativs (1871, pp. 97,98), suggests a theory, bat it has nothing jn it that at all satisties my mind, Ido not know that any one else has touched upon the subject.<sup id="fnref:p345-1"><a class="footnote-ref" href="#fn:p345-1">18</a></sup> by their quantity. In the Germanic tongues, an accent which perhaps began with being a first-sylable one has become prevailingly ‘ logical,” making prominent the radical or most fundamentally significant syllable. No such system as this is found in the Slavonic branch, though next of kin to the Germanic; nor do the Slavonic dialects agree with one another: the Polish accents the penult ; the Bohemian, the initial syllable ; the Russian, any syllable. Among the Celtic dialects, the Welsh agrees with the Polish, and the Irish with the Bohemian, Of course, at the outset, in the time of Tudo-European unity, the common language from which all these have descended had a definite system-of accentuation, from which the various systems mentioned, have come by gradual alteration. That tonpnes so nearly related as Welsh and Trish, as Russian and Bohemian and Polish, have so discordant accent, proves sufficiently the great mutability of this clement of utterance. General enphonic tendencies, changes of national taste and preference, set in, and work over into a new shape the laws of accentual stress. Professor Hadley, in the essay already repeatedly referred to here, has suggested (pp. 120, 124) conjeeturally the specific tendencies, toward certain cadences or successions of graded tones at the end of a word, which may have determined the form assumed by the Greek and Latin accent. Where there is such mutability and variety, we have no right to expect to find that any language has held fast to the original system. But there may be recognizable differences in the degree of their adherenee, And the stricter the uniformity, the more rigid the determination by general laws of position or quantity, of the place of accent in a language, the greater is the probability of a secondary development in that language. Tried by this test, the Sanskrit accent is the most original among the recorded systems of the ancient languages of the family. It is governed by no rules, either of position or of quantity ; it rests upon that ayllabie to which the laws of derivation or composition assign it, whether the syllable be long or short, and whatever its position in a word of whatever length. For example, it being the rele that in an augmented verbal form the augment takes the accent, wo have not only dbAdt and dbhavat, but also dbhavishi, dbhavishvahi, dbobhtydmahi, etc. Again, the passive participle is always accented on its ending ta: thus, gribhitd, ‘comprehended.’ If such a word is reversed by the negative prefix, that prefix is accented : thus, dgriédita, *uncomprehended.’ If, further, a word like this is used as first member of a compound, the accent is different-according=to the character and meaning of the compound: a mere determinative compound generally throws forward the accent, and we should have agribhitagoets, ‘ uncomprehended brightness,’ which would not change accent by Inerement of syllables in declension, but would form ayribAttagocishas, etc.; but if the idea of possession be added, so that the word is an adjective, ‘having incomprehensible brightness,’ the rule is that the first member-retatns its own accent ; and we have dgribhitagocishas. And so on, through as many more examples as one may select.</p>
+<p>There would seem to be no reasonable question that a state of things like this is more primitive than that which prevails in Greek, or Latin, or Germanic, or Welsh, or Trish. And there is involved in it a precious possibility that some of the secrets of the earliest Indo-European word-formation may have light east upon them by the phenomena of Sanskrit accentuation. If we belong to the modern school of historical philology, we believe that polysvlabie words and forms first grew up by the subordination of certain independently significant radical syl- Jables to others, in collocation with which they had be-" fore been uttered — by their coneretion, as it were, about a nucleus; that there was first a reduction of accented words to proclities or enclitics, and then a fusion of the ageregate into a unit. In the growing together of such a compound unit, that syllable would naturally become the accented one which in the eollucation had been the emphatic one; the less prominent atoms would be subordinated to the most important. General laws and tendencies, dominating bodies of words or the whole vocabulary of a language, would not arise until later, Tf, then, we can approach near enough to the first processes of accretion, the possession of a primitive accentuation may have such hints to give ns as to the comparative value of the clements at the moment_of. union, as shall help us in the difficult task of expluining the genesis of the formative syllables. Perhaps tle hope is a too sanguine one; and certainly we have no right lightly to assume that the accent of Sanskyit forma is absolutely primitive and unaltered ; but the subject is worthy of the most careful investigation, which it has nob yet received. Meanwhile, the Sanskrit accent hag at-least been used to furnish an explanation of a wide-spread) and, important phonetic phenomenon in Indo-European language — namely, the guna, or strengthening of ¢and w to ai and aw in large classes of very ancient forms.t</p>
+<p>The father of comparative philology, Bopp, in his “ Comparative Accentuation of Greek and Sanskrit” (Berlin, 1854), failed to derive from the accent any results of value for the genesis of forms; and doubtless in great measure because he conceived himself to discover in the accentual phenomena a general law — namely, that “the farthest retraction of the stress of voice toward the - beginning of the word was regarded as the accentuation of greatest dignity and force ’ — holding to this law with<sup id="fnref:p348-1"><a class="footnote-ref" href="#fn:p348-1">19</a></sup> great persistency through the whole work, nowhere seeming to contemplate the possible existence of a principle more primitive, nor inquiring whether any of the facts inconsistent with it of which he takes notice may not be original, and find their explanation in the earliest proceases of growth. The alleged law or principle is in fact without any even tolerable support in the facts of the Jangaage, and has been let drop quictly out of sight; never having won, I believe, the assent of any other prominent scholar! The treatise in which it appears is marred by other important errors of theory, and has value chiefly as an exhibition.of the interesting correspondences which, in spite of thetisvuising operation of later phonctie tendencies in the Greek, still subsist between the phenomena of accent of that language and those of the Sanskrit.</p>
+<p>The only other attempt made to find a special principle of accentuation for the Sanskrit is that of Benfey, who declares that the language Jays the stress of voice upon the last modifying addition, whether prefix or sutlix, to the exclusion of the reot or theme itself; adding, however, that this original prmeiple has been, in the progress of development of the language, supplanted in some instances by other word-shaping influences. To this, Bopp remarks, in the work just referred to (note 85, p. 288), that he would have been nearer the truth had he said “in most instances,” inasmuch as in the great majority of the facts as they lie before us the law is violated. Benfey has not given himself the trouble to defend and establish his theory, but is content barely to state it, with an illustration or two, leaving it to his readers for acceptance or rejection, as they shall please ; probably most will agree with Bopp in disposing of it in the latter way, since it seems to find suilicient support neither im the<sup id="fnref:p349-1"><a class="footnote-ref" href="#fn:p349-1">20</a></sup> facts, as a general law of secondary origin, nor in sound theory, as a primitive principle. In the very earliest concretion of syllables into words, a ‘“ logical” accent, distinguishing the radical syllable, would seem theoretically more probable ; but whether this be so, and when and to what extent the opposite principle, of accenting the last modifier, should come in, are questions to be determined only by the most penetrating and cautious inquiry. And until such inquiry is made, and conducted to a successful conclusion, it is safest to hold our opinions in suspense, not suffering them to be taken captive by any plausible but superficial generalizations, The highest interest of the Sanskrit accent lies, probably, in its bearing upon the history of Indo-European forms; and the time cannot be far distant when it will be thoroughly investigated with reference to this side of its value.</p>
+<p>ON THE LUNAR ZODIAC OF INDIA,</p>
+<p>ARABIA, AND CHINA. A HIGH degree of interest belongs to all inquiries into the beginnings of astronomical science, both on their own</p>
+<p><em>Scan pages 328–350 of the <a href="https://www.indianculture.gov.in/rare-books/title=Oriental_and_Linguistic_Studies:_The_East_and_W.../nid=239683">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p328-1">
+<p>See especially Mr. A. J. Milis’s paper On the Physical Constituents of Accent and Hmphasis, in the Loudon Philolosical Society's Transactions for 1873-74, pp- 113-164.&#160;<a class="footnote-backref" href="#fnref:p328-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-1">
+<p>__ 1} Three quarters of its words, on the average, having no more than one syl-&#160;<a class="footnote-backref" href="#fnref:p330-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-2">
+<p>lable: see above, p. 275.&#160;<a class="footnote-backref" href="#fnref:p330-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-3">
+<p>It is not allowable to add [Skt.] or of French,’* the French being the most anomalous of known languages as concerns accent; both Frenchmen and foreigners are yet disputing whether it has any accent at all, and, if it has, on what syllable the stress is laid: the prevailing and best-supported doctrine being that the final syllable (not counting a mute e), as it regularly represents the accented syllable of the Latin word, so alsohas whatever accent, though a very weak one, the french possesses.&#160;<a class="footnote-backref" href="#fnref:p330-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-1">
+<p>Though the circumflex makes no figure in our ordinary Latin grammars, it was fully recognized by the Roman grammarians., See, for example, Roby’s Grammut, [Skt.] 296, and Professor Hadloy’s Essay ‘On the Nature and Theory of the Greek Accent,’ contained in his Hsseys, p. 1L0 sey, and also in the Z'ransactions of the An. Phil, Assoc’n tor 1870. 2°The reader may be referred especially to the essay by Professor Hadley, quoted in the preceding note.&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-2">
+<p>Kin erster Versuch tiber den Accent im Sanskrit, in the Memoirs of the 8t. Petersburg Academy. LThe Ltk-Praticdkhya by Regnier, in the Journal Asintique (Paris, 1857-59), and by M, Miiller (Leipzig, 1856-68); the Vdjasaneyi-Prdtigakhya by Weber, in the fourth volume of his /ndische Studien (Berlin, 1848); the Atharva-Praticd- Rhye und the Téittiriya-Pratigdkhya by myself, in the seventh and ninth vol+ umes of the Journal of the American Oriental Society (New Laven, 1862 and 1871).&#160;<a class="footnote-backref" href="#fnref:p331-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-1">
+<p>The sound which is here and elsewhere written with a v, in accordance with prevailing European custom, is originally and properly the w-sound.&#160;<a class="footnote-backref" href="#fnref:p333-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-1">
+<p>Mr. Ellis’s rejection of the parallelism and retention of the Indian names in his paper on Accent and Fipliasis (referred to on p. 338) reposes, so far as £ can see, simply on his peculiar apprehension ef the Greek acute, aa being an uplift of a fifth above the tone of the preceding syllable, whatever that may have been; [Skt.] that a succession of acntes, instead of sharing a common tise above the gensral Jevel of utterance, would leap each a fifth above its predecessor [Skt.] view which I believe no one else has taken, and which seems obviously erroneous.&#160;<a class="footnote-backref" href="#fnref:p335-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-2">
+<p>Which, it may be added, as the metrical form of the Vedic hynims proves, ia in no amall part artificial, belonging to the language as shaped over for learned use by grammarians, No vernacular speech could ever have sacrificed to such a degree the integrity of its words to a supposed euphony.&#160;<a class="footnote-backref" href="#fnref:p335-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-1">
+<p>For lack of meana to do better, I signify the circumflex, as a downward slide forward, with what we ordinarily call the sign of grave.&#160;<a class="footnote-backref" href="#fnref:p336-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-1">
+<p>it, seems less absolutely to be rejected, inasmuch as there&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-2">
+<p>They may be found dexcribed more fully, and named, in the essay ‘On the Nature and Designation of the Accent in Sauskrit’”” (in the Trans. Ai. Phiiol Assoc'n for 1870), of which this is in part a reproduction,&#160;<a class="footnote-backref" href="#fnref:p339-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-3">
+<p>See Professor Hadley's essay, already referred to, p. 117 seg. obliged, at least provisionally, to hold them for later excrescences and perversions, and to refuse them acceptance.t They are discussed at much greater length in the essay in Trans. Am, Philol. Assoe'n, referred to in &amp; previous note. Professor Elaug, of Munich, has repeatedly pointed out that the modern recitation of the Vedic texts by the [Skt.] mans is in accordance with them; and he therefore Jooks upon them ag not lesa genuine than the rest. In maintaining this, however, he is obliged to assume that the whole has nothing to do with what we call accent at all, but isa mere artificial system of variations of tone, with no assignable purpose. ‘Po do this is to plinge one’s self into diflicullies vastly greater than those with which we have been trying te contend. I do net knew that any other scholar of note shares Haug’s views on this subject. They are most elaborately set forth in an essay just published in the ‘Transactions of the Munich Academy (Philos.philol. Classe, vol. xiii, part 2, 1874).&#160;<a class="footnote-backref" href="#fnref:p339-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-1">
+<p>Particularly in his recent essay in the Transactions of the Munich Academy.&#160;<a class="footnote-backref" href="#fnref:p342-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p343-1">
+<p>See Professor Hadley’s essay, already quoted, p. 117 seg.&#160;<a class="footnote-backref" href="#fnref:p343-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p344-1">
+<p>There are, to be sure, irregularities in the Vedic treatment of vocative accent, which render desirable a complete assemblage and discussion of the instances — which no one, so far as I know, has yet undertaken. It may be remarked further that a genitive dependent on a vocative, not less than an adjective qualifying it, is liable to shure in its loss of accent; an interesting iNustration of the usual quasi-adjectival character of that case.&#160;<a class="footnote-backref" href="#fnref:p344-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p344-2">
+<p>And, in poetry, each constituent division of a verse is reckoned as a separate clause, at the head of which either verb or vocative must be accented.&#160;<a class="footnote-backref" href="#fnref:p344-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-1">
+<p>T drew out and illustrated the rules bearing upon this subject in 1856, in a paper entitled Contributions prom the AthiveasVeda to the Lheory of Sanskrit Verbal Accent, published in the fifth volume of Journ, Am. Gr. Soo’y, The paper was reproduced the next year, in German translation, by Kuhn, in the first volume of his @citrdye eur vergleichenden Sprackforschung, and has since been repeatedly laid at the basis of farther discussions of the same subject (so by Kielhorn in Weber's Judische Stutien, x. 404 seg. ; by Mayr in the Proceedings of the Vienna Academy [Phil.-hist. Classe], vol. Ixviii. [1871], p. 219 seg.)&#160;<a class="footnote-backref" href="#fnref:p345-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p348-1">
+<p>The explanation is one which has been accepted by many comparative philologists, although not by all, Lhave attempted to sustain it, as against the contrary view of Schleicher and the objections of Professor Peile, in an article presented to the London Philological Society, and published in its T'ransactiona for 1874.&#160;<a class="footnote-backref" href="#fnref:p348-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p349-1">
+<p>So far as J know, no one even took the pains to refute it in detail excepting myself, in Journ. Am, Or, Soc, y. (1856), 205-212,&#160;<a class="footnote-backref" href="#fnref:p349-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="bell-s-visible-speech.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. BELL&#39;S VISIBLE SPEECH">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. BELL'S VISIBLE SPEECH
+</div>
+</div>
+</a>
+<a href="on-the-lunar-zodiac-of-india.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. ON THE LUNAR ZODIAC OF INDIA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. ON THE LUNAR ZODIAC OF INDIA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,520 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-240865-text/notes-on-pronunciation.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="text.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES ON PRONUNCIATION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes-on-pronunciation_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES ON PRONUNCIATION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Short History of Indian Literature (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES ON PRONUNCIATION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-on-pronunciation.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES ON PRONUNCIATION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-on-pronunciation_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES ON PRONUNCIATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="text.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-on-pronunciation_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES ON PRONUNCIATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes-on-pronunciation">NOTES ON PRONUNCIATION<a class="headerlink" href="#notes-on-pronunciation" title="Permanent link">&para;</a></h1>
+<h2 id="notes-on-pronunciation_1">NOTES ON PRONUNCIATION<a class="headerlink" href="#notes-on-pronunciation_1" title="Permanent link">&para;</a></h2>
+<p>"find Shiva by the side of Visfara, although the god of the Shivaists really bears a palatal initial, and the name of the rival dpity an ordinary sh.</p>
+<p>By n, and t are linguals or tongue sounds in English, but dentals in Italian.</p>
+<p>The countrymen of Ba,nle&gt; pronounce the poet’s name by pressing the tip of their tongue against the teeth.</p>
+<p>Sanskrit has two letters for each of the three consonants, but the phonetic distinction is hardly noticeable to an Englishman, and has grammatical rather than literary value.</p>
+<p>For this reason, we transliterate Indian linguals (Vishnu) and dentals (Manu) alike.</p>
+<p>A SH O RT H ISTORY OF</p>
+<p>INDIAN LITERATURE,</p>
+<p>THE ARYAN MIGRATION thousand years ago, when the Several Caspian Waters still flowed in the same bed as the Black and. Aral Seas, the Scythian flats and prairies which bordered on the north of that vast inland lake were inhabited by pastoral tribes of kindred blood and speech,</p>
+<p>At length, as the floods subsided, and the</p>
+<p>Caucasus emerged between the shrunken waters, and further east salt marshes and desert land appeared, the unsettled shepherd clans descended from the barren Kirghiz Steppe, and entered the fair valleys of the Oxus and Jaxartes.</p>
+<p>They called each other aryas or friends.</p>
+<p>But the</p>
+<p>Short History of Indian L i t e r a l J ^ L broad pastures could not bear them all, for their flocks were considerable, and strife and bloodshed broke out among the unruly herdsmen.</p>
+<p>The unhappy division was the cause of further wanderings.</p>
+<p>Conjointly or separately the large families trekked on with their cattle, tents, and ox-carts; the dusty uplands of the Pamirs and the snowclad summits of the Hindu Kush towering before them in the distance.</p>
+<p>The track of the emigrants imperceptibly led them into tangled woodland.</p>
+<p>With rude stone axes they cleared the primeval forest, and with crooked branches torn off the aged trees they turned the virgin soil into arable land, thus changing from graziers and drovers to agriculturists.</p>
+<p>But for a long time tillage was looked upon as an ignoble labour fit only for domesticated slaves, and unworthy of a free-born rover.</p>
+<p>It was only gradually that the Ary as settled down as husband­ men, and that their name denoted a peasant aristocracy — proud rulers of native races. The Asiatic word leaped into still wider bounds since the re-discovery of Sanskrit, more than a hundred years ago.</p>
+<p>The principal languages of Europe are now known to be related to Sanskrit;</p>
+<p>they constitute, together with v^SbMt" Eastern sister-tongues, the Aryan or fndo-European family of speech.1</p>
+<p>The Aryan kinsfolk who had been, left behind in</p>
+<p>Scythia moved westward, and were likewise, compelled by new geographical conditions to become settlers on the land. As they approached the dense forests of Volhynia, and the Carpathian Mountains, they too learned how to sow the wild-growing com , and cultivate the fertile ground which yielded sustenance to their kin -and kine. The produce of the farm was replenished by fishing and hunting.</p>
+<p>The spirit o f enter­ prise has ever been with the Aryan race. It drove the English over sea, and led to the foundation of the British Empire. shed the lustre of Imperial Rome over the uttermost parts o f the then known world. The same love o f adventure impelled the dreaded Vikings to undertake their piratical voyages, and to roam and sack the rich lowlands along the Northern Sea.</p>
+<p>No less<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">1</a></sup> •' did it animate the restless Asiatics of old, who "broke up their pristine homesteads and get out in search of fresh settlements far away in the highlands of Iran and .the plains of the Punjab.</p>
+<p>Neither documentary nor traditional record of that remote age has come down to us, and the pleasing picture of ancient Aryan life which has been drawn by scholars, though highly suggestive and not wanting in. colour, is, of necessity, incom­ plete a n d conjectural, not unlike one of the noble torsos which are occasionally excavated amidst classical ruins, and touched up by the skill and fancy of the antiquarian</p>
+<p>The vast tribal commotion, at the very dawn of civilisation, will, in its details, toi ever remain in darkness.</p>
+<p>The wanderings of those who first called themselves Aryas probably occupied many generations.</p>
+<p>There is no reason to assume a simultaneous exodus of the patriarchal settlers.</p>
+<p>It seems more likely that groups of them left the old country, one at a time), just as a family or clan might feel disposed to move on owing to over - population, famine, or plague, or may be, to better land prospects held out in a happier clime.</p>
+<p>Literary evidence A not forthcoming until the period of tb k^/ Bl I; Arjyiin migration is definitely closed.</p>
+<p>Bren compositions as old as the Vedic hymns or Homeric poems reveal a much later state of society.</p>
+<p>When Sanskrit and Greek were spoken, the Aryan race was no longer one, but split up into many nations, each destined to take a leading part in the history of the world.</p>
+<p>The mild Hindu and mystic Persian, the beauty-loving Greek and practical Roman, the imaginative Celt and profound Teuton, have all left deep traces in the path of religion and poetry, law and science.</p>
+<p>Slav genius though yet asleep in its cradle is likewise maturing into future distinction and greatness.</p>
+<p>Every one of the Aryan off-shoots has sprung from the humble parent-stem in the Scythian wilds that has grown and expanded until fruitful branches overspread and sheltered nearly the whole of the terri­ torial range which extends from England to India, and is swept by the snowdrifts of the Scandinavian moorlands and, at the same time, fanned by the fragrant breezes of the Mediterranean Sea.1<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">2</a></sup></p>
+<p>THE ARYAS IN THE PUNJAB; W® cannot tell in what direction the first move of the Eastern Aryas was made.</p>
+<p>The fine grass-land of North- Western India prob­ ably attracted their early attention.</p>
+<p>They were by no means peaceably received by the Dasyus or natives of the Punjab.</p>
+<p>The Dasyu people appear to have fought bravely; but their long resistance was in vain.</p>
+<p>The vanquished Britons were chased before the pursuing Saxon into the fastnesses of Wales and Cornwall, where their national life grew feeble and, at last, faded away.</p>
+<p>Even so were the conquered Dasyus driven into the whilst the classical and Celtic clans journeyed together along the Danube.</p>
+<p>Subsequently the Celts, left to themselves, occupied the Central Rhinelands.</p>
+<p>About B.c. 2000 or 1500, when bronze came to be used by the side of polished stone, the European Aryans were seated in their oldest historic settlements.</p>
+<p>Full particulars on the question of the Uriieimat (original home) will be found in the Reallexikon deb, Indogermahisohes Altertumsklonde (Strasburg, 1901) by O. Schrader, the veteran leader in the field of Indo-European antiquities.</p>
+<p>swamps and jungles where, under various names, they still linger on in a rude state of political independence.</p>
+<p>Those who submitted were made to serve on the Punjab estates of their new masters. The Hindus— a name that has been given to the Aryan population of India1— naturally held the aborigines contempt.</p>
+<p>The Shddras or lowest class in the later caste system, are supposed to be the descendants of the ancient Dasyus.</p>
+<p>Ill</p>
+<p>THE VEDAS2 The Dasyu War in the Punjab is the historical background of the Vedas, a miscellany of mantras, i.e., psalms, hymns, and prayers. The orthodox Hindu looks upon the Vedas as shruti or revelation.</p>
+<p>They are held no<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">3</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">4</a></sup> &#36; s B ^ sacred in India than the Bible is Christian lands.</p>
+<p>The Vedas are believed to be the eternal breath of the Almighty— the divine voice heard by the rishis, the seers and prophets of old.</p>
+<p>The inspired rishis communicated the mantras to the Brahmins or priestly caste, by whom Vedic knowledge has been as jealously guarded from profane contact, as Holy Writ was withheld from vulgar sight by the mediaeval church of Europe.</p>
+<p>The Vedic hymns are addressed to the powers which are seen at work in Nature, and on which agricultural prospects and personal temperament, even with us, depend so much.</p>
+<p>The roseate dawn (usha,s) that seems to dispel the powers of darkness when her blushes spread over the cool morning sky, and the glitter of the starbespangled heavens (varuna) so welcome after the heat and fatigue of a tropical day, almost invited to songs of praise and thanks-offering. The need of soft showers (indra), so that the swelling grain might ripen into a bounteous harvest, easily suggested prayer and oblation. And what could more fitly propitiate the angry Hash of lightning (agni), and the cropdestroying maruts or hail-storms, than holy hymn and sacrifice?</p>
+<p>After a time, the divine personality with which the powers of Nature had been invested was alone remembered, whilst the physical element passed into oblivion.</p>
+<p>The Vedas have prayers for corn and cattle, long life and offspring.</p>
+<p>In some passages, the god is invoked to prosper the Aryas, and smite their enemies.</p>
+<p>One mantra calls upon Varuna to pardon committed sin, another prays the sungod to remove the tempter and evil-doer out of the way.</p>
+<p>There are hymns expressive of a yearning after righteousness, and of a child­ like trust in life everlasting. Faith in a future life, indeed, pervades and sweetens Indian Song.</p>
+<p>Greek bard and Roman poet have but rarely touched on the immortality of the soul, yet, a similar tendency of religious growth can be traced on classical ground.</p>
+<p>The Homeric Greeks, too, worshipped the personifications of Nature.</p>
+<p>Zeus signifies the bright sky, the land-girding ocean became Poseidon, the celestial fire they named Hephaistos, and the all - nourishing earth was transformed into the goddess Demeter.</p>
+<p>The Hellenic husbandman of the heroic age, in offering prayer and first-fruit to Demeter, intended no more than to do homage to the benignant earth, to whose productive power e had entrusted the hidden seed</p>
+<p>But social conditions rapidly changed in Greece, and a town-bred Athenian, at the time of Sophocles or Plato, could hardly be expected to identify the great goddess with, the tutelary guardian of the spade and plough.</p>
+<p>Divine worship m Demeter’s temple meant, to him, trust in a kindly and beneficent deity.</p>
+<p>But the Indian mind dug deeper, and did not rest content until it had immortaliaed the human soul, and merged the fleeting hues of Nature and the host of gods and goddesses into one divine essence.</p>
+<p>The Vedas declare that God is one, though he be named Indra, Agni, Vanina,’<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">5</a></sup></p>
+<p>THE STORY OF THE MAI1A-</p>
+<p>BHARATA1 Having established their rule in the Punjab, the Hindus pushed further east, and founded kingdoms all along the River Ganges as far down as Patna.</p>
+<p>Two tribes became prominent, the Bharatas near Delhi, and the Panchalas beyond the city of Agra.</p>
+<p>They once waged a fierce war, perhaps in the same remote age when the city of Troy was besieged by the Greek armies.</p>
+<p>The great war of the Bharatas, in which all principalities throughout the Gangetic valley were in­ volved, is the subject of the MaM-Bharata. The poem is a rich storehouse of mythological lore.</p>
+<p>Legends are grouped around history, similar to the Nibelung Lay which is also a<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">6</a></sup></p>
+<p>-JL.—J "' poetic, yet true representation of the battles fought between the Huns and the allied forces of the Franks and Burgundians,</p>
+<p>We subjoin the story of the Maha-Bharata</p>
+<p>Ninth in descent from the first Bharata ruler came Kuru, the ancestor of Pandu and other car-borne chiefs.</p>
+<p>After King Pandits decease, his blind brother, Dhritarashtra, succeeded to the throne of the Bharatas or Kurus.</p>
+<p>The P&amp;ndava brothers (that is the name given to the five sons of Pandu) were brought up at their uncle’s Court together with their cousins, the Kaurava Princes. Kaurava really means</p>
+<p>‘ relating the Kurus,’ but in the Maha-Bharata the word is applied to Dhritar&amp;shtra’s sons only, and never to the Pandavas.1</p>
+<p>At that time, Drupada was reigning over the Panchala people.</p>
+<p>He had slighted the noble Drona, who retaliated by taking service with the rival power.</p>
+<p>The Kuru Court thexi stayed at Hastinapur, half-way between Simla and Delhi.</p>
+<p>There the foreign courtier offered to train the young Princes in all knightly<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">7</a></sup></p>
+<p>18-O -L j iceomplishmenta.</p>
+<p>He was accepted as tiieix tutor, and after a few years the blind monarch, gratified with the result, gave I).rona means to march against Drupada, and punish the royal offender.</p>
+<p>A Kura army invaded Pan chain Land, and conquered half the kingdom.</p>
+<p>In deference to his late brother’s wishes, Dhritar&amp;shtra had appointed the eldest P&amp;ndava as heir to the crown; but so violently •were the jealous Kauravas opposed to what they considered an act of injustice that the feeble old King, at last, yielded to their grievances.</p>
+<p>Prince Duryodhan, the eldest Kaurava, was now made heir-apparent, and it was owing to his spite and intrigues that the five</p>
+<p>Pan d'avas were sent into exile. Duryodhan, in. his iniquity, even gave secret orders to set fire to the house where his banished cousins were sleeping.</p>
+<p>But they were warned of the evil design, and escaped into the forest.</p>
+<p>Among noble Hindu maidens it was a time-honoured custom to have their suitors invited to a military tournament, and bestow heart and hand on the gallant knight who proved himself first champion in a passageof-arnm and the ensuing games of chivalry. This ceremony of choosing a husband was known by the name of swayamvara.</p>
+<p>While the Pandavas lived conoealed in the woods, a proclamation was issued that t^e daughter of King Drupada was going to hold a swayamvara, and that the Princess had fixed her mind on a husband who excelled in archery,</p>
+<p>Arjun, one of the five brothers, heard the royal message, and being a master in the craft of handling the bow, betook him­ self to the Panchala capital.</p>
+<p>The ancient city looked gay on that- happy occasion; festoons of flowers hung across the streets, and the houses were decorated with tapestry and bunting.</p>
+<p>The Prince, disguised as a Brahmin, mingled with the joyful crowd that thronged outside the palace court. flourish of martial instruments announced the arrival of the suitors.</p>
+<p>As the noble combatants entered the lists, every eye was fixed on them, and the shouts and acclama­ tion:! of the spectators sufficiently attested the popularity of the entertainment.</p>
+<p>And again all eyes turned and gazed eagerly when the palanquin of Princess Draupadi appeared on the scene of combat.</p>
+<p>She was in bridal dress, and had a garland on her arm..</p>
+<p>The bow on which the youthful rivals were to " t r y their skill was so heavy that it had to be carried by several stout yeomen of the King’s Household.</p>
+<p>None but a young Brahmin could sl|oot the arrow through a revolving ring into the target set up on high.</p>
+<p>The high-born damsel, with a deep blush, slipped the fragrant wreath over the victor’s neck, thus indicating her royal pleasure to marry him. The rejected suitors all belonged to the Kshatiiya or military caste.</p>
+<p>Their merry laughter suddenly died away, and their quivering lips showed clearly the general re­ sentment that was felt because a priest had been preferred to a noble.</p>
+<p>Prince Arjun then threw off the Brahmin’s surplice, and made himself known as a true-born Kshatriya.</p>
+<p>We have spun out the tale in order to lay stress on the animosity which existed between the Indian clergy and nobility at the time of the Bharata War.</p>
+<p>The Aryan in the Punjab had been ploughman, soldier, and family priest, all in one person, but when his descendants settled in the valley of the Ganges, sacrificial ritual, warfare, and agriculture developed so rapidly that a division of labour became necessary.</p>
+<p>Social sets arose which were exclusively engaged in clerical or military work, or in farming.</p>
+<p>When the crops were 5^£l^pfentiful and exceeded home consumption, the surplus was. exchanged for cattle, slaves, and ucteful implements; this was the origin of trade and banking in India.</p>
+<p>While the two higher castes comprised the lords spiri tual and temporal, the rest of the people, mostly farmers and salesmen, were collectively known as. villagers or vaishyas.1 Both kshatriyas and vaishyas began to feel uneasy at the growing influence of the cultured Brahmins, who not only claimed the monoply of sacrificial<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">8</a></sup></p>
+<p><em>Scan pages 27–43 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Short_History_of_Indian_Literature/nid=240865">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p30-1">
+<p>1 There is no linguistic connection between the Aryas and the arable land, despite the similarity of sound and the association of thoughts. The root ar in the sense of ploughing (cmu* in Latin) is confined to the languages of Europe. Arya never meant ploughman; the idea embedded in the Sanskrit word is that of friendship and loyalty to the clan.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>After parting with their Indo-Iraniau kinsmen, the Aryan main stock passed through a common period of agriculture, probably in the south-west of Russia. Hence the Teutonic tribes proceeded through Galicia and Poland, and entered the lowlands of Germany,&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>In agreement with ancient usage.</p>
+<p>In England, however, it is customary to restrict the name to the modem Hindus.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>The Vedas are a large literature in themselves, and will be treated more fully in the next volume.</p>
+<p>Our present purpose is to interest, ra ther than instruct, the general reader in Vedic mythology which, even in India, is more revered than understood.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>The word Veda is derived from the Aryan root rid, which means (1) seeing, (2) seeing with the mind’s eye. Veda is what we should call intuitive knowledge.</p>
+<p>The Hindus tried to express by Veda much the same as we do by vision (short for vid-siou) and ideas (short for vid-eas).</p>
+<p>They meant to convey that he, who is not blinded by the fumes of passion and desire, is the true seer and ideal sage.</p>
+<p>English w it and wisdom have sprung from the same root v id ; proriding is “ seeing” to things beforehand.</p>
+<p>Id of stands for vid-of, and signifies a thing “ seen”; a visible sign representing something real.</p>
+<p>Idolatry does little harm to the few who can “ see” what is real and lasting beneath religious rites and symbols, but idolaters who blindly worship forms, whether in or out of church, are in danger of losing Gf od's most precious gift to man— independence of thought.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>The epics of India reflect the heroic age which followed close on the Mantra</p>
+<p>period.</p>
+<p>On these grounds, the</p>
+<p>Maha-BMrata has</p>
+<p>been dealt with immediately after the Vedic poetry, although the extant texts do not represent the original epic.</p>
+<p>None of the epical or legal literature of the Hindus was composed before Buddha.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Like the names of other ancient heroes, Kuru is a title rather than a proper name.</p>
+<p>As a duke is the head of a duchy, so the Kuru was chief of the Kula or Hindu clan.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>“ Settling down’* as a householder is expressed in the Aryan languages by the root vish.</p>
+<p>The Romans changed vish to vie, the Greeks to me, the people of England and Germany to teich or wicL Village is derived from Latin, and stands for welage, i.e., settlement.</p>
+<p>Economy is a Greek word.</p>
+<p>It signi fies housekeeping,, and was pronounced weonomy by the early Hellenes.</p>
+<p>The Aryan love of home life is also' shown in Teutonic names such as Greemwe/g Originally no more than a “ village-green” with a few.straggling huts, and Sleswick, the cradle of the English race. Sleswick is short for Slei’s wick, the Slei being a rivet which Hows between Kiel and Plensbnrg.</p>
+<p>The first arrival of Englishmen on British soil took place at Pegweil Bay. near Ramsgate, fifteen hundred years ago, and one of the earliest English settlements on the sandy coast, some five miles south of the Bay, was Sandwic/t, the “ village on the sands.”</p>
+<p>In Ancient India, a settle­ ment was called visit, and vaishya means settler or villager.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="text.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. Text">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. Text
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

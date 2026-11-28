@@ -1,0 +1,1295 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-241076-text/indian-mathematics-2.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="bibliography-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. INDIAN MATHEMATICS (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-indian-mathematics-2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. INDIAN MATHEMATICS (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Mathematics (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-mathematics.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN MATHEMATICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. INDIAN MATHEMATICS (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="indian-mathematics-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. INDIAN MATHEMATICS (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-indian-mathematics-2" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 INDIAN MATHEMATICS (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-indian-mathematics-2" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 INDIAN MATHEMATICS (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-indian-mathematics-2">Chapter 1: INDIAN MATHEMATICS (2)<a class="headerlink" href="#chapter-1-indian-mathematics-2" title="Permanent link">&para;</a></h1>
+<h2 id="11-indian-mathematics-2">1.1 INDIAN MATHEMATICS (2)<a class="headerlink" href="#11-indian-mathematics-2" title="Permanent link">&para;</a></h2>
+<p>the history of mathematics.</p>
+<p>Of the ‘ cyclic method ’ (i.e., the combination of (a ) and (b)) H ankel says. “ It is beyond all praise : it is certainly the finest thing, achieved in the theory of numbers before Lagrange.”</p>
+<p>He attributed its invention to the Indian mathematicians, blit the opinions of the best modern authorities (e.g .,</p>
+<p>Tannery, Cantor. Heath) are rather in favour of the hypothesis of ultimate Greek origin.</p>
+<p>The following conspectus of the indeterminate problems dealt with by the Indians will give some idea of their work in this direction ; and although few of the cases actually occur in Greek works now known to us the conspectus signi­ ficantly illustrates a general similarity of treatment.</p>
+<p>*(1) ax ± b y = c</p>
+<p>(2) ax + by -j- cz + ... = 1</p>
+<p>(3) x i.~ a| Mod. b, ~ ... = a 4 Mod. bt</p>
+<p>(4) Ax + By + Cxy = D</p>
+<p>(5) Du" + 1</p>
+<p>(6) Dir — 1 = fs</p>
+<p>(7) Du* ± s — t'1</p>
+<p>(9) m" + s = at3</p>
+<p>(10) Du* ± au = t*</p>
+<p>(11) s - Du* = t*<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">1</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">2</a></sup></p>
+<p>(14) ax + 1 = s'2,</p>
+<p>3 (a:2 - f ) + 3 = t*</p>
+<p>(16) aa;2 by2 = s-, ax2 - by2 + 1 — &lt;2</p>
+<p>(17) a:2 + y2 ± 1 — s-,</p>
+<p>(18) x2 — « = a:2 — b = o Mod!. c</p>
+<p>(19) aar + 6 = o Mod. c</p>
+<p>(20) a; + y = s2, xy = u3 a;2 -j- y2 =</p>
+<p>(22) x — y = s3, x2 -{- y2 — i2 a;3 + y2 = t2</p>
+<p>(24) x8 + i f + xy = s2,</p>
+<p>(x + y) s + 1 = l2</p>
+<p>(25) ax -f- 1 = ss, as2 + 1 —- 12</p>
+<p>(26) wxyz = a {w + x -f- y -f z)</p>
+<p>(27) a:3 - a = o Mod. 6</p>
+<p>(28) x + y + 3 = s2, x - y + 3 = P, ar + y‘2 - 4 — «s, a:2 - ?/ + 12 = u2,</p>
+<p>(29) V xJ ± y + ^/x2 + i f + ^/x + y + 2 + V x —y + 2 + i/x 2- y * + 8 = 1*</p>
+<p>(30) to + 2 = a2, x + 2 = 62, y + 2 = ca, 2 + 2 - d2,</p>
+<p>+ 18 = e2, yz + 18 = gs,</p>
+<p>« + 6 + c + d + c + f + g + 11 = 13.</p>
+<p>R ational right-angled triangles.— The Indian mathematicians of this period seem to have been particularly attracted by the problem of the rational right-angled triangle and give a number of rules for obtaining integral solutions. The following summary of the various rules relating to this problem shows the position of the Indians fairly well.</p>
+<p>Authorities.</p>
+<p>n9-f-l</p>
+<p>Pythagoras</p>
+<p>(according to Proclus)</p>
+<p>Plato</p>
+<p>(according to Proclus) 111</p>
+<p>»h5—ras m -+nJ</p>
+<p>Euclid and</p>
+<p>Diophantus.</p>
+<p>2mn</p>
+<p>Diophantus.</p>
+<p>n2-f-l</p>
+<p>2 mn m2—ns m’+ n 2</p>
+<p>Brahmagupta and Mahavira.</p>
+<p>Brahmagupta, l ( n - » J</p>
+<p>Hahavira, and Bhaskara. vii</p>
+<p>2 wm</p>
+<p>Bhaskara.</p>
+<p>i/t (a8</p>
+<p>Bhaskara.</p>
+<p>W2+ 1</p>
+<p>21 mn l (m‘—ni)</p>
+<p>l (t»2+ws)</p>
+<p>General for­ mula.</p>
+<p>Hahavira gives many examples in which he employs formula (V) of which he terms m and n the ‘ elements.’ From given elements he constructs triangles and from given<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">3</a></sup></p>
+<p>Other problems connected with the rational right-angled triangle given by Bhaskara are of some historical interest:</p>
+<p>(1) The sum of the sides is 40 and the area 60, (2) The sum of the sides is 56 and their product 7 xCOO, (3) The area is numerically equal to the hypotenuse, (4) The aiea is numerically equal to the product of the sides.</p>
+<p>The geometry of this period is characterised by</p>
+<p>(1) Lack of definitions, etc.;</p>
+<p>(2) Angles are not dealt with at a ll;</p>
+<p>(3) There is no mention of parallels and no theory of proportion;</p>
+<p>(4) Traditional inaccuracies are not uncommon;</p>
+<p>(5) A gradual decline in geometrical knowledge is noticeable.</p>
+<p>On the other hand, we have the following noteworthy rules relating to cyclic quadrilaterals—</p>
+<p>(ii) x~(ad-~bc) (cic--bd) (ab+cd) where x and y are the diagonals of the cyclic quadrilateral</p>
+<p>This (ii) is sometimes designated as ‘ Brahma­ gupta’s theorem’.</p>
+<p>The absence of definitions and indifference to logical order sufficiently differentiate the Indian geometry from that of the early Greeks ; but the absence of what may be termed a theory of geometry hardly accounts for the complete absence of any reference to parallels and angles.</p>
+<p>Whereas on the one hand the Indians have been credited with the invention of the sine function, on the other there is no evidence to show that they were acquainted with even the most elementary theorems (as such) relating to angles.</p>
+<p>The presence of a number of incorrect rules side by side with correct ones is significant.</p>
+<p>The one relating to the area of triangles and quadrilaterals, viz., the area is equal to the v ® 4 7 r xjw --^yyroduct of Iialf the sums of pairs of opposite sides, strangely enough occurs iu a Chinese work of the Gth century as well as in the works of Ahines, Brahmagupta, Mahavira, Boethius and Bede.</p>
+<p>By Mahavira, the idea on which it is based that the area is a function of the perimeter—is f urther emphasized.</p>
+<p>Aryabhata gives an incorrect rule for the volume of a pyramid ; incorrect rules for the volume of a sphere are common to Aryabhata, S’rldhara and Mahavira. bor cones all the rules assume that vr=3.</p>
+<p>Mahavira gives incorrect rules for the circumference and area of an ellipse and so on.</p>
+<p>Brahmagupta gives a fairly complete set of rules dealing with the cyclic quadrilateral and either he or the mathematician from whom he obtained his material had a definite end in view—the construction of a cyclic quadri­ lateral with rational elements.—The commentators did not fully appreciate the theorems, some of which are given hi the works of Mahavira and Srldhara; and by the time of Bhaskara they had ceased to be understood.</p>
+<p>Bhaskara indeed condemns them outright as unsound.</p>
+<p>“ How-can a person ” he says “ neither specifying one of the perpendi­ culars, nor either of the diagonals, ask the rest ?</p>
+<p>Such a questioner is a blundering devil and still more so is he who answers the question.”</p>
+<p>Besides the two rules (i) and (ii) already given iu para­ graph 15, Brahmagupta gives rules corresponding to the formula</p>
+<p>(in) 2r=-.slJL_ etc., and</p>
+<p>(iv) If a a-j-6 —cl and «* + /52 = y‘ then the quadrila­ teral (ay, e0, b y , cu) is cyclic and has its diagonals at right angles.</p>
+<p>This figure is sometimes termed “ Brahmagupta’s trapezium.”</p>
+<p>From the triangles (3, 4, 5) and (5, 12, 13) a commentator obtains the quadrilateral (39, 00, 52, 25), '--'with diagonals G3 and 56, etc.</p>
+<p>He also introduces a proof of Ptolemy’s theorem and in doing this follows Diophantus (in, 19) in constructing from triangles («, b, c) and (a, fi, y,) new triangles (ay, by, cy.) and («c, fie, yc,) and uses the actual examples given by Diophantus, namely (39, 52, 65) and (25, 60, 65).</p>
+<p>An examination of the Greek mathematics of the period immediately anterior to the Indian period with which we are now dealing shows that geometrical knowledge was in a state of decay.</p>
+<p>After Pappus (c. A.D. 300) no geomet­ rical work of much value was done.</p>
+<p>His successors were, apparently, not interested in the great achievements of the earlier Greeks and it is certain that they were often not even acquainted with many of their works.</p>
+<p>The high standard of the earlier treatises had ceased to attract, errors crept in, the style of exposition deteriorated and practical purposes predominated.</p>
+<p>The geometrical work of Brahmagupta is almost what one might expect to find in the period of decay in Alexandria.</p>
+<p>It contains one or two gems but it is not a scientific exposition of the subject and the material is obviously taken from western works.</p>
+<p>We have, in the above notes, given in outline the historically important matters relating to Indian mathematics. For points of detail the works mentioned in the annexed bibliography should be consulted ; but we here briefly indicate the other contents of the Indian works, and in the following sections we shall refer to certain topics that have achieved a somewhat fictitious importance, to the personalities of the Indian mathematicians and to the relations between the mathematics of the Chinese, the Arabs and the Indians.</p>
+<p>Besides the subjects already mentioned B rahma­ gupta deals very briefly with the ordinary arithmetical operations, square and cube-root, rule of three, etc. ; interest, mixtures of metals, arithmetical progressions, sums of the scpiares of natural numbers ; geometry as already described but also including elementary notions of the circle; elementary mensuration of solids, shadow problems, negative and positive qualities, cipher, surds, simple algebraic identi­ ties ; indeterminate equations of the first and second degree, which occupy the greater portion of the work, and simple equations of the first and second degrees which receive comparatively but little attention.</p>
+<p>MahavTra's work is fuller but more elementary on the whole.</p>
+<p>The ordinary operations are treated with more completeness and geometrical progressions are introduced; many problems on indeterminates are given but no mention is made of the cyclic method ' and it contains no formal<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">4</a></sup></p>
+<p>01lly extant work by 8'rTdhara is like Mahavlra’s but shorter ; but he is quoted as having dealt with quadratic equations, etc.</p>
+<p>Bhaskara’s Llldvatl is based on Sfldhara’s work and, besides the topics already mentioned, deals with combina­ tions, while his Vija-ganita, being a more systematic expo­ sition of the algebraical topics dealt with by Brahmagupta, is the most complete of the Indian algebras.</p>
+<p>After the time of Bhaskara (born A.D. 1114) no Indian mathematical work of historical value or interest is known. Even before his time deterioration had set in and although a -‘ college’ was founded to perpetuate the teaching of Lhaskara it, apparently, took an astrological bias.</p>
+<p>The Indian method of stating examples—parti­ cularly those involving algebraic equations—are of sufficient interest to be recorded here.</p>
+<p>The early works were rhetorical and not symbolical at all and even in modern times .the nearest approach to a symbolic algebra consists of abbrevia­ tions of special terms.</p>
+<p>The only real symbol employed is the negative sign of operation, which is usually a dot placed above or at the side of the quantity afieeted.</p>
+<p>In the Bakhshali ITs., a cross is used in place of the dot as the latter in the b'irada script is employed to indicate cipher or nought.</p>
+<p>The first mention of special terms to represent unknown quantities occurs in Bhaskara s I ~jn-ga,uila which was written in the twelfth century of our era.</p>
+<p>Bhaskara says many as (ydvat tdvat) and the colours ‘ black (kalaka), blue (nllalca). yellow (pllaha) and red (loliitaka) ’ and others besides iliese have been selected by ancient teachers* for names of values of unknown quantities.”</p>
+<p>.1 In term gdcal (acat is understandable and so is the nee of colours but the conjunction is not easv to understand Tfce use of two such diverse types ns yd rat tavat. and kalaka '^ ^ - ^ ^ /|gener»lly abbreviated to yd and kd) in one system suggests the possibility of a mixed origin.</p>
+<p>It is possible that the former is connected with Diophantus’ definition of the unknown quantity, plethos monddon aonston, i.e., ' an undefined (or unlimited) number of units.’</p>
+<p>To pass from ‘ .an unlimited number ’ to ‘ as many as ’ requires little ima­ gination.</p>
+<p>Diophantus had only one symbol for the unknown and if the use of yavat tdvat were of Diophantine origin the Indians would have had to look elsewhere for terms for the other unknowns.</p>
+<p>With reference to the origin of the use of colours for this purpose we may point out that the very early Chinese used calculating pieces of two colours to repre­ sent positive and negative numbers.</p>
+<p>As neither the Greeks nor the Indians used any sign for addition they had to introduce some expression to distinguish the absolute term from the variable terms.</p>
+<p>The Greeks used M° an abbreviation for monades or ‘ units ’ while the Indians used ru for rupa, a unit.</p>
+<p>The commoner abbreviations used by the Indians are as follows :— yd for ydvat tdvat, the first unknown.</p>
+<p>„ kdlaka, the second unknown.</p>
+<p>„ rupa, the absolute quantity.</p>
+<p>,, varga, a square.</p>
+<p>gha „ ghana, a cube.</p>
+<p>„ Tcarana, a surd.</p>
+<p>It is hardly appropriate to discuss Sanskrit mathematical terminology in detail here but it will not be out of place to mention a few other terms.</p>
+<p>To denote the fourth power varga varga is used but it occurs only once within our period. In more modern times varga ghana ghdtai denoted the fifth power, varga ghana, the sixth and so on.</p>
+<p>Certain Greek terms are used, e.g., jdmil-ra (Ok. diametron), kendra (Gk. kentron), trikona (Ok. trigonon), lipta (Gk. lepte), harija (Gk. ‘ orizon), drammct (Gk. drachme), dlnara (Gk. denarion), etc.</p>
+<p>Many of these terms, however, are borrowed from Indian astrological works which contain a considerable number of Greek terms such as Hridroga (Gk. (ucLroclioos) Parthona (Gk.</p>
+<p>Parthenos), dpoklima (Gk. apoklima), etc., etc.</p>
+<p>The curious may compare parsva a rib, ’ £ side ’ with the Greek pleura ; koti which primarily means a claw or horn but is used for the perpendicular side of a triangle, with kdthetos; jatya which means ‘ legitimate,’ ‘ genuine, ’ but is used to denote a right-angled triangle with orthogonia; and so on. ijffi*Vf 1 Vl,l l&lt;-_1 fo ™</p>
+<p>\~*&gt;ft:JHi*-s*HMypiq•■ 11mm<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">5</a></sup> - w e conclude this section with a few illustrations transliterated from Sanskrit manuscripts.</p>
+<p>Indian Forms.</p>
+<p>Equivalents.</p>
+<p>References.</p>
+<p>6 ru 300</p>
+<p>6x4-300=10x-400</p>
+<p>V. 104. yd 10 ru 100 ydva 18 yd 0 ru 0</p>
+<p>18x84-0.x-f0=16x84-9x4-18</p>
+<p>Y. 133. yava 16 yd 9 ru 18 yd va va l ydva 2 yd 400 ru 0 x*—2x*4-400x4-0=0.x44 0.x*4-0,x-f9999</p>
+<p>V. 138. yd va va 0 yd va 0 yd</p>
+<p>0 ru 9999 yd 197 kd 1644 ni l ru</p>
+<p>197x—1644y—24-0=0.x4-0.y-f 0.</p>
+<p>4-6302 Br. xviii, 55.</p>
+<p>0 kd 0 ni 0 ru 6302 ka 6 ka 5 ka 2 ka 3</p>
+<p>V. 37.</p>
+<p>T T T j T T i+ j+ H v,</p>
+<p>1 2 1 2 3 ! 2 3 5</p>
+<p>1xH-1x*xH1x* x*X*</p>
+<p>163 , 4 pha</p>
+<p>163 !</p>
+<p>60 j i</p>
+<p>150</p>
+<p>10 : W ::</p>
+<p>Bk. 27.</p>
+<p>9- d -i) (1 -is) 0 —i) (1-A)</p>
+<p>h . 53.</p>
+<p>40 ( 1 - J ) (1_ 1) (1_ i(</p>
+<p>Bk. 25.</p>
+<p>According to the Hindus the modem place-value system of arithmetical notation is of divine origin.</p>
+<p>This - led the early orientalists to believe that, at any rate, the system had been in use in India from time immemorial: but an examination of the facts shows that the early notations in use were not place-value ones and that the modern place-value system was not introduced until comparatively modern t imes.</p>
+<p>The early systems employed may be conve­ niently termed the KharoshthI, the Brahmi, (c) Aryabhata’s alphabetic notation,</p>
+<p>(d) the word-symbol notation.</p>
+<p>(а) The KharoshthI script is written from right to left and was in use in the north-west of India and Central Asia at the beginning of the Christian era.</p>
+<p>The notation is shown in the accompanying table.</p>
+<p>It was, apparently, derived from the Aramaic system and has little direct connection with the other Indian notations.</p>
+<p>The smaller elements are written on the left.</p>
+<p>(б) The Brahmi notation is the most important of the old notations of India.</p>
+<p>It might appropriately be termed the Indian notation for it occurs in early inscriptions and was in fairly common use throughout, India for many centuries, and even to the pres'ent day is occasionally used.</p>
+<p>The symbols employed varied somewhat in form according to time and place, but on the whole the consistency of form exhibited is remarkable.</p>
+<p>They are written from left to right with the smaller elements on the right.</p>
+<p>Several false theories as to the oiigin of these symbols have been published, some of which still continue to be recorded.</p>
+<p>Tin- earliest orientalists gave them place-value, but' this error soon proved itself; it was then suggested that they were initial letters of numerical words ; then it was propounded that the symbols were aJcsharas or syllables : then it was again claimed that the symbols were initial letters (this time Kliaroshtlii) of the corresponding numerals.</p>
+<p>These theories have been severally disproved.</p>
+<p>The notation was possibly developed on different prin­ ciples at different times.</p>
+<p>The first three symbols are natural and onl} differ from those of many other systems in consisting of horizontal instead of vertical strokes.</p>
+<p>No principle of formation of the symbols for “ fou r” to “ thirty” is now evident but possibly the “ forty ” was formed from the thirty by the addition of a stroke and the “ sixty ” and “ seventy and “ eighty” and “ ninety” appear to be connected in this way.</p>
+<p>The hundreds are (to a limited extent) evidently built upon such a plan, which, as B a y l e y pointed out, is the same as that employed in the Egyptian hieratic forms ; but after the “ three hundred ” the Indian system forms the four hundred ' from the elements of a hundred and “ four,” and so on.</p>
+<p>The notation is exhibited in the table annexed. x S s I X X g Q 10 Jo</p>
+<p>40 SO</p>
+<p>Co To go qo roo 200 200 400 Hoc 2eoo^j_l X~ j xx j____7 j 3</p>
+<p>! -■ H FRM y 9 l1? ijL^I IlZjli JESS © ^ 7- ?|^| 17X j &gt; ' b ! yi</p>
+<p>! ■ J I ? i H 6</p>
+<p>V h j l</p>
+<p>___- Z E l s Q I i l ^ ^ ! ? j&lt;e~! » I^ V| P 4 i3 p sJ</p>
+<p>Z U a !i</p>
+<p>&#36; S - - J 1 S S — j . X a n fa i Az&lt;«« lx- [7]jlS :fi .?! 7 a 1 i-^i &lt; J laT? y I v jgl &amp; i~ ['i SI_</p>
+<p>^ l_ A C £. VALUC NOTATlCMt ft. t F EjRC.NC.CS err J-n a&amp;u/'.Jt'm,<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">6</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">7</a></sup></p>
+<p>Aryabhata’s alphabetic notation also had no placevfth,e and differed from the Brahml notation in having the smaller elements on the left.</p>
+<p>I t was, of course, written and read from left to right.</p>
+<p>It may be exhibited thus</p>
+<p>Letters .. k kh g gh n c eh j jh</p>
+<p>Values . . 1 2 3 4 5 6 7 8 9 10.</p>
+<p>Letters .. t th d dh n t th d dh n</p>
+<p>Values</p>
+<p>.. 11 12 13 14 15 16 17 18 19 20.</p>
+<p>Letters</p>
+<p>.. p ph h bh m g r v s sh</p>
+<p>Values</p>
+<p>.. 21 22 23 24 25 30 40 50 60 70 80"90</p>
+<p>100.</p>
+<p>The vowels indicate multiplication by powers of one hundred.</p>
+<p>Die first vowel a may be considered as equivalent to 100,), the second vowel i= 1 0 0 ’ and so on.</p>
+<p>The values of the vowels may therefore be shown thus</p>
+<p>V owels .. a</p>
+<p>Values .. 1 10’ 10‘ 106 108 10’° 1012 1014 10'6</p>
+<p>The following examples taken from Aryabhata’s Gltikd illustrate the application of the system</p>
+<p>H i/?yAn=(2+30).104+ 4 .1 0 6=4320000 cayagnjinusulchli= 6 + 3 0 + 3 .1 0 2 + 3 0 .10-+ 5.101 + 7 0 .1 0 1</p>
+<p>(50+ 7).10s—57,753,336</p>
+<p>The notation could thus be used for expressing large numbers in a sort of mnemonic form.</p>
+<p>The table of sines referred to in paragraph 9 above was expressed by Arya­ bhata in this notation which, by the way, he uses only for astronomical purposes.</p>
+<p>It did not come into ordinary use in India, but some centuries later it appears occasionally in a form modified by the place-value idea with the following values:</p>
+<p>k kh g gh c ch j jh l th d dh t th d dh p ph b bh m s sh</p>
+<p>Initial vowels are sometimes used as ciphers also.</p>
+<p>The earliest example of this modified system is of the twelfth century.</p>
+<p>Slight variations occur.</p>
+<p>(d) The ivord-symbol notation.—A notation that became extraordinarily popular in India and is still in use was introduced about the ninth century, possibly from the East. In this notation any word that connotes the idea of a number may be used to denote that number : e.g.</p>
+<p>Two may be expressed by nayana, the eyes, or Icarya, the ears, e tc .; seven by asm , the horses (of the sun); fifteen by tithi, the lunar days (of the half m onth); twenty by nakha, the nails (of the hands and feet); twenty-seven by naJcshalra the lunar mansions ; thirty-two by danta, the teeth ; etc., etc.</p>
+<p>(e) The modern place-value notation.—The orthodox view is that the modern place-value notation that is now universal was invented in India and until recently it was thought to have been in use in India at a very early date. Hindu tradition ascribes the invention to God !</p>
+<p>According to Ma^oudi a congress of sages, gathered together by order of king Brahma (who reigned 366 years), invented the nine figures !</p>
+<p>An inscription of A.D. 595 is supposed to contain a genuine example of the system.</p>
+<p>According to M. Nau, the “ Indian figures ” Were known in Syria in A.D. 662; but his authority makes such erroneous statements about “ Indian ” astronomy that we have no faith in what he says about other</p>
+<p>“ Indian”</p>
+<p>matters.</p>
+<p>Certain other medieval works refer to ‘ Indian numbers ’ and so on.</p>
+<p>On the other hand it is held that there is no sound'evi­ dence of the employment in India of a place-value system earlier than about the ninth century.</p>
+<p>The suggestion of ‘ divine origin’ indicates nothing but historical ignorance; Ma^oudi is obviously wildly erratic ; the inscription of A.D. 595 is not above suspicion* and the next inscription with an example of the place-value system is nearly three centuries<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">8</a></sup> ' ' - : •*&gt; Iatw’&gt; while there are hundreds intervening with examples of the old non-place value system.</p>
+<p>The references in me­ diaeval works to India do not necessarily indicate India proper but often simply refer to ‘ the East ’ and the use of the term with regard to numbers lias been further confused by the misreading, by Wcepcke and others of the Arabic‘term hindasi (geometrical, having to do with numeration, etc.) which has nothing to do with India.</p>
+<p>Again, it has’ been assumed that the use of the abacus “ has been universal in India from time immemorial,” but this assumption is not based upon fact, there being actually no evidence of its use in India until quite modern times.</p>
+<p>Further, there is evidence that indicates that the notation was introduced into India, as it was into Europe, from a right to left script.</p>
+<p>In paragraph 7 above certain attempts at squaring the circle are briefly described and it has been pointed out (in § 10) that Aryabhata gives an extremely accurate valueof 7T.</p>
+<p>The topic is perhaps of sufficient interest to deserve some special mention.</p>
+<p>The Indian values given and used are not altogether consistent and the subject is wrapped in some mystery.</p>
+<p>Briefly put—the Indians record an extremely accurate value at a very early date but seldom or never actually use it.</p>
+<p>The following table roughly exhibits how the matter stands :— Date Circa.</p>
+<p>Authority.</p>
+<p>Value of - B.C. 1700</p>
+<p>A limes the Egyptian</p>
+<p>— 3160.</p>
+<p>250</p>
+<p>Archimedes</p>
+<p>&lt;3iand&gt;3i',' Date Circa.</p>
+<p>Authority.</p>
+<p>Value of tt AD. 150</p>
+<p>Ptolemy</p>
+<p>=314166. 263</p>
+<p>Liu Hiu</p>
+<p>3 fa</p>
+<p>=3-14.</p>
+<p>? Pu!i*a</p>
+<p>3,V/0 =31416. „ 450</p>
+<p>Tsu C'h’uug-chi</p>
+<p>3 &gt; =3-14286. 500 Aryabhata</p>
+<p>SSS5S</p>
+<p>=3-1416.</p>
+<p>ISU</p>
+<p>=3-14166. 628 Brahmagupta</p>
+<p>V10=3 i</p>
+<p>=3-14286.</p>
+<p>V rO = lfJ =3-16228. 800 M. ibn Musa s/10 = ?</p>
+<p>Mahavira vTo =? „ 1020 Sridhara a/10</p>
+<p>3£ =3-1666. „ 1150 Bhaskara</p>
+<p>3i = 3 14286.</p>
+<p>=3-14166.</p>
+<p>=3-i4i6. Approximately correct value</p>
+<p>314159</p>
+<p>The mistakes made by the early orientalists have naturally misled the historians of mathematics, and the opinions of Ch a s l e s, W c epc k e, H a n k e l and others founded upon such mistakes are now no longer authoritative. spite, however, of the progress made in historical research there are still many errors current, of which, besides those already touched upon, the following may be cited as examples: (а) The proof by “ casting out nines” is not of Indian origin and occurs in no Indian work before the 12th century; (б) The scheme of multiplication, of which the following is an Indian example of the 16th century, was known much earlier to the Arabs and there is no evidence that it is of Indian origin ; (c) The Regula duorum fahorum occurs in no Indian work ; (d) The Indians were not the first to give</p>
+<p>2 /2 , 6 / 0 double solutions of quadratic equations; Bhaskara was not the discoverer of the “ principle of the differential calculus,” etc., etc.</p>
+<p>VII.</p>
+<p>Of the personalities of the Indian mathematicians we know very little indeed but Alberuni has handed down Brahmagupta’s opinion of Aryabhata and Pulisa* and his own opinions are worth repeating. We have also Bhaskara’s inscription.</p>
+<p>The following notes contain, perhaps, all that is worth recording.</p>
+<p>Alberuni writes (1,376) : ‘ Now it is evident that that which Brahmagupta relates on his own authority, and with which he himself agrees, is entirely unfounded ; but he is blind to this from sheer hatred of Aryabhata, whom he abuses excessively.</p>
+<p>And in this respect Aryabhata and Pulisa are the same to him.</p>
+<p>I take for witness the passage of Brahma­ gupta where he says that Aryabhata has subtracted some­ thing from the cycles of Caput Draconis and of the apsis oi the moon and thereby confused the computation of the eclipse.</p>
+<p>He is rude enough to compare Aryabhata to a worm which, eating the wood, by chance describes certain charac­ ters in it, without intending to draw them.</p>
+<p>“ He, however, who knows these things thoroughly stands opposite to Aryabhata, Srishena and Vislmuchandra like the lion against gazelles.</p>
+<p>They are not capable of letting him see their faces.”</p>
+<p>In such offensive terms he attacks Aryabhata and maltreats him.’</p>
+<p>Again : ‘</p>
+<p>Aryabhata...........differs from the doctriuo of the book Smriti, just mentioned, and he who differs from us is an opponent.”</p>
+<p>On the other hand, Brahmagupta praises Pulisa for what be does, since he does not differ from the book Smriti.’</p>
+<p>Again, speaking of Varahamihira, Srishena,<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">9</a></sup> ^ , ,X&gt;*yabhata and Visknuchandra, Brahmagupta says a man declares these things illusory he stands outside the generally acknowledged dogma, and that is not allowed.’</p>
+<p>Of Varakamihira, Alberuni writes : ‘ In former times, the Hindus used to acknowledge that the progress of science due to the Greeks is much more important than that which is due to themselves.</p>
+<p>But from this passage of Varakamihira alone (see paragraph 2 above) you see what a self-lauding man he is, whilst he gives himself airs as doing justice to others; ’ but in another place (ii, 110) Alberuni says : ‘ On the whole his foot stands firmly on the basis of truth and he clearly speaks out the truth.........Would to God' all distin­ guished men followed his example.’</p>
+<p>Of Brahmagupta, Alberuni writes (ii, 110) : * But look, for instance at Brahmagupta, who is certainly the most distinguished of their astronomers. . . . he shirks the truth and lends his support to imposture...........under the compulsion of some mental derangement, like a man whom death is about to rob of his consciousness.........If Brahmagupta. . . .is one of those of whom God says, “ They have denied our signs, although their hearts knew them clearly, from wickedness and haughtiness,” we shall not argue with him, but only whisper into his ear—“ If people must under circumstances give up opposing the religious codes (as seems to be your case), why then do you order people to be pious if you forget to be so yourself” ........ I, for my part, am inclined to the belief that that which made Brahmagupta speak the above mentioned words (which involve a sin against con­ science) was something of a calamitous fate, like that of Bocrates, which had befallen him, notwithstanding the abundance of his knowledge and the sharpness of his intellect, and notwithstanding his extreme youth at the time. For he wrote the Brahm asiddhm la when he was only thirty years of age.</p>
+<p>If this indeed is his excuse we accept it and drop the matter.*</p>
+<p>An inscription found in a ruined temple at Patna, a deserted village of Khandesh in the Bombay Presidency, refers to Bhaskara in the following terms : ‘ Triumphant is the illustrious Bhaskaracharya whose feet are revered by the wise, eminently learned. . . . who laid down the law in metrics, was deeply versed in the Vaiseshika system,. . . . was in poetics a poet, like unto the three-eyed in the three branches, the multifarious arithmetic and the rest... .Bhaskara, the learned, endowed with good fame and religious merit, the root of the creeper true knowledge of the Veda, an omniscient seat of learning ; whose feet were revered by crowds of poets, etc.</p>
+<p>The inscription goes on to tell us of Bhaskara’s grandson ‘ Changadeva, chief astrologer of King Siuighana, who, to spread the doctrines promulgated by the illustrious Bhas­ karacharya, founds a college, that in his college the Siddhan/anromaui and other works composed by Bhaskara, as well as other works by members of his family, shall be necessarily expounded.’</p>
+<p>Bhaskara’s most popular work is entitled the Lildmii which means ‘ charming.’</p>
+<p>He uses the phrase</p>
+<p>“ Dear intelligent L ildm ii” etc., and thus have arisen certain legends as to a daughter he is supposed to be addressing.</p>
+<p>The legends have no historical basis.</p>
+<p>Bhaskara at the end of his Vlja ganifa refers to the trea­ tises on algebra of Brahmagupta, Sndharaand Padmanabha too diffusive and states that he has compressed the substance of them in “ a well reasoned compendium, for the gratification of learners.”</p>
+<p>VIII.</p>
+<p>C h in e s e M a t h e m a t ic s.— There appears to be abun­ dant evidence of an intimate connection between Indian and Chinese mathematics.</p>
+<p>A number of Indian embassies to China and Chinese visits to India are recorded in the fourth and succeeding centuries.</p>
+<p>The records of these visits are not generally found in Indian works and our knowledge of them in most cases comes from Chinese authorities, and there is no record in Indian works that would lead us to suppose that the Hindus were in any way indebted to China for mathe­ matical knowledge.</p>
+<p>But, as pointed out before, this silence on the part of the Hindus is characteristic, and must on no account be taken as an indication of lack of influence. have now before us a fairly complete account of Chinese mathematics* which appears to prove a very close connection between the two countries.</p>
+<p>This connection is briefly illustrated in the following notes.</p>
+<p>The earliest Chinese work that deals with mathematical questions is said to be of the 12th century B.C. and it records an acquaintance with the Pythagorean theorem.</p>
+<p>Perhaps the most celebrated Chinese mathematical work is the Chinckang Snan-shu or “ Arithmetic in Nine Sections ” which was composed at least as early as the second century B.C. while Chang T ’sang’s commentary on it is known to have been written in A.D. 263.</p>
+<p>The “ Nine Sections ” is far more complete than any Indian work prior to Brahmagupta (A.D. 628) and in some respects is in advance of that writer. It treats of fractions, percentage, partnership, extraction of square and cube-roots, mensuration of plane figures and - solids, problems involving equations of the first and second<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">10</a></sup> V ' f t w X X , .„,x/degree.</p>
+<p>Of particular interest to us are the following</p>
+<p>The area of a segment of a circle=| (c + a)a, where ‘ c ’ is the chord and ‘ a ’ the perpendicular, which actually occurs in Mahavira’s work ; in the problems dealing with the evaluation of roots, partial fractions with unit numerators are used (cf. paragraphs 5 and 7 above);</p>
+<p>the diameter of a sphere—v'V x volume, which possibly accounts for Arya-. bhata’s strange rule ; the volume of the con,e= (’°,rcum*er8nce) which is given by all the Indians ; and the correct volume for a truncated pyramid which is reproduced by Brahmagupta and Sridhara.</p>
+<p>One section deals with right angled triangles and gives a number of problems like the following:</p>
+<p>“ There is a bamboo 10 feet high, the upper end of which being broken reaches to the ground 3 feet from the stem. What is the height of the break ? ”</p>
+<p>This occurs in every Indian work after the 6th century.</p>
+<p>The problem about two travellers meeting on the hypotenuse of a right-angled triangle occurs some ten centuries later in exactly the same form in Mahavira’s work.</p>
+<p>The Sun-Tsii Suan-ching is an arithmetical treatise of about the first century.</p>
+<p>It indulges in big numbers and elaborate tables like those contained in Mahavira’s work i it gives a clear explanation of square-root and it contains examples of indeterminate equations of the first degree. The example : “ There are certain things whose number is unknown.</p>
+<p>Repeatedly divided by 3 the remainder is 2 ; by 5 the remainder is 3, and by 7 the remainder is 2. What will be the number ?” re-appears in Indian works of the 7th and 9th centuries.</p>
+<p>The earliest Indian example is given by Brahmagupta and is:</p>
+<p>“ What number divided by 6 has a remainder 5, and divided by 5 has a remainder of 4 and by 4 a remainder of 3, and by 3 a remainder of 2 ?” Mahavira has similar examples.</p>
+<p>In the 3rd century the Sen Island Arithmetical Classic was written.</p>
+<p>Its distinctive problems concern the measurement '^ ^ ^ ^ ^ / d islan ce of an island from the shore, and the solu­ tion given occurs in Aryabhata’s (xcinita some two centu­ ries later.</p>
+<p>The Wu-t’sao written before the 6th century appears to indicate some deterioration.</p>
+<p>It contains the erroneous rule for areas given by Brahmagupta and Mahavira. The arithmetic of Chang-GJiva-chien written in the 6th century contains a great deal of matter that may have been the basis of the later Indian works.</p>
+<p>Indeed the later Indian works seem to bear a much closer resemblance to Chang’s arithmetic than they do to any earlier Indian work.</p>
+<p>The problem of ‘ ‘ the hundred hens ” is of considerable interest.</p>
+<p>Chang gives the following example</p>
+<p>A cock casts 5 pieces of money, a hen 3 pieces and 3 chickens 1 piece. If then we buy with 100 pieces 100 of them what will be their respective numbers 1”</p>
+<p>No mention of this problem is made by Brahmagupta, but it occurs in Mahavira and Bhaskara in the following form : ' ‘ Five doves are to be had for 3 drammas, “ 7 cranes for 5, 9 geese for 7 and 3 peacocks for 9.</p>
+<p>Bring 100 of these birds for 100 drammas for the prince’s gratification. '</p>
+<p>It is noteworthy that this problem was also very fully treated by Abu Kamil (Shoga) in the 9th century, and in Europe in the middle ages it acquired considerable celebrity.</p>
+<p>Enough has been said to show that there existed a very considerable intimacy between the mathematics of the Indians and Chinese ; and assuming that the chronology is roughly correct, the distinct priority of the Chinese mathe­ matics is established.</p>
+<p>On the other hand Brahmagupta gives more advanced developments of indeterminate equa­ tions than occur* in the Chinese works of his period, and it is not until after Bhaskara that Ch’in Chu-sheo recorded (in A.D. 1247) the celebrated t'ai-yen ch'iv-yi-sliu or process of indeterminate analysis, which is, however, attributed to T’-hsing nearly six centuries earlier.</p>
+<p>The Chinese had maintained intellectual intercourse with India since the .w^&gt;Si-st century and had translated many Indian (Buddhistic) works.</p>
+<p>They (unlike their Indian friends) generally give the source of their information and acknowledge their indebt­ edness with becoming courtesy.</p>
+<p>From the 7th century Indian scholars were occasionally employed on the Chinese Astronomical Board.</p>
+<p>Mr. Yoshio Mikami states that there is no evidence of Indian influence on Chinese mathematics. On the other hand he says ‘ ‘ the discoveries "made in China may have touched the eyes of Hindoo scholars.”</p>
+<p>Arabic Mathematics.—It has often been assumed, with very little justification, that the Arabs owed their knowledge of mathematics to the Hindus.</p>
+<p>Muhammad b.</p>
+<p>Musa el-(’howarezmi (A.D. 782) is the earliest Arabic writer on mathematics of note and his best known work is the Algebra.</p>
+<p>The early orientalists appear to have been somewhat prejudiced against Arabic scholarship for, apparently without examination, they ascribed an Indian •origin to M. b. Musa’s work.</p>
+<p>The argument used was as follows</p>
+<p>“ There is nothing in history,” wrote Co ssa l i, and Co l e b r o o k e repeated it, ‘ respecting Muhammad ben Musa individually, which favours the opinion that he took from the Greeks, the algebra which he taught to t lie Muham­ madans.</p>
+<p>History presents him in no other light than a mathematician of a country most distant from Greece and contiguous to India........Not having taken algebra from the Greeks, he must either have invented it himself or taken it from the Indians.’</p>
+<p>As a matter of fact his algebra shows, as pointed out by Rodet, no sign of Indian influence and is practically wholly based upon Greek knowledge ; and it is now well known that the development of mathematics among the Arabs was largely, if not wholly, independent of Indian influence and that, on the other hand, Indian writers on mathematics later than Brahmagupta were possibly influ­ enced considerably by the Arabs.</p>
+<p>Albenmi early in the 11th century wrote: ' You mostly find that even the so-balled scientific theorems of the Hindus are in a state of utter confusion, devoid of any logical order___ since they cannot raise themselves to the methods of strictly scientific deduction. . . . I began to show them the elements on which this science rests, to point out to them some rules of logical deduction and the scientific method of all mathematics, etc.'</p>
+<p>The fact is that in the time of el-Mamun (A.D. 772) a certain Indian astronomical work (or certain works) was translated into Arabic.</p>
+<p>On this basis it was assumed that the Arabic astronomy and mathematics was wholly of Indian origin, while the fact that Indian works were translated is really only evidence of the intellectual spirit then prevailing in Baghdad.</p>
+<p>No one can deny that Aryabhata and Brahma­ gupta preceded M. b. Musa* but the fact remains that there is not the slightest resemblance between the previous Indian works and those of M. b. Musa.</p>
+<p>The point was somewhat obscured by the publication in Europe of an arithmetical treatise by M. b. Musa under the title Algoritmi de Numero Indorum.</p>
+<p>As is well known the term India did not in mediaeval times necessarily denote the India of to-day and despite the title there is nothing really Indian in the work. Indeed its contents prove conclusively that it is not of Indian origin.</p>
+<p>The same remarks apply to several other mediaeval works.</p>
+<p>.From the time of M. b. Musa onwards the Muham­ madan mathematicians made remarkable progress. illustrate this fact we need only mention a few of their dis­ tinguished writers and their works on mathematics.</p>
+<p>‘ Tabit b. Qorra b. Merwan (826-001) wrote on Euclid, the Almagest, the arithmetic of Nicomathus, the right-angle triangle the parabola, magic squares, amicable numbers, etc.</p>
+<p>Qosta b. Lhka el-Ba’albekl (died c. A.D. 912) translated Diophantus<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">11</a></sup> and wrote on the sphere and cylinder, the rule of two errors, etc.</p>
+<p>El-Battani (M. b. Gabir b. Sinan, A.D. 877-919) wrote a commentary on Ptolemy and made notable advances in trigonometry.</p>
+<p>Abu Kamil Shoga b. Aslam (c. 850-930) wrote on algebra and geometry, the pentagon and decagon, the rule of two errors, etc.</p>
+<p>Abu !1-Wefa el-Buzgani, born in A.D. 940, wrote commentaries on Euclid, Diophantus, Hipparchus, and M. b. Musa, works on arithmetic, on the circle and sphere, etc., etc.</p>
+<p>Abu Sa 'id, el-sigzT (Ahmed b. M. b. Abdelgalil, A.D., 951-1024) wrote on the trisectioi: of an angle, the sphere, the intersection of the parabola and hyperbola, the Lemmata of Archimedes, conic sections, the hyperbola and its asymptotes, etc., etc.</p>
+<p>Abu Bekr, el-Ivarchi (M. b. el-Hasan, 1016 A.D.) wrote on arithmetic and in­ determinate equations after Diophantus.</p>
+<p>Alberuni (M. b. Ahmed, Abu l-Rihan el-Blruni) was bom in A.D. 973 and besides works on history, geography, chronology and astro­ nomy wrote on mathematics generally, and in particular on tangents, the chords of the circle, etc.</p>
+<p>Omar b. Ibrahim el- Chaijami, the celebrated poet, was born about A.D. 1046 and died in A.D. 1123 a few years after Bhaskara was born. He wrote an algebra in which he deals with cubic equations, a commentary on the difficulties in the postulates of Euclid on mixtures of metals ; and on arithmetical difficulties.</p>
+<p>This very brief and incomplete resume of Arabic mathe­ matical works written during the period intervening between the time of Brahmagupta and Bhaskara indicates at least considerable intellectual activity and a great advance on the Indian works of the period in all branches of mathematics except, perhaps, indeterminate equations.</p>
+<p>That the most important parts of the works of the Indian mathematicians from Aryabhata to Bhaskara are essentially based upon western knowledge is now established. A somewhat intimate connection between early Chinese and Indian mathematics is also established— but the connection in this direction is not very intimate with respect to those sections that may be termed Greek, e.g., quadratic indeterniinates, cyclic quadrilaterals, etc.</p>
+<p>That the Arabic develop­ ment of mathematics was practically independent of Indian influence is also proved.</p>
+<p>The Arab mathematicians based their work almost wholly upon Greek knowledge ; but the earliest of them known to us, M. b. Musa, flourished after Brahmagupta so that the Arabs could not have been the intermediaries between the Greeks and Indians.</p>
+<p>Indeed their chronological position has misled certain writers to the erroneous conclusion that they obtained their elements of mathematics from the Indians.</p>
+<p>Other possible paths of communication between the Indians and Greeks are by way of China and by way of Persia.</p>
+<p>The former is not so improbable as it at first seems. Further information about the early silk trade with China might possibly throw light on the subject.</p>
+<p>The intellectual communication between India and China at the critical period is well known—there being numerous references to such communication in Chinese literature.</p>
+<p>If sound trans­ lations of the early Chinese mathematical works were available we might be able to draw more definite conclusions, but as the evidence now stands there is nothing that would warrant more than the bare suggestion of a Chinese source.</p>
+<p>We have already mentioned the visit of certain Greek mathematicians to the Court of Chosroes I, and there are certain other facts which at least justify the consideration of the Persian route.</p>
+<p>The Sassanid period, A.D. 229-652, shows a somewhat remarkable parallelism with the age of enlightenment in India that roughly corresponds with the Gupta period.</p>
+<p>“ The real missionaries of culture in the Persian empire at this time were the Syrians, who were con­ nected with the west by their religion and who, in their translations, diffused</p>
+<p>Greek literature throughout the orient.” Mr. Vincent Smith discusses the probability of Sassanian influence on India but states that there is no direct evidence.</p>
+<p>Although it may be possible to offer only conjectures asto the actual route by which any particular class of Greek knowledge reached India, the fact remains that during the period under consideration the intellectual influence of Greek on India was considerable.</p>
+<p>It is evident not only in the mathematical work of the Indians but also in sculpture, architecture, coiuage, astronomy, astrology, Ac. Mr. Vincent Smith refers “ to the cumulative proof that the remarkable intellectual and artistic output of the Gupta period was produced in large measure by reason of the contact between the civilization of India and that of the Roman Empire and research is almost daily adding to such proof.</p>
+<p>The flourishing state of the Gupta empire, the greatest in India since the days of Asoka, and the wise influence of its principal rulers gave a great impetus to scholarship of all kinds</p>
+<p>The numerous embassies to and from foreign countries-which were means of intellectual as well as political communication—no doubt contributed to the same end, and the knowledge of Greek works displayed by Aryabhata Varaha Mihira, and Brahmagupta was one of the natural results of this renaissance of learning.</p>
+<p>APPEN DIX I.</p>
+<p>E x t r a c t s f r o m T e x t s.</p>
+<p>The Sulvasutras.</p>
+<p>In the following we shall treat of the different manners of building the agni.</p>
+<p>We shall explain how to measure out the circuit of the area required for them</p>
+<p>Ih e cord stretched across a square produces an area of twice the size.</p>
+<p>4ti.</p>
+<p>Take the measure for the breadth, the diagonal of its square for the length : the diagonal of that oblong is the side of a square the area of which is three times the area of the square.</p>
+<p>The diagonal of an oblong produces by itself both the areas which the two sides of the oblong produce sepa­ rately.</p>
+<p>This is seen in those oblongs whose sides are three and four, twelve and five, fifteen and eight, seven and twenty-four, twelve and thirty-five, fifteen and thirty-six.</p>
+<p>If you wish to deduct one square from another square cut off a piece from the larger square by making a mark on the ground with the side of the smaller square which you wish to deduct.</p>
+<p>Draw one of the sides across the oblong so that it touches the other side.</p>
+<p>Where it touches there cut off.</p>
+<p>By this line which has been cut off the small square is deducted from the large one.<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">12</a></sup></p>
+<p>If you wish to turn a square into a circle draw k W 1^ of the cord stretched in the diagonal from the centre towards the ‘praclii line.</p>
+<p>Describe the circle together with the third part of that piece of the cord which stands over.</p>
+<p>A ryabliafa’s ganita— (Circa. A.D. 520).</p>
+<p>The area of a triangle is the product of the perpendicular common to the two halves and half the base. Half the product of this and the height is the solid with six edges.</p>
+<p>Add four to one hundred, multiply by eight and add again sixty-two thousand.</p>
+<p>The result is the approxi­ mate value of the circumference when the diameter is twenty thousand.</p>
+<p>The circle is produced by a rotation ; the triangle and the quadrilateral are determined by their hypotenuses, the horizontal by water and the vertical by the plumb line.</p>
+<p>The sum of a certain number of terms diminished by each term in succession added to the whole and divided by the number of terms less one gives the value of the whole.</p>
+<p>Brahmagupta— (Born A.D. 598).</p>
+<p>He who distinctly knows addition and the rest of the twenty operations and the eight processes including measurement by shadows is a mathematician.</p>
+<p>The principal multiplied by its time and divided by the interest, and the quotient being multiplied by the factor less one is the time.</p>
+<p>J he sum of principal and interest divided by unity added to the interest on unity is the principal.</p>
+<p>bhe number of terms less one multiplied by the common difference and added to the first- term is the amount of the last.</p>
+<p>Half the sum of the last and first terms is the mean amount, and this multiplied by the number of terms is the sum of the whole.</p>
+<p>The product of half the sides and opposite sides is the rough area of a triangle or quadrilateral.</p>
+<p>Half the sum of the sides set down four times and each lessened by the sides being multiplied together—the square-root of the product is the exact area.</p>
+<p>The diameter and the square of the radius respec­ tively multiplied by three are the practical circumference and area.</p>
+<p>The square-roots extracted from ten times the square of the same are the exact values.</p>
+<p>The integer multiplied by the sexagesimal parts of its fraction and divided by thirty is the square of the minutes and is to be added to the square of the whole degrees.</p>
+<p>101.</p>
+<p>These questions are stated merely for gratifica­ tion.</p>
+<p>The proficient may devise a thousand others or may solve by the rules taught problems set by others.</p>
+<p>102.</p>
+<p>As the sun obscures the stars so does the expert eclipse the glory of other astronomers in an assembly of people by reciting algebraic problems, and still more by their solution.</p>
+<p>Mahmnra's G&lt;iniUi-Sdra-Sangmku—(Circa. A.D. 830).</p>
+<p>13-14.</p>
+<p>The number, the diameter and the circum­ ference of islands, oceans and mountains ; the extensive dimensions of the rows of habitations and halls belonging to the inhabitants of the world, of the interspace, of the world of light, of the world of the gods and to the dwellers in hell, and miscellaneous measurements of all sorts—all these are made out by means of computation.</p>
+<p>vi. 147.</p>
+<p>Divide by their rate prices.</p>
+<p>Diminish by the least among them and then multiply by the least the mixed price of all the things and subtract from the given number of things.</p>
+<p>Now split up (this) into as many (as there are left) and then divide.</p>
+<p>These separated from the total price give the price of the dearest article of purchase.</p>
+<p>[This is a solution of example 36 below.]</p>
+<p>vi. 169.</p>
+<p>It has to be known that the products of gold as multiplied by their colours when divided by the mixed gold gives rise to the resulting colour (varna).</p>
+<p>[See examples 24 and 25 below.]</p>
+<p>vii. 2.</p>
+<p>Area has been taken to be of two kinds by .Tina in accordance with the result—namely, that which is for practical purposes and that which is minutely accurate.</p>
+<p>vii. 233.</p>
+<p>Thus ends the section of devilishly difficult problems.</p>
+<p>Srldhara’s Trisalikti— (Circa A.D. 1030).</p>
+<p>Of a series of numbers beginning with unity and increasing by one, the sum is equal to half the product of the number of terms and the number of terms together with unit}.</p>
+<p>32. In exchange of commodities the prices being trans­ posed apply the previous rule (of three).</p>
+<p>With reference to the sale of living beings the price is inversely proportional to their age.</p>
+<p>If the gnomon be divided by twice the sum of the gnomon and the shadow the fraction of the day elapsed or which remains will be obtained.</p>
+<p>Bliashira—(Bom A.D. 1114).</p>
+<p>propound this easy process of calculation, delightful by its elegance, perspicuous with concise terms, soft and correct and pleasing to the learned.</p>
+<p>L. 139.</p>
+<p>A side is put.</p>
+<p>From that multiplied by twice some assumed number and divided by one less than the square of the assumed number a perpendicular is obtained. This being set aside is multiplied by the arbitrary number and the side as put is subtracted—the remainder will be the hypotenuse.</p>
+<p>Such a triangle is termed genuine.</p>
+<p>L. 189.</p>
+<p>Thus, with the same sides, may be many diagonals in the quadrilateral.</p>
+<p>Yet, though indeterminate, diagonals have been sought as determinate by Brahma­ gupta and others.</p>
+<p>L. 213.</p>
+<p>The circumference less the arc being multi­ plied by the arc the product is termed ‘ first.’</p>
+<p>From the quarter of the square of the circumference multiplied by five subtract that first product.</p>
+<p>By the remainder divide the first product multiplied by four times the diameter.</p>
+<p>The quotient will be the chord.</p>
+<p>V. 170.</p>
+<p>In the like suppositions, when the operation, owing to restriction, disappoints the answer must by the intelligent be discovered by the exercise of ingenuity. Accordingly it is said</p>
+<p>‘ The conditions—a clear intellect, assumption of unknown quantities, equation, and the rule of three—are means of operation in analysis.’</p>
+<p>V. 224.</p>
+<p>The rule of three terms is arithmetic ; spotless understanding is algebra.</p>
+<p>What is there unknown to the intelligent ?</p>
+<p>Therefore for the dull alone it is set forth.</p>
+<p>V. 225.</p>
+<p>To augment wisdom and strengthen confidence, read, read, mathematician, this abridgement elegant in style, easily understood by youth, comprising the whole essence of calculation and containing the demonstration of its principles —full of excellence and free from defect.</p>
+<p>APPENDIX II.</p>
+<p>E x a m p l e s.</p>
+<p>One-half, one-sixth, and one-twelfth parts of a pole are immersed respectively under water, clay, and sand. Two hastas arc visible.</p>
+<p>Find the height of the pole ?</p>
+<p>Answer—8 hastas.</p>
+<p>S. 23.</p>
+<p>The quarter of a sixteenth of the fifth of three-quar ters of two-thirds of half a drammu was given to a beggar by a person from whom he asked alms.</p>
+<p>Tell how many cowries the miser gave if thou be conversant in arithmetic with the reduction termed sub-division of fractions ?</p>
+<p>Answer—1 cowrie.</p>
+<p>L. 32.</p>
+<p>(1,280 cowries=l dramma).</p>
+<p>Out of a swarm of bees one-fifth settled on c: blossom of kadamba, one-third on a flower of sllindhri, three times the difference of those numbers flew to a bloom of kutaja.</p>
+<p>One bee, which remained, hovered and flew about in the air, allured at the same moment by the pleasing fragrance of a jasmine and pandanus.</p>
+<p>Tell me, charming woman, the number of bees ?</p>
+<p>Answer—15.</p>
+<p>L. 54, 1 . 108.</p>
+<p>The third part of a necklace of pearls broken in an amorous struggle fell on the ground.</p>
+<p>Tts fifth part was seen resting on the couch, the sixth part was saved by the lady and the tenth part was taken up bv her lover.</p>
+<p>Six pearls *<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">13</a></sup> .wAfemained on the string.</p>
+<p>Say, of how many pearls the neck­ lace was composed ?</p>
+<p>Answer—30.</p>
+<p>S. 2G.</p>
+<p>A powerful, unvanquished, excellent black snake which is 32 Jiastas in length enters into a hole 7-J angulas in jX of a day, and in the course of a quarter of a day its tail grows by 2| angulas.</p>
+<p>0 ornament of arithmeticians, tell me by what time this same enters fully into the hole ?</p>
+<p>Answer—76* days.</p>
+<p>M. v, 31.</p>
+<p>(24 angulas= 1 hasta.)</p>
+<p>A certain person travels at the rate of 9 yojanas a day and 100 yojanas have already been traversed.</p>
+<p>Now a mes­ senger sent after goes at the rate of 13 yojanas a day. how many days will he overtake the first person ?</p>
+<p>Answer—25.</p>
+<p>d/. vi, 327.</p>
+<p>A white-ant advances 8 y:ivas less one-fifth in a day and returns the twentieth part of an angula in 3 days. what space of time will oue, whose progress is governed by these rates of advancing and receding proceed 100 yojanas 1</p>
+<p>Answer—98042553 days.</p>
+<p>C. 283.</p>
+<p>(8 vavas—1 angula, 768000 angulas=l yojana).</p>
+<p>Twenty men have to carry a palanquin two yojanas and 720 dindras for their wages.</p>
+<p>Two men stop after going two lerosas, after two more krosas three others give up, and after going half the remaining distance five men leave. What wages do they earn ‘l</p>
+<p>Answers—18, 57, 155, 490.</p>
+<p>M. vi, 231.</p>
+<p>(4 kro-'as=l yojana).</p>
+<p>It i well known that the horses belonging to the son’s chariot are seven.</p>
+<p>Four horses drag it along being<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">14</a></sup> .^ ^ yajias.</p>
+<p>How many times are they unyoked and how many times yoked in four ?</p>
+<p>Answer—Every 10 yojanas, and each horse travels 10 yojanas.</p>
+<p>M. VI, 158.</p>
+<p>If a female slave sixteen years of ape brings thirty-two, what will one twenty cost ?</p>
+<p>Answer—25S.</p>
+<p>L. 76.</p>
+<p>Three hundred gold coins form the price of 9 damsels of 10 years.</p>
+<p>What is the price of 36 damsels of 16 years ?</p>
+<p>Answer—750.</p>
+<p>M. V, 40.</p>
+<p>The price of a hundred bricks, of which the length, thickness and breadth respectively are 16, 8 and 10, is settled at six dinaras, we have received 100,000 of other bricks a quarter less in every dimension.</p>
+<p>Say, what we ought to pay 1</p>
+<p>Answer—2531J.</p>
+<p>C. 285.</p>
+<p>13. Two elephants, which are ten in length, nine in breadth, thirty-six in girth and seven in height, consume one drona of grain.</p>
+<p>How much will be the rations of ten other elephants which are a quarter more in height and other dimensions ?</p>
+<p>Ansicer—12 dronas, 3 prasthns, 1| kudavas.</p>
+<p>C. 285.</p>
+<p>(64 kudavas=16 prasthas=l drona).</p>
+<p>One bestows alms on holy men in the third part of a day, another gives the same in half a day and a third dis­ tributes three in five days.</p>
+<p>In what time, keeping to these rates, will they have giyeu a hundred ?</p>
+<p>Answer—17".<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">15</a></sup></p>
+<p>Say, mathematician, what are the apportioned shares of three traders whose original capitals were respec­ tively 51, 68 and 85, which have been raised by commerce conducted by them in joint stock to the aggregate amount of 300 ?</p>
+<p>Answer—75, 100, 125.</p>
+<p>L. 93.</p>
+<p>One purchases seven for two and sells six for three. Eighteen is the profit.</p>
+<p>What is the capital ?</p>
+<p>Answer—18-h(,^y — 1)=24.</p>
+<p>Bakhshali Ms. 54.</p>
+<p>If a 'pain of best camphor may be had for two nishkas. and a pula of sandal wood for the eighth part of a dramima and half a pala of aloe wood also for the eighth of a dramma, good merchant, give me the value of one nishka in the proportions of 1, 16 and 8 ; for I wish to prepare a perfume ?</p>
+<p>Answer—Prices—Drammas 14j, f, o + J&gt; V&gt; ■%"</p>
+<p>L. 98.</p>
+<p>(10 drammas=l nishka).</p>
+<p>If three and a half manas of rice may be had for one dramma and eight of beans for the same price, take these thirteen bikinis, merchant, and give me quickly two parts of rice and one of beans : for we must make a hasty meal and depart, since my companion will proceed onwards ?</p>
+<p>Answer— T and /T.</p>
+<p>, L. 97, V. 115,</p>
+<p>(04 kakinis=l dramma).</p>
+<p>If the interest on 200 for a month be 0 drammas, in what time will the same sum lent be tripled ?</p>
+<p>Answer—66?, months.</p>
+<p>C. 287.</p>
+<p>If the principal sum with interest at the rate of five on the hundred by the month amount in a year to one thousand, tell the principal and interest respectively ?</p>
+<p>Answer—625, 375.</p>
+<p>L. 89.<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">16</a></sup></p>
+<p>In accordance with the rate of five per cent, (per mensem) two months is the time for each instalment; and paying the instalments of 8 (on each occasion) a man became free in GO months.</p>
+<p>What is the capital ?</p>
+<p>Answer—60.</p>
+<p>M. vi, 64.</p>
+<p>Five hundred drammas were a loan at a rate of interest not known.</p>
+<p>The interest of that money for four months was lent to another person at the same rate and it accumulated in ten months to 78.</p>
+<p>Tell the rate of interest on the principal ?</p>
+<p>Answer—60.</p>
+<p>C. 288.</p>
+<p>Subtracting from a sum lent at five in the hundred the square of the interest, the remainder was lent at ten in the hundred.</p>
+<p>The time of both loans was alike and the amount of interest equal ?</p>
+<p>Answer—Principal 8.</p>
+<p>V- 109.</p>
+<p>There is 1 part of 1 varna, 1 part of 2 varnas, 1 part of 3 varnas, 2 parts of 4 varnas, 4 parts of 5 varnas, 7 parts of 14 varnas, and 8 parts of 15 varnas.</p>
+<p>Throwing these into the fire make them all into one and then what is the varna of the mixed gold ?</p>
+<p>Answer—10J.</p>
+<p>M. vi, 170.</p>
+<p>[The term varna corresponds to ‘ carat ’ or measure of 1 purity of gold.’]</p>
+<p>Gold 1, 2, 3, 4 sumrnas, and losses 1, 2, 3, 4 mashakas.</p>
+<p>1 .1 + 2 .2 + 3 .3 + 4 .4</p>
+<p>The average loss is i +2+3+ r— = 3-</p>
+<p>BakhsM li Ms. 27.<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">17</a></sup> y s i 3 ^ /</p>
+<p>C L L j</p>
+<p>Of two arithmetical progressions with equal sums and the same number of terms the first terms are 2 and 3, the increments 3 and 2 respectively and the sum 15.</p>
+<p>Find the number of terms ?</p>
+<p>Answer—3.</p>
+<p>Bakhshdli Ms. 18.</p>
+<p>A merchant pays octroi on certain goods at three different places.</p>
+<p>At the first he gives J of the goods, at the second and at the third j.</p>
+<p>The total duty paid is 24. What was the original amount of the goods ?</p>
+<p>Answer—40.</p>
+<p>Bakhshdli Ms. 25.</p>
+<p>One says : ‘ ‘ Give me a hundred and I shall be twice as rich as you, friend !’ ’</p>
+<p>The other replies : “ If you deliver ten to me I shall be six times as rich as you.</p>
+<p>Tell me what was the amount of their respective capitals ?</p>
+<p>Answer—40 and 170.</p>
+<p>V. 106, 156.</p>
+<p>A gives a certain amount, B gives twice as much as A, C gives 3 times as much as B, D gives 4 times as much as C and the total is 132.</p>
+<p>Answer—A gives 4, etc.</p>
+<p>Bakhshdli Ms. 54.</p>
+<p>Four jewellers possessing respectively 8 rubies, 10 sapphires, 100 pearls and 5 diamonds, presented each from his own stock one apiece to the rest in token of regard and gratification at meeting ; and thus they became owners of stock of precisely the same value.</p>
+<p>Tell me, friend, what were the prices of their gems respectively ?</p>
+<p>Answer—24, 10, 1, 96 [These are relative values only],</p>
+<p>L. 100.</p>
+<p>The quantity of rubies without flaw, sapphires, and pearls belonging to one person, is five, eight and seven<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">18</a></sup> respectively.</p>
+<p>The number of like gems belonging to another is seven, nine and six.</p>
+<p>One has ninety, the other sixty-two rupees.</p>
+<p>They are equally rich.</p>
+<p>Tell me quickly, then, intelligent friend, who art conversant with algebra, the prices of each sort of gem ?</p>
+<p>Answer—14, 1, 1, etc.</p>
+<p>V. 105 &amp; 156.</p>
+<p>[Bhaskara ‘ assumes ’ relative values.]</p>
+<p>The horses belonging to these four persons respec­ tively are five, three, six and eight; the camels belonging to them are two, seven, four and one; their mules are eight, two, one and three; and the oxen owned by them are seven, one, two and one.</p>
+<p>All are equally rich.</p>
+<p>Tell me severally, friend, the rates of the prices of horses and the rest ?</p>
+<p>Answer—85, 76, 31, 4, etc.</p>
+<p>V. 157.</p>
+<p>Say quickly, friend, in what portion of a day will four fountains, being let loose together fill a cistern, which, if opened one by one, would fill it in one day, half a day, the third and the sixth parts respectively ?</p>
+<p>Answer— rV.</p>
+<p>The son of Pritha, angered in combat, shot a quiver of arrows to slay Karna.</p>
+<p>With half his arrows he parried those of his antagonist; with four times the square-root of the quiverful he killed his horse ; with six arrows he slew Salya ; with three he demolished the umbrella, standard and bow; and with one he cut off the head of the foe.</p>
+<p>How many were the arrows which Arjuna let fly ?</p>
+<p>Answer—100.</p>
+<p>L. 67, V. 133.</p>
+<p>For 3 pay as 5 palas of ginger are obtained, for<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">19</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">20</a></sup> .w^peppel.</p>
+<p>By means of the purchase money of 60 patias quickly obtain 68 palas ?</p>
+<p>M. vi, 150.</p>
+<p>Answer—Ginger 20, long pepper 44, pepper 4.</p>
+<p>Five doves are to be had for three drcnnmas; seven cranes ior five ; nine geese for seven and three peacocks for nine.</p>
+<p>Bring a hundred of these birds for a hundred drammas for the prince's gratification ?</p>
+<p>V. 158-9; M. vi, 152.</p>
+<p>Answer—Prices 3, 40, 21, 36.</p>
+<p>Birds 5, 56, 27, 12.</p>
+<p>(This class of problem was treated fully by Abu Kamilel-Misri (c. 900 A.D.).</p>
+<p>See H. Suter</p>
+<p>Das Buck der Seltenheit, etc.</p>
+<p>Bibliotheca Mathematiea 11 (1910-11), pp.100-120.</p>
+<p>In a certain lake swarming with red geese the tip of a bud of a lotus was seen half a hasta above the surface of the water.</p>
+<p>Forced by the wind it gradually advanced and was submerged at a distance of two hastos.</p>
+<p>Calculate quickly, O mathematician, the depth of the water ?</p>
+<p>Answer—y.</p>
+<p>L. 153; V. 125.</p>
+<p>If a bamboo measuring thirty-two hastas and stand­ ing upon level ground be broken in one place by the force of the wind and the tip of it meet the ground at sixteen hastas, say, mathematician, at how many hastas from the<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">21</a></sup></p>
+<p>A snake’s hole is at the foot of a pillar 9 hastas high and a peacock is perched on the summit.</p>
+<p>Seeing a snake, at a distance of thrice the pillar, gliding towards his hole, he pounces obliquely on him.</p>
+<p>Say quickly at how many hastas from the snake’s hole do they meet, both pro­ ceeding an equal distance ?</p>
+<p>Answer—12.</p>
+<p>L. 150.</p>
+<p>From a tree a hundred hastas high, a monkey descended and went to a pond two hundred hastas distant, while another monkey, jumping a certain height off the tree, proceeded quickly diagonally to the same spot.</p>
+<p>If the space travelled by them be equal, tell me quickly, learned man, the height of the leap, if thou hast diligently studied calcula­ tion ?</p>
+<p>Answer—50.</p>
+<p>L. 155 ; V. 126.</p>
+<p>The man who travels to the east moves at the rate of 2 yojanas, and the other man who travels northward moves at the rate of 3 yojanas.</p>
+<p>The latter having journeyed for 5 days turns to move along the hypotenuse.</p>
+<p>In how many days will he meet the other man ?</p>
+<p>Ansiver—13.</p>
+<p>M. vtt, 211.</p>
+<p>The shadow of a gnomon 12 ahgulas high is in one place 15 aiigulas.</p>
+<p>The gnomon being moved 22 aiigulas further its shadow is 18.</p>
+<p>The difference between the tips of the shadows is 25 and the difference between the lengths of the shadows is 3.</p>
+<p>Find the height of the light ?</p>
+<p>C. 318; Ar. 16; L. 245. v</p>
+<p>Answer—100.</p>
+<p>The shadow of a gnomon 12 aiigulas high being lessened by a third part of the hypotenuse became 14 at'gulas. Tell, quickly, mathematician, that shadow ?</p>
+<p>Answer—22J.</p>
+<p>F. 141.<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">22</a></sup></p>
+<p>Tell the perpendicular drawn from the intersection of strings mutually stretched from the roots to summits of two bamboos fifteen and ten Jiaslas high standing upon ground of unknown extent ?</p>
+<p>Answer—6.</p>
+<p>L. 160.</p>
+<p>Of a quadrilateral figure whose base is the square of four and the face two luistas and altitude twelve, the flanks thirteen and fifteen, what is the area ?</p>
+<p>Answer—108.</p>
+<p>S. 77.</p>
+<p>In the figure of the form of a young moon the middle length is sixteen and the middle breadth is thiee hastas. splitting it up into two triangles tell me, quickly, its area i</p>
+<p>Answer—24.</p>
+<p>S. 83.</p>
+<p>The sides of a quadrilateral with unequal sides are 13x15, 13x20 and the top side is the cube of 5 and the bottom side is 300.</p>
+<p>What are all the values here beginning with that of the diagonals ?</p>
+<p>Answers—315, 280, 48, 252, 132,168, 224, 189, 44100.</p>
+<p>M. ini, 59.</p>
+<p>If A* + B 2 = C2 and a2 -+■ b2 = c2 then the quadrilateral Acs B cz aC} bC is cyclic and the diagonals are A b a B and Aa + Bb, the area is l (ABc2 + alC'2), &amp;c. In the present case A = 15,</p>
+<p>B = 20, G = 25 ; a — 5, b sa 12, c = 13. The diagonals are</p>
+<p>315, 230 ; the area 44100.</p>
+<p>For full details see the LU&amp;vati,</p>
+<p>§ 193.</p>
+<p>O friend, who knowest the secret of calculation, construct a derived figure with the aid of 3 and 5 as ele­ ments, and then think out and mention quickly the numbers measuring the perpendicular side, the other side and the hypotenuse ?</p>
+<p>Answer—16, 30, 34.</p>
+<p>M. vii, 94.</p>
+<p>That is construct a triangle of the form 2mn, ?&gt;&lt;2—/&gt;2, where m = 5, w = 3.<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">23</a></sup></p>
+<p>Ill the case of a longish quadrilateral figure the perpendicular side is 55, the base is 48 and then the diagonal is 73.</p>
+<p>What are the elements here ?</p>
+<p>Answer—3, 8.</p>
+<p>M. vii, 121.</p>
+<p>Intelligent friend, if thou knowest well the spotless Lllavatl, say what is the area of a circle the diameter of which is measured by seven, and the surface of a globe or area like a net upon a ball, the diameter being seven, and the solid content within the same sphere ? Answer—Area 38 §Jgj}; surface 153</p>
+<p>; volume 179</p>
+<p>L. 204.</p>
+<p>In a circle whose diameter is ten, what is the cir­ cumference ?</p>
+<p>If thou knowest, calculate, and tell me also the area ?</p>
+<p>Answer— •/1,000, ^/(i250.</p>
+<p>S. 85.</p>
+<p>The measure of Rahu is 52, that of the moon 25, the part devoured 7.</p>
+<p>Answer—The arrow of Rahu is 2, that of the moon 5.</p>
+<p>C. 311.</p>
+<p>This is an eclipse problem and means that circles of diameters 52 and 25 intersect so that the portion of the line joining the two centres common to the two circles is 7. The common chord cute this into segments of 5 and 2.</p>
+<p>The combined sum of the measure of the circumfer­ ence, the diameter and the area is 1116.</p>
+<p>Tell me what the circumference is, what the calculated area, and what the diameter ?</p>
+<p>Answer—108, 972, 36.</p>
+<p>M. vii, 32.</p>
+<p>The rule given is circumference« -/Wfoombinedsumf<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">24</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">25</a></sup></p>
+<p>Tlie circumferential arrows are 18 in number. How many are the arrows in the quiver ?</p>
+<p>Answer—37.</p>
+<p>jij 289</p>
+<p>The rule given is n = (£ ± g + l where c is the number of arrows in the outside layer.</p>
+<p>Tell me, if thou knowest, the content of a spherical piece of stone whose diameter is a hasta and a half ?</p>
+<p>Answer—l-|f.</p>
+<p>g 93</p>
+<p>The rule given is v= d3</p>
+<p>A sacrificial altar is built of brides 6 afigulas high, half a hasta broad and one hasta long.</p>
+<p>It is 6 hastas long, 3 hastas broad and half a hasta high.</p>
+<p>Tell me rightly, wise man, what its volume is and how many bricks it contains.</p>
+<p>Answer—9, 72.</p>
+<p>s. 96.</p>
+<p>24 angulas=l hasta.</p>
+<p>If thou knowest, tell me quickly the measure of a mound of grain whose circumference is 36 and height 4 hastas ?</p>
+<p>Answer—144.</p>
+<p>S. 102.</p>
+<p>The rule used assumes that 7t= 3.</p>
+<p>In the case of a figure having the outline of a bow, the string measure is 12, and the arrow measure is 6.</p>
+<p>The measure of the bow is not known.</p>
+<p>Find it, 0 friend.</p>
+<p>Answer— ^'360.</p>
+<p>M. mi, 75.</p>
+<p>In the case of a figure having the outline of a bow the string is 24 in measure, and its arrow is taken to be 4 in measure.</p>
+<p>What is the minutely accurate value of the area ?</p>
+<p>Answer— x'WfGO.</p>
+<p>M. vii, 72.</p>
+<p>o ac-i/10.</p>
+<p>the rule used is o = -------- —<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">26</a></sup></p>
+<p>Multiplier consisting of surds two, three and eighin multiplicand the surd three with the rational number five. Tell quickly the product ?</p>
+<p>Answer— 1/9+y/450-|-y 75--}- yOl.</p>
+<p>V. 32.</p>
+<p>What is the number which multiplied by five and having the third part of the product subtracted, and the remainder divided by ten ; and one-third, one half and a quarter of the original quantity added gives two less than seventy ?</p>
+<p>Answer—48.</p>
+<p>L. 51.</p>
+<p>The solution may be summarised this: /(.c)=68, / (3)=fl7 ,'4 therefore r -- £211^=48.</p>
+<p>17/4</p>
+<p>The eighth part of a troop of monkeys squared was skipping in a grove and delighted with their sport. Twelve remaining were seen on the hill amused with chattering to each other.</p>
+<p>How many were there in all ?</p>
+<p>Answer—48 or 1G.</p>
+<p>V. 139.</p>
+<p>The fifth part of the troop less three, squared, had gone to a cave and one monkey was in sight, having climbed on a branch.</p>
+<p>Say how many there were ?</p>
+<p>Answer—50 or 5.</p>
+<p>V. 140.</p>
+<p>“ But,” Bhaskara says, “ the secouil is not to ho tnltun for it is in­ congruous. People do not approve a negative absolute number.”</p>
+<p>Say quickly what the number is which added to five times itself divided bv thirteen becomes thirty ?</p>
+<p>Answer—</p>
+<p>V. 168.</p>
+<p>A certain unknown quantity is divided by am tiler. The quotient added to the divisor and the dividend is fifty-three.</p>
+<p>What is the divisor ?</p>
+<p>Answer—5, 8.</p>
+<p>M. vi, 274.<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">27</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">28</a></sup></p>
+<p>What number is that which multiplied by nought and added to half itself and multiplied by three and divided by nought amounts to the given number sixty-three 1</p>
+<p>Answer—14.</p>
+<p>This assumes that §= 1.</p>
+<p>L. 46.</p>
+<p>What four numbers are such that their product is equal to twenty times their sum, say, learned mathematician who art conversant with the topic of the product of unknown quantities ?</p>
+<p>Answer—5, 4, 2, 11.</p>
+<p>F. 210-</p>
+<p>Bhaskara puts arbitrary values for three of the quantities and gets</p>
+<p>11 for the fourth.</p>
+<p>If you are conversant with operations of algebra tell the number of which the fourth power less double the sum of the square and of two hundred times the simple number is ten thousand less one ?</p>
+<p>Answer-—11.</p>
+<p>F. 138.</p>
+<p>This may be expressed by x* —2 (a;2+200 x) = 9099. It is the only case in which the fourth power occurs.</p>
+<p>The square of the sum of two numbers added to the cube of their sum is equal to twice the sum of their cubes ?</p>
+<p>Answer—1, 20 ; 5, 76, etc.</p>
+<p>F. 178.</p>
+<p>Tell me, if you know, two numbers such that the sum of them multiplied respectively by four and three may when added to two be equal to the product of the same numbers ?</p>
+<p>Answer—5, 10 and 11, 6.</p>
+<p>F. 209, 212.</p>
+<p>Sav quicldy, mathematician, what is the multiplier by which two hundred and twenty-one being multiplied and sixty-five added to the product, the sum divided by a hundred and ninety-five becomes cleared ?</p>
+<p>Answer—5, 20, 35 &amp;e.</p>
+<p>L. 253 ; F. 65.<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">29</a></sup></p>
+<p>What number divided by six has a remainder of five, divided by five has a remainder of four, by four a remain­ der of three and by three one of two ?</p>
+<p>Answer—59.</p>
+<p>Br. xviii, 7 ; V. 160.</p>
+<p>What square multiplied by eight and having one added to the product will be a square ?</p>
+<p>V. 82.</p>
+<p>Here S ir + 1= 1- and it—6, 35, etc. &lt;=17, 99, etc.</p>
+<p>Making the square of the residue of signs and minutes on Wednesday multiplied by ninety-two and eightythree respectively with one added to the product an exact square ; who does this in a year is a mathematician.</p>
+<p>Br. xviii, 67.</p>
+<p>(1) 92 «2 -f-l=&lt;2</p>
+<p>Answer—(1) n=120, &lt;=1151.</p>
+<p>What is the square which multiplied by sixty-seven and one being added to the product will yield a square-root ; and what is that which multiplied by sixty-one with one added to the product will do so likewise ? Declare it, friend, if the method of the ‘ rule of the square ’ be thoroughly spread, like a creeper, over thy mind ?</p>
+<p>V. 87.</p>
+<p>(2) 61 u +1=&lt;S. Answers-( 1) w=5967, &lt;=48842.</p>
+<p>(2) u=226,153,980,</p>
+<p>&lt;=1,766,319,049.</p>
+<p>Tell me quickly, mathematician, two numbers such that the cube-root of half the sum of their product and the smaller number, and the square-root of the sum of their *<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">30</a></sup> Y Y Y * a ^uares’ and those extracted from the sum and d ifferen ce-*^ increased by two, and that extracted from the difference of their squares added to eight, being all five added together may yield a square-root—excepting, however, six and eight?</p>
+<p>V. 190.<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">31</a></sup></p>
+<p>CHRONOLOGY.</p>
+<p>Circ. Pythagoras ■</p>
+<p>B.C. 530 Euclid</p>
+<p>” 290 Archimedes The S'itlvasuteas Tlie Nine Sections</p>
+<p>» 130 Hipparchus</p>
+<p>•&gt; 130 Nicomachus</p>
+<p>• • A.D. 100 Ptolemy Sassanian -period begins</p>
+<p>„ 229 The Sea Island Arithmetic</p>
+<p>„ 250 Gupta period begins</p>
+<p>320 Diophantus</p>
+<p>» 300 Hypatia Boethius Aryabhata Damascius</p>
+<p>» ^80 8- Atheniau schools closed</p>
+<p>„ 530 Chang ch’iu-chieu</p>
+<p>» 550 VarahaMihira..</p>
+<p>» 587d. B rahmagupta ..</p>
+<p>» 598 b. Fall of Alexandria</p>
+<p>» 640 Gupta per iod ends</p>
+<p>&gt;&gt; 650 Sassanian period ends</p>
+<p>652 Muhammad b. Mflsa</p>
+<p>•&gt;. 820 d. Mahavira</p>
+<p>» 850? ’Tabit b. Qorra ..</p>
+<p>„ 826 ? el-Battani</p>
+<p>877 b. el-Biruni</p>
+<p>973 5. Ibn Sina</p>
+<p>» 980 b.</p>
+<p>991 b. S'rIdiiara el-Karchi</p>
+<p>» 1016 ‘Omar b. Ibrahim el-Chaijami</p>
+<p>,, 1046 b. B haskhara</p>
+<p>„ 1114 b.</p>
+<p>BIBLIOGRAPHY. (For a more complete bibliography see that given in the</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0038.jpg" alt="Page 38 of the scan: a picture, a plate or a page with little text." loading="lazy" width="523" height="810">
+<figcaption><strong>Scan page 38.</strong> Page 38 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 20–72 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_Mathematics/nid=241076">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p20-1">
+<p>(13) x ± a — s’1,</p>
+<p>x ± b — t*&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>Of these only numbers 1—5, 7, 8, 1-1-14 occur before tire twelfth century.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>triangles he finds the elements, e.g., “ What are the ‘ ele­ ments ’ of the right-angled triangle (48, 55,,73) ?</p>
+<p>Answer&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>algebra. It is the only Indian work that deals with ellipses (inaccurately). *Xot Indians. produt t^k’ - I m L&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>IH»3?iyy ll^a</p>
+<p>&lt;,s n j ^ i r</p>
+<p>tl'AS,f W i!W 3 2 2 £ « * f 5 V^KT* V d S -: V</p>
+<p>v «.f **ivy</p>
+<p>M T iig r c v a ^ ^ r i-^ n « • *</p>
+<p>8&lt;jP</p>
+<p>i a u '^ L i</p>
+<p>■ v r ; li^ L '■ , 1 - W</p>
+<p>- "Jv fttf</p>
+<p>Viv'V*'</p>
+<p>'i’ fzifka.., ShiDHARA S T iUSATIKA.</p>
+<p>India. Office Catalogue 520e.) (From the copy used tiy Colebrook-e</p>
+<p>B akhshali Ms.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>£✓. (X jft^ S uJ l It'f’ C&gt; /GO A-fi­ y iQ Ju -squ jh J*ciy c . / o o - [Skt.] A.J3, i- ^ 3 ci JjJi s'j.cilz Ms. ^ 3 [Skt.] y l^ J * " A^ii^r 'Ro.Jisotl c . Zor) - 1 m A D</p>
+<p>c .- i 'C O - [Skt.] 900&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>__ tf f i a q r a g A / J »&lt;f N e f i g t M etd fu JJj_______ 1_ 77 &lt;?. tLjU or</p>
+<p>ft)e*T cL aJlt X / ^ ci*Awiy A-dcompeted I K R i&gt; (jJ' M -f. EcLA^i’m</p>
+<p>Tu-rk.ei'hvn M S .(d d tsi cthcHni) J.R.A.i /f//, ? r F;l i ] 3 V A! °j</p>
+<p>&gt; A t f n /} Arch Sun/. [Skt.] #1**11 (jw dl,c r stm t Scv/cd cy^a iid a t JOSOA-D. [Skt.] </p>
+<p>X/ [Skt.] NU M £ X l t A t H&amp;TATION5&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Tlie tip;ures were obviously added at a Inlet date. ? The tnilvasutras (jjy =3-001. (liiiS)* -=3-097. 230 1 Apollonius =3T416G. 120 Herou =3-14286.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>According to Alberuni Pulis'a w»b an Indian mid Paulis'a n (ireck.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>By Vosliio Miktuni.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>It should not be forgotten, however, that Nicomachus (A.D. 100) was an Arabian, while Jamblu hus, Damascius, and Eutocius werenatives of Syria.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>These numbers refer to BaudhEynna’s edition as translated by Dr Thibaut.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>i = t h e L i la r a t i, F = V f j a G ai.u L u b o th b y B liu d s .u a , -V -- M .iliH vira, Sildhara, &lt;?=C!iatuiveda.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Z= tlio MlSvntt, F=»Vlja Oanita, both by Bhifekara, Af=MakSvirn, 6'—Sridhara, C— Chaturvoda&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>/.=the Lllttvati, Tr= V !ja Gaijita, both by Bhaskars, 71/—Mahsvira A—Sridham, C=Chaturvoda,&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>Z —the I-Ilnvuti, T'=VIjn Ganita, both by Bliaskarn, it/—Mnbuvira, 6’=SrI'Umia, C —Chaturvecln.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Z « th a LtlSvatl, F -V lja Capita, both by BUEsUum, Sfldhara, C=CUaturveda.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>£ = th e LllStratl, F = V Ija Ganita, both by BhSskara, AT=Mah5vira, .S=Srklh»ra, C=Chaturve&lt;Ia.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>panas 11 palas of long pepper and for 8 -panas 1 pa!a of&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>Z = th e Lilavati, K = V jja 0 a pita, both by Bhaskara, M — Mnhiviru, •^Srfdhara, O—ChaturveUa. root it is broken ? Answer—12. L. 148.&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>X = the Lila vat I, V — Vija Ganita, both by Bhaskara, il/==MnhEvira, &lt;S= Srldhara, 6'=Chaturve&lt;la.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>£= th e LilSvatt, E=V!ja Ganitft, both by BhSskma, ,V=Mah,ivira, S -SrlJhnra, C?=ChaLurveda.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>//—the Lil&amp;vatJ, V- VJja Manila, both by Bha-kara, M - -MahSviru. £=SrIdlm ra, (?=Chaturveda.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>which assumes that v—3.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>L —the Lilavati, P'=Vija Ganita, both by Bhaskara, M dVl’&amp;hSvira, S—S riu hara, C = Chatu vveda.&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>i= tb c Lllavati, t'--Vija Capita, both by Bhaskara, .V=cMahSvira, .S=SrIdhara, C—' lmtuneda.&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>A =the LUaVatx, P=Ylj&amp; Gunita, both by Bhuvluira, .l/=»Mt.hivirn,&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>—Srldhara, C=Cbnturveda.&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>£&lt;=the Lllivati, V Vlja Ganita, both by BhSaVarft, 7U=Maliavira, #=Sri'Ihara, 6*—Chuturvedu.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>Z —the LHivatl, F=V Ija Ganita, both by Bbfekara, .'i/=MahSvira, =Srklhara, C— Chaturveda. Y (X+lh; 2 + v ^ 2+ 2/3+ V *+2/+2+ Zz—y + 2 + V'-«—?/2+ 8 = t2 Answers—x = 8 ; 1677/4; 15128, etc.: y = 6, 41 ;246, etc.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>£= th e Lilavatl, F = V ija Ganita, both bj^Bhaskara, J/=Mahavira, &lt;S=Sridhara, (7=Chaturvcda.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="bibliography-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: BIBLIOGRAPHY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+BIBLIOGRAPHY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

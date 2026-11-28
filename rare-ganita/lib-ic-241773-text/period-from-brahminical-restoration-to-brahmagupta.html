@@ -1,0 +1,934 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-241773-text/period-from-brahminical-restoration-to-brahmagupta.html">
+<link rel="prev" href="soma-early-hindu-astronomers-and-observations.html">
+<link rel="next" href="solar-months.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. Period from Brahminical Restoration to Brahmagupta - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-period-from-brahminical-restoration-to-brahmagupta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. Period from Brahminical Restoration to Brahmagupta
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu Astronomy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aryan-migrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Aryan Migrations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="early-hindu-periods.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Early Hindu periods
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hindu-ecliptic.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Hindu Ecliptic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rishis.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Rishis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="soma-early-hindu-astronomers-and-observations.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Soma Early Hindu Astronomers and Observations
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. Period from Brahminical Restoration to Brahmagupta
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="period-from-brahminical-restoration-to-brahmagupta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. Period from Brahminical Restoration to Brahmagupta
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-period-from-brahminical-restoration-to-brahmagupta" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 Period from Brahminical Restoration to Brahmagupta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="solar-months.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Solar Months
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="description-of-the-surya-siddhanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Description of the Surya Siddhanta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-resolving-questions-of-time-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Rules for resolving questions of Time, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="calculation-of-lunar-eclipses.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Calculation of Lunar Eclipses
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-conjunctions-of-the-planets-called-graha-yuti.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. On conjunctions of the Planets called Graha-Yuti
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-astrological-interpretations.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XI. ASTROLOGICAL INTERPRETATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-period-from-brahminical-restoration-to-brahmagupta" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 Period from Brahminical Restoration to Brahmagupta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-period-from-brahminical-restoration-to-brahmagupta">Chapter 6: Period from Brahminical Restoration to Brahmagupta<a class="headerlink" href="#chapter-6-period-from-brahminical-restoration-to-brahmagupta" title="Permanent link">&para;</a></h1>
+<h2 id="61-period-from-brahminical-restoration-to-brahmagupta">6.1 Period from Brahminical Restoration to Brahmagupta<a class="headerlink" href="#61-period-from-brahminical-restoration-to-brahmagupta" title="Permanent link">&para;</a></h2>
+<p>computation, -would, therefore, be about 108 B.C., thus giving the date when Braliminism was re-established. Table II (given in the rt Ayeen Akberi ”) consists of 18 princes of the Punwar Dynasty, beginning with Adut Punwar, who, accord­ ing to Sir J. Malcolm, was a Rajput, and the seventh on this list is Vicramaditya. But we are told also by the Hindu writers that Salivahana made war upon Vicramaditya and took him prisoner, but granted his request that the Sarnbat, which is the era of Vicramaditya, and now universally admitted to lie 56 B.C., should not be discontinued in public transactions. Nevertheless, Salivahana, on his accession to the throne, made use of another era (“ Ayeen Akberi,</p>
+<p>"V of. I., p. 330). N In the same table are recorded the names of the remaining 1 - princes beginning with Vicramaditya, inclusive, all being prede­ cessors of Baja Bhoja, whose reigns altogether amount to "30 rearend five months, which, reckoned from the beginning of the Sambat or 56 B.C., would place the reign of Raja Bhoja at about 580 A.D. - Abul-Fazel, however, states that Bowj (or Raja Bhoja) succeeded to the kingdom in the 541st year of the era “ of V icramaditya (’•&lt;&gt;&gt;, 485 A.D.), and that he made considerable additions to his dominions by conquest. His reign was celebrated for his justice and liheialits, and he gave such encourageiment to men of learning and wisdom that no loss than 500 sages w ere 'to he found in his palace. H&lt; made trial of the abilities of them all, and found the most eminent amongst them were Beruj and Dlitmpaul, whoso compositions ate highly esteemed to this day.” (1595, “ Ayeen Akberi." Yol. II., P- 55).</p>
+<p>lf this explanation of the error of Hindu writers he admitted, it mould also explain how tlicre should have arisen such givat differ­ ences amongst European writers, regarding the important nonods of the re-establishment of the religion of the Brahmins and the ago of Bhoja, which, from the en-ors having been carried forward by Tlinchi writers, lias been placed anywhere between the 9th and 12th centuries, A.D. The date which Abul-F azel gives for the age of Raja Bhoja is certainly more to be relied upon than that deduced from tile table of the Hindu manuscripts of Oojein, for in the court of the Emperor Akber, Abul-Fazel was surrounded by the most learned Hindus of his time, who were his assistants in compiling his “ Institutes of Akber.” In his researches regarding the Hindus, he could have no motive for altering the narratives and facts communicated to him, and he seldom resorted to conjecture. lie. admits that he is not infallible, for he says:—“ I had long set my heart upon writing something of the history of Hindustan, together with an account of the religious opinions of the Hindus. I know not if my anxiety herein proceeds from the love of my native country, or whether I am impelled by the desire of searching after truth, and relating matter of fact.”</p>
+<p>In hi3 researches he is equally desirous with ourselves of obtain­ ing trustworthy evidence regarding all that was related to him for • the compilation of his work. He possessed advantages of obtaining information far superior to any that subsequent amateur antiquaries have evel- enjoyed.</p>
+<p>He lived at least 200 years nearer the times when the. incidents and facts of his information may have been better known, and, as the confidential minister of Akber, the high authority Le held in the empire gave him the means of obtaining information on every side.</p>
+<p>Few Indian names have excited more curiosity than that of Vieramaditya. In his court were assembled most of the learned men of his tim e; amongst them were the so-called nine gents, poets who were the ornaments of his court; one of them was the celebrated poet Calidas, author of a number of dramatic works, and other poems, in which are depicted the manners and customs of the age in which lie lived ; another was the distinguished lexicographer and 7Old. Amcra h'ijdin; his poems are said to have perished.</p>
+<p>Period from Brahminical Restoration to Brahniegupta.</p>
+<p>147 religion he was a Buddhist, and reputed to bo a tbeist of tolerant principles. Hindu writers also give the names of several astrono­ mers who were guests, but nothing further appears to have been related regarding them. The two eras, Sambat (56 B.C.) and Saca (78 9 A.D.), ate important in Hindu astronomy as marking the tune when the era of Yudliisthira was discontinued or superseded by them. Thus, the ancient astronomers, Parasara and Garga, employ the older era, and Colebrooke makes use of the argument that the astronomer Aryabhatta, about whose period there is some degree of uncertainty, since be does not make use of the Sambat of Yicramaditya nor the Saca era of Salivahana, but exclusively employs the epoch Mubabharata (that is, of Yudliisthira); tlieiefore, he must have flourished before this epoch was superseded. Further, Davis seems to have held the opinion that before the oldei epoch was superseded there is evidence to show that the solai year began at the Winter Solstice, whereas the year of the Sambat of Yicramaditya begins at the Vernal Equinox.</p>
+<p>For some centuries after the era of Yicramaditya, a period for the most part full of political and religious disturbances, from p.ulits contending for supremacy, and from the expulsion of the Buddhist*, which probably took place during this interval, little or nothing is known regarding the changes Hindu astronomy bad undergone in its reconstruction.</p>
+<p>At the epoch of the Saca, the Vernal Equinox, the moveable origin of the Solar Zodiac, was at le a st 7 to the east of (lie first of Aswini, the subsequently fixed “ origin of the Lunai Astni Astronomers, who were ot this time, doubtless, acquainted with and «.ade use of rules of boll, the Lunar and Solar systems, must have ^ ruid much inconvenience f, cm this difference in position of the '"o points to which the longitudes were referred. ^ ^ ^ y ^ th e different opinions held regarding the precession of the Equinoxes, the amount of which was stated differently by different authors. It was a general opinion, as before stated, that the precession resulted from the libration of an Equinox, within limits of an assumed number of degrees, on each side of a mean fixed point. the various opinions cited by Colebrooke (Essays, p. 374, etc.), the one which gives the nearest to a correct value is that of Parasara. It is as follows:—“ The same doctrine (of a libration) is taught in the ‘ Parasara Siddhanta,’ as quoted by Muniswara; and if we may rely on the authority of a quotation of this author from the works of Aryabhatta, it was also maintained by that ancient astronomer; but, according to the first-mentioned treatise, the number of librations amounted to 581,709, and, according to the latter, of 578,159 in a calpa, instead of 600,000 (the number given in the Surya Siddhanta); and Aryabhatta has stated the limits of the libration as 24° instead of 27°.” Xow, from the former statement, or that of Parasara, reckoning a complete libration (or, as it was by some authors called, revolu­ tion), of 4X24° or 96°, a mean annual precession of 46.53672" is deduced, and from that of Aryabhatta 46.2572" results, both of which are nearer the true value than that of the Surya Siddhanta of 54", which was adopted in all the other Siddhantas of modern astronomy. About the year 480 A.11., the astronomer Yaraha-Mihira is described as noting and seemingly expressing Ms surprise that the Solstices which, in the time of the KisMs, were, as recorded in former Sastras, the one in the middle of Aslesba, and the other in the first degree of Dhanishtha, should now, in Ms time, be, one m the first degree of Carcatp, and the other in the first of Macra.</p>
+<p>TMs would imply that the Vernal Equinox was now, in Ms time, near the first of Aswini,</p>
+<p>He was of a sect which made use of the Solar Zodiac for expressing their longitudes, and he may have been one ) ‘j Period from Brahmimical Restoration to Brahmegwpta. of those who perceived the advantage which would arise from mating the beginning of the Solar Zodiac, Mesha, fixed and coin­ cident with the Equinox when it was in the first of Aswini, and correcting the longitudes afterwards by merely adding the pre­ cession. The astronomers of Oojein informed Dr. Hunter, who was in an embassy to that city, that there were two astronomers of the name of Yaraha Miliira; to one of them they ascribed a date 122 Saca, corresponding to 200-1 A.D.: to another a date of 427 Saca, or f '5-6 A.D. Sir W. Jones supposed, from astronomical data, Yaraha Miliira to have lived about 499 A.D.</p>
+<p>Colebrooke, for similar reasons, supposed that, from two calculations, one placing him at &lt;.&gt;00 A.D., and the other at 580 A.D., he may have been living at the mean date of the two, or about 470 A.D. Yow, much of the authenticity and accuracy of our information regarding the more ancient artrononiy of the Hindus depends upon the evidence that is derived from the numerous writings of Yaraha. lie appears to have been of some astrological sect who had the Solar Zodiac for the foundation of their opinions, but he was familiar with the more orthodox doctrines of astronomers, who had the Nacshatras or Lunar As ter isms as the groundwork of their system. It is, however, evident that he misunderstood and misrepresented some of their doctrines, such as in the contradictory opinions which be ascribed to Aryubhatta, and the strange doctrine before referred to, concerning the motion of the llishis through each Asterism in one hundred years, an erroneous doctrine.which was not held by the mathematical astronomers, Parasara, Brahniegupta, Bhaseara, and other orthodox writers. He is described as the author of a copious work on astrology, consisting of three parts, which he declared was abridged from emlier vw iters.</p>
+<p>It related to the computation of a planet’s place (called bantra); to lucky and unlucky indications (named horn); and to prognostics regarding various matters, journeys, weddings, nativities, etc. (denominated Sacha).</p>
+<p>Of this work, the first section of the second part, known under the title of Yrihat-Jataca, com­ prising 26 chapters, is still extant. The third part of this astrological work, containing 4,000 couplets, in 3 06 chapters, is also surviving, and is unimpaired, and known and cited, as the Vrihat Sanliita, or great course of astrology. It is evident, however, that Yaraha had recovered and had in his possession, a number of the ancient more orthodox astronomical works of the Hindus.</p>
+<p>It appears that he had the writings of 1 arasara, Uarga, and Aryahhatta, which he commented upon. w as also the editor of five different orthodox works, entitled the Pancha Siddhantica, a “ knowledge of which he required, as requisites in the qualifications of an astronomer competent to cal­ culate a calendar.</p>
+<p>Among other attainments, he required him to he conversant with time, measured by Yugas, etc., as taught in the five Siddhantas upon astronomy, named Paulisa, Horn aka, Vasishtha, Saura, and Paita-Maha.”</p>
+<p>I he Paneha Siddhantica, as a complete work, edited by Yaraha, has,not been recovered ; but the Saura, under the name of the Surya Stddhanto, is supposed to be entire, and the Paita-Malia is intended to mean the Brahma Siddhunta, and all the others are cited and assigned to different authors.</p>
+<p>I tom all this it may he inferred that he admitted these ancient works to have been till established and referred to as great authori­ ties in times long anterior to the date in which he was living; and itoiii lit - relurenecs to Parmara and oilier Munis or llishis, although lc was mistaken with legat'd to some of their opinions, lie had faith in (ho correctness of the observatjorfs recorded by them.</p>
+<p>As before staled by the author of the Ayecn Akfieri, at the court of lin ju Bhnjn. in 4c l A.I)., tlu rc v, • re ; ssembled 500 sages. It may well he conceived that in this great assembly of learned men, there were presenl as honoured guests the most eminent mathematicians p eriod/rom Brahminical Restoration to Brahmegupta.</p>
+<p>151 of the age. Varaha, and probably Jishnu, with his more celebrated son, Brahmegupta, also astronomers of another sect, followeis of Aryabhatta, may have been present, maintaining the doctrines their leader, in discussions with Brahmegupta.</p>
+<p>In such assemblies mathematicians sought for distinction by propounding and giving solutions to difficult algebiaical questions on astronomy. At the end of the 8th section of the 18th Chapter of the Brahma Siddhanta, translated by Colebrooke from the San­ scrit, about GO questions on astronomy are proposed for solution. On concluding this chapter, Brahmegupta says: “ These questions are stated merely for gratification; the proficient mav devise a thousand others, or may resob. e bv the rules taugh, problems proposed by others, as the sun obscures the star;., so does the proficient eclipse the glory of other astronomer s, in an asseinbh of people, by the recital of algebraic problems, and still more by their solution.</p>
+<p>“ These questions recited under each ride with the rules, and their examples amount to a hundred and three couplets, and this chapter on the Pulverizer is the 18th.’</p>
+<p>Rome few of these questions, with the methods which were adopted for their solution, will be given in a subsequent part of this</p>
+<p>The name of Brahmegupta is held in the highest esteem by all Hindu writers. The age near which he lived is fairly well known. From certain observations which lie made and recorded, Bentley calculated the date to be 535 A.D.; Colebrooke, from the posi­ tion of the heavenly bodies observed by Brahmegupta, and allowing for uncertainty in inaccurate observations, was disposed to agree with Bentley, but assigned 581-2 A.D. as the result of his calcula­ tions. The astronomers of Oojein ulso gave •’.&gt;() Baca, ■» C-8 as the date of Brahmegupta.</p>
+<p>Ills most remarkable work was a revised and corrected edition o the ancient sacred work, the Brahma Siddhanta. from -m e eariwv ropy.</p>
+<p>This edition by B rahm egupta w ill bo more paTticu ai } des/eribed hereafter. This astronomer, as has been, previously remarked, combatted the theory of his predecessor, Aryabhatta, concerning the rotation of the earth, and extracts from Iris arguments have been given. Colebrooke remarks that Brahmagupta is more fortunate in re­ futing a theory of. the Jainas, who, to account for the alternation of day and night, imagined that the daily changes were caused by the passage of “ two suns and as many moons, and a double set of stars, and minor planets round a pyramidieal mountain, at the foot of which is this habitable earth,” Ilis confutation of that absurdity is copied by Bhaseara, who has added to it the refutation of another notion ascribed by Brahmegupta to the same sect respecting the translation of the earth in space, founded upon the idea that tho earth, being heavy and without support, must perpetually descend. The answer given to this is: — “ The earth stands firm by its own power without other support in space. *' If there be a material support to the earth, and another upholder of that, and again another of this, and so on, there is-no limit. finally, self-support must be assumed, why not assume it in the first instance ?</p>
+<p>Why not recognise it in this multiform earth ? “ As neat is in the sun and fire, coldness in the moon, fluidity in water, hardness in iron, so mobility is in air, and immobility in the earth, by nature. How wonderful are the implanted faculties!</p>
+<p>“ The earth possessing an attractive force (like loadstone for iron, says the commentator on Bhaseara), draws towards itself any heavy substance situated in the surrounding atmosphere, and that substance appears as if it fell.</p>
+<p>But whither can the earth fall, in ethereal space which is equal and alike on every side?</p>
+<p>“ Observing; the revolution of the stars, the Buddhists acknow­ ledge that the earth has no support; but, as nothing heavy is seen to remain in the atmosphere, they thence conclude that it falls in ethereal space. ‘■Whence dost thou deduce, 0 Baudda, this idle notion, tfefcfc</p>
+<p>Period from Brahminical Restoration to Brahmegupta.</p>
+<p>153 because any heavy substance thrown into the air falls to the earth, therefore the earth itself descends? For, if the earth were falling, an arrow shot into the air would not return to it when the projectile force was expended, since both would descend. Nor can it be said that it moves slower, and is overtaken by the arrow, for heaviest bodies fall quickest (he supposes), and the earth is heaviest. Abul I'azel gives a short but faithful account of the astronomy of the Hindus, as it was known by them during the past 18 centuries, and he relates a few instances regarding religious observances which seem to point to some sect of ancient priestly astronomers who held doctrines somewhat different from those of the Brahmins. In the Ayeen Akberi (A,I). 1591, Vol. II., p. 69), it is narrated that: —</p>
+<p>’In the Soobali (province) of Berar are many rivers, the princi­ pal of which is called the Gung-Kotemy (Gung, Gotuma), and sometimes the Godavery. The Hindus have dedicated this river to Kotum (i.e., Gotuma or Buddha) in the same manner as the Ganges to Malia-Deva (Siva). They relate wonderful stories regarding it,<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">1</a></sup><sup id="fnref:p195-2"><a class="footnote-ref" href="#fn:p195-2">2</a></sup><sup id="fnref:p195-3"><a class="footnote-ref" href="#fn:p195-3">3</a></sup><sup id="fnref:p195-4"><a class="footnote-ref" href="#fn:p195-4">4</a></sup> the planet Jupiter enters Leo, for a month’s continuance, the soil of this place is so intensely hot that it destroys the trees, and if a kettle is set on the ground it will boil.” At page Jo3, referring to a place near the junction of the Jumna and the Ganges, Abul hazel observes: —</p>
+<p>It is astonishing that when the planet Jupiter enters the Con­ stellation Leo, a hill rises out of the middle of the Ganges and remains for a month, so that people go upon it and perform divine worship.”</p>
+<p>Mr. Barlow was of opinion that tins legend about a hill rising out of the Ganges would seem to indicate a low river owing to want of rain, and this might readily be associated with a failure of the harvest, and would hardly he forgotten if it occurred two or three times in succession.</p>
+<p>At page 183: —</p>
+<p>“ In the reign of Baja Bunjir (Castunri), whilst the sun was in Leo, there was a fall of snow which totally destroyed the harvest and occasioned a terrible famine.”</p>
+<p>From the circumstance of so much importance having been attached to the entrance of Jupiter into the Constellation Leo, we may infer: —</p>
+<p>First, that the astrological priesthood of the sect which made this specific circumstance a stimulus to the devotions of the people, had the Solar Zodiac for the foundation on which they based their astronomy.</p>
+<p>Secondly, that they had at least one of the two Cycles of Jupiter, this being his year consisting of nearly 12 Suura years, the other bring the Cycle of Yrihaspati, consisting of GO years.</p>
+<p>Each of die GO years was called Y rihopatis Mann, or Madhyauna, bis mean motion through on sign.</p>
+<p>These years had each a scpa” itc‘ name.*<sup id="fnref:p196-1"><a class="footnote-ref" href="#fn:p196-1">5</a></sup><sup id="fnref:p196-2"><a class="footnote-ref" href="#fn:p196-2">6</a></sup> i. ^4% / • I Period from Brahminical Restoration to Brahmegupta. Thirdly, that the Constellation Leo should have been deemed more sacred than any of the others, over each of which Jupiter oct upicd a year in the transit, is significant of the period, when the Solstice was in Leo; a propitious time, which was equally sacred f o all the tribes of the East, as a time when sacrifices and prayers were ordained to be offered to the Supreme Being, the memory of Yriliaspati rises and sets (heliacall}'), and they follow in the ordoi of the lunar months.” “The years beginning with Cartic commence with the Nacshatra Cntica, and to each year there appertain two Nacshatras, except the 5th, 11th and 12th years, to each of which appertain three Nacshatras.” There was a difference of opinion amongst the Astronomers regarding the naming of the years. The names and order of the 12 Yrihnspati years were not the same as those of the cycle of 00. According to’Sasipura and others, the Nacshatra in which Jupiter rises gives the name to the year. Casyapa says the name of the Samvatsura Yuga and the years of the cycle of GO are determined by the Nacshatra, in which he rises, and Garga gives the same account. Some make the cycle to begin on the first day of the month of Ohaitra, &amp;c., whatever may be the Nacshatra in which Jupiter is. According to Parasaras’ rule, which gives also the character distinguished ns good or bad, with the names and order of the corresponding Nacshatras, they are set forth as follows, with the<sup id="fnref:p197-1"><a class="footnote-ref" href="#fn:p197-1">7</a></sup><sup id="fnref:p197-2"><a class="footnote-ref" href="#fn:p197-2">8</a></sup><sup id="fnref:p197-3"><a class="footnote-ref" href="#fn:p197-3">9</a></sup><sup id="fnref:p197-4"><a class="footnote-ref" href="#fn:p197-4">10</a></sup> which circumstance liad been preserved, altliougli the Solstice liad passed out of the Constellation Leo nearly 3,000 years before that time. In the 3rd Yolume of the “ Asiatic Researches, ‘Davis has given the results of an investigation regarding the cycle of GO years of Yi'ihaspati, which some have supposed to he of Chaldean origin, or the vSosos.</p>
+<p>H e says th at it was wholly applied to astrology. Davis was a civil servant of the East India Company at Bhaugulpore in 1789 and 1791, he gave two papers to the second and third volumes of the “ Asiatic Researches,” Calcutta. The first on “ The Astronomical Computations of the Hindus the second on “ The Indian Cycle of GO years.” In the latter paper, to illustrate some of his remarks, he publishes a plate of the Hindu ecliptic, of which plate annexed (page 157) is a reduced copy. He says, “ Its origin is considered as distant 180° in longitude from Spica; a star which seems to have been of great use in regulating their astronomy, and to which the Hindu tables of the best authority, although they differ in other particulars, agree in ussigning six In the cycle of 60 years are contained five cycles of twelve, which five cycles or Yugas, are named—</p>
+<p>Samvateara, over which presides</p>
+<p>Agni.</p>
+<p>Parivatsara</p>
+<p>Area.</p>
+<p>Idavatsara</p>
+<p>Chandra.</p>
+<p>Anuvatsara</p>
+<p>Brahma.</p>
+<p>TJdravatsara</p>
+<p>Siva.</p>
+<p>“ The first year of the cycle of sixty, named Prabhava begins when, in the mouth of Mngha, Yrihaspati rises in the first degree of the Kaehshatra Dhanialitha, beeauso when Yrihaspati rises in 9s, '25 20' Surya (the Sunj must be 10s 6° 12'.” Names are given to all the 60 years of Jupiter, beginning with Prabhava as the first. The order in which these years are arranged is</p>
+<p>M o d from Brahminical Restoration to Brahmegupta. signs of longitude, counting from the beginning of Aswan, their first Nacshatra.” In a preceding Chapter it has been stated that the beginning of the Nacshatra, the first of Aswini, was determined from a reference to it, in several Hindu works, by means of a star, which has been identified as £ Piscium, and from the statement that when the vernal The Hindu Ecliptic and Cycles of Jupiter.—According to D tm t' “ A im iir Htsrmehts,</p>
+<p>Vol. I I I. equinox coincided with this star, the longitudes were afterwards reckoned as fixed, and that the time when this change was made was about 570 A.D.</p>
+<p>The principal object of Mr. Davis’ plate was to show the nature of the,two cycles of Jupiter, the smaller cycle consisting of 12 Saura years, and the larger cycle comprising five of these, or 60 Saura years.</p>
+<p>The line a passing through the beginning of Dhanishtha and the middle of Aslesha, shows the position of the solstitial eolure about the year 1110 15.C., and the line b through the beginning of Critica represents the position of the equinoctial colure about the year 1305 B.C., whilst the other line a, passing through Bharani, shows the position of the latter colure when the solstitial was at the beginning of Dbanistha Cl 110 B.C.). Davis observes that “ The solar months correspond in name with the like number of Nacshatras; this is ascribed to the months having lioen originally lunnr, their nnrnos derived from tilO NhCaluitniS ill which the moon, departing from a particular point, was observed to be at. the full.” Ihe most ancient Indian year, named Saura, made a day equiva­ lent to the tune taken by the sun to pass through each degree of the Ecliptic; so that in one revolution of the sun the Saura year, corresponding to a motion of 3(i0°, had the same number (SCO) of Saura days. By analogy, Jupiter’s period consisted of 12 times his Madhyhama, or “ his mean motion through one sign.” The Vrihaspati year consisted of one-twelfth of his period. To be exact, according to Laplace, Jupiter's Sidereal l’oriod, in mean solar time, is 4,332 days 14 hours 18 mins. 41 sec., so that the Vrihaspati year would be 361 days 1 hour 11 min. 30 sec. of mean solar time.</p>
+<p>It was not, - therefore, a period of either Saura days or of mean solar days, hut of the time he took through each sign of 30° of the Ecliptic, and his cycle was complete when the. 360° of his path was completed. was called a cycle of 12 years, hut they were neither solar years nor Saura years, for one or other of which they have sometimes been mistaken. Davis was of opinion that as the year C'artie is always placed the brut. of tire 12 Vrihaspati years, it may be inferred that there was a time -when the Hindu solar year, us well as the Vrihaspati cycle of 12, began with the sun’s arrival in or near the Nncahatra Cntica. lie remarks that, “ The commentator of the Surya Siddhanta</p>
+<p>Period f rom Bralirninical Restoration to Brahmegupta. expressly says that the authors of the books generally termed Sanl'itas, accounted the Deva day to begin in the beginning of the sun’s Northern road; now the Deva day is the solar year, and the sun’s Northern road beg'ins in the "Winter Solstice. “ This m ight, moreover, have been the custom in Parasara s time, for the phenomenon which is said to m ark the beginning- of the Vrihaspati Cycle of (11), refers to the beginning of Dhanishtha, which is precisely that point of the Ecliptic through which the Solstitial Colure passed when he wrote. W e are told by Hindu writers that the Thnldhist sagos were divided into six sects, that their works were upon various philoso­ phical subjects; they had a treatise on logic; another on the folly id religious distinctions and ceremonies; they had a history of Buddhist philosophers, other works on the doctrines of Vrihaspati, end also a treatise on astrology. Now, an astronomical or astrological work was known amongst the Hindus under the name of the Brihaspati or Vrihaspati Siddhanta.</p>
+<p>It is mentioned in the Ayeen Akberi among nine astronomical works of the Hindus, as one of four, which were sup­ posed to have had a divine origin, and that this had been dictated by Jupiter, or Vrihaspati, whose name it bore.</p>
+<p>Hitherto this voik has not been recovered. That the. name of the planet should have been associated with that of the sage Vrihaspati would seem to imply a connection of this astronomical work with the Buddhist religion, and that, in Ju Biddhanta of Vrihaspati would probably be found rules which regulated the observances of the Buddhist, faith.</p>
+<p>About this time it would appear that astrological sects had become partially recognised by the more orthodox Astronomers, for some of their tenets, as also the Cosmogony of the l'urunas, obtained a place alongside of the strictly mathematical doctrines of the Siddhantas, which they have since retained.</p>
+<p>But this concession docs not extend to the absurd belief in the interposition of the dragon i0U</p>
+<p>H in d u Astronomy. or m onster Raliu ill eclipses.</p>
+<p>T o t Rome of the devout H indus can­ not dispute the divine authority of the Puranas, and the learned try to evade the question, some of them saying th at certain doctrines as stated in other sastras, “ M ight have been so formerly, and m ay be so still, b u t for astronomical purposes astronomical rules m ust be followed.” Herasinha, in his com m entary on the Snrya Siddhanta, explains th at</p>
+<p>P alm and Ketu, the head and tail of the monster, could only m ean the position of the moon’s nodes, and the am ount of latitude on which eclipses depend,” but he also says th at “ the belief in the actual presence of such a m onster m ay he believed as an article of faith, without prejudice to astronomy.”</p>
+<p>CHAPTER X II.</p>
+<p>ASTRONOM ICAL WORKS OF TH E HINDUS. On the restoration of their power by the Brahmins, some time before the beginning of the Christian Era, their astronomical system Mas reconstructed, upon an orderly plan, and regular in its parts, the detached portions of more ancient treatises being collected, the rules being arranged and set forth in text books, without proof, and often without explanation. The difficulties under which modern Hindu astronomers have laboured, and which have kept them in a stationary position with regard to their astronomy, as compared with, the progress in other countries, may he well conceived when we consider the absence of printing. Consider the period in Europe, before the inveutiou of printing, when accumulated knowledge existed principally in mamiscripts, jealously guarded, loaned out, hut protected by sufficient security for their due return.</p>
+<p>Had such a condition of things existed to the present time, what would have been the fate of astronomy, and of flic mathematical sciences, in the absence of the Ihiiicipia, the Mechanique Celeste, and the many other great mathe­ matical works of the last century? Could we, indeed, have claimed any superiority of knowledge, under such circumstances, over that displayed by the Medirevnl astronomers of India? Of the eighteen or twenty ancient astronomical works referred to by ancient Hindu writers, under the name of Siddliantas, or ‘ Estab­ lished Conclusions,” nine are mentioned by Abul hazel m the Tustttutes of Akber, namely: —</p>
+<p>Brahma Siddhnnta.</p>
+<p>Narada Siddhanta.</p>
+<p>2. gurya Siddhanta.</p>
+<p>7. Paraeara Siddhanta.</p>
+<p>Soma •Siddhanta.</p>
+<p>8- Pulastya Siddhanta.</p>
+<p>4. Bribaapati Siddhanta.</p>
+<p>»• Vasislitha Siddhanta.</p>
+<p>5. Qarga Siddhauta. The names of others are those of—-</p>
+<p>Vyasa.</p>
+<p>16. Lomasa.</p>
+<p>Atri.</p>
+<p>Pulisa.</p>
+<p>Kasyapa.</p>
+<p>18. Yavana.</p>
+<p>Mariclii.</p>
+<p>19. Bhrigu.</p>
+<p>Manu.</p>
+<p>Chyavana.</p>
+<p>Angiras. The first four are reputed by the Hindus to be inspired; the first supposed to have been revealed by Brahma, the second by the KU11, the third by the moon, and the fourth by Jupiter. All the others are supposed to have been dictated by mortals, and of these few are. now extant, being principally known by citations from mathematical writers. An astronomical work not mentioned in the above list, but de­ servedly held in great esteem, is the Siddhantn Siromani of Bhasenra Aeliarya, of comparatively metre recent date (1150 A.D.) Abul Fazel states that in his time (about 1550 A.D., ho being murdered by banditti in 1003) “ there were no fewer than eighteen different opinions regarding the various changes and creations which the Universe has undergone, and he mentions the traditions with reference to three of these opinions, the third of which lip says was tin) nimt generally received, and that it was one related in the S irya Siddhantn, a work supposed lo hill'd lti'Cti cotiijiilnl rd the chwe nf tlm Hutya Yugn (Kritn Yoga). “ To this day (he remarks) all the astronomers of Hindostan rely entirely upon thin hook.” It is impossible to say which of the two principal astronomical works, the Brahma Siddlmnta or the Surva .Siddhantn, is the more ancient., or when either of the original works were composed or compiled, for both have undergone revision at different periods of Indian history. The dill'erencc between the two works is shown by a difference in the modes of explanation, and in the subjects treated by them.</p>
+<p>Astronomical Works of the Hindus.</p>
+<p>lf&gt;3 As before mentioned, a revised version of the Brahma Siddhanta was edited by Brahmegixpta, under the title of the Brahma Sphuta (or amended) Siddhanta, at some date between 530 and 580 A.D. Arisinha, the commentator of the Surya Siddhanta, affirms that Brahmegupta’s rules are framed from the Vishnu Dharmottara Parana, in which the Brahma Siddhanta is contained. Various other works of the same name are referred to as being anterior to the revised edition of Brahmegupta; such, for instance, as the Brahma Siddhanta of Sacalya, which is understood to have been one of the five systems from which Varaha Mihira compiled his Bnnehft Siddhanticn. According to Colebrooke, the Brahma Sphuta Siddhanta, as an</p>
+<p>'”?.work, consisted of 21 chapters.</p>
+<p>Of these, the arrangement • of the suhjwiU from the 1st to the 10th, woridi up pear to have been nearly the same as those of the corresponding chapters of the Surya Siddhanta. The 1st and 2nd consisted of the computation of the mean motions, and true places, of the planets. The 3rd contained file solution of problems concerning time, the points of the horizon, °nd position of places. The 4tli and 5th set forth the calculation of lunar and solar eclipses. The Gth the rising and setting of the planets,</p>
+<p>The 7th, the position of the moon’s cusps.</p>
+<p>The 8th, observations of altitudes by the Gnomon. The 9tli, conjunctions of the planets.</p>
+<p>The 10t.1i, their conjunction with tie' stars,</p>
+<p>The next ten arc supplementary', including five chapters of problems, "ltlt their solutions: and the !21»t explains ,the principle of the astronomical system in a compendious treatise on spherics, treating<sup id="fnref:p205-1"><a class="footnote-ref" href="#fn:p205-1">11</a></sup> the preceding five; it was supposed to have lioon transcribed IluDl an exemplar equally defective. Hie 1.1 tL. is represented ns a curious chapter containing a revision and censure of earlier writers. The five chapters from the 13tli to the 17th, inclusive, relat/3 to problems concerning the mean and true places of the planets, times, points of the horizon, and other matters impossible to specify on account of defects in the 16th and 17th chapters.</p>
+<p>The 19tli, 20th and 21st were wanting.</p>
+<p>One of them, from references to it, appears t &gt; have treated of time, solar1, sidereal, lunar, etc.; another, from like references, treated of the delineation of celestial phenomena by diagrams. It is a matter of regret tlwt fbfeoruoke has only g -</p>
+<p>..^stations oi the 12th and 18th chapters of this work. The 12th chapter of the, Brahma Siddhanta consists of rules for the solution of questions in arithmetic, algebra, and mensuration, together with a few examples applied to problems. To show the nature of the subjects which are treated in this chapter, the following is a description of the contents, taken from the words of the rules, and put in a modern form. • The questions on geometry are mostly intended to be answered arithmetically; hut the rules are usually applicable to general solutions, suggesting an algebraical origin.</p>
+<p>Bkahma-S phuta Siddhahta of B rahmbgcfta.</p>
+<p>Summary of contents of the 12th Chapter—Gaiwtaclhya. The rules are expressed in v-ords, but to show their import the// arc here set forth in the modern ahjebra/ica 1 form. Reduction of fractions to a common denominator. Addition and subtraction of fractions. Reduction of mixed numbers to common vulgar fractions. Multiplication and division of fractions, Involution and Evolution.</p>
+<p>Astronomical Works of the Hindus.</p>
+<p>165 as -|- 3 ct31 -|- 3 a 6s ^ l 3 expressed in words, preparatory tdi»- extraction of the cube root of n number.</p>
+<p>lh t! ru le o'" th r e e — In te r e s t, P a r tn e r s h ip , B a rte r.</p>
+<p>Arithmetical Progression.</p>
+<p>S e r ie s.</p>
+<p>tit</p>
+<p>= n (n+1) (2ti+ 1).</p>
+<p>l‘+ 2 34-3»+</p>
+<p>Mensuration : P lain Figures</p>
+<p>Area of a triangle = ^ s (s-a) (s — b) (ts — c).</p>
+<p>Perpendicular on a base, p — AD — v' [c~ ~ i</p>
+<p>Segments of base, BD =</p>
+<p>Radius of circumscribing circle = -5—. G~- The half-day being divided by the shadow (measured in leilhrths of the Gnomon; added to one, the quotient is the elapsed, or the remaining portion of the day, morning or evening. The half-Jav, divided by the elapsed, or remaining portion of the l CG day, being lessened by subtraction of one, the residue is the number of Gnomons contained in the shadow.* 53. The distance between the foot of the light and the bottom of the Gnomon, multiplied by the Gnomon of given length, and divided by the difference between the height of the light and the Gnomon, is the shadow. A light at A is supposed to cast a shadow DB of the gnomon G. By proportion in the two triangles ^</p>
+<p>D B F and E F A Bi =</p>
+<p>AO —Gthe shadow multiplied by the distance between the tips of the shadows, and divided by the difference of the shadows, is the base.</p>
+<p>I lie base, multiplied by the Gnomon and divided by the shadow, is the height of the flame of light. Here 0 0 = Base, C B = difference between tips of shadows.</p>
+<p>D B = S„ E 0 = 8 ,, AO = H.</p>
+<p>X C B , 0 A = -J - X 0 C. # This rule is considered Lyfrishna (a commentator on this Biddhanta) to have booii copied from earlier writers, and useless.</p>
+<p>Astronomical Works of the Hind/us.</p>
+<p>167 By proportion—</p>
+<p>A ° _ O B</p>
+<p>O B - O C</p>
+<p>D B - E C</p>
+<p>D B ■ E (J **’ 0~C</p>
+<p>E C anG</p>
+<p>D B - E C,</p>
+<p>E C . C B</p>
+<p>S2 . CB</p>
+<p>’ henCe ° C</p>
+<p>D B - E C - Sj - S j</p>
+<p>H e ig h t s a nd D is t a n c e s. Bx. On the top of a hill live two ascetics. One, being a wizard, travels through the air, springing from the summit of the mountain, 6e ascends to a certain elevation and proceeds by an oblique descent diagonally to a neighbouring town. The other walks down the hill, goes by land to the same town. Their journeys are equal. I desire to know their distance from the hill, and how high the wizard rose. Let -</p>
+<p>A ll = a( AC = b, C D = h.</p>
+<p>By supposition, rt-(-6 ■= h-- ^ (6-f-A)’+ a ’</p>
+<p>Or, a--b—h = J (6+/i)5 + a 3 j±.</p>
+<p>.-. 2 ab = 2 h(a+b) + 2 bh.</p>
+<p>Or h</p>
+<p>— — let a = mb, m being anv arbitrary number.<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">12</a></sup> employed partly in questions relating to abstract numbers, but mostly in the solution of problems in astronomy, relating to the san, the moon, and the planets, with their nodes, apogees, etc. It begins by stating that questions can scarcely be solved without the pulverizer, and a rule is propounded for its investigation. Ibis, however, from some cause, is a rule for a different purpose, connected with calculating a cycle or Yuga of three or more planets b means of the •• pulverizer ” ; but is left unexplained. 1 lie rule for the formation of the “ pulverizer ” is thus given: — Rule o-6.</p>
+<p>Ihe divisor which yields the greatest remainder is divided by that which yields the least; the residue is reciprocally divided, and the quotients are severally set down one under the other.</p>
+<p>The residue [of the reciprocal division] is multiplied by an assumed number such, that the product having added to it the difference of the remainders, may be exactly divisible [by the resi­ due s divisor].</p>
+<p>That multiplier is to be set down [underneath], and above it, and the product, added to the ultimate term, is the Agranta. This is divided by the divisor yielding the least remainder, and the residue, multiplied by the divisor yielding the greatest remainder, and added to the greater remainder, is a remainder of [division by] the product of the divisors. thus may be found the lapsed part of a Yuga of three or more planets by the method of the “ pulverizer.” It may, however, be gathered, from examples given to different rules, that the method of the “ pulverizer,” in some respects, i esemhles one of the two rules usually given in modern works of algebra, for the solution of the indeterminate equation.</p>
+<p>a x+ c</p>
+<p>- “*=■ y m integers, in which a is called the multiplier, 6 the divisor, and c the additive. The fraction</p>
+<p>, here supposed to be in its lowest terms, after division by the greatest common measure, is subjected to the reciprocal division of the numerator and denominator, and the several</p>
+<p>Astronomical Works of the Hindus.</p>
+<p>169 quotients are placed in order one above another.</p>
+<p>So far, the oper­ ation is the same in both methods ; the method of our algebra then supposes the formation of a series of fractions converging to "hieli the last convergent maybe assumed to be the Indian method proceeds to seek this convergent by operating backwards, upwards through the several partial quotients, the constant c being mv olved m each step, so that finally the result becomes . . — and we have a . c q — b . cp — c, but by supposition a . x+b y — c, and the subsequent steps may be supposed to be identical with those °f the modern methods of solution, x = b m--c &lt;/, y = am--cp, "here m is any arbitrary number. As applied to astronomical questions, a is the number of revolu­ tions of a planet, in a ealpa; b the number of days in a calpa ; and, c is called the residue of revolutions.</p>
+<p>the fraction of a revolution* 111 ay be expressed in signs, degrees, and minutes. 1‘ or the purpose of explaining a few extracts, examples of com- I'Utation from the Brahma Siddhanta are here stated. A rule for the calculation of the place of a planet is given, with the table to which. it refers, and also a brief table of the same import with smaller numbers by Brahmegupta, which, instead of the incon­ veniently large numbers of the other table, were employed for illus­ tration and for giving instruction to students of astronomy in the methods of calculation. To find the mean places of the planets at a given midnight at Lanka:— Rule.—Multiply the number of elapsed days by the number of revolutions of the planet in a calpa, and divide the product by the number of days in a calpa. The quotient will he the elapsed revolutions, signs, degrees, etc., of the planet (or longitude from 1st Aswini). Mean motions of the Sun, Moon For facility’s sake, therevolvMons and Planets in a Cal pa..</p>
+<p>and days are put as follows:—</p>
+<p>Revolutions in a Calpa</p>
+<p>Revolutions according to in least</p>
+<p>Days in least</p>
+<p>Brahmegupta.</p>
+<p>terms.</p>
+<p>terms. Sun</p>
+<p>4,320,000,000</p>
+<p>1.096 days.</p>
+<p>57,753.300,000</p>
+<p>137 „ Mars ...</p>
+<p>2,296,828,522</p>
+<p>685 „ Mercury</p>
+<p>17,936,998,984</p>
+<p>1,096 „ Jupiter</p>
+<p>364,226,455</p>
+<p>„ 10,960 „</p>
+<p>7,022,389,492</p>
+<p>1,096 „</p>
+<p>146,567,298</p>
+<p>„ 10,960 „ DaysinaCalpa 1,577,916,450,000</p>
+<p>&#36; sApogee</p>
+<p>2,740</p>
+<p>&#36;’aNode</p>
+<p>5,480 “ (7.) Question 1.—He who finds the cycle (Yuga) and so forth, for two, three, four or more planets, from the elapsed cycles of the several planets given, knows the method of the ‘ pulverizer.’ “ Example.—W hat number divided by six has a remnant of five; and divided by five, has a residue of four ; and by four, a remainder of three; and three, of two ?” The answer given to this question by Brahmegupta is 59. But the question given, being indeterminate in form, there are many other answers. The general solution is: —</p>
+<p>N — 60 n — 1, where n is any arbitrary integer.</p>
+<p>Thus when n = 1, N</p>
+<p>= 1 1 9</p>
+<p>= 1 7 9</p>
+<p>•»« 239, etc., etc. All of which satisfy the conditions.</p>
+<p>No doubt Brahmegupta was awaie of this.<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">13</a></sup></p>
+<p>Astronomical Works of the Hindus. “ Example.—When the remainder of solar revolutions is eight t h o u s a n d eighty, tell the elapsed portion of the calpa, if thou have skill in the 'pulverizer.’ ” The answer given is 1,000 days. To alow low this arises, taking the solar revolutions from the smaller table, as 30, and tie corresponding days as 10,%0, an assuming x as the required number of elapsed day ?,</p>
+<p>30 x -(-8080</p>
+<p>3x-j-808 __ suppose,</p>
+<p>10960</p>
+<p>1096 y being the number of complete revolutions in * days, from which the general solution is x = 1096 m - 96, and y = 3 m - 1, m being arbitrary.</p>
+<p>If in = 1 x == 1000 days, y = 2 revolutions.</p>
+<p>=1196</p>
+<p>= 1292 etc,»etc-</p>
+<p>“ (10.) Example.—To what number of elapsed days does that amount of hour's correspond, for which the lesidue of hi tions arising is four thousand one handled and fh</p>
+<p>The answer deduced is 921 hours.</p>
+<p>Taking tlm revolutions of the moon from the smaller table, as a, and the co,respond,ng days 137, we have, mincing the days into hours, of which there are 60 to the day,</p>
+<p>5 x — 4-105 _ ,,</p>
+<p>GO X 187 where, as before, , represents the elapsed time, and the numb* of complete revolutions; from which we have x = 821-H 644..y,</p>
+<p>When y = O. x = 821, y = 1, x = 2465, etc., etc.</p>
+<p>THE SUHYA SIDOHANTA.</p>
+<p>Ol all the astronomical works, however, of the Hmdns, the one which claim, particular attention is the Surva Siddhanta. » h * ~ stated. N othing authentic is known oi the compilers of this work, much less of its composers, although considerable speculation has existed regarding its origin.</p>
+<p>Colebrooke says:—" Both Yaraha-Mihira and Bralimegapta speak of a Saura (or Surya) Siddhanta, which is a title of the same import.</p>
+<p>Again, more than one edition of a treatise of astronomy has borne the name of Surya (with its synonym, the sun); for Laeshmidasa cites one under the title of Vriliat Surya- Siddhanta—in that commentator’s opinion, and consistently writh his knowledge, more than one treatise hearing the same name existed.” Colebrooke, when discussing the question of the antiquity of the Surya Siddhanta with Bentley, admitted generally the position: — '• That the date of a set of astronomical tables, or of a system for the computation of the places of planets, is deducible from the ascertainment of a tune when that system, or set of tables, gave results nearest the truth, and granting that the date mentioned (about 928 A.D.) approximates within certain limits to such an ascertainment—the book which we have now under the name of Surya or Saura Siddhanta may have been, and probably was, modernised from a more ancient treatise of the same name.”</p>
+<p>No certain information is derived from internal evidence regard­ ing its origin.</p>
+<p>The work itself states that at the end of the Ivrita Yuga, a great demon named Maya is called upon by a man of divine origin, toi listen to a discourse upon the science of astronomy, which had undergone some changes from what it had been in more ancient times, in these words:</p>
+<p>“ Hear attentively the excellent knowledge which the sun himself formerly taught to the great saints in each 6f the Yugas.</p>
+<p>“ I teach you the same ancient science, which the sun himself formerly taught. The difference (between the present and the ancient worlts) is caused only by time, on account of the revolution of the Yugas.”</p>
+<p>The commentator adds: - “ Avon (the sun), addressing Meyn, who attended with reverence, said, ‘ Let your attention, abstracted from human concern, be wholly applied to what I shall relate.</p>
+<p>Surya, m every former Yuga, revealed to the Munis, the invariable science °f astronomy. The planetary motions may alter, but the principles of the science are always the same.’ ” It may be supposed that Meya represents some early disciple, to whom the Aeharya or teacher is.giving instruction, and after thus calling his attention to the subject, he proceeds to the distinction between two hinds of time, one of which is measurable, the other immeasurable. The measurable is that to which mortals are limited, the immeasurable is that wbicb may approximate to the in­ finitesimally small, or to the infinitely great.</p>
+<p>In calculation it not infrequently happens that small fractions of time arise, which are required to be expressed with perfect accuracy, and as (his is not always possible, different methods arc adopted for approximating to a true value.</p>
+<p>Since the introduction of decimal fractions, the more ancient divisions of time in Europe are being gradually abandoned.</p>
+<p>In Eastern countries tables of time include not only days, hours, minutes and seconds, hut also thirds, fourths, etc., and the sexagesimal division of the day into 60 Gliatieas (Indian hours), the Ghatica into 60 Palas, and a Pal a into six Pranas, has some analogy to the sexagesimal division of the circle, in the six times sixty degrees of the Ecliptic, the degree into sixty minutes, the minute into sixty seconds, and so on to thirds, fourths, etc. The ancient cycle of 60 years common to the ( hahleans, the Chinese, and the Hindus, consisted of five of Jupiter’s periods of revolution, each of which consists of twelve solar years nearly. From analogy, it might appear that the cycle of five solar years of the Vedic Calendar, as described in the 1st volume of Oolebrooke’s Essays, may have been adopted from its consisting of nearly live times twelve, or 60 synodic periods of the moon. In the first chapter of the Institutes of Menu, which, according to Sir W. Jones, is one of the oldest iSanscril books aft er the I edas, mere is a table or arrangement of infinite time, expressed in divine years, of which the following is an extract: — “ The sun causes the division of day and night, which are of two sorts, those of men, and those of the Gods; the day for the labour of all creatures in their several employments; the night for their slumber. “ A month is a day and night of the Patriarchs, and it is divided into two parts; the bright half is their day for laborious exertions; the dark half their night for sleep.</p>
+<p>" A year is a day and night for the Gods, and that, also, is divided into two parts; the day is when the sun moves towards the N orth; the night when it moves towards the South. Learn now the dura­ tion of the day and night of Brahma, with that of the ages, respec­ tively and in order.</p>
+<p>“ Four thousand years of the Gods they call Kvila (or Satya) Age; and its limits at the beginning and at the end are in like manner as many hundreds.</p>
+<p>“ In the three successive ages, together with their limits, at the beginning and end of them, are thousands and hundreds diminished by one.</p>
+<p>“ This aggregate of four ages, amounting to twelve thousand divine years, is called an age of the Gods; and a thousand such divine ages added together must be considered as a day of Brahma. His night has also the same duration.</p>
+<p>“ The before-mentioned days of the Gods, or twelve thousand of their years, multiplied by seventy-one, form what is named here a</p>
+<p>There arc alternate creations and dt&gt; trutlimu of Munuwantum. worlds through innumerable Manuwautaras.</p>
+<p>The Being supremely desirable performs nil this again and again.”</p>
+<p>A similar arrangement is given in astronomical works of later times, but with the ages reckoned in years of mortals, and, for comparison, the following extract is taken from the Surya Siddhanta:—</p>
+<p>Astronomical Works of the Hindus.</p>
+<p>Extract from the Surya Siddhanta. “ A solar year consists of twelve solar months ; and this is called a day of the Gods * “ An Alioratra (day and night) of the Gods and that of the Demons are mutually at the reverse of each other (viz., a day of the Gods is tjho night of the Demons, and, conversely, a night of the Gods is a day of the Demons).</p>
+<p>Sixty Ahoratras m u ltip lied In six make a year of the Gods and of the Demons.</p>
+<p>1 ho time containing twelve thousand Years of the Gods is calk d a Chatur Yuga (the aggregate of the four Yugas, Krita, iiota, Dwapara, and Kali). ‘‘ These four Yugas, including their Sandhya and Sandhyansa.t contain 4,320,000 years. “ The tenth part of 4,320,000, the number of years in a Great Toga, multiplied by 4, 3, 2, 1, respectively, make up the years of each, of the four Yugas, Krita and others, the years including them own sixth part, which is collectively the number of years of Sandhya and Sandhyansa (the periods at the commencement and expiration nf each Yuga). “ According to the technicality of the time called Hurtn, 71 Great Yugas (containing 306,720,000 solar years) constitute a Manu- ""antrrra (a period from the beginning of a Manu to its end), ami a* Die end of it, 1,728,000, the whole number of (solar) years of the Krita, is called its Sandhi; and it is the time when a universal deluge happens. “ Fourteen such Manns, with their Sandhis, constitute a Kulpii.</p>
+<p>* The Gods are supposed to reside on Mount Mem under ibo North 1’ole, where the day lasts for six months.</p>
+<p>Tho Dcmous are said to reside at the South l ’oje.</p>
+<p>t Sandhya and Sandhyansa are fchi Dawn and Evening Twilight, and mi tlm days of nioitals have those, ?o also from analogy thot&gt; of the Gods had them likewise. at the beginning of which is the fifteenth Sandhi, which contains as many years as a Krita does. “ Thus, a thousand of the Great Yugas make a Ivalpa, a period which destroys the whole world. It is a day of the God Brahma, and his night is equal to his day. "And the age of Brahma consists of a hundred years, according to the enumeration of day and night.</p>
+<p>One-half of his age has elapsed, and this present Kalpa is the first in the remaining half of Iris age.” In these tables of long periods of time, the age of the Gods of 12,000 divine years, when multiplied by 360, the number of Saura days in the ancient Saura years, becomes 4,320,000 years, or the Maha Yuga. I or a divine year is 360 years of mortals ; and thus a day of Brahma of 1,000 divine ages, becomes 4,320,000,000 years of mortals, named the Ivalpa. Both these numbers have been received, in modern times, with much curiosity, and sometimes with abuse, when mistaken for numbers supposed to exaggerate periods of chronology.</p>
+<p>I'hey are, however numbers, which were adapted for the purpose of fai iiitating astronomical calculations, and they admit of a rational explanation.</p>
+<p>THE MAHA YOGA.</p>
+<p>First—With reference to the Maha Yuga: —</p>
+<p>The most nucient sidereal year, both in India and in Chaldea, was assumed to consist of 360 Saura days.</p>
+<p>Ihc ancient Saura day is the variable time which the sun takes in its motion over each degree of the Ecliptic, the aggregate being the same as the number of parts into which the circle of the Ecliptic is divided; and from this, the apparent sidereal revolution of the sun, or thd sidereal year is 360 Saura days.</p>
+<p>But the Hindu astronomers also reckoned the sidereal year in mean solar time to be 365 davs G hours 12 min. 3G sue., according to Pulisn, or. as « mixed number, - mean solar days.</p>
+<p>Astronomical Works of the Hindus. Now, the absolute time of the apparent revolution of the sun m its orbit, or the sidereal year, is the same for both. ••• A divine day = 360 Snura days =36o£° j mean solar days. A divine year = 360 Saura years= 360X 365f,°0 70 mean solar dajs. 12,000 deva years = 12,000X360</p>
+<p>Saura years, or</p>
+<p>7}g 17)8C0 mean solar days. The Maha Yaga = 4,320,000</p>
+<p>Saura years In the Surya SiddLanta the days of the Maha Y uga are reckoned to be 28 days more than in the Pulisa Siddhanta, i . e . , the Maha Yuga = 4,320,000 years = 1,577,917,828 days. These two large integers, or other integers which, are taken as equivalent to them, are fundamental in Indian calculations, vhn.h relate to the positions of the planets, such as their longitudes, tunes, from the epoch conjunctions, and oppositions, etc., etc.</p>
+<p>The Maha Yuga, as a constant, is the same number in a Siddhantas, but the number representing the days in a Maha nga is slightly different in some of them.</p>
+<p>The above number of days is that which is given in the Pulisa and some other Siddhantas.</p>
+<p>In the Surya Siddhanta there arc 28 days more, which would make a difference of only the fraction of a second m the lengt the year, when divided among so many millions.</p>
+<p>In the Brahma Siddhanta, however, the number of days is given fewer by lo ­ th .* the above, which would make the year less by about 2. seconds, and in the Arya Siddhanta it is made less by about six Seconds.</p>
+<p>A" compared with European estimate" of the sidereal year, t tear of the Siddhantas are all nearly four minute, loo great</p>
+<p>The subjoined table from Ool.brooW . Essays (do . 11, f-W, the number of revolution, made by .he planets m a M at. Yuga, as specified in several Siddhantas:</p>
+<p>According to</p>
+<p>According to the</p>
+<p>According to</p>
+<p>Pnlisa, quoted by</p>
+<p>Surya Siddhanta</p>
+<p>Braliinogupta</p>
+<p>. Bhattotpala, in a Maha Yuga.</p>
+<p>in a Calpa.</p>
+<p>in a Maha Y uga.</p>
+<p>4,320,000</p>
+<p>4,320,000</p>
+<p>4,320,000,000 Moon (Periodical) ..</p>
+<p>57,753,336</p>
+<p>57,753,336</p>
+<p>57,753,300,000 Mar3</p>
+<p>2,296,824</p>
+<p>2,296,832</p>
+<p>2,296,828,522 Mercury</p>
+<p>17,937,000</p>
+<p>17,937,060</p>
+<p>17,936,998,984 Jupiter</p>
+<p>364,220</p>
+<p>364,220</p>
+<p>364,226,455 Yenus</p>
+<p>7,022,388</p>
+<p>7,022,376</p>
+<p>7,022,389,492 Saturn</p>
+<p>146,564</p>
+<p>146,568</p>
+<p>146,567,298 Days in a Malm) Y uga or Calpa j</p>
+<p>1,677,917,800</p>
+<p>1,577,917,828</p>
+<p>1,577,916,450,000 It will be seen, that they are not entirely in accord with each other.</p>
+<p>This want of harmony is accounted for by changes which these elements undergo in long periods of time, making it necessary from time to time to introduce corrections (or Bija).</p>
+<p>The com­ mentator of the Surya Siddhanta says:—“ The variation in the planetary motions is mentioned in the Vishnu Dhermotter, which directs that the planets he observed by an instrument whereby their agreement or disagreement may be determined in regard to their computed places; and in case of the latter, an allowance, of Bija accordingly made.”</p>
+<p>The e.ommentator Norasinha remarks that Vasishtha in his Siddhanta also recommends this occasional correction of Bija, and that it was the practice with Aryabhatta, Brahmegupta and others says</p>
+<p>“ A Ganita Sastra, whose rules are demon­ strable, is true; and when conjunctions, oppositions, and other planetary phenomena, calculated by such Rnstras, are not found to agree with observation, a proportionable Hija may he introduced without any derogation from their credit.”<sup id="fnref:p220-1"><a class="footnote-ref" href="#fn:p220-1">14</a></sup></p>
+<p>Astronomical Works of the Hindus. ^th. his place by observation, and the Munis gave the same direction.” The celebrated mathematician and astronomer Ganesa mention.' that the Grahas (planets) were “ right in their computed places, in the time of Brahma, Acharya, Vasishtha, Casyapa, and others, by the rules they pave, but in length of time they diifered. the beginning of the Kali Yuga, Parasara’s book answered, but Arvabhatta, many years afterwards, having examined the heavens, found some deviation, and introduced a correction of Bija. After him, when further deviations were observed, l)urga Sinka, Mihira, and others made corrections. After them came the son of Jishnu Brahmegupta, and made corrections.</p>
+<p>Afterwards Ges&amp;ya settled the places of the planets ; and, sixty years after Cesava, his son, Ganesa, made corrections.” A similar table (of planetary revolutions) is given in our modern works of astronomy, the difference being that the periodic time is for one sidereal revolution of a planet instead of the time (a Maha Yuga) for a great number of revolutions of the same planet.</p>
+<p>Thus the sidereal period of one revolution of the earth is given in modern works as 3(15.2563744 mean solar days, a mixed number consisting of an integer 365 and a fraction earned to seven places of decimals. But if this mixed number be reduced to a vulgar fraction it becomes which means that in ten millions of revolutions of the earth, or ten millions of sidereal years, there are 3,652,563,744 mean solar days. Thus we, by the use of a decimal point, express precisely what the Indian mathematicians meant to convey by the Use of their system of large integral numbers.</p>
+<p>Tire use of the great numbers (4,320,000 years, or 1,57 7,911,823 days), representing the years and days in a Maha Yuga, and the corresponding number of revolutions described by each of the planets in that time, might bo exemplified in a variety of oases; but one or two examples will be sufficient here. They will illustrate the ease with, which such calculations are made.</p>
+<p>Other examples as proposed in some of the Siddhantas have been already given. TTsing the subjoined table, formed from the words by which they are expressed in the Surya Siddhanta: —</p>
+<p>Number of resolutions in a Groat Yuga. The Sun ..</p>
+<p>4,320,000 Mercury ..</p>
+<p>17,937,060</p>
+<p>7,022,376 Mars</p>
+<p>2,296,832 Jupiter</p>
+<p>364,220 Saturn</p>
+<p>146,568</p>
+<p>57,753,336 and .-. 53,433,336 Synodic revolutions. The Moon’s Apogee</p>
+<p>488,203</p>
+<p>Node</p>
+<p>232,238</p>
+<p>Number of days in a Great Yuga. Sidereal day6</p>
+<p>1,582,237,828 Solar days..</p>
+<p>1,577,917,828 Lunar days</p>
+<p>1,603,000,080</p>
+<p>Let it be required to determine the number of revolutions, and putts of a revolution, made by the moon in a year.</p>
+<p>In the column of the table Surya Siddhanta, the number of re­ volutions of the moon in. ii Mmltcv Yujjrv is given, O7,753,396 J d)Vid« ing this number by 4,320,000, the years in a Malta uga, and in the successive divisors, omitting the factors 12, 30, 60, we have</p>
+<p>4,320,000)57,753,336(13 revolutions,</p>
+<p>56,160,000</p>
+<p>360,000)1,593,386(4 signs,</p>
+<p>1,440,000</p>
+<p>12,000)153,336(12°,</p>
+<p>144,000</p>
+<p>200)9,336(46',</p>
+<p>9,200 136</p>
+<p>136 _ u,</p>
+<p>Astronomical Works of the Hindus.</p>
+<p>181 That is to say, this makes 13 revolutions 4 signs 12° 464-2-' in one year. As a second example, let it be required to find the length of the sidereal year, from the days in a Malta Yuga.</p>
+<p>Eeversing the process, and dividing the days by the apparent revolutions of the sun, and omitting in succeeding divisors the factors 24, 60 and 60 we have</p>
+<p>4,320,000)1,577,917,800(365 days,</p>
+<p>1,576,800,000</p>
+<p>180,000)1,117,800(6 hours,</p>
+<p>1,080,000</p>
+<p>3,000)37,800(12 minutes,</p>
+<p>36,000</p>
+<p>50)1,800(36 seconds.</p>
+<p>1,800 The sidereal year = 365 days 6 hours 12 minutes and 36 seconds-</p>
+<p>OX TUE KALI’A. The peculiar form in which the construction of the Kalpa is expressed attracted much attention more than a hundred yenrs ngo, and various theories were put forward lo account for it. Tc dentil lmd discovered from astronomical tables of Tirvnlore 'hat the Hindus made the value of the procession of the Equinoxes '* * &gt; and this value is also assumed in all the modem Siddhantas. Sir M . Jones suspected that a more correct value of the precession had been obtained at some earlier period than that in which the Surya Siddhanta was compiled, and that it had a connection with the 11 Manuwantaras. He says: —“ " e may have reason to think that the old Indian astronomers hall made a more accurate calcula­ tion, hut concealed their knowledge under the veil of 14 Miuiuwuntaras, 71 divine ages, etc. ’ After referring to the relapse of the astronomers into error with­ out apparent cause, ho concludes his remarks thus; —‘1 Now, tn* it ia hardly possible that such coincidences should be accidental, we may hold it nearly demonstrated that the period of a divine age (4,320,000 years) was at first merely astronomical, and may conse­ quently reject it from our enquiry into the historical or civil chronology of India.” Sines the time of Sir W, Jones, Bentley, in Ills 11 Astronomy,” (page 20), as before stated, says that the astronomers in 045 B.C,, among other tilings, had determined the rate of precession of the Equinoxes, which they found to be 3° 20' in 247 Hindu tropical years and one month; this gives the precession = 48-5GGG1" or about 1-43" too small. 1 oi the purpose of examining the preceding construction, followiny backwards the order in which the Kalpa has been formed, we have:.—</p>
+<p>1 Kalpa</p>
+<p>= 1 4 Manuwantaras-f-1 Krita.</p>
+<p>The Manuwantara ..</p>
+<p>= 7 1 Great Yugas-j-1 Krita.</p>
+<p>A Great Yuga</p>
+<p>= 10X432,000 years.</p>
+<p>The Krita ..</p>
+<p>= 4X432,000 years.</p>
+<p>The Manuwantara</p>
+<p>= 710X432,000-1-4X432,000.</p>
+<p>= 714X432,000.</p>
+<p>The Kalpa = (14X7144-4) 432,000 = 4,320,000,000. It is seen that this number consists of two factors, 14x7144-4? which has the form m n--r = 10,000 and the co-efficient 432,000. The form of the number shows that its inventoi’3 had an especial design in view in its construction, i.e., to multiply the Kali period with tjhe significant figures 432, unchanged.</p>
+<p>If they had no other design, there would have been no reason why they should have deviated from the rule laid down in the Institutes of Menu, which only required that they should multiply the divine age by a thou­ sand.</p>
+<p>If they had merely washed to multiply 432,000 by 10,000, they would not have taken the trouble to have put the operation into such a singular form.</p>
+<p>It is clear that they did not wish to alter the factors ulreudv existing, in the Kali Age, namely,</p>
+<p>1 qo</p>
+<p>Astronomical Works of the Hindus.</p>
+<p>loo 60X60X60X2, and that they especially wished to multiply by 10,000, so that their system would still he in conformity with that which was established in the Institutes of Menu and in the Vedas. Now, there are a great many ways in which they might have multiplied by 10,000, and the fact that they selected this special form (14x714+4) shows design. The number is one out of the let, "i n+ r = 10,000. •f wo tuko vi to be any number less than 100 which is not one °1 IllG eleven factors of o4X 2 4 (each of which would divide 10,000 without a remainder), it would llnd by division a number which would have the form m n+J’, and there would be 89 such cases, thus,</p>
+<p>10,000 = 3X3,333-}-] = 6X 16,666+4 = 7X 1,428+4.</p>
+<p>= 9X1,111 + 1 = 11X909 + 1 = 12X833+4.</p>
+<p>= 13X 769+3 = 14X 714+4. And so on, we might go through the whole of the 89 cases. Out of all these cases, it is incredible that the particular form 14X714+4 should have been selected by cbance. Let us for a moment suppose that the astronomers who invented the Kalpa had made the discovery that in 714 years the Solstice i is a close approximation) had retrograded 10°, as, for example, from coincidence with Regulus to about 1° short of the beginning of the Nacshatra Maglia, through which point the great circle, the hue of the Rishis, before referred to, was assumed to pass.</p>
+<p>Then the Solstice would have gone back 14° in 1,000 years, or 140° in 10,000 years. In 140° there are 504,000 seconds, which, divided by 10,000 gives the precession = 50’4". ! hat this coincidence, out of so many adverse cases, ,could have happened by chance is not. only improbable, but scarcely possible.</p>
+<p>It is not surprising that the true nature of the Kalpa was not known to the later astronomers, who, in different ages, revised and condensed the various editions of the Siddhautas, when wo consider the sacred and mysterious character given to it, concealed, as the precession was, amid a cloud of words, and guarded by the sacred names of the Gods, a circumstance which would seem to forbid the meddling of profane or common men.</p>
+<p>Moreover, the compilers of the Siddhantas and later Hindu astronomers may have considered it merely as a great number, which they had seldom occasion to use. But even if they could have had any suspicion of its true nature, and if its connection with the precession could have been supposed by them as probable, they would have been prevented from pursuing the investigation by the existence of rules, which gave a less perfect value of the precession than that of the Kalpa.</p>
+<p>One of the best of these is that contained in the Surya Siddhanta itself, which gives 54" for it.</p>
+<p>This rule was accepted by Bhaskara and other writers; it is referred to by the author of the Ayeen Akbery, by European writers in India, and also by Bailly and Playfair, as a remarkably close approximation for a period so early. If this precession of 54" had been taken in the form of the number already referred to, it would have corresponded with to = 15, or 10,000 = 15x006 + 10, which is totally different in form from that, of the Kalpa. Again—m n-f-r= 10,000 is just one of the numerous indeter­ minate equations of the Hindus, which abound in their mathematical astronomy—equations the solution of which their early writers sometimes challenge each other in grotesque language. The seventh and eighth sections of the XVIII. Chapter of the Brahmegupta Siddhanta are made up of astronomical questions of this nature, uud a few specimens have been already given p. 109. At the end of the chapter Brahmegupta extols a practice which would appear to have been prevalent in his time, of reciting such algebraical problems and proposing them for solution “ in an assembly of Ltie people.” m S ■,</p>
+<p>; l" 11'</p>
+<p>HINDU ASTRONOMY.</p>
+<p>PART II.</p>
+<p>CHAPTER I.</p>
+<p>DESCRIPTION OF TOE SURYA SIDDHANTA. Ore of the best known of the astronomical woiks of the Hindi, which has descended, to the present time, written in the Sam language, is the Surya Siddhanta. It is, however, a work adapted not so much for the schools as for the observer, and intended instruct, not so much in the principles of the science as in the appli cation of the rules. The reader is directed to add and subtract, to multiply and divide, and extract the square roots of the numbers he uses, and in the end he will find the result will agree with his observations. The work itself is a compilation—ft collection of aphorisms, a syllabus of formula1—expressed in words so brief, and exac., as become almost unintelligible, and requiring a great exercise of modern mathematical knowledge to discover their meaning, to tist their accuracy, and to ascertain how far they apply to the sulvjec they refer to.</p>
+<p>The first chapter (Par. 1—8) begins with an invocation, and tins is followed by a short introduction regarding the oiigin of thiwork.</p>
+<p>The science of astronomy is said to have been communicated } the sun to a great demon or spirit named Mayo, through the uge of man born from himself. 180</p>
+<p>The figurative language here used might perhaps be translated to us, as the spirit or natural genius of Maya, bv which men were led to the study of mathematics and astronomy, in which, by aid of the sun, information regarding the moon and the planets (whose paths were all near the Ecliptic) might be obtained. Observation showed that sometimes at points of the crossing’ of their paths, their meetings with each other occasioned partial extinction of their lights, as in eclipses, occupations, and other phenomena.</p>
+<p>The knowledge thus obtained was held to be a divine knowledge—a revelation not to be divulged to irreligious or common people, but only to disciples, who received it as a sacred and secret communication. The ninth and tenth paragraphs make a distinction between time : First, as endless and continuous; and, secondly, as that which can be known. The latter is of two kinds, one called Murta (measurable), the other Amurta (immeasurable). (11) Time that is measurable is that which is in common use, of which a table of units is formed, beginning with the prana, which consists of four of our seconds.</p>
+<p>The pala contains six pranas. (12) T1 ' ghatica is GO palas, and the Nacshatra Ahoratra, or sidereal day '"’d night, contains 60 ghaticas. A Nacshatra Masa, or sidereal month, consists of 30 sidereal days. A distinction is made between the sidereal day and the Savana, or terrestrial day, the former being uniform, and the latter reckoned from one sunrise to the next, is, of course, variable, but, in the aggregate for the year, it is of the same length. The Havana mouth consists of 30 Savana days. (13) The Lunar month consists of 30 Lunar days or Titliis. It is the moon's synodic period from one new moon to the next, and the thirtieth part of this period is, therefore, the Lunar day. A Solar, or Saura year consists of 12 Saura months, and this is called a Leva day, or a day of the (iods. ll The Saura month is the time which the sun takes to move from the beginning of one sign of the Zodiac to the next, and the Solar or Sauxa year is reckoned to begin at the Sancranti of Mesha, that is, at the moment when the sun enters that sign.</p>
+<p>This is also the first point of Aswini, and within a few minutes in arc of the star Revati, identified, according to ColeDrooke (Essays, t of. II. p* T(&gt;4;, as the star ? Piscium, whose longitude, rectified to the beginning of 1800 A.L)., was 17° 4' 48", and latitude 13' 11" S., so that, reckoning the mean annual precession at 50", the longitude of the first point of Aswini is 18° 24' 48" from the Vernal Equinox of the present year 1896. From paragraph (131, it would appear that the Saura year, oi Deva day, when first instituted, consisted of 360 Saura days, each of wlrich was considered to be the time taken by the sun to nun e over a degree of the Ecliptic. Consequently, these astronomical days were of unequal length, the mean of which would be greater than the true mean Solar day, since the mean velocity each daj only 59' 0-7". That this ancient day is still retained in the Siddhantas implies that the mean Solar day of the later works on astronomy has not the same meaning as the Saura day of ancient times. From the 15tli to. the 19th paragraphs, we have u - formation of the large periods of time the Maha-Yuga and the Kalpa, the rules of which have been already cited and explained, and which intended to fix, in the past, certain epochs, at each of which, for different purposes, it was found convenient to assume a common origin for astronomical calculations, and from whiih epoch, order to .im p l* the cfput.thm ., the sort, the .&gt;»»»• »“d ploM ,, with their<sup id="fnref:p229-1"><a class="footnote-ref" href="#fn:p229-1">15</a></sup> between the number of revolutions in a Maha-Yuga, the eorrespon ing required revolutions in a given time from the epoch. Paragraph (20) assumes the Kalpa to be a day of Brahma, and his night to be equal to his day. In 21 it is stated that the age of Brahma consists of 100 Kalpas, one-half of which has passed away, and that the present Kalpa is the first of the remaining half. (22-23) From the beginning of the present Kalpa there have passed away six Manus with their Sandhis; and the Sandhi which is at the beginning of the Kalpa, 2&lt; Maha-Yugas, and the Kiita Yuga at the beginning of the 28tli.</p>
+<p>(24) The sum of these is 5,474,400 Deva years, from which is to be subtracted 47,400 Deva years, which were passed by Brahma m creating animate and inanimate tilings.</p>
+<p>The lemainder is thtime elapsed from the beginning of the present order of things before the end of the Kiita-Yuga—5,427,000 Deva years.</p>
+<p>In paragraph 25 it is stated that, “ the planets in their orbits go rapidly and continually with the stars towards the West, and hang clown at an equal distance as if overpowered (or over-matched m speed) by the stars.”</p>
+<p>(20) “ Therefore the motions of the planets appear towards the .East, and their daily motions, determined by their revolutions, are unequal to each other in consequence of the circumferences of their orbits; and by this unequal motion they pass the signs.</p>
+<p>(27) “ The planet which moves rapidly requires a short tim.e to pass the signs, and the planet that moves slowly passes the signs in a long time.”</p>
+<p>In explanation of these three passages it is to be 'understood that Hindu astronomers hold the opinion that the planets move in their orbits with the same actual linear velocities, and that it is owing to the circumference of the orbits beintj of greater or less dimensions that the planets moving in them appear to move more slowly or more rapidly.</p>
+<p>Description of the Suvyct Siddrianta.</p>
+<p>189 Thus, the Hindus found that the circumference of the moon’s orbit was 324,000 Yojanas, and the periodic time being 2 1.3210 days, the daily motion in her orbit would be 11,858J ojanas nearly. Then, according to this theory, for any other planet the circum­ ference of the orbit = P x ll,8 5 S f Yojanas; P being here put for the periodic time of the planet. This opinion that the motion of all the planets was caused by a velocity in their orbits, which was the same for all alike, was pre­ valent not only in the East, but also in Europe even to the times of Kepler and Xcwton. This is evident from the manner in which Kepler combatted this doctrine, and the important use ho made of it. Soon after the death of Tycho, Kepler made many discovciies from Tycho’s observations. lie found that astronomers had erred from the first rise of the science in ascribing always circular orbits and uniform motions to the planets................... He easily saw that the higher planets not only moved in greater circles, but also more slowly than the nearer ones, so that, on a double account, their periodic times were greater. Saturn, for example, revolves at a distance from the sun nine times and a half greater than that of the earths, and the circle described by Saturn is in the same pro­ portion; and, as the earth revolves in a yeeuj, so, if then- velocities were equal, Saturn ought to revolve in nine years, but not in so great a proportion as the squares of those distances (the square of -h- being TO}) for if that were the law of their motions, the periodic imie of Saturn ought to have been above 90 years.</p>
+<p>A mean proportion between that of the distances of the planets, anci that of the. squares of those distances, is the true proportion of the periodic times, as the mean between 9J- and its square, 90|, gives the periodic time of Saturn in years.</p>
+<p>Kepler, after having committed several mistakes ;n determining this analogy, hit upon it nt- last, in 1618 (May 1.5th), for ho is so exact nc to mention the precise day when he found that 'the square* of the periodic times were always as the cubes of their mean dis­ tances from the sun.’”—(Maclaurin). (28) Gives the table of circular units, which, with. Indian names, is the same as that in general use, beginning with the I ihala, or second of arc, thus: —</p>
+<p>60 Yikalas make 1 Kala, a minute.</p>
+<p>60 Kalas</p>
+<p>„ 1 Ansa, a degree.</p>
+<p>30 Ansas</p>
+<p>„ 1 Rasi, a sign.</p>
+<p>12 Rasis</p>
+<p>„ 1 Bhagana, a revolution. From verses (28) to (33) there are given in detail the number o( revolutions made by each of the planets, with the nodes and apogees of the moon, in a Maha-Yuga; they are given in detail, but are here arranged in Table I.</p>
+<p>Thev must have been derived from similar numbers previously existing, before the time when the Surya Siddhanta was compiled, in forms which had undergone numerous alterations and corrections, from time to time, to bring them into agreement with later observations.</p>
+<p>This table is employed in all the exact problems of Indian astronomy.</p>
+<p>It is assumed that, at the Creation, the sun, the moon, and the planets, with their apsides and nodes, began their motions together from nearly the same first Meridian, and at the beginning of each Maha-Yuga the sun, the moon, with the moon’s apsides and nodes, were reckoned to be then in conjunction in the line joining the fust point of Aswini, or of Mesha, with the centre of the earth.</p>
+<p>Hence, the mean places of the planets, and most of the problems relating to longitudes, such as those of conjunctions and oppositions were determined by rules which depended only on simple propor­ tion, w hen the ej&gt;och was a given date in the past.</p>
+<p>T a b l e I. Revolutions of the Planets, &amp;c., in a great Yuga:—</p>
+<p>The Sun</p>
+<p>4,320,000</p>
+<p>57,753,336</p>
+<p>The Moon, Sidereal revolutions</p>
+<p>17,937,060</p>
+<p>Mercury</p>
+<p>Venus ...</p>
+<p>7,022,376</p>
+<p>Mars</p>
+<p>2,296,832</p>
+<p>364,220</p>
+<p>Saturn...</p>
+<p>146,568</p>
+<p>Moon’s Synodic revolutions ...</p>
+<p>53,433,336</p>
+<p>Apogee...</p>
+<p>488,203</p>
+<p>232,238</p>
+<p>The Number of Savana days in a Maha-</p>
+<p>Yuga is</p>
+<p>... 1,577,917,828</p>
+<p>1 he Number of Lunar days in a Maha-</p>
+<p>Yugais T rom verse (34) the number of sidereal revolutions in a Great. 1 uga is 1,582,23 (,828.</p>
+<p>The number of risings of a planet in a Great ^ nga is the difference between the number of sidereal revolutions and the planet’s own revolutions. (35) The number of lunar months is equal to the difference between the revolutions of the moon and those of the sun. i lie number of Adhimasas. or additive months, is the difference between the lunar months and the solar. Idh) 1 he difference between the lunar davs and the savan days is *ho number of subtractive, days. (3?) There are 1,577,917,828 terrestrial or savan days, and 1.603,000,080 lunar days in a Great Yuga. ^33) Also 1,593,336 additive months, and 25,082,252 subtractive</p>
+<p>8» 51,840,000 solar months in a Great Yuga.</p>
+<p>i be largenumbers given in verses(34)to(39)areofgreat imporlancc construction of the Hindu luni-solar year. „ the ratio he formed between the additive months and the solar months in a Yuga, we have</p>
+<p>Additive Months _</p>
+<p>1,593,336 __</p>
+<p>Solar Months</p>
+<p><em>Scan pages 187–233 of the <a href="https://www.indianculture.gov.in/rare-books/title=Hindu_Astronomy/nid=241773">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p195-1">
+<p>end hold it in great veneration.&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-2">
+<p>When the planet Jupiter enters the sign of Leo the people come from great distances to worship this river. In page 1G4 it is related that: —&#160;<a class="footnote-backref" href="#fnref:p195-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-3">
+<p>In Koteliui (a place in Cashmere) there is a fountain nliicli con­ tinues dry for eleven years, and when the planet Jupiter enteis the sign of Leo, the water springs out on .every Friday, but is diy all the lest of the week during the year.’ This was probably a natural syphon, which was only allowed to How every Friday during the year in which Jupiter was passing through t</p>
+<p>kmstellation Leo. Again,&#160;<a class="footnote-backref" href="#fnref:p195-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-4">
+<p>Adjoi</p>
+<p>Gurgong is a pass called Sowyuru at the extremity</p>
+<p>,eh is k plot of ground measuring 10 Jorobs.</p>
+<p>N bon&#160;<a class="footnote-backref" href="#fnref:p195-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-1">
+<p>'Ilie eyolo of Vrihaspati of 12 years, as described by</p>
+<p>vn, quoted by Vurulia-Mibiru, is thus explained.&#160;<a class="footnote-backref" href="#fnref:p196-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-2">
+<p>Tho name of the year is determined from the</p>
+<p>in which presiding deities. Years. Nacshatras. HoUies. (Tmraclers. Cartic ..B ad. . . V i s h n u Agralmvnn.. Mriga'siras. Ardru&#160;<a class="footnote-backref" href="#fnref:p196-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-1">
+<p>SuOtt Buush</p>
+<p>.. l’unarvnsu. Tushya&#160;<a class="footnote-backref" href="#fnref:p197-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-2">
+<p>GooJ- ■Magh Bhalgun</p>
+<p>., Furva l’halguni, TJ-Phalguni, llaflfca ..&#160;<a class="footnote-backref" href="#fnref:p197-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-3">
+<p>l waslilu . . N'cu.i...</p>
+<p>.. Ahivradna</p>
+<p>Hood.&#160;<a class="footnote-backref" href="#fnref:p197-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-4">
+<p>nuilr</p>
+<p>.. Chitra, Swati V a isa c h</p>
+<p>V is a c h a . A n u ra d h ft J ttia b th</p>
+<p>J y e a b th ft, M u lu A s h n r</p>
+<p>. . V -A a h a ra , [Skt.] -A s h n rn Brav*m</p>
+<p>.. Smrann-Dlvi'nishlb'i Bhadr</p>
+<p>. . S a ta b a b w h a , V-BhiMlrapada, U-Bhadwpadft . . Aiwinu</p>
+<p>. . Hood. Aftfcfe The commentary states, ‘ 1 It is in the Soma Sonhita, that the prosulmg Levas are thus stated.’ given by Davis in tie. accompanying plate, . which ie copftd from the ono given by him in the third volume of the ' ■ Asiatic Researches*’&#160;<a class="footnote-backref" href="#fnref:p197-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-1">
+<p>the astronomical sphere mid its circles, the construction of sines, the rectification of the apparent place of the planet from moan motions, the cause of lunar and solar eclipses, and the, construction °f the armillary sphere. The copy in the possession of Colebrooke. was defective, wanting</p>
+<p>Gth, 7th and 8t,h chapters, with gaps of greater nr less extent in&#160;<a class="footnote-backref" href="#fnref:p205-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>Then h —</p>
+<p>771 + 2 The 18th chapter of the Brahma Sphuta (amended) Siddhanta is a treatise principally on the solution of indeterminate equations,&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>19.) Quo»tiou 2.— Me who deduces the number of [elapsed] da_s from the residue of revolutions, signs, degrees, minutes, or seconds, declared at choice, is acquainted with the method of the ‘pulveriser.'&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p220-1">
+<p>And again:— If a planet's place computed both by ihc Surya Siddhanta and the Pniasara Siddhanta should be found to differ, which rule must bp received as right?</p>
+<p>I answer, that, which agrees&#160;<a class="footnote-backref" href="#fnref:p220-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-1">
+<p>together from the » » .. p rf* «« *&gt;“ ^ of Aswini. The poeitioa or pl.ee oi efcoeh would the. d.p.»l</p>
+<p>on determining. by&#160;<a class="footnote-backref" href="#fnref:p229-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="soma-early-hindu-astronomers-and-observations.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. Soma Early Hindu Astronomers and Observations">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. Soma Early Hindu Astronomers and Observations
+</div>
+</div>
+</a>
+<a href="solar-months.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. Solar Months">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. Solar Months
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
