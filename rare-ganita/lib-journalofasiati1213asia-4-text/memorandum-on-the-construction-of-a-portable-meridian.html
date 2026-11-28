@@ -1,0 +1,644 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-journalofasiati1213asia-4-text/memorandum-on-the-construction-of-a-portable-meridian.html">
+<link rel="prev" href="extract-from-note-book-regarding-the-genus-paussus.html">
+<link rel="next" href="descriptive-list-of-some-coins.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. MEMORANDUM ON THE CONSTRUCTION OF A PORTABLE MERIDIAN - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-memorandum-on-the-construction-of-a-portable-meridian" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. MEMORANDUM ON THE CONSTRUCTION OF A PORTABLE MERIDIAN
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Journal of the Asiatic Society of Bengal (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="journal-of-the-asiatic-society-of-bengal.html" class="md-nav__link">
+<span class="md-ellipsis">
+JOURNAL OF THE ASIATIC SOCIETY OF BENGAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I · CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-contents-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I · CONTENTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-names-of-contributors.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX TO NAMES OF CONTRIBUTORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-officers-and-members-of-the-asiatic-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF OFFICERS AND MEMBERS OF THE ASIATIC SOCIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extract-from-note-book-regarding-the-genus-paussus.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. EXTRACT FROM NOTE BOOK REGARDING THE GENUS PAUSSUS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. MEMORANDUM ON THE CONSTRUCTION OF A PORTABLE MERIDIAN
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="memorandum-on-the-construction-of-a-portable-meridian.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. MEMORANDUM ON THE CONSTRUCTION OF A PORTABLE MERIDIAN
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-memorandum-on-the-construction-of-a-portable-meridian" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 MEMORANDUM ON THE CONSTRUCTION OF A PORTABLE MERIDIAN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="descriptive-list-of-some-coins.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DESCRIPTIVE LIST OF SOME COINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-to-the-catalogue-of-nepal-birds.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ADDITIONS TO THE CATALOGUE OF NEPAL BIRDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tropical-tempest-sympiesometer.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE TROPICAL TEMPEST SYMPIESOMETER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="copper-mines-of-pokree-c-in-kumaon-and-ghurwal.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. COPPER MINES OF POKREE, &C. IN KUMAON AND GHURWAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brief-history-of-kalat.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BRIEF HISTORY OF KALAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings-of-the-asiatic-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+PROCEEDINGS OF THE ASIATIC SOCIETY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-memorandum-on-the-construction-of-a-portable-meridian" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 MEMORANDUM ON THE CONSTRUCTION OF A PORTABLE MERIDIAN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-memorandum-on-the-construction-of-a-portable-meridian">Chapter 2: MEMORANDUM ON THE CONSTRUCTION OF A PORTABLE MERIDIAN<a class="headerlink" href="#chapter-2-memorandum-on-the-construction-of-a-portable-meridian" title="Permanent link">&para;</a></h1>
+<h2 id="21-memorandum-on-the-construction-of-a-portable-meridian">2.1 MEMORANDUM ON THE CONSTRUCTION OF A PORTABLE MERIDIAN<a class="headerlink" href="#21-memorandum-on-the-construction-of-a-portable-meridian" title="Permanent link">&para;</a></h2>
+<p>be seen at a window in the house of the Catholic priest adjoining the Church at Bettiah in the Chumparun</p>
+<p>French gentleman, district. (now Principal of the Dehli College,) acquainted me with the method of laying down the above instrument, and I the meridian line from have since then constructed several.</p>
+<p>All these meridians are of course fixtures, but it occurred to me, that if a portable one could be made, would be extremely useful when travelling about the country in tents, and one</p>
+<p>Dolland’s</p>
+<p>Universal excellent substitute for</p>
+<p>Dials. Though inferior to the latter in the circumstance of shewing only one hour in the day it would be superior in shewing viz. twelve o’clock, yet that hour with an accuracy unattainable by the Universal Dial, owing</p>
+<p>The to the variation of the compass by which the latter is always set.</p>
+<p>differs considerably, so that a knowof almost every needle variation the compass ledge of the general or average a parvariation does not afford any information variation ticular place, the and the particular needle your without ascertaining dial, no dependence can the time given by placed on the this point, makes time one degree variation difference dial.</p>
+<p>THEODOLITES.</p>
+<p>annexed and about minutes, the five Instrument.</p>
+<p>memorandum, made by Lieut. Thuillier,</p>
+<p>4. 2° 38'</p>
+<p>0" Variation East,</p>
+<p>January 1841</p>
+<p>16. 2</p>
+<p>Revenue</p>
+<p>Surveyor of Cuttack</p>
+<p>(the</p>
+<p>12. 3 at Cuttack.</p>
+<p>21. 2</p>
+<p>1841,) shews, that among a number of</p>
+<p>These</p>
+<p>23. 2 needles not more than</p>
+<p>61. 2 some the same length, needles, all</p>
+<p>79. 2</p>
+<p>3 inches long.</p>
+<p>of 4° differ from others the extent needle in an Universal of the supposing the latter to be the variation Dial, there would be an error in the time of about 20 minutes. PRISMATIC COMPASSES.</p>
+<p>3d. The</p>
+<p>Meridian which</p>
+<p>Portable Instrument.</p>
+<p>am about to describe, if accurately con-</p>
+<p>15' 0"</p>
+<p>needles instrumentprofessional structed</p>
+<p>4. 4 inches long.</p>
+<p>9. 2 or Troughton makers, such as Dolland,</p>
+<p>34. 3<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">1</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">2</a></sup><sup id="fnref:p44-3"><a class="footnote-ref" href="#fn:p44-3">3</a></sup></p>
+<p>person, however unscientific, to determine the variation of enable any any needle in a minute by mere</p>
+<p>The of the sun inspection.</p>
+<p>altitude or moon,* when on the meridian, can be read off with equal ease, and the latitude of any place ascertained with the aid of a Table of</p>
+<p>Decli-</p>
+<p>By fixing at each end nation pasted on the lid of the box.</p>
+<p>sights</p>
+<p>; and line, the instrument would taking the meridian serve for levels lay down though would enable</p>
+<p>Surveyors a long not least, last, meridian line for the base of all their triangles, with much less difficulty than is experienced in many of the usual methods.</p>
+<p>Though simple theory, many and easy of these methods are difficult in practice. They require that an out to make perhaps suddenly ordered officer, the survey of a district, should be in the possession of certain instruments and certain astronomical works, which are not always to be ob-</p>
+<p>For instance, the most approved method of laying down a metained.</p>
+<p>is said to be by observations of equal altitudes of the Polestar ridian the Nautical Almanac but without year, which is not always for the requires nights of watching, and the patience obtained, often of a Chaldean to catch the star in the small field of a Theodolite telescope at the precise moment necessary for the accuracy of the observa-</p>
+<p>The process by observation of the sun’s azimuth</p>
+<p>I undertion.</p>
+<p>is also</p>
+<p>Under these circumstances stand not free from difficulties.</p>
+<p>it is hoped, that the simple instrument now submitted for consideration, (though does not pretend to perfect accuracy,) may be occasionally found useful by the scientific as well as by the unscientific world. With these few explanatory remarks,</p>
+<p>I proceed to describe the instrument, a sketch of which accompanies this memorandum. 4th. A B C is a brass semicircular plate, about 2-lOths of an inch thick, with the degrees marked on the rim, which are counted from the left, D C being point C. both to the right and of course right angles to A B.</p>
+<p>E F is a moveable radius turning on the point E, and havit, as shewn in M N.</p>
+<p>altitude marked on</p>
+<p>The mode of ing degrees of laying down the degrees by means of a graduated circle will be understood from the figure S T V is a perpendicular flat rod having a small oblong plate L with a hole in the centre, fixed at right angles to K</p>
+<p>This rod KL is to be fixed at Df perpen-<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">4</a></sup> dicular to the brass semicircle A B C., so that the round hole L shall be immediately over the centre point E.</p>
+<p>1 1 are elevating screws by means of which the instrument is first to be accurately levelled.</p>
+<p>This may be done either by placing a common spirit level on the brass plate, or by having two small spirit levels at right angles to each other let into the plate.</p>
+<p>To find the meridian place the instrument or rather the 5th.</p>
+<p>line line E C due north and compass, C south by any being the north point and E the south, at any time (say an hour) before noon* the sun will be observed to shine through the hole L, throwing a bright round spot on the left side of the plate near one of the circles a,f a, a; wait till the spot comes on the circle, say at G, and mark the point with a pencil. Then move the right side of the radius E F up to it, and read off the number of degrees, say 50° on the rim of the plate.</p>
+<p>The sun after crossing the circle at G will proceed along the dotted line until it reaches the other side of the circle at H, where it will arrive about an hour after noon mark the point as before and read off the number of degrees, say 30°, the number add them noted above the will be result</p>
+<p>2, which gives 40°, or the bisection of the arch G H, move Divide by marked 10°, which half way the rim the radius to the point of points G and</p>
+<p>The 40°&#36;) between extreme the direction the radius as now placed will be that of being the bithe true meridian, arch G H, described sun section the the himself,</p>
+<p>(the great</p>
+<p>The instrument having been origin- Archimedes) at equal altitudes. § line E C set to the magnetic meridian, the distance between the ally and the radius E F is the variation east of the compass with viz. which the instrument was</p>
+<p>It is evident that the variation of any set. other compass may be ascertained in the same manner, or by placing the needle with its own graduated circle on the meridian line E<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">5</a></sup></p>
+<p>To find apparent Noon, the instrument must remain 6th.</p>
+<p>the until next day, and when the luminous round spot occasame position sioned by the sun shining through the aperture L falls on the centre line M N of the radius, the sun is at its meridian, and shews apparent</p>
+<p>By adding or subtracting the equation of time for the dgy of noon.</p>
+<p>the mean the month, time, which a watch or clock ought to keep, will be ascertained.</p>
+<p>To find the altitude to mark the point on is only necessary 7th.</p>
+<p>it, and read off the altitude.* the radius where the sun crosses</p>
+<p>To find the latitude deduct the observed angle from 90°, and 8 th. add the result to the declination</p>
+<p>If the declination be south, if north.</p>
+<p>At the equinox, the obadd it to 90°, and deduct the observed angle. served angle deducted from 90° gives the latitude. 9th. In order to lay down a meridian line for survey purposes, fix the sight R rim of the instrument opposite the the rod shewn in the figure O P.</p>
+<p>Look through the two corresponding apertures (which are exactly on a level with each other)</p>
+<p>at a pole erected at some</p>
+<p>Then move line of round and distance the sight.</p>
+<p>look sight P in the opposite direction through the at another pole erected sight, cut a line on the ground connecting to the south in the line of the two poles, and your meridian is complete.</p>
+<p>I have constructed a sm^l instrument of this description, the 10th. diameter of which A B is 9^ inches, and the height of the pedestal or</p>
+<p>It is made entirely of brass, and the degrees on the gnomon 2 inches.</p>
+<p>The rim have been marked off with great accuracy by a native mistry.</p>
+<p>The labour, howis not more than two rupees. cost of the materials the man asked sixteen rupees for the whole, is considerable, and ever, his own remuneration.</p>
+<p>is cheap compared including</p>
+<p>This, however, with one of Dolland’s Universal</p>
+<p>Dials, 4^ inches in diameter, which in Calcutta costs eighty rupees.</p>
+<p>Lest a scientific instrument contrived by an unprofessional inlith. dividual, should be received with doubt or hesitation,</p>
+<p>I have annexed to this memorandum extracts from two notes from the professional Surveyor of Patna, giving his opinion on the accuracy and utility of the instrument, which</p>
+<p>The principle</p>
+<p>I hope will be thought satisfactory.<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">6</a></sup> of it was also approved by Lieutenant Thuillier, the Revenue Surveyor of Sylhet, who was temporary charge of the Patna Survey, during the absence of Lieutenant Maxwell.</p>
+<p>Extract of a letterfrom Lieut. Maxwell, Revenue Surveyor. I hope the following will be satisfactory to you, and will prove to the little instrument deserves the name you have given world, that the I send exactly what</p>
+<p>I did, and assure you that I have not attempted to force the observations into good ones, they are all bona fide ones. On the 27th, the morning observation was</p>
+<p>Evening,</p>
+<p>Var. of needle.</p>
+<p>28th, the morning observation was</p>
+<p>Evening,</p>
+<p>Var. of needle.</p>
+<p>line (radius when set to the 4°), and the I placed two poles on the following angular observation from my meridian line, (whose bearing is 352° 59'), gives a capital result. The true bearing of line A B is 352° 59'.</p>
+<p>L A B C.=41° 34' . bearing of line B C is 214° 33.</p>
+<p>.-. bearing of line C D Interior L B C D.=325° 22'</p>
+<p>is 369° 55'. Line C D at 350° 00'</p>
+<p>is set by your little instrument the differ-</p>
+<p>5'. Considering the difficulty of seeing through the sights, you ence with me result most satisfactory. will perhaps agree in thinking the There is no doubt whatever, that if an instrument like yours were made with a rack and pinion and divided that the utmost accuto minutes, racy would be obtained. Extract from another letter from Lieut. Maxwell,</p>
+<p>Revenue Surveyor. It is indeed an excellent “ hikmut its great beauty is its simplicity, for the most ignorant can use it, and</p>
+<p>I can with great confidence state,<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">7</a></sup> maker in Calcutta, would be a great acquisition in a survey where the European assistants in general know no more about checking a menthe man line, or giving the latitude of their camps, than in the dian moon.</p>
+<p>received from list of some Coins</p>
+<p>University of Descriptive the lately</p>
+<p>By Dr.</p>
+<p>E. Roer, Librarian. Christiana by</p>
+<p>Asiatic</p>
+<p>Society.</p>
+<p>the</p>
+<p>To H. Torrens, Esq. Secretary , Asiatic Society. Sir,— I beg to forward to you a descriptive list of the coins, which have from the the</p>
+<p>University received liberality lately Christiana. They consist of coins of some of the Danish kings of the Oldenburg dynasty, and of a most valuable collection of coins of the 12th century, especially Norwegian, forming a part of those coins which one Anders Anderson accidentally discovered under a large heap of stones on an uncultivated spot of his estate at Daelie in the province of Hedemarken</p>
+<p>Having delivered a part of them, of the weight of forty in Denmark.</p>
+<p>the University of ounces, the</p>
+<p>Magistrate, afterwards sold Christiana 5000 coins of the weight of 13^ ounces, for the same weight of unmanufactured silver. I take this opportunity of offering a few notices on the antient coins</p>
+<p>I am indebted of Norway, for the materials of which to the following dissertations of Mr. Holmboe, Professor at the University of Christiana 1. De</p>
+<p>Norvegiae numis monetaria</p>
+<p>12mi prisca saeculi nuper repertis.</p>
+<p>Christianiae, 1841.</p>
+<p>Descriptio ornamentorum, maximum partem aureorum, et numorum saeculi 8vi et 9ni.</p>
+<p>Christianiae, 1835.</p>
+<p>numis MD 3. De medii</p>
+<p>Norvegia nuper</p>
+<p>1837.</p>
+<p>aevi, repertis, of some the numismatic members they will be hope, interest for</p>
+<p>; and the more of the Society according to a remark of Mr. Holmboe, the numismatics of Norway were for a long time not sufficiently explored.</p>
+<p>This arose from the rarity of antient Norwegian coins, as</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0049.jpg" alt="Page 49 of the scan: a picture, a plate or a page with little text." loading="lazy" width="809" height="659">
+<figcaption><strong>Scan page 49.</strong> Page 49 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0050.jpg" alt="Page 50 of the scan: a picture, a plate or a page with little text." loading="lazy" width="502" height="842">
+<figcaption><strong>Scan page 50.</strong> Page 50 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 44–51 of the <a href="https://archive.org/details/journalofasiati1213asia_4">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p44-1">
+<p>0 and Simms, would</p>
+<p>the time with</p>
+<p>give 36. 2 much greater,&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>0</p>
+<p>if not</p>
+<p>perfect, accuracy, 16. 3&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-3">
+<p>0 119. 2</p>
+<p>it would be free from all errors arising</p>
+<p>compass. from</p>
+<p>the</p>
+<p>the</p>
+<p>variation 40- 3 Compass3.2 This instrument, shewing (or professing 3815 to shew) the true meridian, would</p>
+<p>also and parallel with the horizon.&#160;<a class="footnote-backref" href="#fnref:p44-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>At night.</p>
+<p>f As exemplified in the figure O P.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Two hours would be better if the sun is very high. f Any number of circles may he drawn, six or eight</p>
+<p>are necessary to</p>
+<p>suit different times of the year.</p>
+<p>Either the line M N, or the right side of the radius will answer</p>
+<p>if placed opposite 10°, but the former is best. [Skt.] The</p>
+<p>the sun’s declination in two or even four hours is so slight,</p>
+<p>that</p>
+<p>difference in it would not cause an error in the position of the meridian of more than a few seconds, it is unnecessary therefore to apply the equation of equal altitudes. [Skt.] Where great accuracy is required, and the needles are long, the observation should be made</p>
+<p>at 10 a. m. or 10 p. m. as the needle moves slowly west</p>
+<p>in the</p>
+<p>fore-</p>
+<p>either</p>
+<p>to its mean position about 10 p.</p>
+<p>m. then deviates to the east, and returns noon, returns at 10 a. m. like the barometer.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>If the moon should pass the meridian</p>
+<p>its altitude and the time may be</p>
+<p>night, ascertained in the same manner.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>“Contrivance.”&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="extract-from-note-book-regarding-the-genus-paussus.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. EXTRACT FROM NOTE BOOK REGARDING THE GENUS PAUSSUS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. EXTRACT FROM NOTE BOOK REGARDING THE GENUS PAUSSUS
+</div>
+</div>
+</a>
+<a href="descriptive-list-of-some-coins.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. DESCRIPTIVE LIST OF SOME COINS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. DESCRIPTIVE LIST OF SOME COINS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
