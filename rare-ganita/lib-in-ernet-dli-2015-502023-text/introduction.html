@@ -1,0 +1,683 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-in-ernet-dli-2015-502023-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-vedic-calendar.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Veelic Chronology (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-chronology.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDIC CHRONOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-vedic-calendar.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE VEDIC CALENDAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="measurement-of-time-vedic-calendar.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MEASUREMENT OF TIME (VEDIC CALENDAR)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-year-beginnings.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE YEAR BEGINNINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-krittikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE KRITTIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mrigasniras.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MRIGASNIRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VEDIC TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-interpretation-of-the-vedanga-jyotisha.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-missing-verse-in-the-sankhya-karikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+A MISSING VERSE IN THE SANKHYA KARIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chaldean-and-indian-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+CHALDEAN AND INDIAN VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extracts-from-a-rough-note-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+EXTRACTS FROM A ROUGH NOTE BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>post-Vedic-and the chronological can now be pretty sequence of events the latter determined accurately referring the date of Buddha^ the invasion of Alexander the Great, the inscriptions of Ashoka, the Shaka era, and a number of other</p>
+<p>But when we archaeological facts recently discovered. go back to the Vedic literature, the oldest portions of which most</p>
+<p>Aryan admittedly depict the ancient civilization of which any records have been left, we find no such land&gt;marks ; and in their absence the method</p>
+<p>Western adopted</p>
+<p>Sanskrit</p>
+<p>Scholars first</p>
+<p>Vedic</p>
+<p>Civilization was ascertain the antiquity of the</p>
+<p>On the face of it, the necessarily vague and arbitrary.</p>
+<p>into four Vedic literature is divided strata layers- Chhandas, Mantra, Br&amp;hmana, and</p>
+<p>Sdtra; and evident that each of these stages of development must have lasted, at least for a few centuries before it passed</p>
+<p>Taking, therefore, these into the next.</p>
+<p>layers for the baas of his calculation, and assuming, at the lowest, 200 years for each stage of development, Frof&gt; MaxMuUer, his History of Ancient</p>
+<p>Sanskrit Literature, at 800 the age of Vedic roughly fixed civilization</p>
+<p>The moderation years before Buddha, or at 1200 B. C.</p>
+<p>exhibited, was unobjectionable, even doubt here</p>
+<p>But hardly from point view.</p>
+<p>sceptical corresponded with facts; and many other Vedic Scholars and even then considered estimate too low, this years for each succes^ve assigning 400 instead of 200 stage of development, back the carried antiquity of the Vedic culture to 2400 B. C.</p>
+<p>This was the general the Vedic opinion about the antiquity of civilization</p>
+<p>' and Dr. Jacobi's before the publication of my</p>
+<p>‘ Orion essay “on the age of the Rigveda," in I893, in both of which the antiquity is carried back to about 4500 B. C, onjhe strength of astronomical statements contained in the Vedic literature. Indian astronomy was one of the first subjects which attracted the attention of Western Scholars after the existence of Sanskrit literature became known to them in the last quarter of the</p>
+<p>18th centmy.</p>
+<p>There are a number of learned and critics!</p>
+<p>articles the first</p>
+<p>Researches by Sir W. Jones, Volumes</p>
+<p>Xsiciiic</p>
+<p>Colebrooke, Devies and other scholars On the and special important features of Indian Astronomy, e, g. the lunar zodiac and its</p>
+<p>Indian and antiquity, the the</p>
+<p>Arabic divisions of zodiac, the precession of equinoxes, etc, etc.; and so far as we know, there is hardly anything subsequently published, which surpasses these dissertations either in the breadth of view or the soundness of judgthe Ved^ga Jyotisha, ment exhibited therein.</p>
+<p>Even that small tract on Astronomy appended to the</p>
+<p>Ved^s, and which is the oldest astronomical work</p>
+<p>Sanskrit, though many not escape did their attention</p>
+<p>; and, it was verses in it were then obscure, yet clearly seen that the position of solstices mentioned therein carried us back, roughly speaking to about noo or</p>
+<p>1400 But the works, examined these scholars are all post-Vedic, and help us little in ascertaining the anti-</p>
+<p>The Ved^nga Jyotisha, quity of Vedic Civilization. certainly the oldest astronomical work now extant</p>
+<p>; but now that fully deciphered one can easily see it has been that it cannot be the first work</p>
+<p>It must kind.</p>
+<p>its have been preceded by others of its kind ; but these are not now available, we must search the Vedic books themselves for any astronomical data that enable us to</p>
+<p>This was not of Vedic ascertain the age literature. done till some years as the later attention early scholars was engrossed in discussing certain side issues which were raised at the time. The French astronomer treatise on</p>
+<p>Bailey, his Indian and Oriental astronomy, published</p>
+<p>1786, bad assigned a very high antiquity the</p>
+<p>Indian</p>
+<p>Science and it was to refute this view that Bentley published his “Historical view of Hindu Astronomy’' in 1823.</p>
+<p>Bentl^ endeavoured to ascertain the age of the Indian astro* nomical works solely by comparing the astronomical with statements therein the positions calculated modem means backwards astronomical tables and assigning to the said astronomical treatise such time as when the difference between the two was possible; and by a the smallest reckless use this method be was led to the prepostrous conclusion that many of the ancient astronomical</p>
+<p>Siddh^nt&amp;s, were reality composed or fabricated, as Bentley thinks, in the times of Akabar the great, in order to impose upon the. emperor a false notion importance and of their anti-did not stop here, but attacked quity.</p>
+<p>Sir W. Jones,</p>
+<p>Colebrooke and other mainscholars for</p>
+<p>This drew taining the opposite view.</p>
+<p>sharp forth reply from Colebrooke who clearly showed how</p>
+<p>Bentexclusively by was ley's method, used utterly itself,</p>
+<p>As Bentley's view is now generally rejected unreliable. by all scholars, it is unnecessary to go further the into details of the position maintained by him.</p>
+<p>spite its faults, bis work however contains some ingenious which we suggestions shall notice later enough to state here that side by side with this controthere was also and raised discussed another versy, important qu estion&gt;viz.-whether the Indian astronomical works were post-Vedic methods, described these borrowed from the Greeks wholesale or whether the Indian astronomers, who had already a science of their own, improved it by such hints received from</p>
+<p>Alexandria, as two when come nations, they civilised contact, are generally glad to receive from each other in the interest of scientific</p>
+<p>Colebrooke held progress.</p>
+<p>; and Rev. Burgen, who translated the latter view the Silrya Siddh&amp;nta while he was a missionary at Ahmed* 'iiagar in our Presidency, is of the same</p>
+<p>But opinion.</p>
+<p>Whitney, who edited and published the transla- Prof. tion with notes under the au^ecies of the Americaa i860, has not a word say Oriental Society favour of the Indian Astronomers, whom considers incapable of originating any scientific theory or making any even accurate observations.</p>
+<p>has tolerably therefore come to the conclusion that the Indians were</p>
+<p>The wholesale borrowers respect.</p>
+<p>prestige this which Whitney enjoyed on account of great his learning and scholarship unfortunately contributed to render, for sometime, his judgment acceptable, preference</p>
+<p>But has shown to that of Colebrooke.</p>
+<p>been Shankar B^krishna Diksit, a practical</p>
+<p>Indian astronomer possessing a wider acquaintance with the whole of the Indian astronomical important literature, his</p>
+<p>** History of Indian Astronomy " published work on the in Marathi in 1896, that Whitney’s view is simply the result of his that entirely opposed prejudices, number astronomical facts</p>
+<p>(^sclosed and the</p>
+<p>Slddh^t&amp;s,</p>
+<p>Colebrooke</p>
+<p>Indian that has said utmost that can be said the subject.</p>
+<p>Diksit’s r^oinder, we may further mention support of his Mowfact, overlooked by</p>
+<p>Whitney and the but work noticed</p>
+<p>Plunkett his ers, “ Ancient Calendars and</p>
+<p>Constellations, ”</p>
+<p>published contrast with the praise] bestowed igo3, that in</p>
+<p>Garga on Yawanas- evidently</p>
+<p>Greeks -for theic proficiency in astrology, we find, the Greek writers of era, holding a very first century of the Christian high opinion about Indian Astronomy j and that in the life represents him of Apollonius of Tyana, bis biographer learning many things from the</p>
+<p>Sages of</p>
+<p>India, especiaDy matters of astronomy. This shows that there was borrowing on both sides and that</p>
+<p>Whitney's bias against the ancient astronomers was</p>
+<p>Indian entirely unfounded. The whole of the above discussion was related and confined only the post-Vedic astronomical works« But the next question arose necessitated an that inquiry into the astronomical statements contained in the Vedic Works themselves.</p>
+<p>In 1840 and the followthe well-known French ing years, astronomer, Biot, published a number of articles in the Jmrml des Savants (subsequently also in the form published of a separate book in which he endeavoured</p>
+<p>1859), prove that the Indian system of Nakshatris must have been borrowed from the Chinese, because the first place the antiquity of the system was</p>
+<p>Chinese fully authenticated by reliable ancient texts, going back</p>
+<p>C. when the vernal equinox was in Mao 2357 Indian Krittikas), and secondly because from the practical astronomical of view point the the stars Chinese system of Skon (Nakshatras)were mathematically best suited for the purpose for which they were used, vix., to observe meridian passage of equinoctial and solstitial points, as well as that certain circum^</p>
+<p>INTRODUCTION. poalr stars. These stars, he maintained, were originally 24 in number to which 4 more corresponding to the two solstitial and two equinoctial points of the time were in about 1100 B, C., the thus increasing total added, number of Sieon</p>
+<p>Most of these are the stars same in the Chinese and the Indian system</p>
+<p>; but they distances between were unsuited to measure the equal the successive daily positions of the moon, which the purpose for which they were used in</p>
+<p>India.</p>
+<p>Biot,, of discoveiy concluded the therefore, that priority must belong to that place, where the system is found use made thereof, best the suited viz,, to*</p>
+<p>; and that Indians must have borrowed the same China at some later date and awkwardly used for their</p>
+<p>The authority, which belonged purpose.</p>
+<p>naturally the opinion of so great an astronomer as Biot led some Sansluit scholars of the time to adopt his view, and we find it accepted, though in a somewhat modified form,</p>
+<p>Whitney in translation of even his edition of the Shrya</p>
+<p>Siddh&amp;nta</p>
+<p>186a published</p>
+<p>Alfred</p>
+<p>Prof. Weber, however, clearly saw the weakness</p>
+<p>Biot's position resting as it did, on the supposed antiquity convenience of the Chinese texts ; and the called</p>
+<p>With astronomical observation of the time.</p>
+<p>great diligence and learning he, therefore, collected all theastronomical statements contained in the various Vedic works, and published in i860 and 1862 his two essays on “Die Vedisohen</p>
+<p>Nachricten Von der</p>
+<p>Naxatra'*' &lt;the Vedic accounts of the Nakshatrls).</p>
+<p>the first &lt;of these he showed bow the supposed antiquity of the Chinese te.xts was unwarranted by historical facts and conclusively proved that the ancient second the with the existence of the Indian System of Nakshatris, Krittikas at their head, was fully borne out by passages</p>
+<p>This was the in Vedic works of undoubted antiquity. first time that the astronomical statements contained in the Vedic Works were collected; and so complete is this collection that only a few Vedic texts bearing on the same subject have been since discovered. Weber had gone further and arranged and coordinated the texts collected by him could have pereasily ceived that the series with the</p>
+<p>Krittik&amp;s</p>
+<p>(Pleiades) at the head was not the oldest of its kind and the that , Vedic works expressly refer to a older system still Naksbatras with Mrigshiras (Orion) at</p>
+<p>But the head. it is not uncommon that a Collector of materials sometimes misses to grasp their true significance, as was the case with the great Danish astronomer, Tycho, whose numerous observations formed the basis of the laws of planetary motion subsequently discovered by</p>
+<p>Kepler,</p>
+<p>Weber had the same low opinion about his successor. the capacity of Hindus to make any, even the crudest |f celestial observations, as was held by Whitney ; and though he established the priority of the Indian ^stem of Nakshatras over the Chinese, he was, in consequence, led to believe, on almost imaginary grounds, that neither the nor the</p>
+<p>Chinese, nor</p>
+<p>Indians, again the Arabs, 'whose ^stem of Man^zil</p>
+<p>(Naksbatras)</p>
+<p>resembles Indian and the Chinese in many points^ were the ordinal all of them system ^discoverers the but that must have borrowed it from some still unknown West</p>
+<p>Fro£ Max MuUer, Asian, possibly Babylonian source. in his preface to the fourth volume of the editioa first of the Rigveda, published in 1862, contested view tins</p>
+<p>But he was not qualified ^and rejected it as groundless. to make further research in this matter 5 and Whitney who was so qualified was prevented by his prejodtces from diving deeper into the question, though he cteaily essay on ” The Lmar saw, as observed by him in his Zodiac " published in 1874 in the second series of his Oriental and linguistic Studies,** that Weber's “theory was no better than a suspicion, perhaps not even worth or “ of a character to as such **, finding expression there was no reason “to compel and that belief” impugn either the candour or the good sense of any one who might refuse to be won over to a like behet” But if Weber's theory was thus admittedly* a meresospicion it was clearly an error of judgment to refrain, on &lt;that account, from critically examining and co-oidinalh^ ascertain which the</p>
+<p>Vedic with a view texts, 'Was the oldest ^stem of Naksbatras disclosed by tfaem. For the speculative question about the oi^in oT the lunar zodiac cannot be solved satisfiictorily without first determining the fact whether the Krittik&amp; series the oldest known it was *waB</p>
+<p>IniUa or whether preceded by another beginning with Mrigariiiras.</p>
+<p>it is to be r^retted, therefore, that Weber's or Whitney^ authority diverted, for some time at least, the attention of Western Vedic Scholars from this kind of investiga-</p>
+<p>But the ultimate discovery of truth hardly, if tion.</p>
+<p>On the contrary we ever, prevented by such mishaps. might even say that the path to such discovery often lies though such errors and the progressive elimination</p>
+<p>Thus when later researches and discoveries in thereof. the Babylonian antiquities failed to bring to light any those grounds, the</p>
+<p>Mesopotamian for origin Nakshatra System, grounds, which Weber and Whitn^^ fondly the future would believed</p>
+<p>Thibaut, disclose, writing on the subject the of the</p>
+<p>Journal</p>
+<p>Asiatic Society of Bengal expressly stated that the</p>
+<p>1894, theory of the Babylonian origin of the Indian Nakshatra system must, in consequence, be given up ; and a year earlier, that</p>
+<p>Jacobi, who is, in 1893 H.</p>
+<p>in the meanwhtte was prosecuting his investigation into the Rigvedic</p>
+<p>Calendar, almost simultaneousy but independently came to the conclusion to which</p>
+<p>I had already arrived, viz</p>
+<p>; that in the days of the Rigveda the Vernal equinox was</p>
+<p>Mrigashiras</p>
+<p>Orion, and that the Vedic texts, properly interpreted, clearly referred to Nakshatra Series older than the one beginning with the Krittik&amp;s head, thereby carrying back its the antiquity the</p>
+<p>Vedic civilization the fifth millenium before Christ. Such is the history of this discovery in the</p>
+<p>West.. In India the course of events which led was</p>
+<p>The Vedic texts different.</p>
+<p>collected by Weber were 'not unknown to our old Pandits and the rate at which the equinoctial points retrograded is also so accurately recorded in the ancient astronomical</p>
+<p>Siddhfint&amp;s, that those who would give any not credit accurate for observations to the Hindus,</p>
+<p>Vhitney, are obligsd to account for it, as found by a lucky hit, since even the Greek estimate thereof is far wide of the mark.</p>
+<p>But was a fixed article of faith with these Pandits that the Vedas were omwH (beginning-less)</p>
+<p>being handed over orally from to generation, from time generation texts were memorial, and in consequence these Vedic</p>
+<p>The never used for any chronological purpose.</p>
+<p>intro* the Modem duction of Western education, and with it historical and and methods, our schools critical</p>
+<p>Those who Colleges, have altered this state of things. were educated in these methods, and especially those who had government any opportunity serve observatories, were the first to note that Indian almanacs^ were which, prepared according the then, till astronomical tables based</p>
+<p>Siddh^ntlis the ancient and practical works like Grahrildghava were faulty and defective, inasmuch as the given therein calculations did not fully correspond to the actual time of occurence of such astronomical events, as the eclipses are the true</p>
+<p>And as these almanacs were inpositions ofthe planets. tended for the timely performance of religions^ domestic ceremonies and public festivals it soon became evident to many others in them was needed..</p>
+<p>that reform Thus soon after i860, the late Prof. Chattre, in Pooaa, Chint&amp;Rioni Kaghun&amp;tb&amp;charya in Madras and Pandit came</p>
+<p>Benares publish new- Bapudevshftstri almanacs mostly based on the British Nautical Almanac. Bnt when such reform was undertaken controversy soon arose as to whether the or the tropical sideria)</p>
+<p>the adopted.</p>
+<p>Indian division sphere should</p>
+<p>Nakshatr&amp;s zodiac into called divisional parts, these starts from a fixed point in the ecliptic ; so that successive posU (divisional) Nakshatr^ represent over 13®, 20', and tions of the ecliptic each extending the star after which the division is named, called also the the junction situated, not necessarily star, centre, but somewhere between the boundary lines of and each division.</p>
+<p>This* is the sphere adopted desastronomical cribed the ancient siddh^nt^s.</p>
+<p>all Now Indian lunar months are named after the fixed near which the moon is full during Nakshatr&amp;s month month is named that</p>
+<p>; ag., the</p>
+<p>Chiatra full moon the month K&amp;itika according as the found to be near the star Chitr&amp; the</p>
+<p>Krittikis res-</p>
+<p>The pectively ; and the rule than older</p>
+<p>PAnini. Indian lunar month thus becomes tied down to a fixed star, or a</p>
+<p>Nakshatra fixed divisional portion of the</p>
+<p>But the winter and summer ecliptic.</p>
+<p>points solstitial as well as the equinoxes on which the seasons depend never remain fixed in the</p>
+<p>They have a slow ecliptic. backward motion, so slow that it amounts only about fifty s^ends a year or one d^ee in about 72 years.</p>
+<p>This is known as the precession of the equinoxes, and it causes the seasons to sweep over the whole circle of the ecliptic once in 26,000 years in round numbers. The seasons must,, therefore, also sweep through all the Indian lunar months, once in that period.</p>
+<p>Thus if the lunar months Chaitra and Vaish&amp;kha corresponded with the season of spring (Vasanta) at any time, this season in course of time bound to fall back in the preceding lunar months-</p>
+<p>But, if instead of tieing down the divisional Nakshatr4s to a fixed portion of the ecliptic, we count our</p>
+<p>Nakshatr^s (divisional) from the moveable solstices or equinoxes, themonths, named after them, would never cease lunar to correspond with the seasons at represented first</p>
+<p>By adopting this moveable them.</p>
+<p>the nameszodiac of the months will have no whatever with connection the fixed stars ; in other words, they will be simply some</p>
+<p>But arbitrary conventional.</p>
+<p>astronomical rehrmers amongst us advocated this course instead of making the seasons shift back through the months all</p>
+<p>On our side Lele, Modak and Shankar in 26,000 years. Bftlkrishna Diksit were chief advocates and they its termed themselves S^yan-Vddis or S^yanists, the word Sdyam denoting preference the precessional the other th^ motion (Ayana) of the</p>
+<p>Solstices.</p>
+<p>scholars,—e. g*</p>
+<p>Chhatre„ majority astronimical Bapudevsh&amp;stri, and now</p>
+<p>Sudh^kar</p>
+<p>Pandit</p>
+<p>Dwivedi.; —were of opinion that we should abide by the fixed zcdiac mentioned in the Siddh&amp;ntas and adopt a sideriad ^ere, accounting from</p>
+<p>These are fixed point.</p>
+<p>But if the fixed called Jffirayana^Vddif or Nirayanists* to show how zodiac is to be retained it was necessary the problem about the shifting of the seasons</p>
+<p>The motion equinoxes the existed solved.</p>
+<p>and was naturally supposed times ancient also, solution of this difficulty must be some kind that found in old works</p>
+<p>; and if this be found, it will serve of a a precedent for us to follow, for great is the value precedent in a question which is not purely astronomical</p>
+<p>The but involved important religious ancient issues.</p>
+<p>were and Vedic</p>
+<p>Books therefore searched was found that corresponding to the positions different began with of the equinoxes, the</p>
+<p>Nakshatra</p>
+<p>Series months</p>
+<p>Nakshatras; and which that the different corresponded with the</p>
+<p>Vasanta seasons</p>
+<p>(spring) were also different in old days.</p>
+<p>For instance the series of Nakshatras began with</p>
+<p>Ashwini with neither</p>
+<p>Krittllds and pre- Bharani, in old times, but with the vious to it with Mrigashiras. While the Vasanta season is said to comprise either Chaitia and Vaishakha, or in</p>
+<p>Chaitra. We stead, Falguna and shall discuss its</p>
+<p>Our object the full significance of these facts later on.</p>
+<p>show how the SAyma and present simply Mrmjana controversy directed the of Indian attention scholars to these facts and engaged all this controversy had a thorough knowledge astronomy, they did not fail to perceive importance of these the facts from chronological and antiquarian point</p>
+<p>But it took some time view.</p>
+<p>before the were facts correctly interpreted.</p>
+<p>Krishna shastri Godbole, writing on the subject of the antiquity of the</p>
+<p>Vedas, the second and third Volumes of the</p>
+<p>Theosophist, in 1882 (subsequently published as a separate pamphlet) at first when</p>
+<p>Mlirgashirsha was said to be the believed that first month of the year — AgrahAyani — it was the first vernal month and the time consequently referred the autumnal equinox, not the vernal, was in Mrigashiras, thus carrying back the Vedic</p>
+<p>Antiquity something right way like 19,000 B.C.</p>
+<p>That this was not the interpreting these facts was however at the same time perceived by others.</p>
+<p>For instance, Narayan</p>
+<p>Aiyengar and Prof, RangdchEliya, in the Madras Presidency, were these texts referred to the time when opinion that Mrigashiras (Orion) corresponded with the Vernal and and autumnal the former tried to not the equinox, explain several Vedic myths on hypothesis, this his “ EisayB (m Indo-Arym</p>
+<p>Mythology this time same too had arrived the conclusion by stricter sent my process of reasoning, and</p>
+<p>1892 essay</p>
+<p>** Orion</p>
+<p>Besearehes the anUquity of the entitled into</p>
+<p>” to the ninth oriental congress held in that year and subsequently published it, with some modifications, in 1893. Thus was and that</p>
+<p>Jacobi myself, working independently arrived at the same result almost the</p>
+<p>It was same to be expected that the distime.</p>
+<p>not covery would pass unchallenged by Vedic scholars, who antiquity of the Vedic had hitherto believed that the to be h^her than could not proved civilization</p>
+<p>But there were some whose literary studies 2400 B. C.</p>
+<p>and had made them regard this low limit too</p>
+<p>Thus</p>
+<p>Barth they welcomed discovery.</p>
+<p>Bulher, our</p>
+<p>Europe and Bloomfield in America and Wintemitz the main, declared that they were, expressly satisfied with the arguments advanced in proof thereof; while Whitney (in</p>
+<p>American the proceedings the</p>
+<p>March</p>
+<p>Oldenberg Oriental</p>
+<p>Society for</p>
+<p>1894), Zeitschrift D. M, G. Bd. 49), and Thebaut writing the Indian Antiquary (Vol. XXIV pp, 85 attempted to show that the theory was untenable and unsound. From time time to these adverse</p>
+<p>Jacobi replied</p>
+<p>But these well as the other criticisms.</p>
+<p>replies writings on the subject scattered over different periodicals are not easily accessible to have, all.</p>
+<p>to sum up the following pages, therefore, endeavoured whole the controversy, thus recasting, revising, enlarging, and bringing upto date, the matter contained</p>
+<p>Our conclusions have already</p>
+<p>Orion, been generally accepted by Indian Scholars and the theoiiy is fairly gaining ground in Europe as will be seen from</p>
+<p>Louis</p>
+<p>Valle’c</p>
+<p>Poussin’s book Prof.</p>
+<p>recent Le Vedism,</p>
+<p>The present attempt, is hoped, will, make it still more acceptable inasmuch the proems thereof will be now exhibited in a clear light.</p>
+<p>CHAPTER II THE VEDIC CALENDAR. method we propose to follow in this hook is the the ancient Calendar, we</p>
+<p><em>Scan pages 12–27 of the <a href="https://archive.org/details/in.ernet.dli.2015.502023">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-vedic-calendar.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE VEDIC CALENDAR">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE VEDIC CALENDAR
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
