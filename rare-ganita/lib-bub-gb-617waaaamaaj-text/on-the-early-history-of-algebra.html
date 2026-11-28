@@ -1,0 +1,981 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-bub-gb-617waaaamaaj-text/on-the-early-history-of-algebra.html">
+<link rel="prev" href="on-the-malayu-nation.html">
+<link rel="next" href="funeral-ceremonies-of-a-burman-priest.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. ON THE EARLY HISTORY OF ALGEBRA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-on-the-early-history-of-algebra" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. ON THE EARLY HISTORY OF ALGEBRA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Asiatick researches (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="measurement-of-an-arc.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MEASUREMENT OF AN ARC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-malayu-nation.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ON THE MALAYU NATION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. ON THE EARLY HISTORY OF ALGEBRA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-the-early-history-of-algebra.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. ON THE EARLY HISTORY OF ALGEBRA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-on-the-early-history-of-algebra" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 ON THE EARLY HISTORY OF ALGEBRA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="funeral-ceremonies-of-a-burman-priest.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FUNERAL CEREMONIES OF A BURMAN PRIEST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-obliquity-of-the-ecliptic.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ON THE OBLIQUITY OF THE ECLIPTIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-notions-of-the-hindu-astronomers.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ON THE NOTIONS OF THE HINDU ASTRONOMERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-height-of-the-himalaya-mountains.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON THE HEIGHT OF THE HIMALAYA MOUNTAINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="measurement-of-an-arc-on-the-meridian.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MEASUREMENT OF AN ARC ON THE MERIDIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translation-of-a-sanscrit-inscription.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. TRANSLATION OF A SANSCRIT INSCRIPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-journey-to-lake-manasarovara-in-undes.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. A JOURNEY TO LAKE MANASAROVARA IN UNDES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-camphor-tree-of-sumatra.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ON THE CAMPHOR-TREE OF SUMATRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-strata-near-calcutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE STRATA NEAR CALCUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="statistical-view-of-the-population-of-burdwan.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. STATISTICAL VIEW OF THE POPULATION OF BURDWAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="descriptions-of-two-new-species-of-sarcolobus.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. DESCRIPTIONS OF TWO NEW SPECIES OF SARCOLOBUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="members-of-the-asiatick-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+MEMBERS OF THE ASIATICK SOCIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-of-the-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES OF THE SOCIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-donations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF DONATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-on-the-early-history-of-algebra" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 ON THE EARLY HISTORY OF ALGEBRA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-on-the-early-history-of-algebra">Chapter 3: ON THE EARLY HISTORY OF ALGEBRA<a class="headerlink" href="#chapter-3-on-the-early-history-of-algebra" title="Permanent link">&para;</a></h1>
+<h2 id="31-on-the-early-history-of-algebra">3.1 ON THE EARLY HISTORY OF ALGEBRA<a class="headerlink" href="#31-on-the-early-history-of-algebra" title="Permanent link">&para;</a></h2>
+<p>By EDWARD STRACHEY, Esq.</p>
+<p>If it were as generally known, as it is certainly true, that there is a fine field for oriental research in the mathematical sciences, and is easy of access, that the so much subject would not be neglected is at present at Calcutta some observa- Four years ago I printed tions on the Hindus.</p>
+<p>mathematical the sciences that an extensive and accurate In that tract I proved, knowledge of the Algebra of the Hindus might be had, by means of translations, the Persian extant lan-</p>
+<p>As the Persian language, of certain Sansc?*it books.</p>
+<p>the Company's guage understood by most of civil servants in Bengal,</p>
+<p>I conceived that a consideration of persons who were competent to fact might the induce</p>
+<p>Of the such studies to direct their attention to them.</p>
+<p>Hindu</p>
+<p>Bha'scara Bija</p>
+<p>Ganita t</p>
+<p>Algebra Acha'rya, sent home a which have full account, I suppose must have been published by this time. that account (derived entirely from a Persian translation)</p>
+<p>the Hindus had made a wonderful proved, that progress in some parts of Algebra that, in the indeterminate analysis, they were in possession of a degree of knowledge which was in Europe first communicated to the world by Bachet and Fermat in the seventeenth</p>
+<p>161 century, and by Euler and De La Grange the</p>
+<p>It would very to push eighteenth.</p>
+<p>curious these into the Hindi* indeterminate inquiries analysis as far</p>
+<p>They shew might, perhaps, possible.</p>
+<p>that the Indians had a knowledge of continued fractions, and possibly speculations in physics and the higher geometry, that we know nothing of for the foundation of the indeterminate analysis of the Hindis is directly explicable</p>
+<p>And there are on the principle of continued fractions. branches of natural philosophy and mathematics, where arise, which can solved only by the equations will rules of the indeterminate analysis.</p>
+<p>In the introduction to the Bija Ganita, where the first principles are given, a method solving problems of the form is taught of A j? + b=</p>
+<p>This, simply considered, may be thought only a vain speculation on numbers in the body but, of the Bija Ganita, the rule is applied to the solution</p>
+<p>It is true, that these equations arise from of equations. questions purely numeral</p>
+<p>; yet it appears, nevertheless, that the application of the rule was understood.</p>
+<p>But, whatever may be thought of this argument, at all it is, the progress which has ascertain events, interesting been made in the sciences, by different nations, distant times.</p>
+<p>A good comparison of any of the mathematical sciences of the Greeks, the Arabs, and the Indians, would and every information which be exceedingly valuable is of importance the subject will serve to illustrate the early history of science.</p>
+<p>We know but very little of Algebra in its infancy and was into Europe from introduced progress. first Arabia towards the beginning of the thirteenth century and the work of Diophantus became known about</p>
+<p>From the difference between three hundred years after. his Algebra and that of the European writers, there was reason to believe that they were not of the same origin*</p>
+<p>ON THE EARLT Some learned persons thought that Diophantus was but the more received opinion was, that his the inventor</p>
+<p>; and that writings bore internal evidence of the contrary Algebra must have been known long before his time. In 1579, Bom belli published a treatise of Algebra, in which he says, that he and a lecturer at Rome, whom he names, had translated part of Diophantus, adding, that they had found that in the said work the Indian " authors are often cited ; by which they learned that this science was known among the Indians before the " Arabians had it."</p>
+<p>(Hutton's Dictionary.) Dr. Hutton has adopted the the opinion, that Arabians had their Algebra from the Greeks.</p>
+<p>his Dictionary (article Algebra) we find,</p>
+<p>" the Arabians say, it was invented amongst them, by Mahomet* Bin- " Mu'sa or son of Moses, who it seems flourished about " the eighth or ninth century."</p>
+<p>It may be observed, that no Arabian writer has been by the way, cited</p>
+<p>It does not appear on what foundation support of this.</p>
+<p>I imagine it is taken from W a llis. the assertion stands; The learned Muslemans in India certainly consider the science as having originated among the Indians ; and the arithmetic, which their treatises always precedes Algebra, is undoubtedly Indian. Dr. Hutton goes on:</p>
+<p>" It is more probable, how- " ever, that Mahomet was not the inventor, but only " a person well skilled in the art ; and it is farther prothe Arabians drew bable their knowledge of it that " from Diophantus, or other Greek writers and, ac~ t( cording the testimony of Abulpharagius, the<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">1</a></sup></p>
+<p>163 " arithmetic of Diophantus was translated into Arabic by Mahomet-Bin-Yahya-Baziana."</p>
+<p>This I suppose is taken from Pocock e's translation *, but the word which he has explained by " interpretatus est" ^nt^ meaning he commented on, rather than he* transnot to a lated.</p>
+<p>Surely, to give this sufficient rise</p>
+<p>Arabians</p>
+<p>Algebra probability that the derived their</p>
+<p>The Algebra of the Arabians bears from the Greeks. no resemblance to that of Diophantus, the only Greek writer on the subject who has ever been heard of. quiries have been made, in different parts of India and for the supposed translation of Diophantus; Persia, but without success.</p>
+<p>In the five first propositions of the 13th book of Euclid, and in the 10th and</p>
+<p>11th propositions of Archimedes' book on spiral lines, and in proposition of the 2d book the 9th of his Isorropics, Wallis thought he saw traces of Algebra; and it is to be presumed, that no farther evidence of existence, its among the ancient Greeks, is discoverable for, except the above, I do not know that any authors have been directly quoted, in proof of the argument;</p>
+<p>although there has been much assertion, in general terms, that the works of certain writers do contain traces of Algebra.</p>
+<p>If there were any undoubted marks of it, in the writings of the they could not have escaped the notice of so ancients, as WallIs. learned and indefatigable a scholar What he says on this subject appears to result from a prejudiced conviction of the antiquity of the science, and not from an unbiassed search for truth.</p>
+<p>If the analysis of the five first propositions of the 13th book of Euclid were (as is believed) by Theon, they could not well be in proof of the ancient Greeks hav ing a knowadduced because Theon is supposed to have ledge of Algebra;</p>
+<p>with Diophantus. been contemporary nearly could not have been long before him, if it is true that his daughter Hypatia commented on of Dioa work<sup id="fnref:p175-1"><a class="footnote-ref" href="#fn:p175-1">2</a></sup></p>
+<p>ON THE</p>
+<p>EARLY" 164 it may, the analysis of the phantus.</p>
+<p>But, be this as propositions in question is not at all Algebraical.</p>
+<p>It is the common analysis of the ancient geometers, which is the former being geomedifferent Irom Algebra quite trical, and the latter arithmetical. W a llis's reasoning, on the three propositions of Archimedes, to which he this :—The demonto no more amounts than refers, they now they might stand, are difficult; strations, have been done by Algebra with ease therefore, it is</p>
+<p>We know of no probable they were done by Algebra. Greek writer on Algebra but Diophantus neither he, nor any known author, of any age, or of any country, has spoken, directly or indirectly, of any other Greek writer the Greek lanany branch whatever on Algebra,</p>
+<p>The guage has not even a term to designate the science. instance of Diophantus s with some indirect treatise, and disputable arguments, drawn, inference, from works on other subjects than Algebra, is not sufficient ravages of time and unlikely that the the depre- It is dations of barbarians should have destroyed all the direct and indisputable proofs.</p>
+<p>Such causes might account for the deficiency of our information on certain particulars, but will not authorize forced constructions, to argue the existence of a complete from its supposed descience,</p>
+<p>The extent of the literature of the molition.</p>
+<p>general is well known</p>
+<p>; and Greeks, especially in mathematics, that they had Algebra, can be established only by clear and positive evidence.</p>
+<p>For the different arguments which used, and have been authorities which have been the this question, see on one side Wallis's Alquoted on</p>
+<p>1, 2, 75, &amp;c. with the authors he refers to gebra, chap. and, on the the French Encyclopidie, Art.</p>
+<p>other side, Algibre, Application, Diophante by D'Alembert, and Analyse by De Castillon.</p>
+<p>also Montucla.</p>
+<p>See Though Bha'scara Acha'rya, who is comparatively a modern writer, could not have been one of the authors whom Diophantus is said to have quoted, is by no means improbable that some Alexandrian merchant,</p>
+<p>165 trading to</p>
+<p>India, might have little Algebra learned from the Bramins, instructed some of and counhis or Diophantus trymen might have from learned of the Dio~ Indians at Alexandria.</p>
+<p>If there is doubt phantine Algebra being of Greek origin, it is worthy of remark that its author had opportunity of communicating with persons from whom he might have drawn materials for his work, and whom there is evidence of his</p>
+<p>. having</p>
+<p>It is objected that Bom belli actually cited.</p>
+<p>is the only person who has taken notice of Diophantus* reference is now to to Indian authors, and that no such reference</p>
+<p>But the authority of Bombelli, be found in his work. on this point, cannot l&gt;e overset, it is ascertained that till the manuscript of the Vatican, which he particularizes,</p>
+<p>One would think that does not contain the citations. Bombelli's assertion must have had some foundation,</p>
+<p>Though that it is not a mere fabrication.</p>
+<p>it does not appear that any Sanscrit works on this science, of greater antiquity than the Bija Ganita, have yet been discovered, we are not to conclude, that there are none therefore, for the author of the Bija Ganita expressly says, his work is extracted from three copious treatises.</p>
+<p>These not been found ; we know nothing of their books have</p>
+<p>The following was the contents, nor their dates.</p>
+<p>result of a general comparison of the Bija Ganita with Dio-</p>
+<p>" The Bija Ganita will be found to differ phantus* " much from Diophani us' work.</p>
+<p>It contains a great deal of knowledge which the Greeks had not ; such " as the use of an indefinite number of unknown quantides, and the use of arbitrary marks to express them " a good arithmetic of surds</p>
+<p>; a perfect theory of inde- " terminate problems of the a very ex* first degree; tensive and general knowledge of those of the second<sup id="fnref:p177-1"><a class="footnote-ref" href="#fn:p177-1">3</a></sup><sup id="fnref:p177-2"><a class="footnote-ref" href="#fn:p177-2">4</a></sup><sup id="fnref:p177-3"><a class="footnote-ref" href="#fn:p177-3">5</a></sup><sup id="fnref:p177-4"><a class="footnote-ref" href="#fn:p177-4">6</a></sup></p>
+<p>ON THE EARLY 166 u The one constitutes a body ofscience, which the other " does not.</p>
+<p>The Bija Ganita is well digested and well " connected, and is full of general rules which suppose " great learning the rules are illustrated by examples, " and</p>
+<p>Diosolutions are performed with the skill. " phantus, though not entirely without method, gives " very few general propositions, and is chiefly remarkable for the ability with which he makes assumptions " view</p>
+<p>The former solution of the his questions. " teaches Algebra as a science, by treating it systemathe latter sharpens the wit by solving a variety tically; " of abstruse and complicated problems in an ingenious " manner.</p>
+<p>The author of the Bija Ganita goes deeper " into his subject, and treats it more methodically, though *' not more acutely, than Diophantus.</p>
+<p>The former " has every characteristic of an assiduous and learned " compiler die latter of a man of genius in the infancy of science." The Greek Algebra may be seen in Diophantus, who is the only Greek writer on the subject who has ever been heard of. The Indian Algebra may be seen in the Bija Ganita* and the Lilavati (by the author of the Bija Ganita) and as the Persian translations of these works contain a degree of knowledge which did not in any of the exist in the time of the ordinary sources of science extant they may be safely taken as Indian, and of translators,</p>
+<p>To give some idea of the Algebra of the ancient origin. Arabians, whereby we may be enabled to judge whether, it could have been derived from Dioon the one hand, phantus, that of the Hindus could or, on the other, have been taken from them, the work entitled KhulasatuLHisdb may be taken as a specimen especially bebe more another cause, as will stated particularly place, there is a part of this book which marks the limits of algebraical knowledge, in the time of the writer.</p>
+<p>167 We have seen, first European Algebraists that the learnt of the Arabians, but no account has been given of the nature, the extent, and the origin of Arabian Al-</p>
+<p>No distinct abstract or translation of any Arabic gebra. book on subject has appeared in print</p>
+<p>; nor has it the controversy, who been established, beyond taught the</p>
+<p>The Khul&amp;sat-ul-Hisab Arabians, is of considerable it is thought to be the best treatise on repute in India; Algebra, and it is almost the only book on the subject read here.</p>
+<p>I selected it, because</p>
+<p>I understood, that, well as the shortest, it was the best treatise that could be</p>
+<p>Besides general report, I was guided by the procured. authority of Maulavi Roshen AlI, an acknowledged good judge of such matters, who assured me that among the learned Muslemdns it was considered as a most complete work; and that he knew of no Arabian Algebra beyond what it contained.</p>
+<p>In the Suldfat-ul-Asr, a book of biography, by Niz vam-ul-d!n-Ah med, there is this account of Bah'a-ul-dIn, the author of the Khuldsat-</p>
+<p>" He was born the month ul-Hisdb.</p>
+<p>at Bdlbec, D'hflhqj, 953 Hijrt, and died at Isjahdn, in Shawdl,</p>
+<p>Mention is made of many writings of Ba h a-</p>
+<p>1 03 1 law, grammar, &amp;c, a ul-dIn, on treatise on religion, astronomy, and one on the astrolabe.</p>
+<p>In this list of his works, no notice is taken of his great treatise on Algebra, the Bchr-uLHisab, which is alluded to in the Khulasat-</p>
+<p>Maulavi Rosh en A l)</p>
+<p>tells me the comul-Hisdb.</p>
+<p>There is no reason to mentators say is not extant. believe that the Arabians ever knew more than apf&gt;ears in BAH learning was</p>
+<p>%A-UL-Dfx's book, for their its height long before his time. From what has been stated it will appear, that from the Khuldsat-ul-Hisdb an adequate conception may be formed of the nature and extent of the algebraical knowledge of the Arabians ; and hence I am induced to hope<sup id="fnref:p179-1"><a class="footnote-ref" href="#fn:p179-1">7</a></sup></p>
+<p>ON THE EARLY 168 nothing more than the knowledge of a that, possessing few words in Arabic, I made the translation, from which the following summary is abstracted, from the vivd voce interpretation into Persian of Maulavi Roshen AlJ, who perfectly understood the subject and both languages, and afterwards it with a Persian collated translation, which was made about sixty years after Bah a-ul-dIn's death, and which Roshen AlI allowed to be perfectly correct. The work, as stated by the author in his preface, consists of an introduction, ten books, and a conclusion. The introduction contains definitions of arithmetic, of number, which object, and of various classes of its</p>
+<p>The author distinctly ascribes to the Indian numbers. sages the invention of the nine to express the figures, numbers from one to nine. Book</p>
+<p>The comprises the arithmetic of integers.</p>
+<p>Addition, Duenumerated under this head rules are plation, Subtraction, Halving, Multiplication, Division, and the Extraction of the Square Root.</p>
+<p>The method of proving the operation by throwing out the nines is</p>
+<p>The author gives described under each of these rules. the following remarkable definitions of multiplication</p>
+<p>" Multiplication is finding a number and division, viz. " such that the ratio which one of the factors bears to it shall be the same as that which unity bears the other factor," and " div ision is finding a number which " has the same ratio to unity as the dividend has to the divisor." For the tens, hundreds, &amp;c, of even multiplication into one another, the author delivers the following rule, which is remarkable it exhibits this respect, that an application of something resembling the indexes of logarithms.</p>
+<p>" Take the numbers if they were units, and mulwrite down tiply them together, and the product " Then add the numbers of the ranks together (the place of units being one, that of tens, two, &amp;c); sub-stract one from the sum, and call the remainder the " number of the rank of the product.</p>
+<p>For example, in " multiplying 30 into 40, reckon of the rank " hundreds for the sum of the numbers of their ranks is 4, and three is the number of the rank of hundreds multiplying 40 into 500, reckon 20 of the rank of " thousands, for the sum of the numbers of the ranks is 5." The following contrivances have sufficient singularity to merit particular mention. I. To multiply numbers between 5 and 10.</p>
+<p>Call one tens, and from of the the subtract factors result the factor by difference of the other product of that the factor from</p>
+<p>For multiply 8 example, into 9.</p>
+<p>ten. Subtract from 90 the product of 9 by 2, there remains</p>
+<p>Or add and call the excess the factors together, above 10, tens.</p>
+<p>the two differences</p>
+<p>Multiply together</p>
+<p>1 0, and add the product to the former of the factors from number.</p>
+<p>For example, multiply 8 by 7, add to 50 the product of 2 into 3.</p>
+<p>multiply units into numbers between units and 20 ; add the two factors together, call the difference of the sum from</p>
+<p>From this result, subtract tens. the product of the difference of the simple number from 1 0 and of the com pound number from</p>
+<p>For example, to multiply 8 by 14.</p>
+<p>Subtract from 120 the product of 2 into 4.</p>
+<p>To multiply together numbers between 10 and III.</p>
+<p>; add the units of one factor to the other factor, and call the sum tens ; add to this the product of the units</p>
+<p>ON THE EARLY 170</p>
+<p>For example, to multiply 12 into 13, add into the units. 6 to 150.</p>
+<p>To multiply numbers between 10 and 20 into compound numbers between 20 and 100 multiply the units of the smaller by the tens of the greater, add the the sum tens. product to the greater number, and call Add the product of the units in both numbers.</p>
+<p>26' and to multiply 12 into 26, add 4 to For example,</p>
+<p>Finish the operation, it is 312. call 30, tens.</p>
+<p>To multiply numbers between 20 and 100, where the digits in the place of tens are the same; add the units of one factor to the other, and multiply the sum by the call the product tens, and add to it the product of tens the units multiplied by the units.</p>
+<p>For example, to multiply 23 by 25, multiply 28 by</p>
+<p>Call the product 56 tens, finish the operation</p>
+<p>; 575 is obtained.</p>
+<p>To multiply numbers between 10 and 100, when in the place of tens are</p>
+<p>Multiply the digits different. the tens of the smaller number into the larger number add to the result the product of the units of the smaller number into the tens of the greater: call the sum tens</p>
+<p>; add to thistlie product of the units into the units. For example, to multiply 23 into 34, add 9 to 68, and</p>
+<p>1 2 to 770. VII.</p>
+<p>multiply two unequal numbers, half the sum of which is simple (Mufrid), take the sum of the</p>
+<p>From and two, multiply half of into itself.</p>
+<p>this product subtract the square of half the difference of the multiply 24 by two numbers.</p>
+<p>For example, From 900 subtract the square of half the difference of</p>
+<p>There remains 864. the numbers, that is 36.</p>
+<p>For multiplying numbers consisting each of several the method described by places of figures, this author, under the name of Shabacah, or net-work, and illustrated</p>
+<p>171 by the following example, may have suggested the idea of Napier's bones.</p>
+<p>Multiply 62374 by 207. On the other rules nothing is delivered differing so in our common much from those contained books of arithmetic as to require specific mention. Book second contains the arithmetic of fractions and book third the rule of three, or to find an unknown</p>
+<p>Book fourth delivers the number by four proportionals. ruleof position, or to find anunknown number by assuming one once or twice, and comparing</p>
+<p>Book the errors. fifth gives the method of finding an unknown number, by reversing all the steps of the process described in the question. The sixth book treats of mensuration. The introduction</p>
+<p>Chapter I. treats of the contains geometrical definitions.</p>
+<p>U nder this head the mensuration of rectil inear surfaces. two following articles are deserving of notice :— 1. To find the point in the base of a triangle where it will be cut by a perpendicular, let fall from the opposite</p>
+<p>Call angle.</p>
+<p>the sum the side the base of the greatest multiply two prolesser sides their difference divide the duct by the base, and subtract the quotient from the</p>
+<p>0&amp; THE EARLY 172</p>
+<p>; one half the remainder will shew the place on the base where base the perpendicular towards the least falls sine*.</p>
+<p>To find the area of an equilateral triangle.</p>
+<p>Multiply the square of a quarter of the square of one. of the sides by three the square root of the product is the area requiredf.</p>
+<p>Chapter second treats of the mensuration of curvi-</p>
+<p>For linear surfaces.</p>
+<p>the circle the rule delivered many common books of mensuration is given viz. mul-</p>
+<p>Let a be the base, or longest side, b the middle, c the smallest, and x the distance of the perpendicular from the</p>
+<p>Then least side.<sup id="fnref:p184-1"><a class="footnote-ref" href="#fn:p184-1">8</a></sup><sup id="fnref:p184-2"><a class="footnote-ref" href="#fn:p184-2">9</a></sup></p>
+<p>17S iply the square of the diameter by</p>
+<p>1 1, and the divide product by 14*.</p>
+<p>third, on the mensuration of solids, contains Chapter nothing of singularity sufficient to merit particular notice. This chapter with concludes the following sentence. " The demonstrations of all these rules are contained in " my greater work, entided Bahr-ul-Hisdb (the ocean of</p>
+<p>; may God grant me grace to finish it calculation) Book seventh treats of practical geometry.</p>
+<p>Chapter first, on levelling, for the purpose of making canals. this are described the plummet level, and the water level, on the same principle with our spirit level. Chapter mensuration second, the heights,</p>
+<p>Under the former of these accessible and inaccessible.</p>
+<p>the common methods, heads are delivered by bringing the top of a pole, whose height is known, in a line between the eve and top of the height the required viewing the image of the top in a horizontal mirror; taking the proportion between a stick of known length, set up and its shadow perpendicular the horizon, and by taking length of the sliadow of the height the when the sun s altitude is 45 degrees.</p>
+<p>The last method</p>
+<p>Place the index of the astrolabe at the mark is this " of 45 degrees, and stand at a place from whence the " height of the object is visible through the sights, and " measure from the place where you stand to the place " where a stone would fall from the top</p>
+<p>; add your own height, and the sum is the quantity required.</p>
+<p>For the mensuration of inaccessible heights, the fol-<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">10</a></sup><sup id="fnref:p185-2"><a class="footnote-ref" href="#fn:p185-2">11</a></sup><sup id="fnref:p185-3"><a class="footnote-ref" href="#fn:p185-3">12</a></sup></p>
+<p>ON* THE EARLT 174 the lower end of the index</p>
+<p>Then</p>
+<p>(division)</p>
+<p>foils. move index a the step forward or backward, and till you see the top of the object advance or recede</p>
+<p>Measure the distance between your stations, again.</p>
+<p>is moved a DhiU and multiply by 7 index the Kadam, and is moved a Dhil-As?bd*, if it * This part of the astrolabe consists of two squares put together</p>
+<p>; the index of the instrument being at the point of the adjacent laterally</p>
+<p>One square has seven, and the other twelve divisions angles above.</p>
+<p>The squares the former called Dhxl-i-Kadam, the latter Vhxb-i-As'bd. are graduated on the outer sides from the top, and at the bottom from</p>
+<p>The divisions on the point of the adjacent the upright sides angles.</p>
+<p>which Chaucer, his Treatise on the Astrolabe, are those lines those on</p>
+<p>Umbra-vena.</p>
+<p>Umbra-recta; calls the horizontal calls Chaucer's astrolabe had only</p>
+<p>DkU-i-As bdy being dione square,</p>
+<p>The Umbra-recta is called Dhtl-Mustawi, and vided into twelve parts. the v-ersa Dhil-MdctLs. The rule in the text is very inacfor the only case curately delivered;</p>
+<p>it will apply is when at the in which the index coincides station first</p>
+<p>; and with the diagonal of the square being afterwards moved one division on the the observer horizontal side, advances towards the till the object top is again seen through the sights. For let A C be the height required, station, D the the second.</p>
+<p>first As the angles at A and B are equal, AC^BC.</p>
+<p>But at the second sition A C</p>
+<p>Therefore A C = 7 B D. But suppose, at the first station B, the index falls on the fourth division, DhH-Kadamy the vertical side and that, by retiring from the object to D, it is brought on the third</p>
+<p>; then it is evident that B C UidDC:AC::7:3. Therefore D C = Consequently 7:3b \::4BD:AC =<sup id="fnref:p186-1"><a class="footnote-ref" href="#fn:p186-1">13</a></sup></p>
+<p>175 " according to the shadow-lines on the astrolabe. is the quantity required.</p>
+<p>On measuring the breadth of rivers Chapter third. and the depth of wells.</p>
+<p>Stand on the bank of the</p>
+<p>1st. river, and through the two sights look at the opposite round and at any thing on the bank, then look turn</p>
+<p>The keeping land-side, the astrolabe even.</p>
+<p>distance from the same the the observer the object breadth</p>
+<p>Place something over the the river. well which shall serve for its diameter</p>
+<p>; from the centre tiiis diameter drop something heavy and shining till and make a mark at the centre it reach the bottom, at the heavy body through the two sights of then look vision may cut the the astrolabe, that the line</p>
+<p>Multiply the distance from the mark on the diameter. diameter to the place where the line of vision cuts it by your own height, and divide the product by the distance from the place where the line is cut to the place where</p>
+<p>The quotient is the depth of the well*. you stand.</p>
+<p>" On finding unknown quantities by</p>
+<p>&gt;k eighth. Algebra.</p>
+<p>Jn this book are two chapters.<sup id="fnref:p187-1"><a class="footnote-ref" href="#fn:p187-1">14</a></sup></p>
+<p>OX THE EARLY 176 " Chapter the unknown</p>
+<p>Introductory.</p>
+<p>Call first.</p>
+<p>itself Mdl (posquantity Shai (thing), its product into product of Mdl into Shai, Cdb (a die or session), the cube), of Shai into Cdb, Mal-i-Mdl ; of Shai into Mali-Mai, Mal-Cdb;</p>
+<p>Shai into Mdl-i-Cdb,</p>
+<p>Cdb-i-Cdb;</p>
+<p>For one Cab write two Mdls, and so on, without end. and from these two Aldls one becomes Cdb;</p>
+<p>afterwards both Mdls become Cdb.</p>
+<p>Thus the power seventh Mdl-i-Mdl-i-Cdb, and the eighth Mdl-i-Cdb-i-Cdb, in the ninth Cdb-i-Cdb-Cdb, and so on*</p>
+<p>All these powers</p>
+<p>Thus are in proportion, either ascending or descending. the ratio of Mdl-i-Mdl to Cdb is like the ratio of Cdb to Mdl, Mai to Shai, and Shai to one, and one to one divided by Shai ; and one divided by Shai to one divided by Mil ; and one divided by Mdl to one divided Cdb ; and one divided by Cdb to one divided by Malri-</p>
+<p>To multiply one of these powers by another, Mdl. they are both on the same side,</p>
+<p>(viz. of unity,) add the exponents of their powers together the product will have the same denomination as this sum.</p>
+<p>For example, multiply Mdl-i-Cdb by Mal-i-MdU-Cdb, the first is the 5th power and the 2d the 7th.</p>
+<p>The result then is Cdb-i- Cdb-i-Cdb-i-Cdb, or four Cdbs, which is the 12th power. If the factors are on different sides, the product will be</p>
+<p>The the excess on the side of the greater.</p>
+<p>product of one divided by MdU-Mal into MdU-Cdb is Shai ; and the product of one divided by Cdb-i-Cdb-Cdb into Cdb-ione divided by Mdl: and Mdl-i-Mdl if the factors' are at the same distance (from one), the product is one. The particulars of the methods of division, and extraction of roots and other rules, I have given in my greater book. The rules of Algebra which have been discovered by learned men are six, and they relate to number, and Shai,</p>
+<p>The following and Mdl.</p>
+<p>table will shew the products and quotients of these, which are here given for the sake of brevity.</p>
+<p>177</p>
+<p>Multiplier.</p>
+<p>lividen</p>
+<p>Divisor.</p>
+<p>\:—Multiply the co-effiu The use of the table is this cient of one of the two quantities by that of the other the result is the co-efficient of the product, which is of the denomination contained in the square where the lines</p>
+<p>If on either side there be a from the two factors meet. subtractive (negative) quantity, call the minuend phis or</p>
+<p>The the subtrahend minus negative.</p>
+<p>and affirmative, products of plus into plus and minus into minus are both plus, and minusthe products kinds are different Multiply the quantities together, and subtract the negative from</p>
+<p>For example, the product of the affirmative. and one Shai into 10 all but one Shai, is 100 all but MdL The product of 5 is 35 all but Shai, by 7 all but Shai,</p>
+<p>Another example:—The and one Mai all but 12 Shai. product of 4 Mai and 6 all but 2 Shai, into 3 Shai all but 5, is 12 Cab, and 28 Shai all but 26 Mdl and In division, find a number which multiplied by the divisor will produce the dividend.</p>
+<p>Divide the co-efficient of the dividend by that of the quotient is the the divisor;</p>
+<p>ON THE EARLY 178 the quantity which the is opposite co-efficient dividend and divisor.</p>
+<p>On the six rules of Algebra. " Chapter second. find unknown quantities by Algebra depends on acuteness and sagacity, an attentive consideration of the terms of the question, and a successful application of the invention to such things as may serve to bring out what is required.</p>
+<p>the unknown</p>
+<p>Shai, and proceed with quantity Call according to the terms of the question, as has been said, till the operation ends with an equation.</p>
+<p>Let that side where there are negative quantities be made perfect, and let the negative quantity be added to the other side;</p>
+<p>this is called restoration (Jebr ).</p>
+<p>Let those things which are of the same kind, and equal on both thrown sides, away;</p>
+<p>is opposition (Mukdbalah).</p>
+<p>Equality this either of one species to another, which is of three kinds, called (Mufridht) simple; or of one to two species species, which kinds, called (Muktarinit)</p>
+<p>is of three compound. " Case the first.</p>
+<p>Number</p>
+<p>Mufridat.</p>
+<p>equal</p>
+<p>Divide the number by the co-efficient of the things. things, and the unknown quantity will be found.</p>
+<p>For</p>
+<p>\: a person admitted that he owed Zaid</p>
+<p>1000 example of what he owed Amer; and that he and one half owed Amer 1000 all but one half of what he owed to</p>
+<p>Then Amer's debt Zaid.</p>
+<p>Call Zaid's debt Shai.</p>
+<p>Then Zaid's</p>
+<p>1500 1000, all but half of Shai.</p>
+<p>all but a fourth of</p>
+<p>This is equal to Shai.</p>
+<p>After</p>
+<p>Shai. Jebr, 1500 is equal to one Shai and a quarter of Shai.</p>
+<p>is 1200 and for Amer 400." So for Zaid " Case the second.</p>
+<p>Multiples of Shai equal to multiples of Mai.</p>
+<p>Divide the co-efficient of the things by that of the Mai;</p>
+<p>the quotient is the unknown quantity. Example. Some sons plundered their father's inheritance,</p>
+<p>One took wiadi consisted of DinArs.</p>
+<p>1, another</p>
+<p>179</p>
+<p>The the third 3, and so on increasing by one.</p>
+<p>ruling and divided power took back what they had plundered, it among them in equal shares.</p>
+<p>Then each received 7. How many sons were there, and how many Dindrs ?</p>
+<p>the number of sons Shai, and take the sum of Suppose</p>
+<p>Multiply them</p>
+<p>1 and Shai. the extremes, that is to say,</p>
+<p>This is the number of Dinars. by half of Shai.</p>
+<p>For the product of the sum of any series of numbers in arithmetical progression is equal to the product of the sum of the two extremes into half the number of terms.</p>
+<p>Divide the number of the Dinars by Shai, which is the number of the sons;</p>
+<p>the quotient, according to the terms of the</p>
+<p>Multiply 7 by</p>
+<p>Shai, which will be seven. question, the divisor ; 7 Shai is the product, which is equal Mdl and Shai. AfterJe^r, and Mukabalah, one Mdl is equal to</p>
+<p>Shai then is</p>
+<p>; and this</p>
+<p>Shai.</p>
+<p>the number of the sons.</p>
+<p>The number</p>
+<p>Multiply this by 7. of Dindrs will be found 91. " Questions of this sort may be solved by position. Thus, suppose the number of sons be 5;</p>
+<p>the first</p>
+<p>Then is 4 suppose to be error the defect.</p>
+<p>The first Mahfodh error is 2 in defect second is 26 and the second is 36 their difference the difference of the errrors is 2. Another method, which is easy and short,</p>
+<p>Double the quotient</p>
+<p>(the number 7 is this.</p>
+<p>subtract one, and the result is the numin the question), ber of sons. " Case the third.</p>
+<p>Number equal to Mai.</p>
+<p>Divide the number by the co-efficient of the Mdl;</p>
+<p>the root of the unknown quantity,</p>
+<p>For example. the quotient A person admitted that he owed Zaid greater of the two sums of money, the sum of which was 20 and the</p>
+<p>Suppose one of them to be 10 and Shai, product 96. and the other 10 all</p>
+<p>The product, which is but Shai.</p>
+<p>but Mdl, to 96 ; and 100 all after Jebr and is equal</p>
+<p>ON THE EARLY 180 Mukdhaldh, one Mdl is equal to 4, and Shai equal to 2, One of the sums then is 8 and the other</p>
+<p>12, and the debt of Zaid.</p>
+<p>First Case, of Muktarindt. Number equal to Mdl</p>
+<p>Complete the Mdl to unity if it is deficient, and Shai. and reduce it to the same if it exceeds, and reduce the numbers and Shai in the same ratio, by dividing all by the co-efficient of the Mdl.</p>
+<p>Then square one half the and add the square the co-efficient</p>
+<p>Shai, this</p>
+<p>Subtract firom the root of the sum numbers.</p>
+<p>half the co-efficient of the Shaif and the unknown will remain. Example. A person admitted that he owed Zaid a sum less then 10, so much that if the square of it was added to its product by £ what it wants of 10, the sum would its square is Mdl;</p>
+<p>Suppose the number Shai,</p>
+<p>1 0 is 5 half the remainder from all but half of Shai. The product of Shai by this is 5 Shai all but of Mdl. Therefore of Mdl and 5 Shai are equal to 12.</p>
+<p>One Mdl and</p>
+<p>10 Shai are equal</p>
+<p>Subtract half the co-efficient of the Shai from the root of the sum of the square of the co-efficient of the Shai and the numbers. There remains 2, which is the number required. *' Second Case. Shai equal to numbers and Mdl. After completing or rejecting, subtract the numbers from the and add square of half the co-efficient of the Shai, the root of the remainder to half the co- efficient of the Shai; or subtract the former from the latter ; the result is the</p>
+<p>What number unknown quantity.</p>
+<p>Example.</p>
+<p>that which, being multiplied by half of itself and the product increased by the five times result the original</p>
+<p>Multiply Shai by half itself, then half of Mdl number ?</p>
+<p>One Mdl and 24 added to 12 is equal to 5 Shai.</p>
+<p>Subtract 24 from the square of 5, equal</p>
+<p>Shai.</p>
+<p>The sum there remains one, and the root of one is one.<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">15</a></sup></p>
+<p>181</p>
+<p>Mdl equal to number and Shai. " Third Case.</p>
+<p>After completion or rejection, add the square of half the efficient of the Shai to the numbers, and add the root of the sum to half the co-efficient of the Shai.</p>
+<p>This is the</p>
+<p>\:—What number is that, unknown quantity.</p>
+<p>For example which, being subtracted from its square, and the remainder added to the square,</p>
+<p>Subtract Shai from Mdl, is 10? and go on with the operation ; 2 MM all but Shai is equal to 10; and after Jebr and Radd, Mdl is equal to 5 and</p>
+<p>The square of half the £ of Shai.</p>
+<p>co-efficient of the Shai and 5, is 5 and half an eighth, and is 2j.</p>
+<p>its root To this add |, is the number is £§, which the result required. " Book ninth contains twelve rules regarding the properties of numbers, viz.</p>
+<p>1st. To find the sum of the products of a number multiplied into itself, and into all numbers below it; add one to the number, and multiply the sum by the square of the number ; half the product is the number required.</p>
+<p>2d. To add the odd numbers in their regular order; add one to the last number, and take the square of half the sum.</p>
+<p>3d. To add even numbers from two upwards ; mullast even number by a number greater by tiply half the one than that half.</p>
+<p>" 4th. To add the squares ofthenumbers in order; add one to twice the last number, and multiply a third of the sum by the sum of the numbers.</p>
+<p>" 5th. To find the sum of the cubes in succession take the square of the sum of the numbers,</p>
+<p>" 6th* To find theproduct of the roots of twonumbers;</p>
+<p>ON THE EARLY 182 multiply one by the other, and the root of the product is the answer.</p>
+<p>" 7th. To divide the root of one number by that of another ; divide one by the other; the root of the quotient is the answer.</p>
+<p>8th. To find a perfect number;</p>
+<p>that is, a number which to the sum of its aliquot parts (Euclid, is equal</p>
+<p>The rule is that delivered by Euclid, book 7, def. 22). book 9, prop. 36.</p>
+<p>" 9th. To find a square in a given ratio to its root divide the first number of the ratio by the second;</p>
+<p>the square of the quotient is the square required.</p>
+<p>If any number is multiplied and divided by</p>
+<p>10th. another, the product multiplied by the the quotient square of the first number.</p>
+<p>1 1th. The difference of two squares is equal to the product of the sum and difference of the roots.</p>
+<p>If two numbers by each other, are divided</p>
+<p>12th. and the quotients multiplied together, the result is always one. " Book tenth contains nine examples, all of which are capable of solution by simple equations, position, or tracing the steps of the operation, and some of them by simple proportion so that it is needless to specify them. " The conclusion, which marks the limits of algebraical knowledge in the age of the writer, I shall give entire, in the author's words :—" Conclusion.</p>
+<p>are many</p>
+<p>There questions in this science which learned men have to this time in vain attempted to</p>
+<p>; and they have solve stated some of these questions in their to prove that writings,</p>
+<p>183 silence those who science contains difficulties, this find nothing in it above pretend they their ability, warn undertaking arithmetician* against answer every question that may be proposed, and to excite men</p>
+<p>Of these of genius to attempt their solution.</p>
+<p>I have</p>
+<p>1st. To divide 10 into 2 selected seven.</p>
+<p>parts, such, that when each part is added to its square root, and the sums are multiplied together, the product is equal to a</p>
+<p>What square number is supposed number.</p>
+<p>that^ which, being increased or diminished by 10, the sum and</p>
+<p>3d. A person said remainder are both square numbers ? he owed Zaid 10 all but the square root of what he that he owed Amer 5 owed Amer, and but the all</p>
+<p>4th. To square root of what he owed Zaid.</p>
+<p>divide a</p>
+<p>5th. To divide cube number into two cube numbers. 1 0 into two parts, such, is divided by that if each the other, and the two quotients are added together, the sum is equal to one of the parts.</p>
+<p>6th. There are three square numbers in continued geometrical proportion, such, that the sum of the is a square number.</p>
+<p>There three is a square, such, that when it is increased and diminished by its root and 2, the sum and the difference are squares. Know, reader, that in this treatise I have collected in a beautiful and the most rules of this small space best science, more than were before in one ever collected</p>
+<p>Do not underrate the value of this bride book.</p>
+<p>hide her from the view of those who are unworthy of her, and let her go to the house of him only who aspires wed her."</p>
+<p>It is seen above that these questions are distinctly said</p>
+<p>They either involve to be beyond the skill of algebraists. equations of the higher order, the indeterminate analysis, or are impossible.</p>
+<p>It does not appear that the Arabians used algebraic that they had any abbreviating symbols notation knowledge of the Diophantine Algebra, or ofany but th#</p>
+<p>ON THE EARLY 184</p>
+<p>We have easiest and elementary parts of the science. seen that Baha'-ul-d1n ascribes the invention of the the decimal the numeral scale</p>
+<p>Indians.</p>
+<p>figures As the proof commonly given of the Indians being the is only an extract from inventors of these the figures it may be as well to preface of a book of Arabic poems, mention that all the Arabic and Persian books of arith-</p>
+<p>The metic ascribe the invention the Indians.</p>
+<p>following is an extract from a Persian treatise of arithmetic in my possession " The Indian sages, wishing to express numbers con- " veniently, invented these nine figures ttTfOfVAl*' " The first figure on the right hand they made stand for units, the second for tens, the third for hundreds, the " fourth for thousands.</p>
+<p>Thus, after the third rank, the u next following is units of thousands, the second tens " of thousands, the third hundreds of thousands, and so</p>
+<p>Every figure therefore first rank is the the u number of units it expresses every figure the " cond the number of tens which the figure expresses, the number of hundreds, and the third " When in any rank a figure is wanting, write a cipher like a small circle 0 to preserve the rank.</p>
+<p>Thus ten a hundred and</p>
+<p>100;</p>
+<p>thousand is written five " twenty-five 5025." Of the Indian Algebra in its full extent the Arabians seem to have been ignorant they had but likely their Algebra from the same source as their Arithmetic. The Arabian and Persian treatises on Algebra, like the old European ones, begin with the Arithmetic, called in those treatises the Arithmetic of the Indians, and have a second part on Algebra but no notice is taken of the</p>
+<p>Most likely their being numeral, was</p>
+<p>Algebra, latter. considered by the authors as part of Arithmetic. Though part only of the Khuldsat-ul-Hisdb is about Algebra,the rest, relating to Arithmetic andMensuration, must be thought not wholly unconnected with the subject that ere long we to be hoped shall have either translations from the Sanscrit of the Bija Ganita and originals; and perfect accounts from Lilawati, or the that other ancient Hindu books of Algebra will be found, and made known is no the world.</p>
+<p>But, as there immediate prospect of these desiderata being realized, into Persian be found the translations well will</p>
+<p>Only let them be examined without serving of attention. prejudice. There are principles which will safely lead to a distinction of what is interpolated from what original and it is the neglect of these principles, and not any fair examination of the translations, that may lead to error. An Account of the Funeral Ceremonies of a Burrtian</p>
+<p>Priest.</p>
+<p><em>Scan pages 172–197 of the <a href="https://archive.org/details/bub_gb_617wAAAAMAAJ">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p174-1">
+<p>Muh'amined-Bis-MuVa-ul-Kha'rezmi, according to D'Hehbelot, flourished under the Khalifa MamVm, and</p>
+<p>left a set of astronomical tables, which were highly esteemed before NAs'auDDiNjLus* published his.</p>
+<p>Digitized&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-1">
+<p>Diophaati hbruin de Algebra mterpr«a*us est.</p>
+<p>Digitized&#160;<a class="footnote-backref" href="#fnref:p175-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-1">
+<p>degree</p>
+<p>a knowledge</p>
+<p>of quadratic</p>
+<p>equations,&#160;<a class="footnote-backref" href="#fnref:p177-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-2">
+<p>The arrangement and manner of the two works</p>
+<p>will&#160;<a class="footnote-backref" href="#fnref:p177-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-3">
+<p>be found</p>
+<p>different</p>
+<p>as their</p>
+<p>substance.</p>
+<p>essentially&#160;<a class="footnote-backref" href="#fnref:p177-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-4">
+<p>From " observations/'</p>
+<p>tStc, above referred to.</p>
+<p>Digitized&#160;<a class="footnote-backref" href="#fnref:p177-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-1">
+<p>that a</p>
+<p>will not be</p>
+<p>unac-</p>
+<p>short</p>
+<p>analysis of</p>
+<p>contents</p>
+<p>its</p>
+<p>I deem it necessary here to state, ceptable to the Society.</p>
+<p>Digitized by&#160;<a class="footnote-backref" href="#fnref:p179-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-1">
+<p>a = fl' + c f— 2 or (Eucl.</p>
+<p>2«u zzfl' + c'— b*&#160;<a class="footnote-backref" href="#fnref:p184-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-2">
+<p>= b+ c x 6—</p>
+<p>But**—</p>
+<p>Hex b— c</p>
+<p>Therefore x — [Skt.]</p>
+<p>demonstration</p>
+<p>in the elements of plane trigo* See the geometrical nometry, annexed to Simson's Euclid, prop. 7- Let a side of the</p>
+<p>triangle be a and the per-</p>
+<p>The area pendicular x. ax __a</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p184-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-1">
+<p>Observe lowing rule is delivered</p>
+<p>the top of the ob-&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-2">
+<p>ject through the sights, and mark on what shadow-line&#160;<a class="footnote-backref" href="#fnref:p185-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-3">
+<p>This</p>
+<p>founded on</p>
+<p>the</p>
+<p>rough</p>
+<p>proportion</p>
+<p>of the diameter</p>
+<p>Bha'sca&amp;a, the circumference, as 7</p>
+<p>in the</p>
+<p>Lilavati,</p>
+<p>assigns 1250</p>
+<p>\: 3927,</p>
+<p>which</p>
+<p>\: 3.1416, and</p>
+<p>differs only 0.000007 from the most accurate computation hitherto made.</p>
+<p>Digitized by&#160;<a class="footnote-backref" href="#fnref:p185-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-1">
+<p>[Skt.] Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p186-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-1">
+<p>The</p>
+<p>impossibility</p>
+<p>attaining curacy</p>
+<p>either of</p>
+<p>these</p>
+<p>operations</p>
+<p>The abundantly obvious.</p>
+<p>first depends on the principle, that, on a level plain, two places, which,</p>
+<p>with a given height of the</p>
+<p>eye, have the same dip below observer's the horizon, must be</p>
+<p>at equal</p>
+<p>\:—Let the body drop</p>
+<p>distances. The second is thus from a to € ; and let the</p>
+<p>observer</p>
+<p>at c d</p>
+<p>in the line d c, which cuts a c observe</p>
+<p>Then b c in b.</p>
+<p>c zz ab X cd</p>
+<p>Digitized&#160;<a class="footnote-backref" href="#fnref:p187-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>and 5 is the number required. or difference of</p>
+<p>Digitized&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="on-the-malayu-nation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. ON THE MALAYU NATION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. ON THE MALAYU NATION
+</div>
+</div>
+</a>
+<a href="funeral-ceremonies-of-a-burman-priest.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. FUNERAL CEREMONIES OF A BURMAN PRIEST">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. FUNERAL CEREMONIES OF A BURMAN PRIEST
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
