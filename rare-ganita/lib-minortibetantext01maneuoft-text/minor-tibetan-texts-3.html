@@ -1,0 +1,846 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-minortibetantext01maneuoft-text/minor-tibetan-texts-3.html">
+<link rel="prev" href="prefatory-note.html">
+<link rel="next" href="additional-notes.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Minor Tibetan texts (3) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-minor-tibetan-texts-3" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Minor Tibetan texts (3)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Minor Tibetan texts (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minor-tibetan-texts-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Minor Tibetan texts (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+Prefatory Note
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Minor Tibetan texts (3)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="minor-tibetan-texts-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Minor Tibetan texts (3)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-minor-tibetan-texts-3" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Minor Tibetan texts (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="additional-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+Additional Notes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-minor-tibetan-texts-3" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Minor Tibetan texts (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-minor-tibetan-texts-3">Chapter 1: Minor Tibetan texts (3)<a class="headerlink" href="#chapter-1-minor-tibetan-texts-3" title="Permanent link">&para;</a></h1>
+<h2 id="11-minor-tibetan-texts-3">1.1 Minor Tibetan texts (3)<a class="headerlink" href="#11-minor-tibetan-texts-3" title="Permanent link">&para;</a></h2>
+<p>To the immaculate Lord of knowledge, Sweet-voice (Jamyang, Manjughosha),</p>
+<p>To the subduer of the hosts of devils without exception, the Master of Mysteries (Chanadorje, Vajrapani),</p>
+<p>To that crown-jewel of Tibetan sages, Tson k'a pa,</p>
+<p>To the feet of that (or : thee, o !) Famous Goodheart</p>
+<p>(Lozangtakpa, Sumatiklrti) , we pray.</p>
+<p>The chief difference between the use of the two prayers is that the latter is more in private use, whilst the former is more favoured in what may be called official meetings and collective acts of worship. The latter prayer is often used in a manner like the ' Om mani padme hum ' formula, and case* in which a devotee vowed to recite this prayer once or more times a 100,000 times are known. The practical purpose of the latter prayer was thus defined by a Tibetan : eS'</p>
+<p>To ensure (bring, ask for) in (this present, earthly) life : health, happiness, absence of sickness, and longevity — and at the time of death a happy mind and a firm hold on (grasp of) religion</p>
+<p>The above form of the prayer is the printed one which is used by the monks to read aloud, mechanically and repeatedly. as a soit of prayer-litany, together with other similar matter. for the benefit of their clients, or also to ensure their own salvation. It is said to occur in a prayer-book called ST^{f|"£]" which I have not seen myself and about which I have no further details.</p>
+<p>This prayer has also some variations in its final line (after the words JTjrn^J'Cja* ) according to circumstances. This line ends, when</p>
+<p>Opening a ceremony</p>
+<p>Closing „ „</p>
+<p>Before tea</p>
+<p>\: (3pj'flj'(</p>
+<p>After ,, : nothing at all is said.</p>
+<p>It is interesting to note that one of my informants interprets the above formula as indicating that Tson k'a pa is the simultaneous incarnation of Avalokiteshvara, Manjughosha and Vajrapani, and that these persons invoked in the prayer are not referred to as a consecutive series of separate entities, but as all embodied in the one Tson k'a pa. My informant was very insistent about it that this is the general and orthodox interpretation of this prayer. The other two names of Tson k'a pa are Q'^q-r and</p>
+<p>The closing verse of our poem is also a prayer to Tson k'a pa. It is also in use elsewhere than in connection with the present booklet and occurs elsewhere in print as well. My informant ascribes it to Gendundub himself and thinks that its wider use has spread from this booklet, though he cannot definitely assure that Gendundub himself did not appropriate it for the closing lines of his poem, taking an already current prayer to Tson k'a pa. The latter theory is plausible inasmuch as the last verse is seven-footed as against the eight-footed lines of the rest of the poem. Anyhow, the statement that this prayer also refers to Tson k'a pa alone, and is as such used and understood by all Gelukpa monks, settles a doubt we might otherwise entertain as to whether it is not addressed to the UsJ^'M^J'CnwjJ* in which case its final line would have to be translated in the plural.</p>
+<p>As to the edition, in the original the verses are not marked; they are evidently four-lined. The small edition has no divisions at all, except marking the lines, but the larger edition has in addition a ^ / §JftJ'3^^f = snake head) after lines 16 and 48. In my own text and translation I have by typographical disposition and by the introduction of title headings indicated my conception of the clever and very logical inner structure of the poem.</p>
+<p>The text is followed by a short discussion of the variants in it, next by a translation, and then, my main business, by a full lexicographical discussion, in alphabetical order. This embodies in the first place all the new material, supplementing, amplifying, modifying, or even only questioning, the data in • Jaschke's Dictionary. 3rd edition. For this Dictionary is, ag far as lexicographical method is concerned, still superior to all other, even subsequent, Tibetan dictionaries, however much valuable and additional matter may be contained in the two latter. Jaschke's dictionary is as yet the proper starting point for all future lexicographical research. In this glossary I have also drawn special attention to contradictions in these three current dictionaries, those of Jaschke, Desgodins and Sarat Chandra Das, even to such points for which I myself have not been able to suggest a solution or about which I could not bring new material. For the good of future lexicographical work in the Tibetan field, it is very necessary to point out as many as possible of the numerous existing discrepancies and uncertainties (especially relating to finer shades of discrimination and precision) so as to focus the attention of investigators on them. It is unavoidable that most of this work can only be suitably undertaken on the spot in consultation with educated, intelligent Tibetans, and not in European closets. The number of those in a position to undertake such research will, for a long time to come, remain limited enough. As indicated in the sub-title of this essay my own main object in writing it is primarily a lexicographical one. For this reason I have also incorporated in my glossary notes on side-issues and all sorts of incidental idiomatic ' catches ' which cropped up in the discussion of our text, though not immediately connected with the poem itself.</p>
+<p>As it seemed the handiest way to present all the results of my investigation I have also embodied all commentatorial matter, the philological notes as distinct from the lexicographical ones, under the same alphabet. The few syntactical remarks have also been wedged in in this list, though in their case the ' Stichwort ' had to be chosen more or less at haphazard.</p>
+<p>In the matter of oral information and illustrative examples embodied in this paper, my authorities are nearly exclusively my two Tibetan teachers Skarma Bsam Gtan Paul and P'un Ts'ogs Lung Rtogs. The first is a native of Ghoom, though of pure Tibetan extraction (K'ams). He has resided for nearly a year in Lhasa, for another 3 months in Tashi- Ihunpo (where he was Tibetan interpreter between the Tashi Lama and Capt. R. Steen. I M.S.), and for 4 years in Gyangtse. The second is a native of Lhasa, where he resided till his 18th year, after which he spent 3 years in Tashilhunpo as a tapa. Then he wandered for 12 years through Tibet, Sikkhim and Nepal, after which he settled in Ghoom since about 1914. Until recently he was there schoolmaster (dge rgan) in the local Tibetan monastery.</p>
+<p>Both these intelligent men have given me the greatest help in long, patient and painstaking discussions concerning the lexicographical and other problems presented by this present text, as well as by several others, which I hope I will be able to publish and discuss from time to time in the future.</p>
+<p>B. TEXT. y T ^v«^viv^&lt;f v*r<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">1</a></sup> IX 33</p>
+<p>34 &lt;W X 37 XI 41 XII 45</p>
+<p>- ; 1. 35 B m ; 1. 37 A</p>
+<p>1. 32 B &#36;*' • 1. 32 B ^ ; 1. 34 B qj 1 and 2 *w ; 1. 38 B **&gt; ; 1. 40 B 3 «r tffr instead of flj^-q-;</p>
+<p>1. 44 B last three I. 41 B ^*J' ; 1. 42 B *«*r ; 1. 43 B words in B q^-oTtVs'*<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">2</a></sup> XIII 49 xiv 53'</p>
+<p>C. THE VARIANTS.</p>
+<p>The texts used were two small blockprints, nearly identical A 1 and A 2, and a large blockprint B.</p>
+<p>On the whole A furnishes a good text and it may be used as the basis for the edition. Two curious cases of the use of q* for £J* (7. 45) seem more than mere negligence of the wood-</p>
+<p>1. 47 A 2 g- ; 1. 48 A 2 **' . 1. 48 B has Sf at the end of the line instead of || ; 1. 49 B ^ ; Colophon, A 2 has no *V after and has a final N- to *|^*»&gt;. B has a different colophon cutter in connection with the badly printed CJQ • in 1. 13 (which looks also like J^Q and also a £J* like ^* in 1. 23. Inversely there is a clear £J'— 5|£J2^ — in 1. 37 and a 2J^* for £J^* in 1. 48. A 2 twice lacks the hook in g" (20. 24) and the naro in lines 29, 47. These two latter variants may be due to deterioration in the blocks or the roughness of the paper, or defective inking. Otherwise A 1 and A 2 are practically identical, and except for the last pages (the last two of A 1 are condensed into a single one in A 2) the two copies may have been printed from the same blocks.</p>
+<p>In 5 B writes iSJ^'CJQ.* for £JQ * as authorised by the Diets. But the question of final particles is still far from being satisfactorily settled. The Diets, are on the whole much at variance on this point. Desg. gives as a rule a greater variety of them than J.</p>
+<p>Some differences in the tenses of the verb are presented by the two copies of A on one side and B on the other. In 1. 2 5Jcn* is the present tense as against the past form ^Sl in A. As to the sense both would do, and though the past form in Tibetan is better rendered in English by the present we may understand the past form as ' has begun to rise.' In verse XI B gives imp. forms, making the sense one of command whereas A has present forms giving a mere statement. The final &#36;J" in &#36;J£|&#36;1* however, is not recorded in the Dicts.V nor the form 5jt&#36;|*' SjflJ* however, is a regularly recognised imp. form.</p>
+<p>QraCT^s]' in 1. 35 is a correct past tense. The form Pj^H" (without an initial Q" as in B is not recorded, though ClpWl" present, might do equally well. QkR^T 1- 32, is not authorized by the Diets, which all omit the initial Q' The substitution of Qy&lt;£Si* for £^£K" (38) seems to lack sufficient urgency, though J. records a fteEiSv'^&amp;'q' to listen to an explanation ' from Sch. A Q.5JC* 1. 29, is correct according to the Diets., not .5JQ" of B, though J. and S. Ch. D. give the alternative spelling.</p>
+<p>In the treatment of grammatical particles A is superior to B. q^* (10) is correct, not q* B. It is an adverbial construction. In 18, q^* and 22, q^' equally so. In 24 q^' is a terminative dependent on qcflC'q'</p>
+<p>The remaining variants are all in the nature of equivalents for or against which nothing (or the same !) .can be said, and which would do as well as the readings we have adopted. Many of them are, however, curious for this reason, that they are not homonymous variants at all and consequently sub-stitutions for, not corruptions of, the text. We have to leave the question alone whether those in A or in B are likely to be the original ones.</p>
+<p>In 7, C&amp;'q*^* very kind, is as good as ^dTq*^* very</p>
+<p>^N I ) 15 precious; in 17 ^^"flsT^^T means practically the same as</p>
+<p>* 'from this moment', and 'from this very day.' In 19 m®*"^* ' in another ' seems even a trifle better than</p>
+<p>'5&amp;' ' from another.' 5]&#36;J" seems better in 32 than in B, ' even, indeed!'. ^^*£T ' to perform,' in J. 34, is as good as ^gjq*q* also ' to perform, accomplish,' and the future form of the latter would be better if changed into a pf. form q§iq&#36;J* or pr. ^iq* In 1. 40 cn^'q* ' the sending, throwing,' seems as good as a^*q(o!&lt;5* ' (as silly) as the conveying.' In<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">3</a></sup> ' sin ' ; similarly in 45 and 49 mX* c all,' for J- &amp;J&#36;J' ' many.' Lastly, the difficult construction SJC'^J'SJ'Q^C"^^' in 46, is replaced in B by the easier 2JC"£I^*&lt;5Tq5'£J^* ' not allowing (letting, making) it [the soul] (to) fall ' instead of ' letting it remain fallen when once it has done so.'</p>
+<p>All these examples seem to point out that one of the block - prints (probably the larger one) was derived from a version which was not actually copied from the original but rather written down from memory. The variants are no cutting or copying mistakes except E;&#36;J*&#36;f* and C^J'^f 1. 16, and '"Hf^'</p>
+<p>In 1. 26 we find an erroneous &#36;£.' for (3^'</p>
+<p>The two ^ at the end of lines 16 and 48 in B (or rather at the beginning of the following lines, for that is where they must be put if the Tibetan text is printed line for line like English verse) do not agree with my conception of the structure of the poem as indicated by my typographical arrangement of it. I would not have expected a ^ after line 16 but after lines 12. 24, 36 and 48. The occurrence of the sign after line 48 may, however, be taken to indicate that the next two verses have to be regarded as appendices to the body of the poem proper.</p>
+<p>It must be mentioned that in the title, in both copies of A., the final word is ^(3tf3&#36;I* In B.. as the poem occurs in the body of the volume, there is no equivalent title. I have written ^®ZT2^"^J* without prejudice to the question whether the form ^acn^* is legitimate or not. My teachers say that before a 11 the ^sj* is required.</p>
+<p>The only reading taken from B is £&#36;!' for the incomprehensible £2^* of A 1 and 2, in line 16.</p>
+<p>It may be, finally, remarked that the three copies from which this edition was prepared, show once more that textual correctness and perfection of typographical execution are not necessarily related in Tibet. The two small prints which are, but for the single omission of a dengbu in line 16, quite correct, are small, badly printed on bad paper, and not carefully or neatly cut. The larger copy is neat, well printed on good paper, very legible, but not nearly so satisfactory as a text.</p>
+<p>D. TRANSLATION.</p>
+<p>The Song of the. Eastern Snow Mountain.</p>
+<p>OBEISANCE TO THE TEACHER. T. (His TEACHERS).</p>
+<p>1. On the peak of the white snow mountain in the East</p>
+<p>A white cloud seems to be rising towards the sky.</p>
+<p>At the instant of beholding it I remember my teacher</p>
+<p>And, pondering over his kindness, faith stirs in me.</p>
+<p>2. To the East of where that cloud is floating,</p>
+<p>In that entirely victorious Virtue Solitude,</p>
+<p>There resided the precious ones, difficult to be invoked,</p>
+<p>Father Famous Goodheart, the Sire with (his two spiritual) sons.</p>
+<p>3. The yoga and other (teachings) of the two stages of the road</p>
+<p>Relating to the profound Doctrine, they preached most fully.</p>
+<p>To the pious of snowy Tibet</p>
+<p>Your grace, 0 protectors, was ineffable. II. (HIMSELF).</p>
+<p>4. Especially that this ease-loving Clergy-Perfection</p>
+<p>Has turned his mind a little towards the Doctrine</p>
+<p>Is (thanks to) the kindness of these noble father and sons.</p>
+<p>Truly your kindness is great, O father and sons.</p>
+<p>5. From now onward till (I reach) the heart of saintship.</p>
+<p>Whilst, except in you, noble father and sons,</p>
+<p>I will not place my hope for protection in anyone else,</p>
+<p>I pray you to drag me along with your mercy-hook. -6. Though I cannot repay you in proportion to whatever your favours have been,</p>
+<p>I pray that, with my soul not enslaved by attraction or repulsion,</p>
+<p>I may hold fast to your teaching, 0 protectors,</p>
+<p>And may always put my best energy into the endeavour. III. (His CONTEMPORARIES). 7. However, nowadays, in this snow mountain solitude,</p>
+<p>(There are those who) whilst promising to follow the teaching themselves,</p>
+<p>Regard others, who (equally) follow the teaching, as their veriest enemies.</p>
+<p>Such conduce calls forth the deepest sorrow. 8. With thoughts wishing the ruin of others</p>
+<p>And with souls fettered by fierce ambition,</p>
+<p>They nevertheless promise to dwell on the high road.</p>
+<p>If we consider this (carefully) it is a matter of shame for all concerned. 9. These malignant beings,</p>
+<p>Angry because they find themselves in their old age in the wrong road,</p>
+<p>And raging from the bottom of their hearts</p>
+<p>Against those persons who have (duly) acted conform to the Doctrine,</p>
+<p>Has not a demon entered their minds ? IV. (His PUPILS). 10. Not to take steps to conquer the enemy, sin,</p>
+<p>But yet after mere reproach to flare up in reply,</p>
+<p>That is as silly as,</p>
+<p>When an evil spirit is at the Eastern door,</p>
+<p>To throw the ransom towards the Western door. 11. Those virtue-friends who understand that this is so,</p>
+<p>Think of all embodied beings in general with kindness,</p>
+<p>But saintly thoughts especially of all who devote themselves to the Doctrine.</p>
+<p>And they subdue the enemy residing within, sin. 12. 0. my followers and friends,</p>
+<p>Whilst not letting your souls remain fallen after a lapse,</p>
+<p>But whilst examining (yourselves constantly) whether your minds keep to righteousness,</p>
+<p>To remain on the straight road, that surely is good. V. (FINAL PRAYER). 13. May all those who believe in these words,</p>
+<p>With a mind bent on the, clra inu on of all beings by means of love and me ivy.</p>
+<p>Through the (direct) vision of the actionless state of</p>
+<p>(pure) knowledge.</p>
+<p>Speedily obtain (that) glorious, supreme saintship. VI. (FINAL BLESSING). 14. He, whose body blazes with the marks and beauties (as of a Buddha),</p>
+<p>Whose speech is adorned with the sixty branches of melody,</p>
+<p>Whose deep and wide mind, indeed, is a treasury of omniscient love,</p>
+<p>May that glorious teacher's blessing be on us.</p>
+<p>The above was composed by the Great Omniscient Clergy Perfection Good-Glory as a song in loving memory.</p>
+<p>Blessing,</p>
+<p>E. GLOSSARY AND NOTES.</p>
+<p>(Lexicographical, Syntactical and Material.)</p>
+<p>see rn* so much ' a natter °f shame to all ' ( = all the people who look at or into the matter, the beholders, the general public, or even humanity in general), but rather ' a matter of all (of them) being ashamed,' i.e. the people doing the shameful acts, the people concerned, engaged in this conduct, not the public in general.</p>
+<p>"£s!C* 29. Here thought, conception, wish (cf. D. op welling). (Desg. 'all-enveloping,' i.e. 'natural corruption orl sin,' p. 86, but ^*'||r'=T*^c;*qr|E' 'excitement of passion' on p. 1044a). See also S. Ch. D., p. 296, ^JPEf^, but Schroeter, p. 26. ' approbation, assent, the consenting to any proposition.' see</p>
+<p>* 30. Here equal to UT&lt;?"&lt;3k'ys|C* 'yet, however, nevertheless.'</p>
+<p>HI" 20. Not as a separate word in J., who gives rn£7T and</p>
+<p>X3 »S9 m*^* the latter after Schmidt. This is the word occurring in the compound (a^J^'ny the Tibetan w-vowel, the ' foot-hook ' (not merely honorific of TJ* as Hannah seems to suggest in his Grammar of the Tibetan Language, p. 4), which J. has under (3^2^* on p. 472a, together with a queried meaning 'spur' (of the foot: ' ein Sporn'), taken from Csoma. This latter meaning is unknown to my informants. Bell gives: bookmen*, fishhook ftvyjcn' but iron hook ajqi^vrj' Henderson gives. S3 S3 &gt;J&gt; * both nsTT and m' for hook, and also i^^j^'^]" alone for iron</p>
+<p>&lt;O &gt;O X3 hook. My informants deny the correctness of Ren* Desg. knows TjZjy ( £J' ) only as a verb, not as a subst. ; he mentions rn* as a separate word, subst. hook, and does not mention rryq* The various articles in the three Diets, sub pen* are interesting but the meaning hook is not given in any of them. S. Ch. D. translates HVCJ' with ' ^IFU, a pointed iron hook, a large pin to pierce with,' whilst Macdonell in his Sk. diet, translates the Sk. word as ' hook, goad, stimulus, remedy.' (See below s. v. Q^&lt;?'£J* J. under rn^T gives also ajcn^j'TpTT an iron hook, and ft'TI^T a fishing hook, but my informants say that the colloquial for fish hook is rather ft'a^'O^Q* (or CJ3/ l^l^J'^r or s*mply ^*Q,£&lt;3J* (pr. nyendzin), just as a meat hook (to hang up meat on)' is Nn'O^&lt;3:* (pr. shendzin). The U^* in the above represents the pronunciation of the more illiterate people.</p>
+<p>One of my informants is, however, of opinion that HI* does not mean an iron hook at all, but hook in general even though it might be made of silver, copper, gold. etc. He compares it with the word wall, ijLJCT]^'^* which is not neccessarily made of iron, and though of stone or earth is still called ' iron-mountain.' Women's ornaments such as earrings, chains, or necklaces / *y*Q£TC* pr. kenthang, not in the Diets. or Bell. As a colloquial word the dengbu might perhaps be left out in writing) may have golden or silver hooks,</p>
+<p>°r S^'^'" ExamPle: or cjr this woman has a very fine necklace which has four golden and silver hooks (or clasps). Schroeter's diet., p. 3616, already gives '^Wl^'^" as Aoofc only. The expression in the sense of mineral, given by Desg., 307a, would make us think that 'Sl^'fT" might perhaps mean metal hook, but see below. S. Ch. D. adds to the confusion. Under I^Tl^r" he gives: (1) iron pin to guide and punish elephants; fish-hook; (2) name of a plant. (His next entry seems improbable, elephant driving and elephant driver for one and the same word). But under rn* he defines 'sHST* as 'iron hook, an angle, a</p>
+<p>&gt;O X3 fishing-hook.' J. ha-? ^^n^l'^l* under ojcn^J* and gives ' an iron hook, esp. fishing-hook, angle ; often fig.' and in his illus-</p>
+<p>^w"' CV tration he translates cB^'T]*ST^|'T]" simply as ' hook of grace/ He marks the word as belonging to the book language. It is curious to note that Schlagintweit in his Rgyal-rabs (title, or introductory verse) translates the word 'SJ:712M'* with ' eisernen Hackeii ' (p. 25), whilst Schiefner renders the same word correctly on the next page by ' Hacken ' alone. But in his new translation of the Rgyal-rabs, H. A. Franc ke (J.P.A S.B., Vol. VI, 11. 8, p. 397) writes again ' Iron Hook.'</p>
+<p>There is still another compound with rn* namely £JJ3^'^y</p>
+<p>NP sa the name for a component part of the elaborate torma cake structure. It indicates a small piece of dough in the form of the top of the thumb. From all these examples it might be hazarded that the element HTJ* means primarily ' curve, curved ' or ' curvature,' and has no substantial meaning like ' hook ' or the like. My teachers, however, think that TJ" by itself is a substantive ' hook.' So it is not clear whether J. is right as against the other Diets, in not entering the word separately. The above discussion is in any case better entered under the word rn' whether this is really an independent word or not. The fact that S. Ch. D. gives a Sk. equivalent for |7J* alone, pleads for its separate existence.</p>
+<p>My teachers opine that TJ" as a separate word may occur alone, but their nearest approach to framing a sentence illustrating such a use was one in which they spoke of a wooden hook (made by a jungleman to fish or hunt with) as ^C^qi* wen^'m* or more briefly 3£'[T]' So the example was not decisive.</p>
+<p>Additional Note — Cf. the example in Csonia's Grammar, p 109 : qi^^''WOT^'r golden fetters or chains, lit. golden iron ropes. See also Ramsay ' Western Tibet ', p. 62</p>
+<p>' To hook — ngiakuk tang ches, properly applicable only to a fish caught with a hook, but also used generally', and</p>
+<p>' Hook— ngiakuk (fish hook), kuk kuk (a hook of any</p>
+<p>Query : Is the use of 'sWl^T merely conventional in several words, as in "s^^TF]' cage (Bell, Walsh ' Tromowa Dialect '), ajqixj '3£T (iron) bridge, etc.? And is the use of</p>
+<p>J* perhaps analogous to that of honorific prefixes ? Of. the Dutch guilder (gulden) which is made of silver, though its name is derived from ' gold.'</p>
+<p>TTCJ* see TJ*</p>
+<p>7. Difficult, but here rather with some of the meaning of the English ' hard ' (hard lines ?), the French ' dur ', perhaps L. ; arduus.' The meaning is somewhat that the invocation should not be undertaken lightly (God's name should not be spoken 'in vain'). Conceptions like: grave, serious&gt; weighty, not lighthearted, or commonplace, or flippant, suggest themselves here. It is ' a serious matter ' to invoke these teachers.</p>
+<p>qTO'Es'^jSJ^-q- 42. To think with kindness of or towards, or about /fl|'</p>
+<p>^flJ'ST^" 11- We have taken this word in the general sense given by J. ' the pious,' though it may equally well be rendered by ' the fortunate ones,' i.e. those who were fortunate enough to hear Tson k'a pa's preaching or that of his two pupils. One of my informants suggests, however, that ^TS!' should here be taken more literally as ' sharers '. ' share-havers ' in Tson k'a pa's message and consequently should here be understood as his ' followers.'</p>
+<p>2^&#36;!"^*j&#36;|* 19. May either be taken as two separate words • protection and hope ' or as a compound ' hope for protection,' ' protection-hope.' More accurately ' the spot (place = persons in this case) in whom I place my hope for protection, to whom I resort or go, in whom I trust, for protection, (cf. D. heul, toeverlaat).</p>
+<p>'SI* *ee Sims-XT</p>
+<p>*JT*T 4. This is an illustration of the meaning of ^3'^" under J.'s 4th sub-heading, 1st division. Js'^J'S^J' ' faith has been born,' but here rather ' becomes active,' ' sprouts.' ' waxes strong,' or ' grows, flames up, intensifies, awakens, arises, stirs.' The idea is not, as in a case of Christian conversion, of a state of previously non-existent faith, suddenly arising, but of an existing faith becoming strongly energised, leaping up ('an outburst of faith '). The colloquial CST'q'SJ^J* can be suitably translated by ' to inspire faith to.' For instance ,3'5T(V'fcr ^V^J'rr^'^* ( £{' Q^N1^" that lama inspires me with (no) faith. A free translation of 5^!*C|*'^" is consequently ' to have faith in,' but in our passage the additional meaning of ' renewed ' is implied. Therefore we may also render ' they call up my faith ' or ' renewed faith comes up in me.' See the use of this expression in the Tibetan Primer Til, p. 7, 1. 8. C' (read Then he, recognising that the king was very good, and having gained faith in him, and having prostrated himself numberless times, (asked) how can I request (i.e. take, accept) such (gifts) given by the king.</p>
+<p>50. To generate, the generation, production.<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">4</a></sup> CJQ *SsJ&#36;J&#36;J"^S^" ( ^C' is one elaborate substantive, a ' thebeings-with kindness-having-drawn-soul-disposition.'</p>
+<p>i-Trr 28. Here not in J.'s sense 'to be weary,' but as</p>
+<p>3J i Desg. and S. Ch. D. have it 'sadness, grief, sorrow/ or adj. ' sad ', etc. In seeing a half -naked beggar, it may be said</p>
+<p>Here the word is adjective : ' that unhappy (unfortunate. wretched, miserable) man has not even a coat.' r sqmjqr (Bell) = J. ^m'cf =sn^pB|qj'=: ^'£J' = Desg. &lt;-5'£J* coat&gt; garment, dress; not alone -man's coat,' as J. has it, but for both sexes — J. s.v. &lt;3&amp;*CJ* S'CJ" and ,£"£]* both missing in 8 Ch. D. cn^j'ajcn" is pronounced both golak and golak. Walsh, Vocabulary Tromowa Dialect, s.v. coat ' go ' and ' golag.' My teachers do not know a word STSTl'i]" for coat in Tibetan. Desg. has a ?cn&#36;J*CJ" overcoat. S. Ch. D. ^TTCJ or S^'^T ' °^ coa* or garment patched up and</p>
+<p>S9 &lt;O • mended.']</p>
+<p>see Tj"</p>
+<p>' 45. M followers and friends (cf. citizens and compatriots), i.e. followers who are also my friends ; the same people under two qualifications, not two different groups of people, the friends and the followers. See roe* 18, ror* 12, 23. The difference in form is not accidental. S^^'RS* *s a stereotyped Ojq*f^cn^]* manner of speech, expression. y^'^JJJfJ'pC 1. 18, is a normal honorific form. The form rasr* was described to me as one of intimacy, of utter confidence, as distinct from familiarity and lack of respect. This seems an almost exact parallel to the use of (thou), tu, du in (English), French and German in addressing parents. God, and relations. The following example was given, a quotation from the a^'g^r'^jn 'cg'cn* a little ritual gelukpa book, leaf 12a : ^^iJ«T^"5p^«T@^^&lt;»|p?6' C^ ^p«sJ'S§r*w ' As thou art omr lama, our yi-dam, our dakinl, our dharmapala . . .' (prayer addressed to Tson k'a pa). Likewise, in the little prayerbook ^"^&lt;5" (to Tara) we find a few cases of roC' (e.g. p 5b) amidst many cases of roff" In the term *,'^*5J^**[^C' the hon. form of the first two syllables of course determines the hon. form of the last. The ' intimate ' form * was further described as ' the language of religious transport, ardour, fervour,</p>
+<p>* 32. According to the Diets, 'to be ashamed.' Desg. and S. Ch. D. do not support J.'s meaning 'piety' and his third meaning 'disgust, aversion.' My oral information rejects these second and third meanings, yet see below. *TH'CTJ&#36;"' raoj'qa "qi* freely translated ' is a matter of (cause for) shame to all,' literally ' a-by-all-shame-feeling-cause,' i.e. all should feel ashamed. The shame, it should be understood, must be felt, not by all who behold the bad behaviour, but by all who are guilty of it. The exact meaning of the root 3QJ' from which the verb is derived is not 3^et satisfactorily dealt with in the Diets, which are supplementary as well as contradictory in their data. The compounds exhibit a great variety of shades of meaning. That of raoj'^l^' for instance, may perhaps cover so wide a range as ' shameless, impudent, self-willed. stubborn, stiff-necked, arrogant, insolent, ungrateful, loveless, heartless, harsh, cruel, wanton, ruchslos, frech.' Some of the compounds and applications clearly indicate that rnQJ* must also mean ' sexual modesty, chastity,' others that it must mean ' bashfulness. shyness, timidity' (in this sense •brazen, forward, unabashed, saucy, bold, audacious '). seems to come very near to the D. ; schroom ' which is more 'diffidence' than ' scruple, '-but ra(SJ"£J5* may in some cases mean ' unscrupulous ' or ' without a conscience.' In this sense itcomes near to ' impious.' The German subst. ' Scheu ' may be also compared. It is also averred that in certain combinations a positive statement with raOJ'JJC* is practically identical with the English exclamation : how dare you ! how can you !</p>
+<p>A compound, difficult to define exactly, is RflJ'^QC'^^" in which qA£° has the meaning, not given in the Diets, of straight, straightforward, honest, fcrue, dependable, the French droit' (c/. rectitude). The whole expression may mean ' abandoned,' or simply JZJOJ'3^* Example : PW^ftC'Sfc*</p>
+<p>' the lives of these abandoned (shameless, etc.) men are useless.' An old sweetheart who has cast off her lover may be called RftTfiC'&amp;K" ' the brazen, perfidious girl.' Desg. gives ^(SjC* in this sense as equal to ^3C*} ' good. Just, generous.' This may be Schmidt's<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">5</a></sup></p>
+<p>*^*v" 'to render your parents kindness in this way shows a lack of gratitude,' my teachers explain the word as 'ungrateful, loveless, harsh.'</p>
+<p>As far as the further meanings of R^T as given in J. (see above), are concerned, P'un Ts'ogs maintains that JZ3QJ*</p>
+<p>J'x&#36;3r 'pious/ but Karma denies it, and the former also states that ra(^'(AJ^Z]* = (3&lt;S'£J'Cllcn'£J* which latter expression Desg. and S. Ch. D. know as ' to be disgusted with.' But J. and the others render the former expression with raQJ' as 'chaste' or ' modest/ or as ' to be chaste,' etc. Both of my teachers are at one about the expression * to be weary, tired, sick of.' Examples : fy*,;S5&#36;|*Q5 ^]£* I am tired of this food. / ^J'cB^J* Pr- tobche, see Henderson's Manual, Voc., p 48, s.v. food ; there written fJB£J"3y&#36;T )</p>
+<p>' I have got tired of this man.' The sentence '''d '' m was explained to me as : Having understood the doctrine, and having been delivered (saved), I am now weary of the world, have renounced the world, know the world for vanity, have turned away from it. For J.'s [raj'STUs* ' scornful laughter', the synonym raflj'^qir* was given to me, as well as the explanation ' a laugh to make the other feel ashamed,' ' to make another feel small.' We may therefore think of ironic, sarcastic, malicious laughter, or of derision and Schadenfreude. R^'^Vz^'^T, to laugh at another, at the expense of another, in order to make him ridiculous. This word JEjOJ* furnishes a very striking test of the present state of Tibetan lexicography, the word will furnish another.</p>
+<p>For words like these a comprehensive collection of authentic illustrations is imperative before finer shades and the exact range of meanings can be fixed, £.'&lt;&amp;' commonly translated as 'shame,' a synonym for [ZpJ* is a similarh7 uncertain word. Compare the translations in J. and S. Ch. D. of this same sentence : FpJ'q*sCl"£'eS'q'£I1R* J- : 'he has no shame nor dread '; S. Ch. D. : ' he has no shame or modesty.'</p>
+<p>'s" see 0^*3'</p>
+<p>-- see o*</p>
+<p>WSaj- see zp-q- ^ see qi and g^ra^'qy* 55. J.'s queried 3^J53J'q§" quoted from Gyalrabs : ' prob. : omniscient-merciful,' cannot with any certainty be decided from this passage.</p>
+<p>Desg. has jqil^'qg^ jqqi^'^'= ' knowledge of the heart, i.e. pity, mercy.'</p>
+<p>S. Ch. D. ' omniscient mercy.'</p>
+<p>According to my teachers these are two different words here, knowledge and mercy ; not a compound, S^R*^]' ^8 here hon. form of ^J^'CJ* to know. But a subst. 5|ra&lt;5* is not recorded in the Diets. Desg. has a 35JPJ&lt;3J'CI" = ^cn'CJ = : science, knowledge ', and S. Ch. D. also gives as 'knowledge' In compounds £JP]3* has usually the verbal value of ' knowing.*' The entries s.v. SJRdJ' in the Diets, need careful comparison and deserve close study.</p>
+<p>g often used in an emphatic sense to know all, to know through aad through, to know with supernatural knowledge (as, for instance, to know what happens from a distance), cf. the English adj. 'knowing.'</p>
+<p>The shades of meaning : wise, learned, intelligent, sensible. careful, cautious, clever, need further analysis.</p>
+<p>35- The value of this word is clear from the Diets., but there is a difficulty in choosing suitable English words to fit each case in rendering. Such words as the follow ing may be found useful under various circumstances : to be disturbed, upset, disordered (cf. disordered brain), unbalanced, deranged, convulsed, in turmoiL tumultuous (a soul in tumult), in revolt, turbulent, wild, seething, in uproar, in the throes of (passion, etc).</p>
+<p>And even so none of the above expressions furnishes an easy, idiomatic and close rendering for ft^'pC'^^'O^</p>
+<p>' the man whose very character is an utter chaos.</p>
+<p>ara</p>
+<p>' 21. Ordinarily to carry, but hereto carry back. i.e. to repay, render, return.</p>
+<p>Example : 5J* 5JQ *ff &lt;?' GR^* ^^T]^" You must render your parents their kindness. The verb QEQJ*^' primarily ' to weigh '; is equally so used ; see J. s.v. 4. For the above ex-</p>
+<p>C»- CV ample the word OH* would ordinaril}'' be inserted, 5J'5^a'5&lt;5* but this would lessen the force of the illustration for our purpose aj&lt;S'</p>
+<p>means here</p>
+<p>' return,'</p>
+<p>and kindness in return.' The above sentence can be expressed in three ways : 5f £|Q*^&lt;3j* (with or without OH* ^R^* (or</p>
+<p>'g^' title. Mother Snow Mountain. The affixes to are according to J. ^" and ZJ1* • Desg. adds C*« S. Ch. D. only q*; Bell and Henderson no affix. Of these q* gives a definite sense of greatness to the mountain. (See S. Ch. D., Grammar. Introduction, p. 18). Here the particle 5J" is not an inherent part of the substantive, but is added to give a feminine sense to the word, which here means something like ' Mother Mountain,' the big mountain being as it were the mother of all smaller hills and heights around it. My informants were definitely of opinion that, here, ' Mother Mountain ' and not ' Lady Mountain ' was meant. So we should not understand the expression as ' Her Majesty or Ladyship the Snow Mountain.' The meaning though grammatically important remains better neglected in the 'translation.</p>
+<p>OvC^ "v— ^</p>
+<p>STjC^r^A'ra^'Q^'dj" 25. In this snow-mountain-mass,</p>
+<p>CV. "V— - Cv i.e. monastery. -^"P]^* as monastery in J. s.v. X^' but not s.v. JZ35T Bell has ^'PR' as ' cell (of hermit).'</p>
+<p>Here the expression seems rather to indicate Gendundub's own monastery (be it Daipung, Tashilhunpo or Namgj^alchode) than Galdan, spoken of in the second verse. See Schulemann, Gesch. der Dailalamas. pp. 92 fll. See (^^cn* and</p>
+<p>* see ^nr</p>
+<p>* 33. J. Qcna^'^J* error, mistake. In Desg.</p>
+<p>or Cnq'qo^qu^ solitary spot (s.v. Q^cfq* ^ and</p>
+<p>(s.v. cnij" ' has lost his way '; and also to put apart ; (^qp4*QJ5^" a separate road; a side road (route detournee). According to Desg. only the past form of Q^TICH*^* i.e. ZTjfl]*^* means to have erred, gone astray, both physically and morally. S. Ch. D. copies J., but adds to J.'s Q^TjQl'^J^ the place where two roads separate : ' so as to create doubt in the mind regarding the right path.' Schroeter (p. 451a) has two entries QOTaj-q- ' remote,' and (^onOJ'qa'<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">6</a></sup> and Desg., as above, ' solitary spot.' In our passage (J|&#36;|*Z7pr &#36;|* does not mean : the mistake as to the road.' or Anglice' the error of his ways.'</p>
+<p>In our passage OJ5J*cnf^* has to be taken together in the sense of Ojqrajjl]' =aj£|'a|cn*=(aj&#36;J"C&lt;X* the wrong road (in a religious sense, in contrast to the QJ^J'&amp;JS^'iJ* of 1. 31).</p>
+<p>]'^' is here to be understood as a ' wrong-road-place/ as the spot or place ( ^'=^'^' which is, or proves to be, the wrong road. i.e. the place where one realizes that the road on which one is, is the wrong road, or, perhaps better, that the road is a wrong road ( = place) to be in, a wrong-road-spot, indeed.</p>
+<p>The meanings, recorded in the Diets, for compounds with or without initial Q* of QqiftJ*^' seem logical, as one who has separated himself from the road is astraj^, is mistaken, is (in moral or intellectual matters) in the wrong, in error.</p>
+<p>Note this example of the use of the verb : OJ&lt;S'^cn'£J" qg^^'^'gq'^'J^^^'Q^^I'^^^ answer very carefully otherwise you will make a mistake.</p>
+<p>r ^cn*£|*£JffI£J&#36;r&lt;3k2&#36;«|' ' having twisted, squeezed, screwed up your brains ? ? ' = adv., carefully, attentively.]</p>
+<p>40. Ransom. Is here rather gj^'^q* well defined by S. Ch. D., s.v. The meaning of gjff'^q' is probably ' the ransom (which is thrown to the evil spirit) as a substitute for, representative of (the person on whose behalf the offering is made),' J.'s 5TSn' 'a man's image which in his stead is cast away n tne CT'^ ' a ransom in em&gt;gv- There are, however, uses of g]5" in which the primary sense is perhaps rather ' effigy ' than ' ransom.' In a ritual describing the construction of the torma cake it is said that the S"3" (together with many other moulds) must be imprinted on the dough or paste. Hej»e the word seems to mean no more than ' a mould constituting an effigy of the body.' Though all the torma -cake material is thrown away after it has served its purpose, these imprinted effigies do not seem to serve special!}' as ransoms like the g!^"&lt;3&amp;T and 5TgK* quoted above.</p>
+<p>S3 N9</p>
+<p>As to J.'s queried 'ij'S'^* (and tne slightly different tn*s *s explained as follows. The first phrase means : he is a lii in human form (a man -Hi, cf. werwolf ; D. een lii in menschenvorm, menschelijke gedaante) . 3T PT means ' that man. there (with a pointing out by word or finger).' For instance : that man John, that king TTTT ' That man ' alone would be £J"^* But the second phrase would mean : ' that man so-and-so i&gt;s a very devil.' J.'s rendering of the first phrase as 'he is a curse, an anathema, one deserving to be cursed ' seems too strong. Rather ' an unmitigated nuisance.' for, though harsh, it may be said by a mother of her own child when it is naughty and unruly. The sense seems to be ' devil ' {as may also be applied to children or wicked grown-ups in English ' they are true devils ', D. ' een paar baarlijke duivels ') and seems to be a case of meaning-shifting from result to cause (pale death!), the lii being the ransom thrown to the evil spirit, Anglice devil. The association does not seem to be that of worthlessness, hatefulness, something good for nothing, only fit to be thrown away like a lii.</p>
+<p>As to the above King Koko, this is a facetious name applied (something like thingumbob) to such Tibetans as ape Chinese manners in dress and in other ways. ^f^T is said to be a Chinese word for Tib. ^"if or fg* elder brother. A Tibetan, strutting about in Darjeeling with Chinese cap and coat may hear the sarcasm addressed to him : TT nT</p>
+<p>' Well Mr. Chinaman (or John Ch.. Uncle Ch.) where are you going to ? ( ; Mossioo ' of the mid -Victorian Punch and music hall ditties).</p>
+<p>* 6. Clearly printed in both copies, not This name. ' the virtuous,' seems to refer to the Gelukpa sect, though the monastery which is here meant is usuaHy called ffCTQ'QT,?' The relation between the two terms is not quite clear. Griinwedel, in his Mythologie des Buddhismus, etc., p. 72, speaks of ' das Kloster dGa-ldan oder dGe-ldan.' Giinther Schulemann in ' Die Geschichte der Dalaiiamas.' p. (55, speaks of the ' Schule, die zuerst dGa-ldan-pa, dann aber dGe-ldanpa oder dGe-lugs-pa, 'die Tugendsekte ' , genannt wurde.' Modern Tibetans seem to know only the name CCPa'a}*' for the famous monastery.</p>
+<p>37. This is an apposition. The enemies, the sins ; the enemies who are the sins ; ' these enemies of sins ' as in ' these rascals of boys.' See</p>
+<p>- title. Its hon. form is single word the affix 3^* is required, which may disappear in compounds. Bell gives as meaning of ^zjj^'Sq' ' religious song/ Henderson ;hymn.'</p>
+<p>As J. points out, the profane song is gv and the religious song gqcjl^'sq' A synonym for err is cn^ST (not m tae three</p>
+<p>&gt;e &lt;sp Diets, but in Bell and Henderson s.v. song).</p>
+<p>S. Ch. D.'s gTTOSJ" ' sportive song ' is not supported by the data in J. or Desg., nor by my informants. They take the second part of this compound as a misprint for ^(eJ^T all(l hold that 91*^1(5^1' *s a double-form with the meaning of either of its parts : song. The word gqrn^'£]* has one honorific form, ^^JC'SJZTVV The words OV and cnRST nave ea°h various hon, forms : sn^JC'STIe?^* (recorded in Bell) and ^^JC'SJ Desg. has a ^|JNC"5mV^* pleasant song, but my oral information does not support this special meaning.</p>
+<p>Note the difference between J. S^'cn* (s.v. ayzj* ' song of joy,'</p>
+<p>and</p>
+<p>Desg.</p>
+<p>id. s.v.</p>
+<p>ZTP</p>
+<p>' chant erotique.'</p>
+<p>In Redalob's translation of the Psalms into classical Tibetan, the word ^C*^*?^" is used for psalm.</p>
+<p>The following table may be useful. Ordinar Jcsr = hon.</p>
+<p>((rare)</p>
+<p>'q* and QqC'* 38. Attention must be drawn to the fact that Desg. identifies C5K*£]" w^n ^3*^* as agauist J.'s distinction between the two forms as neutral and active. Also that Desg.'s explanation of CTy^amcn^* etc., as ' to put (the enemy) to flight in battle,' seems more probable than J.'s ' to fight a battle,' etc. The explanation of a^k'^J* by Q.5J5J* in the note on ^Laqi^mqpr'q' q.v., seems to support thie supposition. S. Ch. D. gives as a meaning of CV^fc'CJ" ' to institute. set going ' and translates accordingly (^qq'jmcrjsr'q' as ' to start a combat,' as against J. ' to combat ' alone. Also qiL^OJ'(^[jzr*q;Hf ' one who gives battle.' Desg. s.v. znUsJOJ* (p. 923) : cnuWa^jq- or ^rjW^2K ' to figllt in battle, to combat.' Cf. also J. s.v. STIU^QJ' S. Ch. D. copies J. as against Desg. ^ny^ftJ'nS'^T : to nSnt a Battle.' These words QCfJ'^' and Q,^]^*^]* again, need further investigation supported by quotations (as well as the word ZTIU^ftJ* with which they are used).</p>
+<p>z5|*^* 33. To be old, the state of being old, old age. Example ^"^j'of'^S^'^^'^^'^'^TS", ' tne being born= growing old, being ill, dying are sorrows/ or ' birth, old age, ill-ness and death are sorrowful.' Cf. the treatment of the first four words in J. ^i^'C]Q* with following verb, to be translated as ' of old age,' literally : of (belonging to, attendant on) having become old ; for instance, the joys, sorrows, etc., of the state of having become old (of old age) = zS&#36;TCJC"^K"£J' (or N9 This is not the subst. A&#36;J' or *^*zf* of Desg. J. treats as a verb with £n&#36;T as a past tense, taking zS^'^J" and as adjectives from which the usual substantives in £J' ^* etc. are made. Desg. gives the four forms ** ^n^' *&lt;3T and as substantives and has no verb ' to be old.' J.'s analysis seems the more accurate one. J.'s rft^'TV ' old age ' is absent in Desg., whilst this latter has a zJ|5T without affix as ' old man,' ' old age.' This word S. Ch. D. has as = *'q* ' old, ripe ' ; whilst he adds £W&gt;J*CJ'3«:ftSv'£J' ' aged, old ; exhausted, infirm ; an old man.' This group needs proper quotations for final settlement.</p>
+<p>My oral information on some of these points is as follows The use of zS^J" alone, as ' old. ripe ' is denied. S^T^J" does not mean zJl^'ET ' old,' because jS^J'q* requires a HJ" ' grown old in years ' in that sense. As an independent adjective, however, it means ' worn out, exhausted, thin, lean, aged, grown older,' and is in that case an equivalent for zJiC°£J* Troubles make a man zJiJ^TCJ* ' age him ' ; make him as if old. Age makes a man zS^'^T old, i.e. really old. For the use of</p>
+<p>J'TT the following two illustrations were given : rJi^J'^Tjaa^* 'don't do such work (or things : or don't behave in that manner) in your old age ; *^TT]"^j*^S* ^•OTq^'Iftdj'CrsrljC, ' don't think bad (evil) thoughts in your old age when (whilst) death is drawing near.'</p>
+<p>and ^^i&amp;'CJ* 54. The treatment of these words in the Diets, seems unsatisfactory. None of the Diets, give a passive verb ^j3*£J" or ^SS'CJ' ' being adorned, being decked out, embellished,' etc. J. has only {S&lt;X* as a subst. ' ornament, decoration,' and a verb ^sSS'CJ' ' to adorn, decorate, provide with.' According to this his own example &#36;*3q=n"^*y^r^qi&lt;3;" £]" should not mean, as he says, ' the letter nya I V being provided with an S above it' I ^ST) but rather something like ' to adorn the letter nya with a sa as a topletter.'</p>
+<p>Desg. knows a verb ^idJ'CT or qjdj"^^* (or ^J or ^^|V ) with the meaning of ' to adorn,' with a past tense ^df|&lt;S" ' ornavi, ornatus, orne,' whatever that means. He and J. quote also a ^)&lt;3i'5]^!​['CJS3rCJ* ' adorned,' in which the *&lt;** has clearly a substantival value, like in jS&lt;3T£J^"C]* ' without adornment, unadorned.'</p>
+<p>S.v. ^ftcK" Desg. says : ' praet. verbi *3J'CI^* ornatus, et v. act. ornare, orne, orner,' and he adds ^*3k'CJ* or &lt;5* ' ornament.' Bell has *&#36;•&lt;£• for ornament. But J. knows no q^dJ'</p>
+<p>^J I W i £]• or &amp;' as substantives and refers expressly to the unprefixed jSS" for the substantives. He further equates ^j^'cB" and cfj^" ?5^^|* 'ornaments' (plural). Under 0^"^]^^ 'to put on,' we find further §3^?^"^', to Put on 8ay clothes, finery (s.v. j5j3J* the same expression is translated as ' to adorn one's self ,') and ^'qg^'cfqt;^'^^ ' beautifully attired' (Mil.). If these translations are idiomatically true we should expect / £J ff,X' to have a wider sense than the English ornament r rather anything beautiful or fine, whether ornaments (in the sense of trinkets) or not. The word adornment would fit better. (Cf. D. tooi, G. Smuck.)</p>
+<p>Desg. gives no example of 2S&lt;3J*CJ* with a clearly active value of the verb ' to ornament,' but both in J and Desg. such examples are given under q^i^'CJ* Desg. gives as synonyms QOT^j'qC and yjE^Tq^ and it is a question whether in these expressions qc* can have the neuter sense of '' to act as ' = ' to be ' (like in *QJ'£]*qC*CJ* ) S. Ch. D. (who has several misprints in his syns. for m&lt;3i" ) quotes s.v. Qcn^'q* (2926) aqrMT'CcnC'C]* ' to arrange ornaments (tastefully) ; to decorate, adorn, to construct or adjust grammatical forms, sentences. (Zam.).' This latter use of qqi&lt;5" is evidently the clue to the expression, quoted elsewhere by Desg. and S. Ch. D. : A&lt;5'</p>
+<p>f, one versed in rhetoric, a clever orator. The equation efidi'C^^^-n'CJ" (m ^e modern language, v. Bell, to put, place), given by S. Ch. D. is denied by both my teachers, though confirmed by Desg.; they know of no Tibetan word of this spelling and sound with the meaning bejewelled, adorned, decorated, as is the correct translation of the Skr. equivalent cited, ^^5?f . Yet ma,y jS&lt;3T ( CJ" ) perhaps mean ' an ornamented object', hence 'die, dice'; hence again Desg. ' objets meles pour tirer les sorts ', and lastly ' stake ' (in gambling) and ' lot ' ? This first meaning is not in the Diets, but would settle the question discussed a few lines lower down, and explain those combinations with ^V which refer to gambling and divination. In connection with the immediately following articles in S. Ch. D., zS^'^^^'^Jp^ ' one who joins in a wager, gambler ' [one who puts up his jewels, ornaments for a stake ?], and zS&amp;X^'^T or qfacn-q* 'a dice-rogue, a gamester, one who throws dice,' etc., it should be ascertained whether there is a Tibetan word with qj&lt;5* which means die, dice, or whether the combinations refer to the staking of ornaments and jewels in gambling.</p>
+<p>S.v. ^cficK'ZJ" S. Ch. D. gives no news, treating this word, however, as a verb, and referring to *&lt;*" for the subst.</p>
+<p>As a result of this little investigation we come to the conclusion that it is legitimate to inquire whether there is not a Tibetan verb jSdJ'C]* (more likely than ^ft&lt;?*CJ* with the passive or neuter sense of ' being decked out, being ornamented or adorned, showing gaily.' What would render such a word exactly in English is difficult to see, unless we coin a verb ' to splendiferate,' but D. pronken (pronken in vollen luister) comes near to it. Other related words would be : to blaze forth, to shine out, to cut a dash, or else to swagger, to swank, to preen, to strut, or again to be graced with or by, to show forth, etc., but especially ' to display ' in the technical zoological sense.</p>
+<p>An instructive illustration in this matter is furnished by the following two sentences, both with the same meaning of which the best idiomatic translation is : 0, what a fine picture!; how fine is the painting (drawing) of (in) (this) picture!</p>
+<p>But the psychological translation is in the first case : ' This picture is by-lines-(fine-)-displaying ', and in the second case 'To this picture there is a by -the-line8-(drawings) -ornamental ion (or display).'</p>
+<p>jSQJ'q* 6. According to J., IH, also ' superior, excellent, eminent.' Jr&amp;r^J^'z^ftP^" most excellent, illustrious.' This may be the meaning here. Whether there is a connection between the word as used here and the AQ'£J" title of the Dalai Lamas may be left undecided.</p>
+<p>30. Here character, heart, disposition, etc. Ct is curious that this meaning, given by J. and Desg., is absent in S. Ch D.</p>
+<p>"ZM* 39,40. Door. Though tha average Tibetan house (if it be not a mere hut) has two doors, a front door and a back door, they are not on a principle located in the eastern and western sides of the house. For the text the words east and west have no special significance ; they are simply used ^£1*0^5'^]' b.v wav of speech, as an example, illustration or comparison.</p>
+<p>The front (main, public) door is called CTjaC'sjjr Or ^ri" (or jSOJ' |T The first word is interpreted as the ' main,' ' public,' or ' middle ' door ; the second as the ' wi&lt;ie ' or ' royal ' door The back door is called •ia en 5T (in J. s.v. iycn"£]*) which is explained as ' the door for horses and cattle.' The SK'S' quoted by J., p. 296, is unknown to my informants. They only know a S ST ' the door leading to birth, or re-birth.'</p>
+<p>-q- see oTCT see A^'CJ*</p>
+<p>'q^' ( ^* ) see S^'JC' and £&#36;T?f</p>
+<p>* 16. With terminative : ' there is certainty for" = ' it is certain ' = ' I am sure of. 'I know for certain that',<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">7</a></sup></p>
+<p>f'Spy see 5STJTJC;' and r^jf'ST see</p>
+<p>?Sf see</p>
+<p>^' see jcprq- ^ see tsTfTJC</p>
+<p>48&gt; ^Also srwjjc*) Here rather with fche meaning ' without fail, for sure, indeed, surely ' in addition to J.'s ' anyhow, by all means.' It is said to be synonymous with</p>
+<p>N* and colloquial C'S' as, for instance, in</p>
+<p>" ' I ask (you) to come without fail, indeed, surely, for sure, so that I may count on it.' Also gr&lt;5'QJ^' Cf. Desg. in addition to J. — J. (p. 1296) has the spelling "^""fcn* Bell s.v. ' certainly ' "[f'£p]* («yn. ^S'STtS*) . s.v. 'indeed' (syn.</p>
+<p>.9 s.v. 'surely' &#36;J'q^' • s.v. 'actual' "tfn* s.v. ' real ' c'Ssn' (sjn. «^"3J5I' ) ; s.v. ' really ' C^J'q^' Desg. C'acn'UsJ^' 'natural, not manufactured,' but C'Sp]* (next article) ' certitude ' •"c^ "E7^ or f^' S. Ch. D. "cf'Spl* ' true, genuine, really.' &amp;3j"3fdj* and 5&lt;3j'5&lt;3j* are not in the Diets, c* SJ" and *C*&lt;3^" are not endorsed by my authorities. See also colophon. According to J. = x&#36;3T§^*£J" ' that which has been spoken,' i.e. ' speech, word,' etc. Corresponds very closely to D. ' het gesprokene, het gezegde ' or L. ' dictum.' Here, however, the meaning may be extended to ' piece of writing' (D. 'het geschrevene,' L. 'scriptum') or perhaps even more generally ' the above, the foregoing.'</p>
+<p>The other use of the expression, as an abbreviation for</p>
+<p>*£f" ' the so-called,' is here, of course, not applicable.</p>
+<p>or see see mm</p>
+<p>22. In J. ' love and hatred,' but here better ' attraction (for the pleasant) and repulsion (for the unpleasant),' in other words: 'non-attachment (to weal and woe), indifference (to the ups and downs of life),' or again ' bondage ' (to emotions, impressions, etc.). S. Ch. D. has ' passion for, passionate attachment.' It is the German ' Lust und Unlust.'</p>
+<p>- see ffq-</p>
+<p>- see Sf q-</p>
+<p>N=# • see</p>
+<p>34. To be construed: / CJ' or £' and not as cB^I'^^H-^^" etc-</p>
+<p>3^|P!&lt;S" ) 43. Here most likely in the stricter sense those who have devoted, given, themselves (entirely) to the religious life, i.e. those who have entered the order, the</p>
+<p>' or even ^I'CJ* learners, pupils, lay-brothers. Cf. however, J. s.v. ^.-.^j. p 163a and Degg who hag ft gubst</p>
+<p>^ ' lamaist dignity, rank,' p. 3336.</p>
+<p>raq*, 10. Stands here for Sq'q^T, or wSq', ' the deep, profound, doctrine, teaching, religion.' Perhaps an allusion to the aq'OJ?]' the ' profound doctrine of Buddhism as explained in the Tantras ' (S. Ch. D. s.v. 3q*O|&#36;J* J renders it ' a term of Buddhist mysticism, doctrine of witchcraft,' whilst Desg. translates the term as ' doctrina magica.' instead of 3^*5^1* perhaps for metrical reasons ; in ordinary speech the inversion seems not usual. See also 3^*£J*</p>
+<p>"^f' 46. ' To hold, to keep, to stick to, adhere to.'</p>
+<p>* ' not keeping (it) so, not preserving, maintaining (it) in that (the same) state, not letting (it) continue in the same way, not keeping up the state of, not persisting in (the same wa}7) ' etc.</p>
+<p>Freely translated by its reverse : rectifying, redressing, correcting, changing (one's attitude, condition, action, etc., previously referred to).</p>
+<p>* 45. Not in the Diets., lit. ' after-track,' is here, ' followers, pupils, disciples, adherents.' Though Q^' is sometimes used for #&amp;*}' 8ee J- 177a&gt; last line&gt; the word E^'Q.E^* ' affix, filial consonant,' a grammatical term, is- of course different, as well as J 's adj. 'following, coming after.'</p>
+<p>The word has also the meaning ' orphan ' (those left be-</p>
+<p>•V ~v— OV hind). See also under JET q £/ etc.</p>
+<p>f-e see see m*</p>
+<p>* 37. Here ' sin ' or ' vice ' are to be understood as either the three sins, or vices, or failings, or defects, or frailties, ^5™^*^&#36;!&#36;^ ' lust, "anger and stupidity ' (in the con ventional rendering), qVir.^^^ «'5JC' CT]?^cn* or the five sins, ^"^C^'^'j namely the three mentioned above with the addition of C^SOJ' ' pride ' and Sfq-cqr ' envy ' as fourth and fifth.</p>
+<p>See also</p>
+<p>Cr, 13. Equals fsWqSTg^ (or ^^ ) CJ' = ' to be ease-loving, indolent, lazy.'</p>
+<p>CTKC'apf 28. 'From the bottom' (sc. of the heart), hence expressions like S^'ZTl^'dj^r^j^J" may be simply translated ' a deep pity (or sadness) arises, I become very sad, I am very sorry.' See also ^Fq*</p>
+<p>ZTJ^* 55. Here perhaps better ' treasure heap ' than mere ' treasure.' or perhaps even ' treasury.' S. Ch. D. gives as meanings : ' treasure ' and ' store-place,' in this deviating from J. and Desg. S. Ch. D.'s example ^'cnc:^ « the repository of water, the ocean ', seems to prove his additional explanation.</p>
+<p>5*'CJ" 49. (Pf. and ft. *te&lt;3^ Has here simply the primary meaning ' to adhere to,' more colloquially, ' to stick to,' or ' to keep to, hold fast to, to heed, to observe.' May, however, here be also taken as Desg.'s ' to believe in, to trust ' (in the sense of ' to rely on ') according to his example |r?C*nycn&#36;J£"Cir gdrCJ^T ' I believe, trust (in) your words' (p. 420a), or otherwise : to put reliance on (vhat another says, states, preachesr teaches).</p>
+<p>Iwrcj" 32. (Pf. CJ£^&#36;J* ) May almost be translated here as ' to contemplate, to consider ' (' if one comes to think about it ' or ' it' one looks into that matter '), but not merely as ' to behold, to see.'</p>
+<p>Ipl'^qs:' 47. Evidently the same as J.'s. qg^pr^q^' 'examination, trial' (214?)). J. has a verb qFCfr-^q^' (or</p>
+<p>» q-jef-*q' occurring in the Padma fan yig and in</p>
+<p>, with the meaning ' to examine, search into soc whether or whether not.' J. has also the forms S,2*]'^^" and q«n-cqr- both subst. ; examination.' s.v. ^Hj^'CJ*} ' to examine,' p. 329a.</p>
+<p>Desg. gives "^cr|'^g^- as syn. with ^|*^I', ' *•" Consider, test, judge '; qgqj^l'cHji' ; examination, judgment.</p>
+<p>S. Ch. D."eqi'^5c' (=q&#36;J3TO3f,or SfflFft||5r )</p>
+<p>' consideration, examination, trial,' and (558a) * examination, careful weighing of all the details of a case, deliberation.' S. Ch. D. seems to treat JT" and as two quite different words. S.v. ST£j^*CJ" he has further Fqv^jc'£]' ' to examine anything,' and ^5cn":&gt;^sN* ' investigation, inquiry.'</p>
+<p>(2J*q* 51. This word seems here to mean ' vision, illumination, (direct mystical) contemplation, the seeing face to face.' In our passage it is the direct vision (the ' vision direct '), proper to, inherent in, characteristic of, belonging to, the knowledge pertaining to the actionless (or undifferentiated) state, the ' passive-state-knowledge-vision.' See also ^J</p>
+<p>See<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">8</a></sup></p>
+<p>see Q^or^qsr.</p>
+<p>lit. ' Great-all-knowing-clergy-perfection-good-glory/corresponds to a Sk. Maha-sarva-jna-samgha-siddhi-shrl-bhadra. See for literature about him : Schulemann, Geschichte der Dalailamas, pp. 91-92, note 11, and S. Ch. D. : The Hierarchy of the Dalai Lamas, J.A.S B., Vol. LXXIII, Pt. I, extra No.fp. 81.</p>
+<p>55. This is here, in my opinion, not a sort of Hottentottenpotentatentantenattentater-like formation. I take the Sq'yC^* to refer to the a profound and wide mind, whilst the 5J535f* only refers to the ^H" the treasury of omniscient mercy. It is not likely that the qualities of width and depth form part of an enumeration of which the remaining items are love and knowledge or even (as a compound) omniscient-mercy. See the various component words in this glossary.</p>
+<p>*J" see JTT</p>
+<p>-^g^q- see</p>
+<p>" 43. J.'s entry under this entry is as follows</p>
+<p>IC" tQ' Schr. 'good opinion' (?), prob. : a pure, isound view or knowledge Glr. ; in Mil. it has a similar meaning." He adds an oral sentence : " *dhag-nan jon-wa* C. to lead a holy life." "(sic. joni= joA ? ) Schroeter has (1356) ttfi:cn*aMC* a good opinion, a good conception of any thing, a conceit, a thought." [Based on an Italian ' concetto ' '. H« has two further entries « OTqO'IQ'q' to form a good opinion of any individual,' and &lt; ^CTT^C'^^" (read: SJ£* Q' to form a good opinion, or to conceive well of any one.'</p>
+<p>In our passage we are inclined to take 5JC" as ^JC^"^" as 'view, thought, idea, conception,' etc., and SJC'^" = 'to exercise, practise, perform ', or even ' to entertain, cherish (thoughts).' ^V we take as Ccn'CJ* ' pure' — the connection with thought not the opposite of false, erroneous, but of bad, cruel, unkind. So here the expression seems to mean ' to think with goodwill, with kindness (of others) , not the colloquial ' to have a good opinion of, to think well of.' To think ' good ' is here the opposite of to think ' evil,' but the idiomatic value of the expression ' to think well of ' (as the opposite of ' to think poorly of ') would make the latter rendering misleading. The real value, then, of the expression as used in this passage, seems to be : 'to think good, kind thoughts of,' i.e. purely, or saintly in the sense of kindly, lovingly, benevolently, in a friendly manner, with sympathy, but not. as J. seems to suggest, intellectually correct. We may expand the rendering into ' with a holy mind, with thoughts of saintliness, thinking saintly thoughts.' Compare J.'s colloquial phrase quoted above. So, as to the interpretation of the line in which the compound occurs, we take it that it means to enjoin, in contrast with the previous line in which it is said that beings in general must be thought of with kindness, that religious people (instead of the mere laymen) must be thought of in a still better, higher manner, namely with holiness and saintliness.</p>
+<p>One of mv informants was first inclined to take ^JTI'^C^*<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">9</a></sup></p>
+<p>c'tFq* see</p>
+<p>27. Adverb : ' purely, first class, first rate.' Not in J. but in Desg., yet here in a slightly different application. About S. Ch. D.'s ' gravy ' and ' relish ' sse below.</p>
+<p>T with the genitive seems to mean 'acme', 'essence', the typical embodiment of something, like in expressions as ' a first class liar, a thief pure and simple, the very devil, satan himself, nothing short of an angel, a saint in propria persona.' rqrq a 'rr^-^j- ' the very enemy.' In the colloquial ££&#36;J*5J' ^JC'S" and t?|C"cn*^C*^]" may have the same meaning. The latter is something like pidgin-English ' number one ' or the kitchen Malay equivalent ' nommer satu.' Other equations are cn^ZTTq' [or £J* also ^Q" the Anglo-Indian ' pukka.'</p>
+<p>The word ^^T may mean soup or gravy in the following case, when there is question of singling out ths liquid portion from a mixture of broth and liquid. The primary meaning seems in that case rather to be liquid as contrasted to solid. C^C^'gq^'T^'^ap'-give me (only) the liquid (not the solid stuff), pour out to me (only) the liquid. But this</p>
+<p>T has no final £J* A common word for soup which is not in the Diets, is ' rii thang ', probably ^&#36;T£|~* or SJ£' alone. This latter word is in J. with the- meaning of ' potion ', a medical term, and in S. Ch. D. as ' potion, plain decoction, or mixture to be drunk after a medicinal pill has been taken.' The word &#36;1*9 £* means originally bone-soup, but has acquired also the more general meaning ' soup. ' C|C" can be applied to meat-soup, wTPT but -£1*5^' cannot be used. It might be that C£' and SC^' are really the same word.</p>
+<p>|'Hf' 30. Might here, in connection with ambition, be translated as ' fierce,' an extension of its primary meaning ' strong.'</p>
+<p>'S^rUsJC* 24. For ever, always.</p>
+<p>' see g^-</p>
+<p>•^C'^C' see s^'V^C^</p>
+<p>^"•^'c&amp;C* 40. ' Exceeding!}' stupid, meaningless, useless, silly, senseless.' The particle ^' has an emphatic value, but it is difficult to define its precise scope in English. Oral information is vague on the subject, and seems to point towards a possibility that the ^' is a syllable of exclamation or turns the expression, of which it forms part, into an exclamation. "^&lt;3;*^"&lt;~.£" ' Oh, how silly!.' An equivalent is ^'^C/ ^•yT&lt;3:&gt; = ^'^' "^'^r' alone is not used, and %"^C' LC* demands a final * or</p>
+<p>S. Ch. D. (502a) translates p^"'^v?SW"§C^'j|" as : '' Ipity you, ye Tibetans1' ; perhaps better ' What a pity, 0 ye Tibetans.' Compare the list of words with wedged-in ^" in J. s.v. ^* p. 5336.</p>
+<p>JyT^'CJ* 16. Also ^'^51' adjective ' kind.' According to S. Ch. D. also ' very kind, great boon, and the great or greatest benefactor.' S. Ch. D.'s wording is unsatisfactorily indefinite and his examples, taken from J., fit the text badly. J. does not define the combination 5&lt;3j"^&amp;*q* though he has an example qiX'^q' with the meaning 'greatest benefit/ Two colloquial examples are : JcT ''WJQ'WT^lftST ' the two (very) kind parents,' and §"^S'55"Sdj"UW, that man is (very) kind.</p>
+<p>In form ^TcB"^* is a comparative, 'kinder.' &lt;5&lt;3['Hf is one of those adjectives which have a comparative and superlative of their own as</p>
+<p>Many.</p>
+<p>Bad.</p>
+<p>Great.</p>
+<p>Small.</p>
+<p>Good. positive compara tive superla' tive</p>
+<p>In practice, however, as shown by the above examples, the form is used for an ordinary quality in the positive degree though implying an amount of abundance or fullness of the quality referred to. Bell (p. 33) and Hannah (p. 129) have described these degrees of comparison. Short and partial notes in S. Ch. D.'s grammar (p. 31) and Henderson (p. 23). SeeJ. Diet. s.v. jcpj'j p. 564. 5&lt;3j"S" J- 262&amp; (as equal to JTSSj* ) is not acknowledged by my informants.</p>
+<p>c^:*^* is objected to by my teachers because they say it never occurs alone but requires a fina* ^* except in the superlative form ^&lt;3"^"»iCJ^* which, of course, is another thing. See, however, S. Ch. D. qma'^J' p. 654, J. p. 13. As to the &lt;5&lt;3:' or eB^'Hl* in many Tibetan adjectives, this is better regarded as an enclitic particle, exactly corresponding to the English termination -ful. As little as the English -ful really means ' full', does the Tibetan &amp;5" f £J* as a termination of adjectives really mean •" great.'</p>
+<p>Bell has vS'd'H for ' kind.'</p>
+<p>The word ^"flJS* and its uses merit a separate inquiry. In this place we shall limit ourselves to stating that the entry gratitude (S. Ch. D., Ramsay, Schroeter) seems incorrect. The confusion has most likely come about because a ^5'iZ]*' is an answer to kindness (return gift, etc.) and so betokens gratitude.</p>
+<p>r 21. Ellipse for: according to (or. in the measure of) whatever kindness (you have shown to me).</p>
+<p>- see gC*</p>
+<p>KZTTC' 35. The three Diets, are not at one as to the exact shades of meaning of tnsrzT'Cj'</p>
+<p>J. has, subst. : ' anything hurtful, or any injury, mischief, harm, done.'</p>
+<p>Desg., subst. : ' dommage, perte, mal.'</p>
+<p>S. Ch. D. no substantive.</p>
+<p>J., adj. /=cn^cn'Sj*^5: 'noxious, mischievous, dangerous.' Desg., adj. only qj^cn*^'^* not cn^Cfl'q* alone : nuisible (noxious), and a cn^cn* = qT^r|" deteriorated.</p>
+<p>S. Ch. D., adj. : cnccn'^j' vicious, mischievous, deleterious, poisonous.</p>
+<p>In J. and S. Ch. D further applied meanings as : wild, hideous (screams) ; ferocity (in beasts), deleterious (smell), fierce (woman).</p>
+<p>In our passage the expression ETTT^SW'* may be rendered by malign, wicked, evil, evil-minded, spiteful, with sufficient correctness.</p>
+<p>SH &gt;C*sCI£&#36;r Colophon. J. renders this word as : a song expressive of longing or of grief, an elegy (Mil.) ' ; but this definition is not quite typical of our present poem. S. Ch. D. has ' a song of longing grief.' J.'s example £J2jvJ"*7|^"*:nJC^T'NCJcn" £J*TS" where nfKC'q* means (spiritual) love, seems to point out to a meaning more apposite here. So we would prefer a translation : paean, hymn of praise (D. lofzang) , or psalm instead of elegy. Other words to be considered : song of thanksgiving, memorial song, lament, plaintive song (jammerklacht ?), memorial verses, an in memoriam, a memorial, etc. See also</p>
+<p>The dge rgan, however, explains the word indeed in J.'s manner, but states that the longing and grief are not the worldly sentiments but religious ones. The longing and grief are concerned with the sorrows of the world and a yearning after spiritual realities, but not with the memory of the three teachers mentioned in the poem. If this is true, the above hypothesis is likely to be a wrong one and in my translation of the colophon the words there used should in that case<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">10</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">11</a></sup><sup id="fnref:p59-3"><a class="footnote-ref" href="#fn:p59-3">12</a></sup><sup id="fnref:p59-4"><a class="footnote-ref" href="#fn:p59-4">13</a></sup></p>
+<p>"*r, 20. (Fut. ^C) M ^e g2^'^* (see rj) is here to be thought of as a goad (like the one of the mahout) then the verb should be understood as sub J. 2. 'to conduct, lead, guide' (by prodding). My teachers take it as ' to draw/ or ; pull.' Pictorial representations might decide the point. My teachers think rather of a rod with a hook at the end, like the episcopal staff, and not of angling with a fishhook or prodding with a goad.</p>
+<p>^yqrUsJ^J* 33. Or simply UsJ^' here : ' the^loss of temper, wrath, angry explosion or outburst.' This sense is not given in the Diets., though J.'s 4, ' ardour, fervour, transport ' comes near it. SmVUsJ^J* is the same as UsJ^J" ^u* f°r *ne ^act that the former word shows the cause, an outburst on account of trouble, vexation, worry, pain, sorrow. / fc^* ) y^*^«£Rr ( &#36;3d' or nc* £]* *r to show (or to lose) one's temper, to flare up, to burst out, to break loose, to explode in anger, wrath.</p>
+<p>^iCK" ' don't show temper to your parents/</p>
+<p>* ' don't lose your temper before (or with) the master.' •C;-p^'E;'q*^'^C:;q;q^&lt;3;-?ic:*j ' to-day he has entirely lost his temper before (or to) me.' It is synony mous, in this sense, with the word Q'Cjqr which is also dealt</p>
+<p>Ni.^ I with inadequately in the Diets, q.v. 5y*^J'aJ"C^C'Q.m3cn'3y' *iJ&lt;5" ' don't lose your temper to anyone, to whomsoever.' j^*q^'q*^cn'q^^-cq|^'q^;^:'^'^ there is no reason (noneed, or it is senseless) to lose your temper.' (Cf. D. uitvallen, uitvaren, uitvoeteren, opstuiven, uitbarsten.)</p>
+<p>" 2. Either ; as if rising towards the sky/ in which case Q^'CT refers to all the previous words, or as if rising whilst in the sky, in which case the Q*v*q* would only refer to</p>
+<p>J* 9. I have not received an explanation of the 'etc.' (</p>
+<p>^JZTl^I* in this place and I ignore what kind of category is alluded to here. It seems not probable that the ' 18 classes of science ' can be meant, which, in the Mahavyutpatti (Ed. M.A.S.B.), form group XXIV, p. 20. Group L, (p. 59), furnishes more likely material, but Yoga is missing in</p>
+<p>* 56. ' Glorious, noble,' also ' having abundance.' Twice mentioned in J.'s article but not translated, perhaps because the meaning is so evident. Curious that neither Desg. nor J. specially cite this compound to which S. Ch. D. gives 7 lines, besides mentioning several combinations.</p>
+<p>52- Is this one word ?</p>
+<p>'q* 53. ' Glory- or splendour-burning,' i.e. ' to blaze with glory,' or, more tamely, 'to be famous, renowned, celebrated '; the latter quoted by J. from Cs. s.v. Qq^*q* (It may also be taken as glory-spreading, i.e. getting more famous) . Desg. quotes a geographical name cqftJ*Q.q^* Chinese Pienpa. The expression is not in Desg. or S. Ch. D., and in J. only as taken from Cs., so that the latter's explanation needs verification. The literal translation ' to blaze with glory ' fits hero better.</p>
+<p>Colloquially fq^'q* is ' to thrive, to prosper, to do well.'<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">14</a></sup></p>
+<p>he has become rich, has made a success of his life, has come out top dog, has made good, has become wealthy, opulent, is safe, got his ship home, has ' got there,' made his pile, is now a man of position. (Fr. est arrive. D. is binnen, heeft zijn schaapjes op het drooge.)</p>
+<p>- 53. Here rq-=crq^- or M'</p>
+<p>technically ' the eighty symmetrical parts, proportions, or points of beauty (Cs., Mahavyutpatti) ; or beauties, lesser signs (dePIarlez) ; proportions (Schiefner). See the references under 5J/35&lt;X" and SJflfe'^q* J (s.v. cHj p 3276) gives the full expression ' the eighty physical perfections of Buddha,' ^Hj'a^'qSC'CJ"</p>
+<p>and £q'q^* alone 'proportion, symmetry, beauty.' J. has the entry ££J* ' symmetry, harmom7, beauty (in certain phrases) ' but S. Ch. D. omits this. Our passage is an example of this use, but the syllable ^£J" is really an abbreviation here and not a full and independent word. Desg. seems to be mistaken in saying : ^^T^S* (SiC' misPr'n^ f°r 3S" ) or</p>
+<p>'proportion, symmetry, the 80 marvels of the body of the Buddha.' So ^£T3^*x&#36;&lt;3T means indeed 'symmetrical, showing 80 marvels,' but thes'e meanings would not be applicable to &#36;|&lt;3&gt;&lt;3k"^q"x5S" which could only mean ' showing the 32 signs and 80 beauties.'</p>
+<p>For the rest Desg.'s 2nd article s.v. ££]' adds to J.'s data, and his cq'SJOJ* and ^q"&lt;3fc]* ' custom, rule, example ' are new. In Desg. 'custom, rule ' tally with S. Ch. D. 'way of doing, method ' which J. has as ' pattern, model,' but which he translates more freely hi his examples. J. s.v. qC' 'proportion, symmetry, beauty,' quotes a ^Hrq" fr°m tne Dzl. in the same sense. According to this 5q* would be equal to OZ' which seems improbable and is denied by my informants. An example of the use of ^q'^OJ* is the following : ^"^ the new year's dance of now-a-days in the monastery is in imitation of the old way, is after the ancient pattern, the old manner, follows the old example. ^5"3pJ' is here not exactly lOT^'SpJ" 'custom' but rather: '(with) tin (ancient) method (as) an example.'</p>
+<p>Note the use of C£*q^* in the above example as 'old, ancient.'</p>
+<p>f 2, 5. The white cloud is a figure often occurring in Tibetan poetry. If used as an emblem of holiness or spiritual loftiness in connection with eminent persons, this expression may perhaps contain a stereotyped allusion to the name of the tenth and supreme bhumi or stage of the Bodhisattva, the</p>
+<p>"^ sy I • dharma-megha, ' cloud of virtue/ eS ^"11 "£!&lt;*• See Mahavyutpatti, ed. A.S.B., p. 11. Here evidently not J.'s (336a) 'emblem of transitoriness,' though the point might be argued on the basis of the final remark s.v. cn^CT^C^J* 8oe ftbove.</p>
+<p>Spsfgoj'</p>
+<p>This word corresponds according to S. Ch. D. to a Sk. nishprapanca (or apanca, aprapanca) which in Macdonell's Sk. Diet, is rendered by ' unevolved, exempt from multiformity.' We may, therefore, think of expressions like ' the undifferentiated, homogeneous, absolute.' The word dhatu being the Sk. equivalent for Tib. ^gC^J* the whole</p>
+<p>Cv ~U~ - expression cnc^'^I^'noj' must correspond to a Sk. aprapanca dhatu. The same Sk. Diet, translates the word dhatu as ' layer, component part, element.' In Tibetan zrn^^* means, according to J. : (1) ' the heavens ' ; (2) ' height ' ; (3) ' extent, region, space, in metaphysics an undefined idea.' According to the etymology Sj^T^flT should mean ' passive, actionless, quietistic, inert,' but according to the etymology of its Sk. prototype rather ' undifferentiated, monadic.' One of my informants compares it with e&amp;^rrn"^nC&#36;]* dharma dhatu, and ^C'C]*^" shunyata, the void, the absolute. In this connection one should compare J.'s statements (215a) that in modern (Tibetan) Buddhism the term siS'^'&amp;^I'CJ" ( ^jf*WTO ), ' clear understanding or perception ' means the same as ^C'^T" and further (2596) that ^rsr&#36;l' originally q^?|j«|, has, in later times, also become equivalent to ^C'CJ'^s* It seems that the old metaphysicians reached regions and distinctions where their followers could no longer join them, and hence the process became 'omne ignotum pro ^JC^*£J"£^* For practical purposes the rendering ' absolute,' or ' motionless ' might be used for ST&#36;J*£JQJ* whilst the word ^nC^J" might be rendered by ' principle, state, region.' If occurring in a specimen of the more technically and theoretically philosophical literature of Northern Buddhism, a more precise rendering and more careful definition might be required. Taking the following £cn&#36;J'C] as ' knowledge, perception, cognition,' then the whole expression becomes in English ' the knowledge of the motionless state (or region, or principle) ' or — more pedantic but perhaps truer — ' the knowledge of (that is : pertaining to, inherent in) the monadic state.' Other equivalents : 'a state of stillness, the still state ' and, mystically, ' the wisdom of the silence.'</p>
+<p>One of my informants, the dge rgan, knows of a colloquial use of ^^I*n^* = ^*q'^C'= ' hopeless,' but my second authority ignores this use. The following two examples were given fl^"3^'^"f&amp;rgorW !it is labour lost (hopeless) to [try and] know this.' You cannot hope to know this. (N.B. — Note the elliptic construction ' hopeless to know ' for ' to try to know, to study and so come to know.' ) UsJ'^Vy^cn*cf mrn'^Cj^'</p>
+<p>'As he doss not even know how to read well (or properly), it is hopeless (lost labour), for him to (or : how can he 1 ) study grammar 1 (Not : how can he pretend to know grammar 1 ).</p>
+<p>N.B. — The Tibetan does not ' read ' but ' reads books ' ; he does not ' write ' but ' writes letters,' he does not ' go ' but , ' goes to the shop.' In short, he is a very objective being.</p>
+<p>5J* 8. ' Father.' It is not clear why in the same line the same person is referred to by the ordinary 5J' and then by the honorific UsJ^" unless UsJ^"&#36;I&#36;J" is a standard expression which cannot be changed whilst the first 5J* is used for the sake of variety in expression.</p>
+<p>The same double use of the honorific and ordinary terms for father occurs in Laufer's ' Ein Suhngedicht der Bonpo ', line 41.</p>
+<p>Spj^T 5. In expressions like (2IC'^GLV;R"2J£J|&#36;J'5* tne ^(2* is explained as equivalent to ^(3* ' of the place where.' So the phrase ST^'R^^S'S^^nac'OJ' should be understood as ' towards where the man has gone, to the place where the man has gone,'</p>
+<p>SJZTJ^J'CJ^ 14. Here verb, infinitive, connected with Gendundub in instrumental (agentive) or genitival relation : to turn, move towards, to tend to.</p>
+<p>IpprSTJP'^T, 46- Lit- 'to fall aside,', but here, as applied to the mind / y^C' simply to be deflected, to go astray, to fall, sin (mentally), to deviate from the right path (religion, the right), to lapse (from virtue), etc.</p>
+<p>j^gC'S^^prST 29- ' To wish the ruin&gt; the undoing, destruction, of, to be bent on the perdition of, to wish evil to '</p>
+<p>bodhimanda, according to the Diets, historically and geographically Gaya. where the Buddha attained nirvana. Here, however, it means rather the state implied by the locality, ' illumination, the essence of purification, final sainthood' literally ' the quintessence of bodhi.' In Christian language Golgotha (or the Cross) is similarly used in a metaphorical sense. In living Tibetan f^C'^B^ not understood as 'wisdom' but as ' saintliness, purity.' There is, it seems, a confusion in the group of Tibetan [and Chinese !] renderings of bodhimanda (bodhi-essence) and bodhimanclala (bodhi-round), and their synonyms, a confusion which may already have its origin in India itself. The treatment of these words in the Diets, is not satisfactor. J. and S. Ch. D. give s.v. ^C'S^'STC'T ^s word as synonymous with ST-^-CT:^?' Vajrasana, but under SJuT'Hf S. Ch. D. has the entry : ^C*^^*5TC"CJ* the spirit of the Bodhisattva, i.e. Buddhahood.' This is the sens? meant in our passage, though it mav be doubted whether fl' reall stands here for as S. Ch. D. interprets it instead of only for bodhi. The Mahavyutpatti (A.S.B., p. 44) has Bodhimanda and Cs. translates, "the essence of sanctity or holiness (name of the holy place at Gaya).' I yet believe that here a confusion of manda and mandala must be thought of. J. has , s.v. §C"Hj" (P- 19S6) ' snyin-po-byan ciib- (or byan-cub-snyin-po)-la mcis-pa, to become Buddha Thgy.' Rockhill. Life of the Buddha, p. 35; mentions the form byangtchub-kyi-snying-po as the equivalent for bodhimanda. and though Foucaux in the alphabetical index to his translation of the Lalita Vistara gives only the form without T' yet in his text, in th.3 places I verified (p. 239, five times), there is the m* as with Rockhill.</p>
+<p>In mentioning the word ^g'cnr*' a special reference must be made to the element ^KdT commonly translated as bolster, cushion, spat, rug, etc. J. is very detailed about it. He has : ' a bolster, or seat composed of several quilts or cushions. put one upon the other (five for common people, nine for people of quality).' Desg. simply 'stuffed cushion.' S. Ch. D. more general ' a low seat, a divan, cushion, a bolster.' As to J.'s definition my authorities declare that this may be so perhaps ' on the Ladakh side,' but is certainly not so in Tibet and in the Darjeeling district. They do not know about the details of five and nine cushions. They take the meaning far wider than bolster. or cushion. They say that anything used to support anything or to seat anybody may be called it may be a sheet of cloth, a carpet, a blanket, a cushion, a bolster, a seat in general, anything used for lying or sitting down on. The word has a meaning exactly opposite to the English ' cover ' and can consequently be used in as many varied senses as the latter. Etymologically — if the root of ^K&lt;3* as seems probable, means ' to support ' — the word would mean something like ' bearer,' ' basis,' ' bed,' ' floor,' ' upholder.' We might think of ' underwear ' , though in English that particular word is used with quite another association of ideas. In typography there is a word ' underlay ' which corresponds exactly to the meaning of *3V3 The word ' bedplate ', used in engineering, comes also near to it. It will be easily seen how an applied meaning as ' cushion, bolster,' if given as the general sense of the word, would in many cases be totally inadequate. The line of associations to which ' cushion ' belongs, and the line of associations to which ' seat, support, underlay ' belong, intersect at only one-point and for the rest have nothing in common. A table-cloth may be called ^^vX" because the food rests on it / f-S'cn^S" is used in this sense ; lit. something like ' food-sheet, that on which the food rests '). In a ritual it is prescribed that the ins*' for the offerings should be a spotless piece of white cotton or other cloth, called fc^^'cnC** ' offering sheet,' ' that on which the offerings rest ' Bell has &#36;Tcnc&lt;5' for ; carpet ' ; small cushion, placed on chair ra'cnc^* . large cushion on ground</p>
+<p>This is a most interesting example illustrating the fact that it is strictly necessary first to find out the root-idea of a Tibetan word before translating it by words representing the incidental applications of that root-idea. Whoever has handled Chinese dictionaries knows how specially necessary this is in studying Indo-Chinese languages. The Sanskrit equivalent, asana, is derived from the root as, to sit or lie, but the Tib. root seems different.</p>
+<p>Further notes on ^'vS* Cf. J. 5Tcn^&lt;3k" (pr. magdan), ground, basis, foundation, p. 409a. Bell, apron nr'CHCS;" Cs., Grammar, p. 170, 1. 10, translates ^^vX" as couch (stuffed seat). Lewin, Manual, p. 123, first word last line : ' mat, seat ', in the same sentence taken over from Cs.'s Grammar. Two synonyms for J.'s ^'Cnc-?:* quoted above, are ^rC'^^' and T" Bell also has 'mat.'</p>
+<p>50. Seems simply an amplified form for 'love.' Difficult to be translated exactly, Sk. maitrlkaruna, may be treated as a compound, loving-kindness, love and kindness, or pity. On the question of karuna. especially, the jearned have descanted profusely.</p>
+<p>a- (S* } k* ( q* j «r&gt;2. Sk. ^l^. unsurpassed, unexcelled, unrivalled, supreme, incomparable, most high, highest. Not specially entered in J. but illustrated by an example s.v. 3" Altogether absent in Desg. S. Ch. D. g'&amp;k'J-SJ^'flr 'to thosewho are supreme, or to the followers of the Anuttara school. r A curious entry ! See S. Ch. D. also s.v. £J'cT</p>
+<p>* 3. Here perhaps better 'teacher' than 'priest' or ' superior.' The word may be here equally well taken in the singular as in the plural, but the latter is perhaps more likely.</p>
+<p>S"ST|3"CJ" 47. ' Straight, upright, righteous mind.' J.'s entry is a little vague. I think he takes SZTj^J* in his example- Sjen^'enS'^r as an indication that en 5*^1' is also a honorific form. That, however, is not the case. Compare also the quotation from Cs. in S. Ch. D., £T3'^J^"cni3k^'C]' ' to be impartial and straightforward, to be on the side of honesty.' I don't find this example in Schmidt. Desg. ' straight, upright, (eleve,) just, honest.' According to the above the word is an adj and the translation of the passage becomes ' whether you persevere in a straight (righteous) mind.' The verb cn&lt;3[^"£]*" has then to be taken as ' to hold, adhere to, persevere in (an opinion etc.) ' If however, we should find that cns*^" can also be sbst. ' righteousness ', ' straightness,' (not in any Diet.), then ^TMj^sJ'^i* would have the other meaning of ' to dwell, reside ' and the phrase would have to be rendered ' whether the mind (continues to) dwell(s) in righteousness.' S. Ch. D. renders ncn^j'cng'jq* as ' honest mind,' but the sense honest versus dishonest seems not quite applicable in our passage. J is vague here. My informants gave the above definition ' straight, upright ' as their own but felt afterwards vague about this example which, though they had framed it, they could not vouch for : ^"^'cT|^'^^'cn&lt;3;^*SJ*cTj3;^*fa?sI'^|cn' ' see whether the man keeps straight or not.' The framer honestly confessed that whilst we were discussing the word he had been influenced by S. Ch. D Diet, in coining the sentence ; a •confession so instructive for idiom-verifiers that I think it worth while to record it here.</p>
+<p>Finally, Desg. supports S. Ch.'s second meaning ' witness ' for zj|3*CT He, however, does not gives S. Ch.'s form J?£J£" The ordinary word for witness is, of course, ( I]" ) It is characteristic of S. Oh. D. that he copies J.'s extract from Sch. under ZTI3*CCJ£' ' witness, mediator,' but then immediately adds his own individual interpretation which not only is likely to be correct, but which also nullifies and contradicts the previous entry which he copied immediately above. He himself says, ' an honest and truthful witness.' It often occurs that S. Ch. D. brings modifications, extensions and even •corrections to J.'s statements, but at the same time he copies J. far too slavishly and so contradicts himself in the pages of his own dictionary. Whether meanings like ' reliable, straightforward, correct, proper,' etc., have to be attached to CT|3*^J' is as yet uncertain.</p>
+<p>8. In Sk. Sumatiklrti. According to the Sk. dictionaries the primary sense of ; sumati ' is ' benevolence.' In present-day Tibetan 3"£J3C' is rather ' good-natured, kindhearted,' as against *6(*i&#36;5k"fl' ' benevolent.' So the Tib-</p>
+<p>'s I I etan name has to be rendered as Good-nature-fame, or Famous good-nature, the personal name of Tson k'a pa.</p>
+<p>?ji*£T 22- (Not) fallen under the power an(^ c°l°phon. This word seems here hardly to mean ' song, singing tune,' but rather ' melody, melodiousness, sweetness,' etc. This tallies to a certain extent with •Csoma's translation of the title of list LXI (p. 86) of the Mahavyutpatti, ' Names of the 60 sorts (or divisions) of melody or melodious voices (or vocal sound).' I take it that this list refers to what is mentioned here in our text. How these 60 branches of melody are exactly to be understood I have not been able to ascertain. The opinions of P'un Ts'ogs on .the point are as follows. The Buddha's voice had such a variety of (magic ? ) qualities, sixty in number, that they made him understood by all beings, whatever their own languages. The Buddha was in this way simultaneously understood by men, devas, nagas, etc. In proffering this explanation P'un Ts'ogs takes &amp;J&lt;X*qsn" to mean rather ' kind ' than ' branch.' As an alternative he suggests that ^qC&#36;J" is an adjective synonymous with ^C*q ' high ' (as applied to voice or rather tone) [or perhaps long, lengthened ? ] and that then ^qC^T</p>
+<p>* would mean a ' variety' of tones or modulations. I myself am inclined to think that if the Mahavyutpatti list is not referred to, we have here to do with some scholastic scheme of rhetorics, though if so understood the exact value of</p>
+<p>" is n°t clear and certainly not sufficiently defined in the Diets.</p>
+<p>(Cf. s. ch. D. s.v. aq- (P. ioo2a), aq</p>
+<p>, ' a deep voice, a musical tone.' See also ^C'</p>
+<p>-qj^aj' see aqcn* 6. Here ' solitude, Avilderness ' and so= ^*ra5* =</p>
+<p>" ' monastery.' Not associated with any of the meanings connected with ' pasturing.' Cf. S. Ch. D. C^gqrcq|3j" s.v. Qgq|-B</p>
+<p>The famous Galdan monastery was erected on a site called aHqri'cf S'^* See S. Ch. D., The Monasteries of Tibet, J.A.S.B., Vol. I, N.S. (1905), p. 108.</p>
+<p>»^' 52. J. tt^'T adj., and SJ^' adv., 'quick(ly),</p>
+<p>^9 V ^ I</p>
+<p>^A "^3 ^O N5 swift(ly).' In Mil. adj. g^-Hf Desg. g^' and g^'q* (^ " )</p>
+<p>X0 ^0 s^ subst. ' promptness/ and &#36;J^*q* ' swift.' As adv. jj^'q^;</p>
+<p>NB &gt;o or Z' or 3^1* S. Ch. D. 5J^&gt;"^* verb, ' to hurry by, to pass &gt;9 NB on swiftly,' (example S^'SJ^'q* 'time quickly runs away.'</p>
+<p>x3 *^9 [ = tempus fugit]), and adv. quickly. Further adv. cW^X"</p>
+<p>xa &lt;o Some interesting compounds in S. Ch. D. : JI^'SJ' 'a dancing woman,' etc. Note the expression ^"5^^* 'as speedily as possible,' J.</p>
+<p>According to my informants S. Ch. D.'s example ^^T^I^"^"</p>
+<p>N9 S* is not good Tibetan. It should either be sr^]*5^'£J" f or 15*</p>
+<p>* lit. ' time is quick,' or with another meaning also ' the time is near' (i.e. at hand, coming quickly), or again sr^'^a^' q*^*'the quick time.' Time quickly runs away, they saj, should be expressed thus : ST^'^j^'q^'Q^rTTZTm^cn"</p>
+<p>-3 N3 ^3</p>
+<p>Cf. also J , Desg. : SJ^^T<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">15</a></sup> sequence of only, mere, simple.' But g&#36;T has also the meanings : as soon as , simply on (hearing), on the slightest (reproach, etc.) with a more prominent stress on the time element, instantaneousness</p>
+<p>&gt;5. q^" s=qg-q' vb. ' to love,' sbst. ' love, kindness, affection,' etc. Desg. has also a qg" ' acidity.' which is also known to my informants. His q-F'^Q* ' bodyguard of the Dalai Lama ' is held, by one of my informants, to be a mistake for §"5C' (pronounce tsl-dung), the monk -employees of the Tibetan government (and in a narrower sense: the clerical staff, the clerks and secretaries amongst them) as contrasted with the lay-employees of noble birth (not officials in general as with S. Ch. D. 656a, but only those belonging to the nobility) who are called jvC'C^pX* The word g" in the compound is said to be derived from the designation of the Potala palacn where many of the government offices are located, and which is called af'q'^'QJ* the Potala peak, but most commonly, by the people, briefly ¥' the peak. This explanation of tsl-dung as a genera] class of lama government-employees is wider than that given in Waddell's table in his ' Lhassa and its Mysteries,' p. 165. See also "C' ' chief clerk or secretary ' in S. Ch. D. s.v. §"(3* (1013&amp;), the latter being the special name of the former's hat.</p>
+<p>g^q-,24. Equals qgafq^'s-q- (or ; to apply oneself, exert oneself, put one's best energy into something' = 5-1C;"^^'B=v'q' 'to be zealous diligent.' Also ekQJ* 28. Here 'conduct, behaviour' pure and simple. without allusion to the &lt;3&amp;f2J*rQ3^^J" ' religious law. discipline, monastic rules.'</p>
+<p>* 53. Here technically the (thirty-two) characteristic signs or marks of a ' Great Man,' the mahapurusha. Mahavyutpatti (Ed. A. S. B.), LXII1, p. 92. De Harlez, ' Vocabulaire Bouddhique Sanscrit -Chinois,' no 3. Schiefner. ' Triglotte/ no. 3. See de la Vallee Poussin, ' Bouddhisme,' pp. 241 et seq.</p>
+<p>The transition of meaning of the word 3^^&lt;5" in modern Tibetan in such expressions as 3^&lt;-^^'3&lt;5*3*5^' ' a holy lama,' or</p>
+<p>"^' ' a woman of good appearance and virtues ' (S. Ch. D.) should not be overlooked in the interpretation of our passage for its psychological value See also JN£|"</p>
+<p>53. This is a compound substantive of an elliptic nature, and means : ' the [well known 32 primary] characteristics [and the 80] beauties [of</p>
+<p>7 See also S and r 30. SJcEyS" is here hon. of 5J£* 'name,' and the compound, literally ' name grasping,' means ' ambition, thirst for fame, glory,' etc. (D. eerzucht, roemzucht), perhaps even ' vainglory, pride, conceit, egotism,' i.e. the hugging of one's own name and fame.</p>
+<p>-S'^J", 7. To invoke by name, to address a prayer to by name. Applied to both spiritual and human beings. {SOJ'£| (^•5J&lt;3fe'q*:^*q" ' to address the king, speak to the king. direct, appeal to the king/ but always by calling him by his name. ' 0 king help me ' is not a proper example of S^SI* but ' 0, thou, King George, help me ! ' would be one. To spiritual beings their names may be expressed in a paraphrase, metaphor or symbol, but they must be expressed in some way. The prayers to superhuman beings ma}7 be two-fold, either an address containing requests, etc.. or a mere litany of names without any further subject matter attached to them. The one is a recitation of names, the other a direct address by name : the one a litany proper, the other an invocation or prayer.</p>
+<p>19- The form S^'O^P^'q^sI* was paraphrased to me as q;^q'cn"3^clJ' = 5^'5^'^C"= simple future, 'not q'cn"3^clJ' = ^5^'5^'^C" going to seek' (D. niet zullende zoeken).</p>
+<p>(CT) (^-ST Jee<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">16</a></sup><sup id="fnref:p75-2"><a class="footnote-ref" href="#fn:p75-2">17</a></sup> 3^J'£J* and &#36;J" adj. only. S. Ch. I). 3q*£J* vb. ' to make deep, to deepen,' also adj. and sbst. ; further in £J* and 5^* only adj. Note the additional meaning 'dense' (also 3^J&#36;J" 'thickness') in S. Ch. D., not in the two others. My teachers deny that 3q*ZJ* can be a verb ; to deepen,' or ' to make deep.' 3q" must also be understood as ' profound ' (wisdom, teaching, etc.). See S*T3q', also ^JpSI*. also Sl'l' etc.</p>
+<p>see ^Slpl'lf f etc.</p>
+<p>'g' see</p>
+<p>' 55. ='jsjq^'q- or "H ' wide, large.' Desg. also ' ample, abundant.' S. Ch. D. only »}C^'q* Note J. ' * mig van'*, C., W. liberal, generous, bounteous,' but Desg. U^C54*q" ' wide -eyes : envious, covetous, greedy.' In S. Ch. D. UsJC^'q^'IjEir =f^lM^t, ' large- eyes, a handsome woman, name of a Goddess.' Of. also in the same diet. ' beautiful-eyes, a very handsome woman, a nymph's name.' As to J.'s mig-yan, one of my teachers holds with him as against Desg., the other does not know the expression pupils.' With the addition Ej^Sq* ' three,' and also as here without this addition, a very well known appellation of Tson k'a pa and his two pupils (his spiritual sons). It is likely that to the Tibetan mind the expression means something like 'spiritual family (of three),' namely of one father and two sons. See introductory remarks. Free renderings like ' spiritual trio ' or ' teacher triad ' and the like are apt enough for practical purposes. Of an expression like the following</p>
+<p>" ' where have you two, father and son, come from ? ' (But the sentence has also the second meaning ' where do you live ? where is your home ? ').</p>
+<p>In the light of the above, has the note on p. 98 of the J.A.S.B., Vol. II, N.S., no. 4, 1906, in Satis Chandra Vidyabhusana's article on ' the Gyantse rock inscription ' to be rectified ? My informants do not think that the expression is used among the Sakyapas in the sense given in that note.</p>
+<p>r see</p>
+<p>' see y *l ^</p>
+<p>^C'OTS' (•*!') C^fej'^T 26&gt; This expression must here not be understood as ' to follow one's own teaching.' ^C"£J^&lt;S* is here not one compound word. The meaning is : they who themselves follow the teaching, as against the cn35j"^^^"^I* oifoXJ' the others who (also) follow the teaching. See see Q^q|- and</p>
+<p>- see Qq- and</p>
+<p>^T*pgfpwripr see qorsr</p>
+<p>^C-g- see ^51</p>
+<p>5*I'^' see y</p>
+<p>'Sr see</p>
+<p>" 31. ' The high, elevated road/ has a religious connotation, the proper road that leads to heaven after death, the 'narrow' road of Christianity. See below.</p>
+<p>£"£J* 48. The straight road (metaphorically), the road of righteousness, of straightness of mind. Of. S. Ch. D. s.v. JK£*QJ&#36;|" p. 649a. The meaning of this expression and that of ^l^'i^JSJ^"^* m ^ne 31 (see above), are quite different. The other is the highroad (towards heaven), the road of a high standard of moral conduct.</p>
+<p>Q&#36;q-;^,£!* 9- : Steps on the path/ ' degrees of advance,' • steps towards perfection,' is the short title of many mystical writings and especially of one by Tson k'a pa, to which the words may allude here without specially designating it. In this place the meaning does not seem to be a specific work but merely ' (religious) instructions, teaching in general.' The</p>
+<p>' are here, according to my oral information, to be taken as the two halves or divisions of the Kandjur which is commonly divided into 5J^* and §jnf]^J* sutra and tantra (or mantra, or dharanl). In this division the AC* or tantra section is called 5^34* whilst all the rest, properly sub-divided in six divisions, is taken together as £|"^* of which the real Sjk'ST or sutra-division (the 5th in sequence in the Kandjur) is only one. Concerning Tson k'a pa's study of the ' Sutras andTantras ' see S. Ch. D., ' Contributions, etc. on Tibet,' VI, in J.A.S.B., 1882, Vol. LI, Part I, no. 1, p. 53. J.,s.v. qwsj', quotes a qsj&lt;3k"^|*Enft5T ; ' with Urgyan Padma, etc.. the same as mdoi and snags kyi lam, v. mdo extr.' This is seemingly the same as our expression.</p>
+<p>CW33T 42. J. has = *sj5f^'3** ' beings, creatures,' but may not the idea rather be all embodied creatures ;. with the etymological sense still potent in connection with the Buddhist re-incarnation theory ? S. Ch. D. gives a f^TS&amp;'ZTI-S^J' = an~*p^" = ' town, citjr,' which seems rather to point to the meaning ' man ' for t^^'-S^' My informants don't feel quite certain whether to include the five other classes of beings (including animals) amongst the ftJ^'xS'V Du^ are somewhat inclined to interpret the word as £f ' man,' in general.</p>
+<p>j* see JTJ"</p>
+<p>^'^-JI* title, 1. The author writes his poem in a place to the west of a snow-capped mountain, to the east of which the Galdan monastery is situated. See notes on c^qcn*</p>
+<p>' and ^^'^'RS'S'* Which mountain or mountain chain is meant must be left undecided, even if granting that modern cartography could show it if identified. Local tradition, however, would most likely be able to point out a particular mountain.</p>
+<p>' 38. This expression cannot yet be explained with certainty. It may be taken here to mean, literally. ' to send out (distribute, give, put forward) justice, right,' but the exact idiomatic value of the phr ise remains to be determined. It is not in the Diets., and unknown to my informants. We may take the possible values of the expression as three, ' to dispute, argue, contend with words.' This seems the same expression as S. Ch. D.'s p'Z^ncn2^*ag£*£|* 'to hold controversy,' p. 1248. (Perhaps also ' to challenge, to be challenged to dispute.') 2. srOJ&amp;'asjgq'q' 'to be defeated in argument. in dispute, to be silenced in dispute.'</p>
+<p>3. = 'To make observations to, to remonstrate with, to use plain speech to, to speak straight to, to rebuke, to reproach, to tell one the truth.' (Cf the entry in J.'s *k'a kye 6e * to abuse, to menace (p. 976.)') This seems the sense required here and would be a logical development of the primary meaning of the expression : ' to spread out the justice (right) of the case before someone,' i.e. ' to submit the truth about it.'</p>
+<p>S. Ch. D. has s.v. ra*qmqi&#36;J' = n'^C' ' using rough language, controversy, discussion, dispute.' The other Diets, lack this word.</p>
+<p>The above is the result of an exhaustive discussion of the expression with my teachers. Lexicographically (with a view to the entry quoted from S. Oh. D.) the first explanation seems the best, but with reference to the context, the last one deserves preference, and this is the one chosen for the rendering.</p>
+<p>It should be noted that in modern Tibetan there seems to be taking place a shifting of the meaning of sn.nqi^' Instead of as ' right, justice ' it seems to be understood by some modern Tibetans as ' the arguing about right or justice ' as in a court of law, and hence simply as 'dispute, argument, pleading.' Example : ' This is not the place to argue your rights, |Z3^'</p>
+<p>(or *J^V ) C""*" Ht/ to hit out for the right,' the verb meaning ' to do (zS£J' for verb* loquendi) arguing ( ZTVACn^" '</p>
+<p>q*nC'a&lt;?" 38. Literally ' speak-listen,' has two meanings. The first, quoted in J. from Schmidt in the form of (s.v. Q^^s'CJ* pf. and fut. qNqff* is endorsed by my informants, ' to listen to an explanation (also, to a sermon, discourse. etc.) The second is, ' to answer upon hearing,' i.e. to answer (in invective, hotly, in remonstrance or dispute) upon hearing (reproaches or unpleasant words).' If a mother chides her son for some fault, he may. instead of taking the rebuke in humility, try to argue or to be impudent in return. The mother then may say</p>
+<p>" ' Don't argue, dispute, bandy words with (don't be impudent to, "no words with me!") your mother. but ( (3 ZT'OJ^J" ' rather, on the contrary, instead of this ' ) listen to me.' The expression may be rendered as ' to flare up in answer (to a reproach), to retort angrily (after admonition). to snap, yap back.'</p>
+<p>* 41. 'Friend' and, as J. has it, abbr. for</p>
+<p>= virtue-friend.</p>
+<p>Here interpreted by my informants as ' true, genuine priests or monks, monks who come up to the mark, worthy of the name,' but not technically as ' spiritual adviser' as J. has it. Desg. s.v. q^ictevj* quotes only a form with SteS* and gives it the meaning ' doctor, a lamaistic title.' Under ^]^3T however, he has q^^'cn^:* • ad scientiam adjuvans. monastic dignity, teacher.' S. Ch. D. adds &lt; pious or holy friend, spiritual friend or adviser.' Compare also J. for the semi-homo-</p>
+<p>*rr see a&amp;ISJ&amp;]V3C' and</p>
+<p>JZ* 54. Here ' speech ' in general, not ' a speech,' a slight extension of J.'s meanings, unless his use of the definite article in ' the speech' is a lapsus. The diets, differ slightly and need co-ordination in details. About the meaning there can be no doubt as the word is here used in the series (hon.)</p>
+<p>for speech and mind, the so-called ' three doors.'</p>
+<p>see 5jcn^*5j'</p>
+<p>ZTJ^JC*^' 10. Here is the sense of ' to preach, to explain, to give an 'exposition of, to expatiate on, to exhibit, to lecture</p>
+<p>' 12. Inconceivable, unthinkable, unimaginable, not to be grasped by or in thought, beyond comprehension; realisation.</p>
+<p>^SW^'S^'q^^ST-Bc 4. The repetition of the verb softens the meaning into ' quietly thinking ' or from<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">18</a></sup></p>
+<p><em>Scan pages 12–82 of the <a href="https://archive.org/details/minortibetantext01maneuoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p15-1">
+<p>ii 5</p>
+<p>in o</p>
+<p>IV 13</p>
+<p>1. 2 B ? *T ; 1. 5 B «* ; 1. 7 A 1 and 2 q*' ; 1. 7 B C* ; 1. 10 vi 21 ^-qara^-q^-oq-^-jc:- [Skt.] III vil 25 VIII 29 1. 16 A 1 and 2 both t«r. Text from B ; 1. 16 B closes the line with a ^ instead of [Skt.] ; 1. 17 B M.- ; 1. 18 B «' ; 1. 19 B W; 1. 20 A 2 q*- ; 1. 22 B P«' ; 1. 24 A 1 and 2 ^ ; 1. 24 B 1. 26 B^' ; 1. 29 B ^ ; 1. 29 A 2 S}^.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>\: 1. 45 A 1 and B 5- ; ]. 45 B ^ ; 1. 46 last four words in B&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>the article q* means the same as plural [Skt.] &lt;£J&#36;]" B. In 44,</p>
+<p>[Skt.] I" ' egotism, selfishness.' is substituted for d&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>that which has been produced in the soul.' ' the (completed) productions of the soul' ; with CC" = ^'ith : ' with thoughts of, assuming, observing an attitude of, with a mental attitude of or disposition to).&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>sincere, orderly.' In the sentence&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>"} ' a closet.' J. has the latter expression as ' a hermitage/&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>it is surely, truly so.' A has C^J* for C&#36;J" in B.</p>
+<p>'indeed, truly, really, forsooth.' Compare also&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>23- ' To follov: to keep to the teaching; to be or remain true, faithful to the teaching, to hold fast to it, to stick to it.' See also&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>I °i &#36;]"*£}" as ' to teach, to preach the true knowledge.' Though he later on sided with the explanation adopted above, the opinion should be recorded, but it should be added that a second in-</p>
+<p>formant rejected this view of the first one.</p>
+<p>Attention should be drawn to the meaning of ^!£"^Z71" ' the soul ' (with spellings jr' and s. J.). Also the curious expression 'to be indifferent ' SIWC^" S. Ch. D.; and fpC'^^lj"^"*!' Bel1- These ex-</p>
+<p>pressions not in Desg.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>rather run ' as a song of yearning for the higher life ' (cf . the G.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>Weltschmerz ').</p>
+<p>see&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-3">
+<p>37. Steps, measures, to subdue or tame, etc.&#160;<a class="footnote-backref" href="#fnref:p59-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-4">
+<p>to take such measures.&#160;<a class="footnote-backref" href="#fnref:p59-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>' he is doing well, is well-to-do, thriving.'&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>see g^' ^' Here : ' after only, as a result of only, in con-&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>see</p>
+<p>see</p>
+<p>3q* 10; 55. aq'=3q*q* J. vb., adj., subst. and adv.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-2">
+<p>to be deep, deep, deeply, depth ' ; adj. 3q'q* and £]' Desg. see see ^3^^' ( [Skt.] 8, 15, 16, 18. ' Father (and) sons,' or, as Csoma already has it in his Grammar, p. 28, ' teacher and&#160;<a class="footnote-backref" href="#fnref:p75-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>to think,' into ' to muse, to ponder ', etc.</p>
+<p>see&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="prefatory-note.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Prefatory Note">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Prefatory Note
+</div>
+</div>
+</a>
+<a href="additional-notes.html" class="md-footer__link md-footer__link--next" aria-label="Next: Additional Notes">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Additional Notes
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

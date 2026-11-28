@@ -1,0 +1,1297 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-kalasankalita-text/appendix.html">
+<link rel="prev" href="second-memoir.html">
+<link rel="next" href="third-memoir.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Kala Sankalita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kala-sankalita.html" class="md-nav__link">
+<span class="md-ellipsis">
+KALA SANKALITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="third-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fragments.html" class="md-nav__link">
+<span class="md-ellipsis">
+FRAGMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary-and-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY AND INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomical-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASTRONOMICAL TABLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-chronological-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN CHRONOLOGICAL TABLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix">APPENDIX<a class="headerlink" href="#appendix" title="Permanent link">&para;</a></h1>
+<h2 id="appendix_1">APPENDIX<a class="headerlink" href="#appendix_1" title="Permanent link">&para;</a></h2>
+<p>KEY Te THE SIDDHANTA CHANDRA MANA</p>
+<p>A COMMENTARY</p>
+<p>VAVILA LA CUCHINNA’S RULES AND TABLES yon comrm'mc Tm: TELLINGA KALENDAR.<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">1</a></sup> 1‘1": following Commentary on Vavilaln Cuchinnu‘s Rules and Tables, is inserted here, rather as a Tract extremely remarkable, both for the singularity of the topics which it investigates, and for the ingenuity displayed in expounding them, than as an instrument which is likely to to the main object of these Memoirs.</p>
+<p>Such documents should be kept on prove serviceable record, although they be seldom referred to ; because they may lead into unexpected discoveries, and teach better than any series of precepts, how to unravel the manner of reasoning of a people who have frequently found their way to truth by paths widely different from those usually followed by European philosophers. It may be said of this Tract, that presented by itself, it would throw but little light on the theories of Hindu Astronomy.</p>
+<p>The contrivauce of an arbitrary Index for using the Tables of the Planets, and other Elements, is in particular, calculated to throw a veil over the problems to scholiast who be resolved, which nothing short of the penetration and perseverance of the undertook the trying task of exploring them could ever have removed. But I trust that those who have perused the two first Memoirs of the Kala San/calita, will find no difficulty in tracing back the rules contained in the following pages to their legitimate source.</p>
+<p>scour"</p>
+<p>ester</p>
+<p>(171)</p>
+<p>RULES ssn TABLES For computing tkeprincip al articles of the Hindu Lani—solar. Kalehdarfor the lllcridian of Lanca reducible to any other lllcridion, communicated to A. Scorr, Esq. by Jose“ BARCIRJOJEY of the. Village of Satia-ccram mar Chicacole, in thcycar 1797.01</p>
+<p>PART 1- ON the last day of the Tellinga year which ended on the 28th March 1797 at noon, 4393 years of the Cali yug expired, and also 1719 years of the amt of Salivahaua: the Epoch from which the computations commence is the end of the 1220th year of the {era of Salivahaus, or</p>
+<p>29°C]; 499 years before the commencement of the present Tellinga year. 2. To find the number of days elapsed from the given</p>
+<p>Epoch to the beginning of the Telling!</p>
+<p>Abarpsna from yea: answering to the 28th March~l797 at noon.</p>
+<p>499</p>
+<p>5938</p>
+<p>5988</p>
+<p>617%</p>
+<p>6988</p>
+<p>6074</p>
+<p>6178</p>
+<p>185160</p>
+<p>304</p>
+<p>33)6039(184</p>
+<p>703)l85461(261</p>
+<p>73)'30"29(86</p>
+<p>18 1783‘</p>
+<p>(5020</p>
+<p>607:!</p>
+<p>676</p>
+<p>135l60</p>
+<p>185160</p>
+<p>7)l8“2263(‘26037</p>
+<p>261</p>
+<p>2897</p>
+<p>181259</p>
+<p>182263</p>
+<p>185421,</p>
+<p>01)195431(2807</p>
+<p>185408 It appelred on consideration, that the nomher6172 found by the-3d operation, is that of the (°) The first part of this Tract refers to the XXXVIlIth, XXXles, XLth, and XLlst Tables. Lunar month! contained in 499 years; and that the number 182263 found by the 6th operation,is that of the number of days in the same period of years.</p>
+<p>The day: divided by 7 lhcw that ‘26037 weeks had elapsed and (our days over, and as the Epoch was on a Friday, the last day of the last</p>
+<p>From a consideration of the operations, I find that 385 years Tellinga year fell on a Tuesday. answer to 4762 Lunations, and that 7552</p>
+<p>Lunations answer to ‘1‘230l5 natural days, without a</p>
+<p>By combining these, it is found that 2907590 years answer exactly to remainder in either case. 3596262} mean Lunations, and also exactly to 1061997430 natural days. It follows that one Zodiaeal revolution of the Sun contains 12.368331? mean Lunations ; that Ratio of the \~Qun's n vnluti Zodiac-'1] a mean year or Zodiacal revolution of the Sun contains 3652588563 days, that is 365“ 15z 31' on tome-1|) Luuution in the same.</p>
+<p>18 as Europeans reckon; that one mum 52" 96 as the Indians reckon, or</p>
+<p>36.5" 6" lit’ 45'</p>
+<p>29“ 31' 50" 6.99, or 29' 12’I 44' 2.79 ; and that Lunation contains 29.530587!) days, that is one mean Zodiacal revolution of the Moon contains 27.3216747 days, that is 27‘ 19' 18' 1.66 or 27“ 7h 43’ 12" 66". A Tidhi or the 30th part of‘ a‘Lunation is one "19th equal to 0.9848529 ot' a day, orto Tidhi: or- Luni-solar so that 64 mean Tidhis are nearly equal</p>
+<p>It also appears that 34 59!“? 40" 23, to 03 days. mean Lunations or Lunar monthsare nearly equal to 33Solar months or 12th parts of the Sun’s the last 'l‘ellinga year ended 28th March 1797 N. S. or 17th revolution in the Zodiac. Since March 0. S.,a.t noon, and. since 182263 days had elapsed from the Epoch to the end of- last year, it follows that the Epoch answers to Friday the 14th March 1298; for 182263 days make 499 Julian years, including 125 Biasextiles, and 3 days over. 3. To find the mean time of the first Tidhi l’adyami’s beginning, or in other words the mean Prathama the l-‘nr or l’ndyami Tidhi. time of new Moon. This is only a continuation or the computation at the beginning of the last article; by that the day of theme}; Moon was found, but this serves for finding the time of the day.</p>
+<p>The remainder left in the 4th operation of the</p>
+<p>676 last article ls first reduced to sexageslmal parts, andjoined to the remainder left in the 5th opera. 708)-10560(57</p>
+<p>40350</p>
+<p>-tion, of which it makes a part; as the quotient of</p>
+<p>)me-(at</p>
+<p>204</p>
+<p>2176 the 5th operation is however subtractive in the 6th,</p>
+<p>“934007 its remainder including the fractional part, is first</p>
+<p>12036 j‘fixlmz;</p>
+<p>- subtracted from its divisor 64, and then the dif</p>
+<p>2752 ference reduced to Sexagt’iimnl fractions of'a day.</p>
+<p>12240 17</p>
+<p>‘ The result shows, that the time of the mean new</p>
+<p>204</p>
+<p>Noon at the original Meridian, was the 27th March</p>
+<p>)Qit'sk-n</p>
+<p>3008 at 34‘ 43' 47“ after noon. so)75(o*</p>
+<p>Ditl'erence of Meri</p>
+<p>The method here used for finding the allowance to be made for the diti'errnce dians. )45°°(55 4480 of Merldran, IS equivalent to this proportion. As the circumference of the Parallel of Latitude or 4800 yojanas, is to a day or 60’, so is 75 yojanas which we are to the Eastward of the original Meridian, to 56' 15". )lewous 1200</p>
+<p>The time of mean new Moon is therefore considered to have happened at</p>
+<p>'l‘i'n" of new Moon sought.</p>
+<p>the place where we now are, at 35‘ 40' 2' after noon of the 27th March. N. B.--It was often long before I could discover the objects which the following operations aimed at, and indeed I had gone thro‘ the whole method and seen to what purposes the computed numbers were applied, before I could form any conjecture about what was intended. 4. To find the number of mean Zotlincsl revolutions of the Moon from the given Epoch to the</p>
+<p>For the mean diucal revolulious</p>
+<p>Moon from beginning of the Telling: year answering to the 23th March;</p>
+<p>of the the Epoch.</p>
+<p>182233</p>
+<p>182263,</p>
+<p>1803 353‘ l37</p>
+<p>2l 16'</p>
+<p>1822630</p>
+<p>182100</p>
+<p>1801l7 woo +</p>
+<p>85)]82169(2146 l32ll)182513()(137</p>
+<p>27)180l16(6670'</p>
+<p>1814128</p>
+<p>182410</p>
+<p>180090</p>
+<p>11002 The number 189.263 is that of the natural days from the Epoch to the beginning of the present year, and when it had been discovered that the number 180116 in the 3d operation was Narshatras, it was easy to find that the Moon is supposed to describe 55-5213 Nacshatras in 562870 days exactly. The mean time of the Moon’s describing one Nacshatrais therefore 1".0119139 or 1‘ 0‘ 42' 53° 3 As 81 Nacshatras answer nearly to 85 days, it follows that it‘ too small Arc expressed in Nanci-she..</p>
+<p>its 84th part, we have the time in which that Arc will be' trns and sexagesimal parts, he added described, by the Moon, expressed in days and sexagesimal parts. Having also discovered that the quotient 6670 in the 3d operation is that Of the Zfldiflcal revolutions, it is easy to see that the Moon is supposed to complete exactly 556243 Zodiacal revo lutions invl5197490 days ; one Zod'lcal revolution of the MOM is therefore equal to 27.321671th days, thatis 27‘ 19' 18' 1’ 62, or 27' 7h 43' 1‘2' 65.</p>
+<p>(174) FMS"! 5. To find the Moon’s mean place in the Zodiac at the beginning of the year. mean p are In The computations in the last article shewed that the Moon had completed 6670 Revolution! Zodiac at the be- ‘inning ofthe year.</p>
+<p>The remainders and almost 26 Nacshatras over.</p>
+<p>those operations, are here reduced to left in lexagesirnal fractions.</p>
+<p>If the second divisor had been 85, as in the</p>
+<p>11002</p>
+<p>49 so 34 lost article, the quotient would have been</p>
+<p>803589“: 132406601’9HQ sex-igesimal fractions of n Sacshatra , but by</p>
+<p>618956</p>
+<p>3523 dividing by 84 instead of 85, and thereby in</p>
+<p>11164 creasing the quotient, one 84th part, it follows from what was before remarked, that instead of</p>
+<p>Jggggoguo the fraction of a Nacshatra, we get the time in</p>
+<p>Egg/(3‘44</p>
+<p>7640 which it</p>
+<p>IS described.</p>
+<p>this quotient it shew; that in 42' 44' 10' the lubtractire,</p>
+<p>Moon will complete the 26th Nncshatra at the</p>
+<p>)458400(34</p>
+<p>)S7-t(l0</p>
+<p>450296</p>
+<p>840 original Mendlan, and adding<sup id="fnref:p220-1"><a class="footnote-ref" href="#fn:p220-1">2</a></sup><sup id="fnref:p220-2"><a class="footnote-ref" href="#fn:p220-2">3</a></sup></p>
+<p>175</p>
+<p>The quotient 3 55 32 is properly subtractive from 2 the remainder in the second operation in the last article, but the complement of the 1238)4860(3 3714 whole to the former divisor 16 is here taken,</p>
+<p>13)s43(49 1146 because it is not the time since the 24th Yoga.</p>
+<p>ended that is required, but the time until the )68700(55</p>
+<p>68090 end of the 25th Yoga.</p>
+<p>The dividing by 17</p>
+<p>)055(ss</p>
+<p>670 instead of 16 gives the return] quotient 49‘ 38'</p>
+<p>046</p>
+<p>)40200(32</p>
+<p>33' in time, to which adding 59' 15‘ on account</p>
+<p>39510 of Meridian distance, we get</p>
+<p>50‘ 34' 48" for</p>
+<p>)572(3:</p>
+<p>561 the mean time of the end of the</p>
+<p>25th Yoga after noon. 8. To find the number of Anomalistic revolutions of the Moon from the Epoch</p>
+<p>For the number of to the</p>
+<p>Anumalislic revolu_</p>
+<p>Moon tiuns of the beginning of the present'l‘t-liinga year.</p>
+<p>from the Epoch.</p>
+<p>The number 185160 on which this computation is 185160</p>
+<p>555480</p>
+<p>145 founded, appears to be that of the Tidhis elapsed from</p>
+<p>555626 the Epoch to the beginning of the year (art. 2, no. 4), 555150</p>
+<p>014 4_ and having found out that the quotient 6615 must be 8784)5560§l(146</p>
+<p>8155567' 6615 that of the Anomalistic revolutions of the Moon,</p>
+<p>{55,5062}</p>
+<p>552401 follows that 105952 Tidhis are equal to 3785 Ano</p>
+<p>36 3O</p>
+<p>One Anomalistic revolution of the Moon is therefore equal to 27.9926024 malistic revolutions. Tidhis, or 27.554600 natural days, that is 27‘ 33‘ 16'</p>
+<p>3" 62 or 827' 13“ 18’ 37' 55'.</p>
+<p>For the Moon’smean 9. To find the Moon’s mean Anomaly, eXpressed in terms adapted to the Index of the Tidhi</p>
+<p>Anomaly in trrml of thrlndcs n‘the 'l idhi Table, for the mean time of new Moon.</p>
+<p>Table XXV“</p>
+<p>The first remainder in the last computation is multiplied by 80, but the</p>
+<p>3630</p>
+<p>The quotient thus found lfollowing fractions are sexagesimal parts of it. 8784)QQO400(76 isjoined to the second remainder in the last computation, and gives 15</p>
+<p>287584</p>
+<p>76 44 for the Index required.</p>
+<p>2816</p>
+<p>Each unit in the first term of this Index is the 84th part of one Ano</p>
+<p>Index of Tnhlfil for the Moon’s mean malistic revolution of the Moon,or 328th of anatural day. Each unit ofthe</p>
+<p>Anomaly 15 26 44.</p>
+<p>)168960(44</p>
+<p>106496 second term being one 80th part of the first, is .04] ot' a natural day, or</p>
+<p>2464</p>
+<p>.246 of a guddia. To reduce guddiss to the 240th part of a guddia, multiply</p>
+<p>4X15</p>
+<p>Thus if 15' be given, then 4X15 X .by 4, and to the product add its 60th part.</p>
+<p>The reason of this remark will appear hereafter. and 61 : is to 15 :: as 1: to 216 nearly.</p>
+<p>(176) For the number of</p>
+<p>10. To find the number of Anomalistic revolutions of the Sun from the Epoch to the beginning mean</p>
+<p>Annmnlistic revolutions of the</p>
+<p>1 of this year. Sun from the Epoch.</p>
+<p>From this computation I find that 5719</p>
+<p>185l60</p>
+<p>185l60</p>
+<p>1900 +</p>
+<p>Anomalistic revolutions of the Sun are</p>
+<p>572318706062</p>
+<p>185123 to 212212) Tidhis, so supposed equal</p>
+<p>183010 revolution must be that one Anomalistic</p>
+<p>370132336499</p>
+<p>371.0013714 Tidhis or 3653597939 natu</p>
+<p>4020 rid days; that is 365‘ 15' 31' 39' 46 or</p>
+<p>555“ 6" 12' 39' 78'. For the Sun‘s mean</p>
+<p>11. To find the Sun’s mean Anomaly for the mean time of new Moon “pressed in terms Anomaly fur the. mean time of new adapted to the Index of the Solar Table. Mom:</p>
+<p>in terms the Index.</p>
+<p>The quotient is subtracted from the second remainder in the last com</p>
+<p>4020</p>
+<p>5720W1~OQUX putatiou, and leaves 90 2 59 for the Index required. Index of the Solar Table XL ,90 2 59.</p>
+<p>40040</p>
+<p>Each unit in the first term Of this Index being the 37lst part of one</p>
+<p>1620</p>
+<p>Anomalistic revolution of the Sun, or .9815 ot'a natural day; each unit</p>
+<p>To reduce of the second term will he .09845 of: day or 5.907 guddiu,</p>
+<p>)96000;</p>
+<p>guddias to the scruples of time expressed by the sccoml term of the Index,</p>
+<p>8880 divide by 6, and to the quotient add its 60th part.</p>
+<p>Thus if 13‘ be given,</p>
+<p>= 305,,and 18is to 3.05 as 5.902 to I nearly, then 7? x</p>
+<p>GXGO To find the Index to</p>
+<p>12. To find the Index to the Nacshatra Table for the mean time of the Moon’s completing the the Nac-hntra Table XXXVI“?</p>
+<p>26~th Nacshatra.</p>
+<p>From the time of the</p>
+<p>Moon's completing the gum</p>
+<p>18(0 62 20</p>
+<p>26th Nacshatra (5) sub.</p>
+<p>2:31 tract the mean time of new Moon (3)</p>
+<p>which shows the farmer to be</p>
+<p>85 0' 93p later than the latter.</p>
+<p>Multiply this ditl'erence by 4 and to the product add its 60th part (9), which gives 3?. 31 nearly for the increase answering to that time.</p>
+<p>To the Index of the Tidhi Table for the mean time of new Moon (9‘, add the increase thus found, and it gives the Index of the Tidhi Table for the time of the Moon‘s completing the 26th</p>
+<p>Nacshatra 16</p>
+<p>The Index of the Tidhi 'l'able being exPrcssed in 81th parts of the circumference of a. Circle, and the Index to the Nacshatra Table being expressed in 80th parts of the same, the Index of the</p>
+<p>(177) former must be diminished four 84th parts, or one 21st part, in order to adapt it to the latter Table.</p>
+<p>1M"th ymhh This correction being made, gives 15 46</p>
+<p>{)3 for the Index to the Nacshatra Table at the given tra Table if: 46 58. time.</p>
+<p>“I: 1,90“ {ugkxxxu 13. To find the Index to the Yoga Table for the mean time of the end of the 25th Yoga, or for f dth</p>
+<p>Lilrv of 60; 34v 48p after noon (7).</p>
+<p>17 91:5.</p>
+<p>Thiscomputationisthe same</p>
+<p>3l50 m principle With the last, only</p>
+<p>42 x</p>
+<p>‘3“) 31 so that as the Index tothe Tidhi'</p>
+<p>Table is expressed</p>
+<p>84th‘ parts of the circumference, and the Index to the Yoga' Table in 86th parts of the same, the Index of the former must be augmented two 84th parts, or one 42d part, in order to adapt it to the latter Table. \~14; The four Tables made use of in this method, are next to be considered.</p>
+<p>Table xxxv“ The XXXVII th, or Tidhi Table, ansu‘ers to an Anomalistic revolution of the Moon, and as its Index increases to 84, each unit thereof is nearly one third of e. Tidhi, there being 27.99526 Tidhis in un Anomalistic revolution (8). For each Tidhi, therefore, the Index to this Table must be increased 3 0 4. The firstcolumn after the. Indexseems to be that of the Moon’s Equation converted into time by the following proportion, viz. as the Moon‘s true diurnal motion minus the Sun’s mean diurnal motion, is to the Moon's Equation expressed in degrees, &amp;c. so is 60; or a natural day to</p>
+<p>The last column seems to be that of the true diurnal motion‘ the Equation inserted in the Table. of the Moon minus the mean diurnal motion of the Sun expressed in degrees, kc. The XXXYUI, or Nacshatra Table, answers also to an Anomalislic revolution of the Moon,</p>
+<p>Table IXXYTB and asits Index increases to 80, each unit thereof, is nearly one third ofthe time in which the Moon</p>
+<p>Ilence, as an Anomalistic revolution or 9.7‘ 55 44 (8), is to 80, so is the describes a Nacshatra. time of describing a Nacshstra or 1‘.0119l (4) to 2.9379 or 2 75 ,‘Z, the increase of the Index of</p>
+<p>The other column seems to be that of the Moon’s this Table answering to one mean Nacshatra. Equation converted into time by this proportion, viz. as the Moon‘s true diurnal motion, is to her Equation evprcssed in degrees, so is 60:, to the Equation inserted in this column. The XXXIXM Yoga Table, answersst'tll to an Anomalistic revolution of the Moon, and as its</p>
+<p>Table XXXJL Index increases to 86, each unit thereof answers to one third nearly of the time of a mean Yoga. Hence 27” 55 46, is to~86, as the time oh: Yoga, or .94149 (6), to 2.9385 or 2 75 4, the increase of the Index for one Yoga. The first column after the_Index seems (to be that of the Moon's Equation</p>
+<p>' 173 converted into time, by the following proportion, viz. as the Moon's true. diurnal motion plus the mean diurnal motion of the Sun, is to the Moon’s Equation expressed in degrees, &amp;c., so is 60: to the Equation inserted. The last column appears to be that of the true diurnal motion of the Moon plus the mean diurnal motion of the Sun. Tnblc XL</p>
+<p>The XI. st, or Solar Table, answers to an Anomalistic‘ revolution of the Sun, and as it increases to 37l, each unit thereof answers nearly to one Tidhi. The first column after the Index seems to be that of the Sun’s Equation expressed in degrees, &amp;c. (in the original it was expressed in seconds), but by the mannerin which it is used, the Sun‘s Anomaly seems to be reckoned from the Perigee and not the Apogee.</p>
+<p>The last column is that of the semi,diurnal Arcs expressed in time. For the true time of</p>
+<p>15. To find the true time of new Moon, or of the beginning of the first Tidhi Padyami. new Moul</p>
+<p>Refer to the Tidhi Table with the Indexbeforefound (9), and take out the cones</p>
+<p>23g 49'</p>
+<p>ponding numbers, with the proportional parts.</p>
+<p>s 235 4ov(s as</p>
+<p>The Lunar Equation being additive, the Index to the Solar Table before found</p>
+<p>(1 1) requires an augmentation proportioned thereto. Divide therefore the Lunar</p>
+<p>Equation by 6, and to the quotient add its 60th part, which gives the cor rection to be added to the Index to the Solar Table before found.</p>
+<p>Vith the-Index thus corrected, refer to the Solar Table, and take out the corres.</p>
+<p>2' 10' 23'</p>
+<p>pending numbers from both columns.</p>
+<p>14; 44v</p>
+<p>_710)7823(l1</p>
+<p>Divide the Sun’s Equation expressed in seconds, by the number taken out of the</p>
+<p>7810 last column of the Tidhi Table expressed in minutes, (they are so inserted in the original Tables) and the quotient is guddias and viguddias of time.</p>
+<p>In other</p>
+<p>)7800 words, say, as the Moon’s diurnal motion from the Sun, is to 60;, so is the Arc expressed by the Sun's Equation, to the time in which it will be described.</p>
+<p>To the mean time of new _Moon (3), add the Lunar Equation, and also the Solar</p>
+<p>358 40'</p>
+<p>Equation reduced to time, and the sum shows the true time of new Moon to</p>
+<p>1—70—36fall on the 28th March at 10; 30' after noon, and by adding the semi-diurnal</p>
+<p>Arc, that it fell on the 28th March at 21: 14" after Sun rise.</p>
+<p>16. To find the true time of the end of the 26th Nacshatra, or the beginning of the 27gb For the true time of the end of the 26th named Revati. Nacshatrn.</p>
+<p>(15 4o</p>
+<p>Refer to the Nacshatra Table with the Index before found (IQ), and take out the corresponding Equation.</p>
+<p>(179)</p>
+<p>To the mean time add this Equation, and also the semi-diurnal Arc, which sher that the 27th Nacshatra began on the 28th March at 5: 49v after noon, or at</p>
+<p>20s 83' after Sun rise. 17. To find the true time of the end of the 25th Yoga, or beginning of the 26th named Indra</p>
+<p>For the true time of the end of the 2511s</p>
+<p>Refer to the Yoga Table with the Index before found (13), and take out the</p>
+<p>Yoga.</p>
+<p>corresponding number including the proportional parts. 50: 31v 43p</p>
+<p>The Index to the Solar Table is here not only to be augmented on account of the Lunar Equation, but also on account of the difference between the 653741 46(5 57 mean time of new Moon (3) and the mean time of the Yoga, or for 35542'</p>
+<p>in all; and the correction found by article 11 is to be addedin the present instance, to the Index to the Solar Table before found.</p>
+<p>Refer to the Solar Table with the Index thus corrected, and takeout the corres ponding Equation.</p>
+<p>Divide the Sun’s Equation chprcssed in seconds, by the last number taken Out of the Yoga Table espressetl in minutes, as in article 15th; or say, the )18606C22 sum of the diurnal motions of the Sun and Moon, is to 605, 50 Is the hun's 18370</p>
+<p>Equation to the time corresponding. 230</p>
+<p>To the mean time of the Yoga (7), add the Lunar Equation, and from the sum</p>
+<p>Add also the semi-diurnal subtract the time ansvvering to the Solar Equation.</p>
+<p>Are, and the result shews that the 96th Yoga began on the 28th March at</p>
+<p>15 59" after noon, or at 16: 43' after Sun rise. 13. To find the Curna for the beginning of the year.</p>
+<p>For the</p>
+<p>Caron Thirty Tidhis having elapsed since the preceding new Moon, multiply this number the beginning of the year. by 2, because a Carna is half a Tidhi; and subtract one from the product, because the first Curna begins in the middle of the first Tidhi. As 59 Carnas have passed since the series beg“, di'ide this number by 7, and the quotient 8 shews that so many DEE-f8 complete series of the seven ordinary Carnas have passed, and the remainder, that three of the four extraordinary Carnas are also past. The last of the eleven Caruas, or</p>
+<p>(180)</p>
+<p>the fourth extraordinary Cam: begins with the first Tidhi, or at 21‘ 14' after Sun rise on the 28th</p>
+<p>March, as already found (15).</p>
+<p>19. To find the mean time of the beginning of the 2d Tidhi, 28th Nacshatra and 27th Yoga; For the mean time of the beginning of the 24 Tidhi.</p>
+<p>or end of the 1st Tidhi, 27th Nlcshatrn and 25th Yoga.</p>
+<p>Yoga.</p>
+<p>Tidhi.</p>
+<p>Nacshntrn.</p>
+<p>522</p>
+<p>410</p>
+<p>This is simply to add the mean time of one Tidhi, one Nacshatrn and one Yoga (‘2, 4 and 6)</p>
+<p>to the mean time of the beginning of the last Tidhi, Naclhntro. and Yoga (3, 5 and 7).</p>
+<p>20. To find the [ndices of the Tirlhi, Solar, Nacshatra and Yoga. Tables, for the time of the For the Indices of T'dh', NZMJMLM 1102';</p>
+<p>beginning of the 2d Trdln, 28th Nacslmtra and 27th Yoga. Tam".</p>
+<p>Nnuhntra.</p>
+<p>Yoga.</p>
+<p>Tirlhi.</p>
+<p>Solar.</p>
+<p>To the Indices before found (9, ll, 12 and 1'8) add the increase of each respectively, for one</p>
+<p>Tidhi, one Nncshatra, and one Yoga (1 l).</p>
+<p>21. To find the true time of the beginning of the 2d Tidhi. Forthetrue time of the beginning of the 2d Tidhi.</p>
+<p>6f“ 47(4</p>
+<p>(18 76 48)</p>
+<p>7 ll)</p>
+<p>725)78‘27"(10</p>
+<p>24 48</p>
+<p>7250</p>
+<p>577</p>
+<p>4 12</p>
+<p>2' 10’ 27"</p>
+<p>2 59</p>
+<p>)31623(48</p>
+<p>1— 25</p>
+<p>4 12</p>
+<p>34390</p>
+<p>7 11</p>
+<p>The 26 Tidhi begins therefore on the 29th March or lst day of the Tellinga year, at 10: 13v liter noon or 25; 2" after Sun rise.</p>
+<p>22. To fintl the true time when the 28th Nacshatrn begins. For the true time when the 98th Had. nhatm begins.</p>
+<p>It begins therefore on the 29th March at 7;: 22' after noon or QQ; 6v after‘Sun rise.</p>
+<p>(181) 23. To find the true time when the 27th Yoga beginl.</p>
+<p>For true time the</p>
+<p>“hen the 21th Yoga begins.</p>
+<p>850)78%Z7‘(9</p>
+<p>7050</p>
+<p>177</p>
+<p>)10620(12</p>
+<p>6)33</p>
+<p>28(5</p>
+<p>10%00</p>
+<p>420</p>
+<p>5 4‘2 The 27th Yoga begins therefore, on the 29th March at 13‘ 58' after Sun rise.‘ 24. To find the Carna. A Game being half a Tidhi, the computation of the former difl‘crs in nothing from the com.</p>
+<p>For the Came. putution of the latter ; only that instead of advancing by a. mean Tidhi at a time, as in art. 19, no. 1, we must only advance by half a mean Tidhi ata time. In the present instance, it need only be observed that the 2d Carna begins with the 2d Tidhi. 25. To find the Wurj um next after the new Moon.</p>
+<p>From the time when the 28th Nacshatra'begins (22),.</p>
+<p>subtract the time when the 27th begins (16), and the diti'erence 1‘ 1‘ 33' is the time in which the Moon (it?</p>
+<p>eribes the 27th Nacshatra: then say, as 1" or 60', is to the time of the Moon’s describing 60)30</p>
+<p>30(30 4d so is 30' the</p>
+<p>Drove. of' the 27th Nncshalra to the time ofthe Moon’s describing that Arc, viz. 30‘ 46". To the time thus found, add the time of the Moon’s entering the 27th Nacshatrn ; which shows that the Wurjum began 51' 19' after Sun rise, and subtracting double the semi-diurnal Arc, that it began 21' 51' after Sun let.</p>
+<p>The Thy-'1th 4 ~11}. 'the 'lhyajum or continuance of tug WurJum, is reckoned to be 4 of tune.</p>
+<p>dim of “we.</p>
+<p>3ft atamiit</p>
+<p>PART II.</p>
+<p>Jilfzrzlonof computingthc mean andtrue places of the Planets in the zodiac, by means qf Astronomical Tables.</p>
+<p>1- ‘No Tables are made use of in the Snrriah Siddhantl, but modern Astronomers often make use of Tables, and asl have been told that Vavllala chhinna‘s Tables agree very well with the</p>
+<p>Rules given in the Surriah Siddhnnta, I shell insert them here, according to the copy which I obtained.</p>
+<p>It has already been observed, that those who use these Tables commence-their computations of Vavilalfl. Iipneh (Tnvliinnn‘s ltulcl from noon of the last day of the 4399th year of the Cali yug, for which Epoch, Va'vilala has and 'lnbles.</p>
+<p>givpn the Drums or mean places of the Planets, and their higher Apsides.(*)</p>
+<p>I have no doubt that he gave the places of the ascending Nodes for the same time, but as I did not obtain 'ihll informntion from rny Instructor, I endeavoured to supply it‘ otherwise.</p>
+<p>Indeed the person from whom I procured a copy, did not know the use of-the last column of the Tables for the Annual</p>
+<p>Equations of the-Planets, which I found to be the Chila Cairns, and necessary, (according to the</p>
+<p>.method taught in the Surriah Siddhanta,) for finding the Latitudes of the Planets.</p>
+<p>2. Druras or mean places of the Planets, their Apsider)_ai|d hi'odes, for noon ot' the last do;</p>
+<p>of the 4399th year of the Cali yug.</p>
+<p>M03" Pia".</p>
+<p>Planets.</p>
+<p>Apsis.</p>
+<p>Node. Mean place of the Planets on the</p>
+<p>Inst</p>
+<p>.Sun day the 4399M yearnf the Cali yug,</p>
+<p>Moon (i) called their Uruva.</p>
+<p>Mars</p>
+<p>Mercury</p>
+<p>Jupiter</p>
+<p>Venus</p>
+<p>V56</p>
+<p>Saturn</p>
+<p>The motion of the Apsides of the Planets was stated to me as follows:</p>
+<p>Sunfs Apogee 1' in Motion of the Apsi des.</p>
+<p>517 years. Mars' Apsis 1’ in 980 years. Mercury’s do. 1' in 544 years.</p>
+<p>Jupiter’s do. 1' in 222</p>
+<p>Venus’ do. 1’ in 374 years.</p>
+<p>Saturn’s do. 1’ in 5123 years.<sup id="fnref:p228-1"><a class="footnote-ref" href="#fn:p228-1">4</a></sup></p>
+<p>(183) The motion of the Nodes, according to the rules given in the Surriah Siddhanta, may be stated</p>
+<p>Motion ofthe Nodes. as follows: Mars’ Node 1‘ in 935 years.</p>
+<p>Mercury’s do. 1' in 410 years.</p>
+<p>Jupiter’s do.</p>
+<p>1’ in 1149 years.</p>
+<p>Venus’ do. 1’ in 229. years.</p>
+<p>Saturn’s do. 1' in 302 years.</p>
+<p>It is to be remembered, that all the Nodes are supposed to have a retrograde motion. In finding the Ayannnsa, or distance between the vernal Equinoctiul point and'beginning of</p>
+<p>The Ayannnsa. Dies-ha T, it is only to be remembered, that these points are supposed“ to at a particular time; have been coincident at the expiration of the 360001 year of the Cali yug, and that the liquinoc. tinl points have a retrograde motion at the rate of 54' in one Sydereal year. To find the Ayanansa, therefore, for the end of the 4899th year of the Cali yug, we have 4899 -_ 3000 = 1299, and 1299x51' = 19' 29' 6”, which is but little difl'erent from the Ayanmsa for the same period found by the former method. 3. A. To find the mean piece of the Sun, for the mean time of midnight, at the beginning of</p>
+<p>The Sun, Table XX, mean Elements.</p>
+<p>From the 4900th year of the</p>
+<p>Cali yug, under the meridian of Lanca.</p>
+<p>the expired years 4890 of the Cali yug, subtract 4399 years (6 3), and find the number of days contained in the 4399 dill'erenee, which is 182618 (*).</p>
+<p>Then the Sun’s mean motion for this number of days, will be found by the Table, as follows: Moi—XS 100000 80000</p>
+<p>The Sun’s mean motion in 182618 days, is therefore found</p>
+<p>Sun‘s mean motion ‘2000 from Epothldcx to (EGO</p>
+<p>Solar '111ble.</p>
+<p>to be 11' 18° 47' 8'. 182613</p>
+<p>To the Sun’s mean motion for 182618 days, add the Drum (2) and this gives his mean place at noon of the last day of the -i809th year of the to which atldinv half the Sun‘s diurnal motion we et his mean</p>
+<p>Cali</p>
+<p>Sun’s mean place at</p>
+<p>Laura. for illl‘Rn mid.</p>
+<p>place for midnight, or the beginning of the 4900th year of the Cali yug.</p>
+<p>night at Lama. B. To find the place of the Sun’s Apogee for the beginning of the 4900th year of the Cali yum As the Sun’s Apogee moves at the rate of 1'-in 517 years (3), we have EXP;— : 58” for Its motion in 500 years. (') The manner of finding the'Index to Vavilaln. Cuchinna’s Tables was given at Part III, Article 2 of the 2d Memoir.</p>
+<p>In the present case it will be L essso x_5oo + R5211</p>
+<p>- 184 Allng mouths, and 12 X 500 + l84 = 6154.</p>
+<p>IBOOOO</p>
+<p>6270563 X 615“ — 3375964</p>
+<p>\~ 2902 CshaynTidhis, and 80 X SIM—2902:: IBQOIS Bhulli savan days, the</p>
+<p>13358334 Index sought.</p>
+<p>(184)</p>
+<p>To the Drum or place of the Sun’s Apogee at the Epoch, add the motion Place of the Sun‘s Apogee.</p>
+<p>of lllS Apogee in 500 years, and this gives the place of hi. Apogee at the time required.</p>
+<p>C. Given the Sun’s mean place 11" 4' 43’, and the place of his Apogee 2' 17' 17' ; to find his True apparent Elements true place.</p>
+<p>With the Argument 3‘ 12' 34’ refer to the Sun's Anomalistic Table (5) Tahle XXI I.</p>
+<p>and take out the corresponding Equation + 2 7.</p>
+<p>To the Sun's mean place for the meantime of midnight, apply the Equition Sun's true place for mean midnight.</p>
+<p>with its proper Sign, and it gives his true place for the mean time of midnight</p>
+<p>For the Area Bhagiibnla, take the 365th part of his Equation + W = 20‘, which Sun's true place and trnc midnight Area Bhughbalu.</p>
+<p>being less than 1', is here neglected.</p>
+<p>D. Given the Sun’s mean diurnal motion 59' 8'; to find his true diurnal motion. Sun‘s mean diurnal l1utiun 59' 5".</p>
+<p>The Tabular increase of the Sun’s Equation for_3‘ 45‘ answering to the Argument 3' 12' 34' is Table XX".</p>
+<p>l’-— 53X5&#36;V 8'</p>
+<p>1' 53", hence</p>
+<p>\:. 30‘ is the Equation sought.</p>
+<p>The Sun being nearer his Perigee than his Apogee, the Equation is additive.</p>
+<p>4. A. To find the mean place of the Moon, as also of her Apogee and Node, for the beginning The</p>
+<p>Table</p>
+<p>Moon, X X I, mean of the 4900th year of the Cali yug, and Meridian of Lancl. Elements.</p>
+<p>First find the motion of each respectively for 182618 days, and then add the Drums (6 3)..</p>
+<p>Moon.</p>
+<p>Days.</p>
+<p>Apogee, (1)</p>
+<p>Nude.</p>
+<p>100000</p>
+<p>80300</p>
+<p>2000</p>
+<p>600</p>
+<p>182013 lndc‘l,</p>
+<p>Drum</p>
+<p>Place at NOOn</p>
+<p>\~§ Diurnal motion</p>
+<p>Place at midnight -</p>
+<p>Given the Moon's‘mean place, and the place of her Apogee; to find her true place. Moon's menu place.</p>
+<p>(|) The Bijaih of It ru Olllllflfll in a Main yug, additive, is here omitted, as already noticed.</p>
+<p>(185)</p>
+<p>To the Moon‘s mean place for the mean time of midnight, add the</p>
+<p>27‘]— : + 5’, for the Area Bhagébula;</p>
+<p>27th part of the Sun’s Equation</p>
+<p>Area Bhngaball.</p>
+<p>and it gives the Moon’s meun place for the apparent time of midnight.</p>
+<p>With the Argument 11‘ 4° 25’, refer to the Lunar Table, and take</p>
+<p>Table XXIII.</p>
+<p>out the corresponding Equation 2‘ 11'.</p>
+<p>True or . apparent</p>
+<p>From the Moon's mean place corrected, 'sabtract the Equation thus found,</p>
+<p>Elcmcnts, and it gives the Moon’s true place.</p>
+<p>Moon’s true place.</p>
+<p>Given the Moon's mean diurnal motion</p>
+<p>13' 10' 35", and her diurnal motion from her Apogee; to find her true diurnal motion. The increase of the Moon’s to the Argument</p>
+<p>Equation for 3' 45’ answering</p>
+<p>Table XXII I.</p>
+<p>11‘ 4' 28’, is m- :z' 54" X l8‘ 4'</p>
+<p>= 1: ‘l’ 56”, the Equation sought. 18' 4”; and</p>
+<p>3. 45,</p>
+<p>This Equation, in the present instance is tube subtracted from the mean motion.</p>
+<p>To find the Moon’s Latitude for the timegiven.</p>
+<p>From the Moon’s true place, subtract: that of her Node,_to get the Argu</p>
+<p>Moou'l Latitude.</p>
+<p>ment; the Sine of which is 3217’, and the Sine of 4'</p>
+<p>30' the inclination of</p>
+<p>270’ X 3247</p>
+<p>\~3‘33— : 252’ is the Sine of the Moon's Latitude and the Moon’s Orbit, is 970', So that 4' 12’ the Latitude sought, which is South in the present example.</p>
+<p>Tue PLAuc'rs.</p>
+<p>To find the mean place of Mars for the beginning of the 4900th year of the Cali yug.</p>
+<p>Mars, Table'MI 100000</p>
+<p>To Mars’ mean motion for 182518 days add the Druva</p>
+<p>Aharcana From the 80000</p>
+<p>Epoch or Index. 2000</p>
+<p>(6 3) 9’ 22° 35' 23", and hali'his moan diurnal motion (6 8) '600</p>
+<p>. 0° 15’ 43", which gives 7' 18° 13’ 26“ for his mean place at mean</p>
+<p>Mars'</p>
+<p>place ntmidniglltnt Lun midnight, at the time given. 182618</p>
+<p>To find the place of Mars" Apsis and Node for'the same time.</p>
+<p>1' x500 z 30' for its Since Mars’ Apsis moves at the rate of</p>
+<p>1’ in 980 years (3), we have</p>
+<p>His Aphelion.</p>
+<p>to the Drum (6 3), gives 4’ 2' 10' 35' for its place at the motion in 500 years, and this added time given.</p>
+<p>lfltv And since Mars' Node moves at the rate of 1’ in 935 years (3), we have jib</p>
+<p>\: 32' for</p>
+<p>Iiis Node.</p>
+<p>(186)</p>
+<p>its motion in 500 years, which lubtracted (because the Nodes more retrograde) from the Drum</p>
+<p>(13), gin-s l‘ 10’ 3’ 10' for its place at the beginning of the 40001h year of the Call yug.</p>
+<p>C. Given Mai-5’ mean place, the place of his Apsis, and the Sun’s mean place;</p>
+<p>to find the For llars‘ true place.</p>
+<p>true place.</p>
+<p>To the Sun's mean place apply the 365th purtof hls Equation before found, and to Mars" Area Bhogébulo.</p>
+<p>mean place apply the 687th part of the Sun’s Equation for the Arcs. Bhagiibalzt; but as these 6 place once cor.</p>
+<p>corrections are each of them less than 1', they are omitted. rected.</p>
+<p>From the Sun’s mean place, subtract that of Mars, both corrected as above, and with this Argument take out the Equation</p>
+<p>37' 8’ from Mars’ Annual</p>
+<p>Table, and apply one vhitll' of this to his mean place once corrected, to get it Table _XIJ ,part 8, twice corrected. Twice corrected.</p>
+<p>From the place of Mars' Apsis, subtract his 'place twice corrected, and with this Argument take out the Equation 10 20, and apply the half of this to his place twice corrected, to get his man place thrice corrected. Thrice corrected.</p>
+<p>From the place of Mars' Aps'is, subtract his place thrice corrected, and with this Argument take out the Equation 10' 45' from the Anomalistic Table, Table XLI</p>
+<p>, part 2.</p>
+<p>which apply to Mars’ place once corrected, in order to get his true Ileliocenlrt'c true</p>
+<p>Heliocen lrtc place.</p>
+<p>place.</p>
+<p>From the Sun‘s mean place corrected by the Area. Bhag'abals, subtract</p>
+<p>Mars" Heliocentric place, and with this Argument take out the Equation<sup id="fnref:p232-1"><a class="footnote-ref" href="#fn:p232-1">5</a></sup></p>
+<p>(187) Then half the Equation 91—47:;5—1— = 89"</p>
+<p>is to be added to, or subtracted from Mers’ mean diurnal motion, according as the Chila carna is greater 0r less than the</p>
+<p>Once corrected. Radius, in order to get his diurnal motion once corrected.</p>
+<p>22 The increase of the Anomalistic Equation for 3' 45’ when the Argument is</p>
+<p>8! 3° 16’ is 21" and hall“ the E nation Mix—2L, — 2‘ 58' bein added to the</p>
+<p>Part 2.</p>
+<p>diurnal motion once corrected, gives it twice corrected.</p>
+<p>Twice corrected.</p>
+<p>The increase of .Mnrs’ Anomalistic Equation for 3' 45' when the Argument</p>
+<p>5:111"</p>
+<p>"8‘ 8 26 , 1s 16; and the Equation ——;—:§—-</p>
+<p>21” being upphed to</p>
+<p>Part 2.</p>
+<p>vMars' mean diurnal motion, gives his diurnal notion thrice corrected.</p>
+<p>Th rice corrected.</p>
+<p>Part 3, 84 38' 3124</p>
+<p>4? Take the'diti'erence between the Radius and Chile. carna ansvrering to 35 27° 15’.</p>
+<p>From the Sun‘s mean diurnal motion, subtract that of Mars thrice corrected. 33 47 225'</p>
+<p>25'21'x314'</p>
+<p>Then is the Equation maleéa—</p>
+<p>\:: 2 33" to be applied to Mars’ diurnal</p>
+<p>True diurnal motion thrice corrected, to get his true diurnal motion.</p>
+<p>tion, To find Mars’ Latitude from the foregoing data.</p>
+<p>For a Latitude.</p>
+<p>To the mean place of Mars’ Node (l3), add the annual Equation (C, no. 5), g—g—ii;</p>
+<p>Part 9.</p>
+<p>which gives its corrected place.</p>
+<p>Node corrected.</p>
+<p>From Mars’ true place (C, no. 5), subtract the corrected place of his Node, and the Sine of the difference is 15 5', Mars’ greatest apparent Latitude being</p>
+<p>Table XXX. 1' 30’, its Sine is 90', and the Chila carna is 3121' (D, no. 4). Hencew</p>
+<p>\: 4' is the Lati</p>
+<p>8 true Latitude, tude sought, which in the present example is North. To find the mean place of Mercury for the beginning of the 4900th year of the Cali yug.</p>
+<p>Mercury,</p>
+<p>Table</p>
+<p>X L] 1.</p>
+<p>To Mercury’s mean motion for 182618 days, add the Drum 100000 80000</p>
+<p>His mean place at 2000</p>
+<p>(6 3) 10' 26° 48' 9' and halfhis mean diurnal motion 2° 2’ 46", midnight at Lance, 000 which gives 9‘ 29° 47’ 7” for his mean place at midnight at the</p>
+<p>"me 5"“ 182618</p>
+<p>(188)</p>
+<p>To find the place of Mercury’s Apsis and Node for the same period. For</p>
+<p>Aphellon his and Node.</p>
+<p>Since Mercury’s Apsis moves 1’ in 541 years, we have (6 3) l.' X 5m :55' for its motion in 500</p>
+<p>12' for its place at the given period, and years, and this added to the Druva, gives 75</p>
+<p>10’ 28'</p>
+<p>l' X 500 since his Node moves 1' in 410 years T64 = 1’ 13' is its motion in 500 years; and this</p>
+<p>Iubtracted from the Druva, gives 01 20’ 40’ 51" for its place at the time required.</p>
+<p>Given Mercury’s mean place, the place of his Apsis, and the Sun’s mean place;</p>
+<p>to find For Q ‘| true place,</p>
+<p>Mercury’s true place.</p>
+<p>Find the Area Bhsgihala for the Sun as before, and to Mercury‘s mean place add the 881i!</p>
+<p>73?.- = 1', which gives 9‘ 29 part of the Sun’s Equation + for hll mean place once mean Sun's place once corrected.</p>
+<p>corrected.</p>
+<p>From Mercury's mean place, subtract that of the Sun, both once corrected, and with this Argument take out the Equation 9’ 11‘ from the xur, Part 3.</p>
+<p>Annual Table, one half of which applied to the'Sun’s place once corrected, gives it twice corrected. Tvvice corrected.</p>
+<p>From the place of Mercury’s Apsis subtract the Sun’s place tzcice corrected, and with this Argument take the Equation</p>
+<p>4' 14’ from the Ano.</p>
+<p>malistic Table, one half of which applied to the Sun’s place twice corrected, Part 2.</p>
+<p>gives it thrice corrected. Thrice corrected.</p>
+<p>From the place of Mercury’s Apsis, subtract the Shn’s place thrice corrected, and with this Argument take the Equlm'on 4" 16‘ from the Ano malistic Table, and this applied to the. Sun’s piece once corrected, gives the fourth correction of the Sun’s place. Sun‘s place four times corrected.</p>
+<p>From Mercury’s place once corrected, subtract the Sun’s place four time: Corrected, and with this Argument take the Equation 8° 6‘ from the</p>
+<p>Annual Table, and this applied to theSun’s placefour limes corrected,,give! XL“, Part 3.</p>
+<p>Mercury’s true Gcocentric place. Q 's true Geoeentric place.</p>
+<p>D. Given Me rcury’s mean, to find his true diurnal motion. His diurnal motion,</p>
+<p>(189)</p>
+<p>From the Chila carna answering 4533</p>
+<p>Argument 10‘ 2-5" 5’, subtract the</p>
+<p>P333, the 3433 I65</p>
+<p>Radius.</p>
+<p>From Mercury’s mean diurnal motion, subtract that of the Sun.</p>
+<p>= 45’ 2" is to he applied to the</p>
+<p>3° 6' 24'Xlfl'15'</p>
+<p>Then half the Equation</p>
+<p>4533</p>
+<p>00“ cerrctled</p>
+<p>Sun's mean diurnal motion, in order to get the diurnal motion once corrected.</p>
+<p>The increase of Mercury’s Anomalistic Equation, when the Argu for one Pimla or 3‘ 45’, mentsis</p>
+<p>8‘ 10’ 21’, being 6', the Equation hnif ibx )</p>
+<p>= 2 11 is applied to-the-menu motion once corrected, to get it</p>
+<p>1' 2V 39'</p>
+<p>twice corrected.</p>
+<p>Twice corrected.</p>
+<p>3? The increase of the Anomali'stic Equation</p>
+<p>Pl" 9 for 3‘ 45' when the Argument</p>
+<p>102‘2'4550 OM58</p>
+<p>-8 , being 5, the Equation</p>
+<p>1 50 is 8 applied to the</p>
+<p>5—45</p>
+<p>Sun’s menu diurnal motion, gives it thrice corrected.</p>
+<p>Thrice correct“!</p>
+<p>From the Chila carna answering to the Argument 10‘ 29' 22', subtract the “34,33 4.5”2 1134</p>
+<p>Radius.</p>
+<p>From Mercury’s mean diurnal motion, subtract the Sun’s thrice corrected.</p>
+<p>3°0‘84”Xll34' __ vapplied to the Sun sdrurual</p>
+<p>TIRED-the Equation gaziontrue diurnal motion three time: corrected, gives Mercury’s true diurnal motion. E, To find Mercury’s Latitude from the same data.</p>
+<p>To the mean place of Mercur,’s Node, add the Anomaliatic Equation (C,</p>
+<p>PM hi. Lalimde_ ml Nodg‘coircikd'</p>
+<p>not 4),, which gives the Node’s place corrected.</p>
+<p>From Mercury’s meanglieliocentric place, subtract the corrected place of his Node,and the Sineot' the difference is 3425'.</p>
+<p>Tame xxx’</p>
+<p>Mercury’s greatest apparent</p>
+<p>XUI’ m" 3'</p>
+<p>Latitude being 2", its Sineis 120', and the Chila earn». 457‘) (D, no. 4). Hence</p>
+<p>VHF" Latitude. 4:131:35, :: 90' gives 1' 30' for. the Latitude sought, which in this example is South. Norm—The true places of Jupiter and Saturn are computed in the same manner, mulatis‘ The Elemwteflf it and compnu-d of a; mutandis, with that of the Planet Mars, and the true place of Venus is computed like that of like those those of Q like 9 ‘|_ Mercury; so that it is needless to add more examples. To find Jupiter’s mean place for the beginning of the 490mb yeanof the Culi’yug.</p>
+<p>Jupiter, Table</p>
+<p>To Jupiter’s mean motion 100000</p>
+<p>182618 days, add the for 80000</p>
+<p>Drum 10‘ 15' 45‘ 16", and half the diurnal motion 2000</p>
+<p>2’ 29', 600'</p>
+<p>which gives 0‘ 10 41‘ 1' for his mean place at midnight</p>
+<p>QZ'S'ECM ndioccm inc Pl!“ the time given.</p>
+<p>190</p>
+<p>To find the place of Jupiter's Apsis and Node for the same-period. llis A phelinl.</p>
+<p>1 X 500</p>
+<p>\: 2' 15' forits motion in 500</p>
+<p>Since Jupiter's Apsis moves 1’ in 22?. years, we have years, and this added to the Druvn gives 55 21° 22’ 3' for its place at the given period.</p>
+<p>1 x 500=‘20"</p>
+<p>And since his Node moves 1' in 1149 years, is its motion in 500 years, which His Node, subtracted from the Druva gives 25 19' 40 9' for its place at the time required. Venus, Table XL 1 Y</p>
+<p>To [ind the mean place of Venus for the beginning of the 4900th year of the Cali yug.</p>
+<p>To Venus’ mean motion for 182618 days, add the Druva</p>
+<p>100000</p>
+<p>80000</p>
+<p>2000</p>
+<p>(6 3) 8'5 9.2“ 20’ 19', and half her than diurnal InOUOII 48</p>
+<p>11 e a miduieht a s' 54/ 26' r which gives J r mean p lndel'.</p>
+<p>the time given. Menu place at mid. night at Lama.</p>
+<p>189618</p>
+<p>To find the mean place of Venus‘ Apsis and Node for the same period.</p>
+<p>Since‘1Venus’ Apsis movesl' in 374 years, we have ~2&lt;T == 1’ 20' fonts motion in 500</p>
+<p>500 Her Aphelion.</p>
+<p>years, and this added to the Druvn gives 2‘ 19° 52’ 6' for its plsce It the given period.</p>
+<p>Andsince her Node moves 1' in 222 years, -:i—2— = 2’ 15" 15 its motion</p>
+<p>500 Her Node,</p>
+<p>In 500 years, l'nd vthis subtracted from the Druva gives 1' 29° 39’41” for its place at the time required.</p>
+<p>To find Saturn’s mean place for the beginning of the 4900th year of the Cali yng. Slturn, Table XL V '</p>
+<p>To Saturn’s mean motion for 182618 days, add» the Druva</p>
+<p>100000</p>
+<p>80000</p>
+<p>2000</p>
+<p>2‘ 28' 53 32', and half his diurnal motion 1’ 0', which gives Index.</p>
+<p>31 42' for but mean place -at midnight at the time</p>
+<p>2' 15 His mean place at given. midnight at Lancn.</p>
+<p>182618</p>
+<p>11:1, ,16</p>
+<p>To find the place of Saturn’s Apsis and Node for the same period.</p>
+<p>-Since Saturn's Apsis moves 1’ mv5128 years, we have LX 7m = 5‘ for</p>
+<p>700 iiis Aptenon.</p>
+<p>in 500 its motion fyears, and this Added to the Drum gives 7' 26' 37' 32' for its place at the time required.</p>
+<p>500</p>
+<p>And since his Node moves 1' in 302 years, Hi5 Node 0</p>
+<p>1' 39' is its motion in 500 years, which</p>
+<p>.suhtrocted from the Druva gives 3' 10' 2‘2' 0' for its place at the time required.</p>
+<p>.AIn-usingv‘this method, the Area Bhagébals. for Jupiter is supposed to be the4334th part of the Area Bhagéhnlns of the respective .Pla</p>
+<p>Sun‘s Equation ; ithat t'onVenu: the 598th part, and that for Saturn the 10800th part of the net-1|</p>
+<p>Sun's Equation.</p>
+<p>These contractions are easily deduced from what wns explained in the former section, it being only necessary to divide 360' by the mean diurnal motion of the Planet.</p>
+<p>( tut</p>
+<p>PART</p>
+<p>III. lllsrlron of computing the Declination, Ascension, Amplitude, die. of the Planets, li- F1113”: Pitt“. A, GIVEN the Moon's true place in the Zodiac, her Latitude, and the Ayanansa, to find her</p>
+<p>The Moon. Declination.</p>
+<p>1? To the Moon’s true place, add the Ayanansa, which gives the Moon’s</p>
+<p>69'X1397I</p>
+<p>Longitude, the Sine of which IS 69’ and “Egg—- = 28,answerstothc Decli. nation ot'a point of the Ecliptic which has the same Longitude that the Moon has in her own Orbit.</p>
+<p>Because the Moon’s Latitude and the Declination just found are both South, their sum is supposed to give the Moon’s true South Declination.</p>
+<p>Given Mars' true place, the Ayanansa, and his Latitude, to find his Declination.</p>
+<p>Mats.</p>
+<p>1') To Mars’ true place, add the Ayanansa, which gives his Longitude, the</p>
+<p>34|5X|391</p>
+<p>Sine of which is 3416' and</p>
+<p>1389', which answers to 23' 51' the Declination of that point of the Ecliptic which has the same Longitude that Mars has in his Orbit.</p>
+<p>From the Declination thus found, which is South, subtract Mars’ Latitude, which is North, and the difference is the Declination sought. Given Mercury's true place, the Ayanansa, and his Latitude, to find his Declinatiom</p>
+<p>Mercury.</p>
+<p>To Mercury’s true place, add the Ayanansa for the Longitude, the 105</p>
+<p>= 436', which answers to 7‘ 17'</p>
+<p>Sine ot'whichis 1072'; and</p>
+<p>3438 the Declination of the corresponding point of the Ecliptic.</p>
+<p>As the Declination of this point and Mercury’s Latitude are both South, their sum is to be taken as Mercury’s true Declination. Norm-Although this method of finding the Declination-of the Planets be not perfectly correct, yet the principles on which it is founded, are exceedingly obvious. The Moon’s Declination being supposed 4' 40’ South, to find the Ascensional difference.</p>
+<p>The Mann’s Ascen sional diilbremc.</p>
+<p>8'2' X 3438'</p>
+<p>QG‘ZXQSO For the Cshetijya</p>
+<p>== 82', and for the Charajya</p>
+<p>82, which is the</p>
+<p>3426</p>
+<p>3299 Ascensional ditt'erence sought.</p>
+<p>(192) In both this and the last example the second operation might have been omitted, but that is only the case when the Declination happens to be small. As the reader may be desirous to see how the mean Elements of the Planets are resolved by the Rules of the Surriah Siddhenta, ! shall close this paper with summary examples for each. The manner of deducing their apparent places, therefrom, are the same as those indicated by Varilnla Cuchinnl.</p>
+<p>General Problem. To find the mean distance ofeuch Planet from the beginning of the Zodiac for the commence. 3‘22"};22121’1‘1‘" ment of any year, which let it be that of the 4900th year of the Cali yug (falling on the 19th March 1798) at midnight, under the Meridian of Lance. The Rule may be expressed as follows: Rul¢~ As the number of Bhumi-saran or natural days in a Maha yug; Is to the number of Bhagauss, or mean Sydereal revolutions of the Planet, in the same time; So is the Strostidi Digona; To the number vof'Revolutionl and parts of 1 Revolution of the Planet in the same time. N. B._The complete Revolutions seldom wanted;</p>
+<p>but the excess above complete are ,‘Resolutions, gives the mean place of the Planet from the beginning of the Zodiac.</p>
+<p>The Strostidi Digona being computed for the end of the Luni-solar year 4899 of the Cali yug, as indicated in the second part of the Key to the Siddhanta Chandra Maria, will be found to be 714404086004 Bhumi-saran days, of which there are 1577917828 in a Maine. yug.</p>
+<p>Revuhttiflm.</p>
+<p>B'. Savau days.</p>
+<p>Complete Revolutions.</p>
+<p>Parts.</p>
+<p>= (1955384898)</p>
+<p>For the Sun’s mean place</p>
+<p>4" 4s'__16'</p>
+<p>57751336X7H40'086004</p>
+<p>= (26147898366)</p>
+<p>Forthe'Moon's mean place</p>
+<p>28 29</p>
+<p>"Wit—Ewes nessssxtmn-msmo-t</p>
+<p>= (1039893292)</p>
+<p>For Mars' mean plate</p>
+<p>13 26</p>
+<p>17937060X7|4404086004</p>
+<p>= (8101024255)</p>
+<p>157W</p>
+<p>For Mercury’s mean place</p>
+<p>47 ~-7</p>
+<p>364220X 114404086004</p>
+<p>= (164901018)</p>
+<p>For Jupiter’s mean place</p>
+<p>10 41</p>
+<p>'_f5119i1§28_'_</p>
+<p>WEE— : (3179388697)</p>
+<p>70-29976X'114404086004</p>
+<p>13. 54 35</p>
+<p>For Venus’ mean place</p>
+<p>“6568 X7 l 4404086004</p>
+<p>= (66358823)<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">6</a></sup></p>
+<p>193 difi'ers in nothing from that in the last article ; only that instead ot'a Mabayug,a Calpa (or 1000 Main yugs) is made use of for this purpose; excepting for the Moon.</p>
+<p>A pogec.</p>
+<p>Bhumi Savan days.</p>
+<p>Revolutions.</p>
+<p>3.11 x? I440108600-t</p>
+<p>Wig)? =</p>
+<p>For the Sun's Apogee</p>
+<p>(175)</p>
+<p>‘2‘ 17' 17' 16"</p>
+<p>Ass~203x7144o4osooo4</p>
+<p>= (221034461) 10 16</p>
+<p>For the Moon’s Apogoe</p>
+<p>A Mm 311;</p>
+<p>15179l'l823</p>
+<p>1 as</p>
+<p>4X1|4404086004</p>
+<p>For the Bijnh or correction (*)</p>
+<p>Moon’s Apogee 10 t7</p>
+<p>'* 1511011320</p>
+<p>200014104050004</p>
+<p>A phrlion,</p>
+<p>410</p>
+<p>For Mars’ Aplielion</p>
+<p>A Calpamw sosxnuomssoos</p>
+<p>710 23</p>
+<p>For Mercury’s Aphelion</p>
+<p>(166)</p>
+<p>“HWY-025000</p>
+<p>900&gt;&lt;1144040s6004 bl—tfiwnszsouo</p>
+<p>5219.2</p>
+<p>For Jupiter’s Apl.&lt;-lion</p>
+<p>(407)</p>
+<p>1L A</p>
+<p>‘ 535XTI4408086004</p>
+<p>For Venus’ Aphclion</p>
+<p>9.19 52</p>
+<p>(9.12)</p>
+<p>7571017020000 snxn 1401005004</p>
+<p>7 20 27</p>
+<p>For Saturn’s Aphclion</p>
+<p>For the place of the Nodes. Tho rule is the same as for the upper Apsis of the Planets2 with this only diill-rcnce, that they</p>
+<p>For tin“ Nodes of the</p>
+<p>Planets. are all supposed to move in Antecedenlia or retrograde.</p>
+<p>Bhnmi Snvan dayl,</p>
+<p>Revolutions.</p>
+<p>iri-rzifix'lmmoswm fl</p>
+<p>Dug 1577917528 _ (105146017)</p>
+<p>For the Moon 5 hotle</p>
+<p>9 48' 16'</p>
+<p>The Bijah the same as for the Apogr-e + l 33</p>
+<p>11 25 17 and</p>
+<p>Place of D’s Node its Supplement to 1% is 1* 48" 33' 43".</p>
+<p>= (96) 101 19' 56" 50" and its supplement</p>
+<p>QHX'llli-iUJOBUOt'M</p>
+<p>For Mars’ Node m = (£20) 11</p>
+<p>- A Calpn lbilUlia‘ddOOU 1012305 1110' 3'10”.</p>
+<p>4ss&gt;&lt;n 440 1086004</p>
+<p>9 Ind its supplement</p>
+<p>9 l9</p>
+<p>For hivrcnry’s Node 10 32" is OS 20' 40' 51".</p>
+<p>mwnamutio‘” =</p>
+<p>114X7144ot0Qr004</p>
+<p>9 10 19 51 and nssuppk-ment</p>
+<p>For Jupiter‘s Node 1012‘ is 25 19' 40' 9".</p>
+<p>Humosmm,</p>
+<p>=(4OS) 10</p>
+<p>0 20 19 and its Suppltmenl</p>
+<p>121011520000</p>
+<p>For Venus’ Node 10 12&#36; ink 29' 39’ 41'.</p>
+<p>so~2&gt;&lt;1144ososvoo4<sup id="fnref:p239-1"><a class="footnote-ref" href="#fn:p239-1">7</a></sup><sup id="fnref:p239-2"><a class="footnote-ref" href="#fn:p239-2">8</a></sup></p>
+<p>(194) moanso! Table XX, XXI, XLT, XLII, XLIII, XLlV, and XLV, when the Ahargana is known. But for the Aphclions and Nodes, if these Tables be used, the Epochs and Drum: given at the foot of the Tables must be referred to, and (he lndvx must be computed as shewn at Part III, Article 2, of the Key to tha Siddhanla Chandra Mafia.</p>
+<p>END or THE Arrzumx To run Sncozw Muuom.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0214.jpg" alt="Page 214 of the scan: a picture, a plate or a page with little text." loading="lazy" width="890" height="1154">
+<figcaption><strong>Scan page 214.</strong> Page 214 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0216.jpg" alt="Page 216 of the scan: a picture, a plate or a page with little text." loading="lazy" width="890" height="1153">
+<figcaption><strong>Scan page 216.</strong> Page 216 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 213–240 of the <a href="https://archive.org/details/KalaSankalita">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p213-1">
+<p>Written in the year 1797.&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p220-1">
+<p>56' 15", (3)</p>
+<p>8104</p>
+<p>gives 43‘ 40' 25' for the time</p>
+<p>after noon, at</p>
+<p>the place where we now are, of its completion. 6. To find the number of men periods of Yogas from the given Epoch to the beginning of For "16 numb" 0' mean perioole of Y0 S‘" "N" "1° EPMhthe present Tellinga year.</p>
+<p>182263</p>
+<p>1822‘63</p>
+<p>183353</p>
+<p>1031</p>
+<p>11327</p>
+<p>1275841</p>
+<p>193590</p>
+<p>1815232</p>
+<p>618 +</p>
+<p>1288)1276459(103l</p>
+<p>16)18123K11327</p>
+<p>27)193587(7169</p>
+<p>1276378</p>
+<p>181232</p>
+<p>193563 The number 193587 in the 3d operation being supposed the NJCShfth‘lS which the sum of the mean motions of the Sun and Moon amount to in 182253 days, I find that the sum of the mean motions of the Sun and Moon in 19308 days will be exactly 21039 Nnt‘shntras.</p>
+<p>The mean time of a Yoga is therefore .9414896 ofo day or 56' 29' 21’ 75, and 17 mean Yoga; nearly equal to 16 days. In 534816 days there will be 21039 mean revolutions or periods of all the 27 1'08“, 7. To find the mean time when the 25th Yoga will end. For the mean time when the 26th Yo-v By the hut computation it appears that 24 Yoga: were completed and the 25th begun.&#160;<a class="footnote-backref" href="#fnref:p220-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p220-2">
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p220-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-1">
+<p>years. 0') Vide Appendit at the end of the Note. (l) The Moon‘s Apogee and Node are subject to a Bijah or correction of 4 revolutiemiu 1 Meta yug, u w" sin-mi in the Second Memoir, Part II ; but the Tellinga Astronomers do on seem to make use of it,</p>
+<p>This Eijnh, with its Drum, “ill be found in Table XXII.&#160;<a class="footnote-backref" href="#fnref:p228-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-1">
+<p>1‘ 9' 10’ from the Annual Table, which apply to Mars’ Ileliocentric Part 3.</p>
+<p>place, iueorder to gethis true Geocentric place. true Geocentric place. D. Given Mars’ mean, to find his true diurnal motion. For his true diurnal motion. 8591'</p>
+<p>From the Chila carna answering to the Argument 3'</p>
+<p>1’6” 30’, subtrBCt the Table xu , part 3. 3438</p>
+<p>Radius. From the Sun’s mean diurnal motion, subtract that of Mars. bit&#160;<a class="footnote-backref" href="#fnref:p232-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>wumsgg</p>
+<p>For Saturn 5 mean place For the mean distances of the higher Apsides from the beginning of the Hindu Zodiac. To find the mean distances of the higher Apsides and ascending Nodes of the Planets from the For the higher Apli. “i of the Plum" beginning of the Zodiac, for the commencement of the 4900th year of the Cali yug, the rub lbfiulmbuw&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-1">
+<p>and us supplement&#160;<a class="footnote-backref" href="#fnref:p239-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-2">
+<p>10 39</p>
+<p>For Saturn’s Node 1') l2“ is 3510' 31' O”. N. B._-Th0 places of the Planets may be resolved from the beginning of the Cali yug by</p>
+<p>(fl) Th1: Bijah is prescribed by the Tika, but not by the Surriai'z Sill/unto.&#160;<a class="footnote-backref" href="#fnref:p239-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="second-memoir.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. SECOND MEMOIR">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. SECOND MEMOIR
+</div>
+</div>
+</a>
+<a href="third-memoir.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. THIRD MEMOIR">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. THIRD MEMOIR
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,693 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-orientallinguist0000wili-text/the-relation-of-vowel-and-consonant.html">
+<link rel="prev" href="the-elements-of-english-pronunciation.html">
+<link rel="next" href="bells-visible-speech.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. THE RELATION OF VOWEL AND CONSONANT. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-the-relation-of-vowel-and-consonant" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. THE RELATION OF VOWEL AND CONSONANT.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Oriental and Linguistic Studies (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oriental-and-linguistic-studies.html" class="md-nav__link">
+<span class="md-ellipsis">
+ORIENTAL AND LINGUISTIC STUDIES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-british-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE BRITISH IN INDIA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="china-and-the-chinese.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHINA AND THE CHINESE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="china-and-the-west.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHINA AND THE WEST.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mullers-chips-from-a-german-workshop.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MULLER’S CHIPS FROM A GERMAN WORKSHOP.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="coxs-aryan-mythology.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. COX’S ARYAN MYTHOLOGY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="alfords-queens-english.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ALFORD’S QUEEN’S ENGLISH.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-shall-we-spell.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. HOW SHALL WE SPELL?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-elements-of-english-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE ELEMENTS OF ENGLISH PRONUNCIATION.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. THE RELATION OF VOWEL AND CONSONANT.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-relation-of-vowel-and-consonant.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. THE RELATION OF VOWEL AND CONSONANT.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-the-relation-of-vowel-and-consonant" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 THE RELATION OF VOWEL AND CONSONANT.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="bells-visible-speech.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. BELL’S VISIBLE SPEECH.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sanskrit-accent.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE SANSKRIT ACCENT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lunar-zodiac.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE LUNAR ZODIAC.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-the-relation-of-vowel-and-consonant" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 THE RELATION OF VOWEL AND CONSONANT.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-the-relation-of-vowel-and-consonant">Chapter 9: THE RELATION OF VOWEL AND CONSONANT.<a class="headerlink" href="#chapter-9-the-relation-of-vowel-and-consonant" title="Permanent link">&para;</a></h1>
+<h2 id="91-the-relation-of-vowel-and-consonant">9.1 THE RELATION OF VOWEL AND CONSONANT.<a class="headerlink" href="#91-the-relation-of-vowel-and-consonant" title="Permanent link">&para;</a></h2>
+<p>GREAT progress has been made in phonological science during the past score or two of years, and it is hardly too much to say that the mode of production of the ordinary articulate sounds composing human language is now understood in all its main features.</p>
+<p>This is especially true of the consonants, which are easier of investigation. The vowels are more difficult ; and only the most recent researches of the ablest phonetists and physicists have succeeded in giving anything like an exact scientific definition of what makes an a, an 7, an wu, etc., as distinguished from one another ; and, approximately, by what muscular action in the organs of speech they receive their characteristic quality.</p>
+<p>As regards this last matter, it can very probably never be determined otherwise than approximately ; the processes are too complicated and obscure to allow of more than that.</p>
+<p>I do not mean that phonetic science has not still before it a great task to accomplish, and a great career to run. So, for one thing, in the way of gaining diffusion.</p>
+<p>There are a host of discordant and indefensible views, or half-views, current among philologists on phonetic subjects, which are due simply to an unenlightened or prejudiced disregard of truths in phonology already well established ——a disregard which another generation, probably, will see removed.</p>
+<p>Then there is well-nigh an infinity of living dialects as yet unexamined or insufficiently examined, and the exact study of the sounds they use will in every case have its contributions to make to the comprehension of human utterance, and to the solution of the problems</p>
+<p>And to solve these problems will be of its past history. the last and hardest task, a task to which the science will return again and again, as it gets a wider and firmer grasp of its facts, and a clearer insight into their connections and causes.</p>
+<p>But there will be a great deal in the perfected science of phonology which will have only a slighter and more indirect bearing on the historical science of lan-</p>
+<p>There is, if I mistake not, a tendency on the guage. part of some of the eminent phonetists of the day to exaggerate the importance of their special department of linguistic study, almost to hold that the history of language is the history of articulate sounds, their combinations and changes.</p>
+<p>It is in fact a great deal more than this : this is even, however important, only a subordinate department of the study.</p>
+<p>The history of language includes also, and especially, the history of words as representing thought, of words with meanings, of vocabularies; the history of parts of speech, of grammatical structure, of forms and their uses, of syntactical combinations. there were a language of written and visible signs alone, it would still be as worthy an object of the linguistic scholar’s study as if every stroke in every sign were a sound addressed to the ear.</p>
+<p>And the phonetist’s work is not destitute of analogy with what would be the work of a student of the visible sign if language in general were written instead of spoken.</p>
+<p>We are not cut off from fruitful knowledge of a tongue by not being able to read under its written form the exact tones in which its speakers gave it; not even though our misrepresentation of its spoken form be as gross as that which we are actually guilty of in the case of ancient Greek.</p>
+<p>To lose its phonetic reality and history is to lose a great deal, to be sure; yet, after all, only a minor part.</p>
+<p>The highest practical office of phonetics is to cast such light on the changes of sounds as shall help the identification of related words and forms, giving an increased degree of precision to the processes of the etymologist and of certainty to his results.</p>
+<p>The gradual improvement and perfection of the study will increase its value in this regard.</p>
+<p>But it will also become by itself a definite science, or department of study, having its close and important relations to physiology and acoustics, as well as to philology.</p>
+<p>There will always continue to be, as there are at present, great philologists who are poor phonologists.1</p>
+<p>A not unimportant part, in my view, of the process of reducing the results of physical study of the alphabet to a form useful for the historical philologist is the construction of a scheme of arrangement for alphabetic sounds which shall exhibit their relations most clearly and fully.</p>
+<p>The spoken alphabet of any language is a more or less orderly and well-proportioned system, with lines of connection running through it in various directions; and it requires to be viewed as such, if its history of development is to be well understood.</p>
+<p>The subject is one which is overlooked by many phonetists and philologists, and which has, as I think, been imperfectly treated by others ; I propose, therefore, to submit it here to a new examination — and especially, with regard to the fundamental point of the relation of vowels and consonants.?</p>
+<p>The triangular arrangement of the vowels, with a (far) at its apex, as openest and least orally modified of<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">1</a></sup><sup id="fnref:p297-2"><a class="footnote-ref" href="#fn:p297-2">2</a></sup> extremities of its base, as the closest and most orally modified (by action in two different parts of the mouth) of possible vowel-sounds, is so widely known and so generally adopted among philologists that its value may be taken for granted without many words spent upon it. To the historical student in various and widely discordant families of language, it takes cognizance of and helps to explain a fact of prime importance — the greater originality of these three vowels, and the development of others from them and between them.</p>
+<p>Few, if any, existing languages fail to possess at least the intermediate sounds e (they) and o (tone); a very large proportion have no other than these five.</p>
+<p>Usually, however, those who study the spoken alphabet have been content to treat vowel and consonant as two independent entities, partners in the work of articulate expression, indissolubly married together for the uses of speech, yet distinct individuals, to be classified and arranged in separate systems. Now it may be theoretically conceivable that the products of the organs of articulation should be thus of two diverse kinds: just as the human race is composed of two distinct sexes, each having its own part to play in the work of the race; any true intermediate form or combination of the two being impossible, any apparent one a monstrosity.</p>
+<p>But is this actually the case in the spoken alphabet ? I think decidedly not.</p>
+<p>‘The simple fact of the occurrence in our phonological vocabulary of the term semivowel is enough to shake such a theory to its foundation.</p>
+<p>Think of a woman who should be a ‘“‘semi-man”!</p>
+<p>There is, on the one hand, a not inconsiderable body of sounds, known by various names — as semivowels, liquids, nasals — in which, though we reckon them as consonants, we recognize a special kindred with the vowels, insomuch that they even sometimes assume vocalic value: as do, for example, in our hand, there are two vowels, 7 and @, which are so closely allied to consonants that, when we put them in the same syllable before another vowel, we can hardly keep them from passing into sounds which we are accustomed to represent by y and w, regarding them as consonantal and not vocalic (see above, p. 239). These are the prominent facts which seem to oppose the theory of the independence of vowel and consonant, and compel us to inquire more narrowly into what we are to understand respectively by a vocalic and a consonantal character.</p>
+<p>We do not need to supersede or alter any of the definitions of single sounds, or even of the principal groups of sounds, already prevailing ; we only want to find the tie which unites them into more comprehensive classes, and even, if possible, a principle on which the whole alphabet of articulated products may be arranged as a single system, without distortion or disguise of the relations borne by its different members to one another.</p>
+<p>It does not appear to me that this needed principle is difficult to find, nor, when found, of doubtful application. It consists in the antithesis of material and form, in the respective part played in the production of the different alphabetic sounds by the organs of the lungs and throat, and by the organs of the mouththe former furnishing the column of air, the breath or tone, the latter modifying this breath or tone and giving it various individuality.</p>
+<p>Those sounds in which the material, the element of tone, predominates, are vowels; those in which the other element, the oral modification, predominates, are consonants;</p>
+<p>but there is no absolute line of division between the two great classes; each has its degrees whereby it approaches the other; there is a continuous line of progression from the openest and purest vowel to the closest and most absolute consonant, and a borderterritory between, where the sounds are of doubtful or double character.</p>
+<p>The starting-point of the various lines of progression is the vowel a (far); ais the simplest and purest tone-sound which, in virtue of its peculiar structure, the human throat brings forth.</p>
+<p>This is its true phonetic description.</p>
+<p>To determine the fundamental and secondary vibrations which give to @ its acoustic character, to ascertain the length of pipe, or the degree and kind of orificial closure, needful to produce it when the tones of human organs are imitated by means of artificial constructions —these and other like investigations have a high theoretic interest, while yet, in their bearing on linguistic phonology, they are of only subordinate consequence : sounds are produced for the purposes of human speech by the voluntary efforts of human organs, and are to be estimated and classified according to those efforts.</p>
+<p>If, now, from that position in which a is uttered, we raise the upper flat surface of the tongue toward the roof of the mouth, at the highest point of the latter and farther back, successive degrees of elevation and approach will give us the vowels of fat (@), they (e), and pique (%).</p>
+<p>The accompanying closure of the jaws and lips is here absolutely unessential, contributing nothing to the characterization of the sounds ; it is made merely for the convenience of the tongue, helping its access to the palate.</p>
+<p>The closest sound with predominating tone. producible by this method is 7; a next further degree of approximation, giving rise to a frication or rustling which overpowers and makes subordinate the tone-element, and is itself plain and distinctive enough, whether made with tone or with breath, produces a pair of fricatives, spirants, the German cA of teh, pech, etc., and its corresponding sonant (which is a very rare constituent of the alphabet) : we may write them kh and gh.</p>
+<p>Then follow, by complete closure, the intonated and unintonated mutes g and k.</p>
+<p>Thus we have a palatal series a, @, e, t, gh-kh, g-ks<sup id="fnref:p300-1"><a class="footnote-ref" href="#fn:p300-1">3</a></sup></p>
+<p>If, again, from the same open position of a, we round and protrude the lips a very little, the result is the a of all (4); and further degrees of the same action give 0 and w.!</p>
+<p>Here the @is the closest tone-sound or vowel; a complete closure of the already closely approximated lips gives the pair of mutes p and 4; and intermediate etween the two lies the pair of purely labial spirants (see above, p. 256); which, in order to distinguish them from our nearly related dentilabial spirants, f and v, we may (with Ellis’s “‘ Palzeotype”’) represent by ph and bh. The labial series, then, will be a, 4, 0, u,? bh-ph, b-p.</p>
+<p>These two, I maintain, are real series throughout, and no schematic arrangement of the alphabet can be accepted as satisfactory which does not present them as such.</p>
+<p>They are wont to be so presented, as far as to the zand w respectively, in the vowel triangle or pyramid, already spoken of.</p>
+<p>But why stop at these limits? regards their articulating position, there is no greater difference between 7 and gh, between wu and bh, than between 7 and e, or wu and 0, or between gh and g, bh and 6; not so great as between either 7 or wand a.</p>
+<p>It is true that, in passing from 7 to gh, or from u to bh, we have to cross an important and well marked division-line — the line on the one side of which the tone or throat-product is the main audible element, while on the other side of it the friction of the expelled column of air against the obstacles that so nearly confine it is the main audible element.</p>
+<p>But the line is not on that account anything more than a mark of division in a series, like the equally well marked one which separates the fricatives from the explosive sounds, or mutes.</p>
+<p>It simply represents the undeniable truth that, with the same organs, approxima-<sup id="fnref:p301-1"><a class="footnote-ref" href="#fn:p301-1">4</a></sup><sup id="fnref:p301-2"><a class="footnote-ref" href="#fn:p301-2">5</a></sup> tion short of a certain degree produces vowels, and beyond a certain degree produces consonants ; and it joins not less than it separates ; while it holds the two classes apart, it at the same time combines them into one system.</p>
+<p>Besides the two series, composed of vowels and consonants, which have been already described in detail, the ordinary alphabets contain another, of a more prevailingly consonantal character.</p>
+<p>It is produced by the tip of the tongue, seeking approach and contact with the roof of the mouth in its forward part.</p>
+<p>It contains, properly speaking, no vowels: as the tongue is turned up at the tip, and brought gradually toward the parts at or behind the upper front gums, no series of gradually changing tone-sounds is heard; but the dimmed a, the neutral vowel of but and burn (see above, p. 222), is an intermediate of convenience ; and in English habit of utterance, especially, it bears such close relation to the r as almost to require to be ranked as a vowel standing between a and +.</p>
+<p>When the approach is near enough, the 7 is generated ; and, as was explained in the foregoing article (above, p. 235), it may be either trilled or left smooth. The next degree of approach, at the same place and with the same organs, gives rise to a fricative sound, a z (or, if far enough back in the mouth, a zh), in which the rustling or buzzing is very conspicuous, and which has, like gh and 6h, its surd counterpart, s (or sh).</p>
+<p>And complete closure produces the pair of mutes ¢ and d. But the tip of the tongue generates two sounds of its own openest class: the rv, uttered with the tongue closed at the sides and open at the tip; and the J, uttered with the tongue open at the sides and closed at the tip.</p>
+<p>The mutual convertibility of these two sounds in the history of language is a familiar fact, nor would any one think of putting them into different classes.</p>
+<p>Though not vowels, they are also not properly fricatives; they are the openest, most .yesonant, and most continuable, of all the consonantal sounds; they have not, like the sonant fricatives and mutes, their surd counterparts, employable with equal frequency and freedom for the uses of articulate speech.</p>
+<p>No name is so applicable to them as that of semivowels, by which they are also most frequently called: they do, in fact, stand as nearly as possible upon the division-line between vowels and consonants. Whether, in their production, the part taken by the throat or by the mouth-organs should be regarded as predominant, seems to me debatable question; I should not dare to say with confidence whether there is in them more tone or more form.</p>
+<p>Hence their special capacity of being employed as vowels, and their frequent appearance in that character.</p>
+<p>The use of J as vowel in English has been sufficiently considered already (above, p- 233): and the reason has also been noticed why r is differently treated with us.</p>
+<p>The Sanskrit furnishes the readiest exemplification of a vocalic r.</p>
+<p>The sound may stand with that value in any situation, not being restricted, like 7 in our speech, to unaccented syllables: it receives the accent, as in karmakr’t ; it is the sole vowel of a word, as in Ard ; it forms an initial syllable, as in 7-tu.</p>
+<p>The lingual series, then, is [a, a, g] 7-1, 2-8, d-t.</p>
+<p>There is yet another class of sounds, the nasals, whose relations to the other classes, and their consequent position in, the alphabetic system, require a little special discussion.</p>
+<p>As regards the position assumed by the mouthin their utterance, they stand upon the footing of organs full mutes, the closure of the oral passage being com-</p>
+<p>They are far, however, from being mute sounds, plete. because in pronouncing them the nasal passages are open, and this circumstance gives them no small degree of open-</p>
+<p>Their classification, ness, resonance, and continuability. then, is not to be determined by their mouth-position alone — which would rank them with the mutés — but by</p>
+<p>And this places them next to their general character. the semivowels, between the latter and the fricatives. For, in the first place, they are, like the semivowels, capable of employment with the value of vowels; and one of them, the n, is actually so employed in our language (see above, p. 233).</p>
+<p>And, in the second place, they have not, like fricatives and mutes, each of them its own surd counterpart: they share, rather, with the vowels and semivowels the possession of A as common surd.</p>
+<p>An f has fully as good a right in the alphabet as a v, an s as az,a kas ag: but the surd expirations through the positions of m and , as through those of / and 7, of y and w, of a and zand wu, are too little different to be worth distinguishing, and we should write dna and hma, just as Ala or hra, as hyu (hue) and hwen (when), as harp and heap and hoop.</p>
+<p>‘These characteristics sufficiently prove that the contact and its closure or unclosure are in the nasals an element of only inferior and subordinate value.</p>
+<p>The sounds which we have thus discussed will, when arranged according to the relations we have noted as belonging to them, form the following scheme : —</p>
+<p>Vowels. Sonant.</p>
+<p>Semivowels.</p>
+<p>Nasals. Surd.</p>
+<p>Aspiration. Sonant.</p>
+<p>yee saath</p>
+<p>Fricatives. Sonant. Surd.</p>
+<p>Pp i</p>
+<p>Sie,</p>
+<p>Palatal</p>
+<p>Lingual</p>
+<p>Labial</p>
+<p>Series.</p>
+<p>Series.</p>
+<p>Series.</p>
+<p>Such an arrangment as this exhibits, I am fully persuaded, more of the relations, both physical and historical, of the alphabetic sounds, and exhibits them more truly, than any other which can be devised, and upon it as a basis the alphabets of different languages may be most advantageously compared and judged.</p>
+<p>In the preceding article (p. 272) I have given, upon the same plan, a fuller scheme, embracing all the sounds which make up the English alphabet.</p>
+<p>Upon the principal point involved in it, however, the definition of vowel and consonant in their relations to one another, I desire to dwell longer, in order to test its necessity and practical availability.</p>
+<p>That some new definition of a consonant is called for seems clearly enough indicated by the discordance and indefiniteness and insufficiency of the definitions hitherto furnished by phonetists.</p>
+<p>To Professor Max Miller, for example,! vowels are tones, and consonants merely noises. Of the latter he speaks as follows : —</p>
+<p>‘* All consonants fall under the category of noises, and there are certain noises that could hardly be avoided even in a language which was meant to consist of vowels only.</p>
+<p>If we watch any musical instruments, we can easily perceive that their sounds are always preceded by certain noises, arising from the first impulses imparted to the air before it can produce really musical sensations.</p>
+<p>We hear the pufling and panting of the siren, the scratching of the violin, the hammering of the pianoforte, the spitting of the flute.</p>
+<p>The same in speaking.</p>
+<p>If we send out our breath, intending it to be vocalized, we hear the rushing out, the initial impulse produced by the inner air as it reaches the outer.”</p>
+<p>This is all that Muller offers upon the subject, and any one can see at a glance how barren of instruction it is. To compare consonants, those essential and characteristic parts of our articulate speech, with the unmusical noises of musical instruments, which are overborne and silenced altogether in good execution, is palpably futile.</p>
+<p>What is there in the 6 and J, the » and d, of blend, for instance, to assimilate them to such noises?</p>
+<p>Are they, or any other of the twenty or thirty consonants which may<sup id="fnref:p305-1"><a class="footnote-ref" href="#fn:p305-1">6</a></sup> gather in groups, even to the number of five or six at once, about each of the vowels, in the least degree dependent for their being on the latter, or generated by it? Is not each one as distinct a product of the voluntary action of the articulating organs, consciously directed to its production, as is the vowel itself?</p>
+<p>Is there any difficulty in uttering a clear vowel, free from such prefatory (or sequent) appendages?</p>
+<p>And are those sounds entitled to the appellation of noises only, as distinguished from tones, which can themselves</p>
+<p>— as is the case especially with the opener consonants</p>
+<p>— be indefinitely prolonged and musically intoned?</p>
+<p>The asserted analogy fails of application in every particular.</p>
+<p>Dr. Briicke of Vienna, than whom no German phonetist enjoys a higher reputation and more consideration as an authority, explains the distinction of vowel and consonant</p>
+<p>«as follows:! “In all consonants, there takes place somewhere in the mouth-canal a closure, or a contraction which gives rise to a plainly audible and self-sub-sistent rustling, which is independent of the tone of the voice ; while in the vowels neither of these things is the case.”</p>
+<p>To the correctness of this statement less exception is to be taken than to its character as a sufficient definition. It appears to me hardly entitled to be regarded as a definition at all: it is rather a catalogue, a specification of the two principal sub-classes into which consonants are divided, and a description of their respective characteristics. Some consonants, it declares, are produced by a complete closure of the mouth-organs, others by such an approximation of them_as gives rise to an audible rustling. The specification, however, is not quite exhaustive.</p>
+<p>The nasals</p>
+<p>— or “ resonants,” as Dr. Briicke, with much reason, prefers to call them — are too unlike the mutes to be included in one sub-class with them, and they involve no<sup id="fnref:p306-1"><a class="footnote-ref" href="#fn:p306-1">7</a></sup> audible rustling dependent on a contraction of the mouth-canal.</p>
+<p>All the three sub-classes, then</p>
+<p>— of mutes, resonants, and fricatives— should have been enumerated as making up the class of consonants; and our account of the alphabetic system would be virtually this: sounds possessing such and such characteristics, of three kinds, are consonants; the rest, not possessing any of them, are vowels.</p>
+<p>This is surely a superficial account of the matter.</p>
+<p>What common characteristic belongs to our consonantal subdivisions, combining them into a class together, and distinguishing them from the vowels?</p>
+<p>Why do we set up the vowels as a distinct grand division of the alphabet, and not as well, for example, the mutes: saying, The alphabet is divided into mutes and non-mutes; the non-mutes being continuable sounds, and accompanied with the expulsion of breath through either the lips or the nose ; the mutes implying the closure of both, and being explosive only ? And if the superior practical value of the distinction of vowels and consonants were pleaded, we should allege the convertibility of 7 and @ into consonants, and of 7, 7, n into vowels, as facts which find no explanation whatever in Dr. Briicke’s definition of a consonant.}</p>
+<p>Mr. A. M. Bell, again, the eminent author of “ Visible Speech,” 2 gives in that work (pp. 12, 13) an account of vowel and consonant which seems more nearly to imply the distinction as I have laid it down.</p>
+<p>He says: “In forming consonants, the breath or voice is stopped or squeezed, with an effect of percussion, sibilation, buzzing, or vibration, in some part of the guttural or oral passage;<sup id="fnref:p307-1"><a class="footnote-ref" href="#fn:p307-1">8</a></sup><sup id="fnref:p307-2"><a class="footnote-ref" href="#fn:p307-2">9</a></sup> and in forming vowels, the breath or voice flows through similar but more open and ‘fixed’ configurations, which merely shape or mould the breath, without impeding its emission.”</p>
+<p>But the quality of ““more open ”’ configuration, ascribed here to the vowel, is made uncertain and unclear by being combined with ‘“fixedness;’’</p>
+<p>and I gather that the author regards this latter as the more essential part of his definition, for Mr. Peile} quotes from another work of his the definition ‘‘ a vowel is the result of an open position of the oral organs;</p>
+<p>an articulation [z. e. consonant] is the result of an opening action of the organ.”</p>
+<p>I cannot see that this distinction is a tenable one, as applied to the consonants in general; there are plenty among them</p>
+<p>— as f, s, th, ngy— which are capable of being indefinitely prolonged without losing their consonantal character, and only the surd mutes are absolutely instantaneous.</p>
+<p>And Mr. Bell is involved in other difficulties, as to the occasional vocalic value of consonants and the theory of syllabication,? by the same faulty definition.</p>
+<p>It is, indeed, by its capability of being applied to explain the nature of the syllable that the value of any definition of vowel and consonant must be tried; since the terms vowel and consonant themselves have significance only in their relation to the syllable.</p>
+<p>Consonant means ‘sounding along with’ — that is, ‘with’ a letter of the other class,a vowel.</p>
+<p>By this is not at all intended, however, that a consonant cannot be uttered except in combination with a vowel: every consonant can be so uttered ; the semivowels and fricatives are continuable sounds, not less than the vowels; and even the mutes may be made distinctly audible by explosion with breath alone, with a mere puff of unarticulated air.</p>
+<p>The epithet is a historical one, not a theoretical.</p>
+<p>In the actual usage<sup id="fnref:p308-1"><a class="footnote-ref" href="#fn:p308-1">10</a></sup><sup id="fnref:p308-2"><a class="footnote-ref" href="#fn:p308-2">11</a></sup> of language, consonants never do occur independently ; no word is composed of consonants alone.</p>
+<p>The same is true of the lesser entities into which part of our words are divided, namely syllables ; every syllable also must contain a vowel — either a sound that is always a vowel, or one here doing duty as such; and a word contains as many syllables as it contains vowels.</p>
+<p>What, then, is a syllable; and what the real phonetic distinction between a monosyllabic and a polysyllabic combination of sounds ?</p>
+<p>The ordinary definition of a syllable, repeated over and over in grammars and orthographical or orthoépical treatises, is or amounts to this: a syllable is that part of a word which is uttered by a single effort or impulse of the voice.</p>
+<p>Such an account of the matter is of only the smallest value.</p>
+<p>Just as much is a word of many syllables, or a whole sentence, uttered by a single effort of the voice, when the speaker knows beforehand what he is going to say, and says it at once in conscious connection. It takes a certain amount of instruction and reflection to recognize a word as composed of separate syllables.</p>
+<p>The speaker unused to examine and theorize about what he says puts it forth without any thought of analyzing it into parts, without feelingasuccession of efforts as necessary to the enunciation of the separate syllables, any more than of the separate letters.</p>
+<p>Indeed, even upon reflection, it is much more proper to speak of the letters than of the syllables as formed by so many efforts of enunciation.</p>
+<p>We are far from realizing the number, complexity, and exactness of the movements that go on in our mouths in the process of utterance.</p>
+<p>Let us look, for example, at the word blend.</p>
+<p>Though syllabically a unit, it is a unit of a highly composite character ; for its production, the organs of the mouth change their positions _ five times, by as many separate efforts of the will.</p>
+<p>First, with the lips closed, a little breath is forced up from the lungs into the closed cavity of the mouth, and intonated on its way through the larynx by being made to set the</p>
+<p>This lasts but for the briefest vocal cords in vibration. moment; before the cavity is filled so as to stop the expulsion, the lips are unclosed, and 6 is heard.</p>
+<p>At the same instant, the tongue has been made to touch the roof of the mouth at its tip, while the unintermitted current of sonant breath streams out at its sides, giving the /-sound.</p>
+<p>Next, the tongue changes its position ; its point is released from contact and depressed in the mouth, resting against the lower teeth ; its upper flat surface approaches the palate, and the e makes itself audible.</p>
+<p>Once more the tongue shifts place; its tip is again applied as in forming the J; but this time no opening is left at the side; contact along its whole length prohibits all emission of air through the mouth; but the passage from the mouth through the nose, hitherto closed, is thrown open, and the stream finds exit there: and the sound is».</p>
+<p>And lastly, with no change of place on the part of any of the other organs, the passage into the nose is shut again; the intonated breath is expelled a moment longer into the closed cavity of the mouth, and the syllable is closed with a d — which, however, if not followed by another utterance, requires a supplemental unclosure of the organs in order to be made distinctly audible.</p>
+<p>All these changes, which it has taken so long to describe, are performed with such rapidity and precision, one position of the organs succeeds another so closely and accurately, that no intermediate transitional sounds, no “ glides,” are apprehended by the ear; it hears the five utterances and nothing more.</p>
+<p>In what true sense, now, can this complicated process be called a single effort of the voice?</p>
+<p>One element of unity, it is true, there is in the word: from its beginning to its end, there has been an uninterrupted emission of intonated breath through the larynx,</p>
+<p>But, in the first place, this is not necessary in order to make the unity of a syllable: strength is also a single syllable, composed of six different but the intonation begins with the third element, y, and continues only through the fourth and fifth, e and ng ; the first two, s and ¢, and the sixth, th, are produced with breath unintonated.</p>
+<p>In the second place, unbroken continuity of intonation does not suffice to make syllabic unity ; the word any, for example, requires but three successive positions of the organs of articulation, and is intonated or sonant from beginning to end; yet it is a word of two syllables.</p>
+<p>And we might take the self-same elements of which blend is composed, and rearrange them into combinations which should be dissyllabic: thus, dledn Clike deaden) and bendl (like bundle).</p>
+<p>The governing principle, it seems plain to me, which determines these and all other like cases, is that same antithesis of opener and closer sounds upon which the distinction of vowel and consonant is founded.</p>
+<p>The vowel elements of any are practically identical with those which compose our é (the “longa” of they: it has, as explained in the preceding article, a ‘“‘ vanish ” of 7) ; and é may be protracted so as to occupy the whole time of any, without giving the impression of more than a single syllable ; but put between the two opener vowel elements the closer consonantal n, and the effect is to divide them into two parts: the ear apprehends the series of utterances as a double impulse of sound.</p>
+<p>So in Jap there are three articulated elements, of three different degrees of closeness;</p>
+<p>but the @ (@) is so much more open than either of the others that: they are felt only as its introductory and closing appendages; there is a ecrescendodiminuendo effect, but no violation of unity.</p>
+<p>And alp and pla, in like manner, are a crescendo and diminuendo respectively, equally without dual character.</p>
+<p>But apl (i. e. apple) is two opener sounds separated by a closer, and the effect is distinctly dual ; and Jpa is fully capable of assuming the same character (like the Sanskrit word y-tu, quoted above), if only we were accustomed to making such combinations.</p>
+<p>Syllabic effect, then, depends upon this: that, among the articulations of which any pronounceable series is composed, there are some which are so much more open and more sonorous than the rest that they make upon the ear the impression of distinct phonetic impulses, separated and at the same time connected by the closer utterances which come between them.</p>
+<p>The distinction of syllables is more in the ear of the hearer than in the mouth of the speaker; the articulating organs are engaged, in the enunciation of a word or phrase, in an unintermitted series of changes of position, from the first letter to the last, and are conscious of no relaxation of effort ; the ear apprehends the products of the different positions as so many successive entities, but also at once classifies them, arranging them in separate groups, in which the closer sounds are subordinated to the opener.</p>
+<p>Not, indeed, that the impression of divided parts is capable of being given only in this way.</p>
+<p>An instant of silence, a hiatus, is equally effective.</p>
+<p>Take, for example, the #-sound, and prolong it through the time of seven ordinary syllables, and it is but a single long syllable ; utter it seven times in quick succession, and it becomes seven 7’s, seven syllables ; speak indivisibility, and, though the utterance is one continuous effort, the seven-fold effect, the division into seven syllables, is equally conspicuous.}<sup id="fnref:p312-1"><a class="footnote-ref" href="#fn:p312-1">12</a></sup> speech as articulated, jointed, broken up into distinct yet flexible members.</p>
+<p>It would be possible to have a language of mere vowel utterances, tones, which should follow and blend with one another in a manner not wholly wanting in articulate effect, yet possessing it only unclearly — rather, flexible without articulation, like a rope or rod.</p>
+<p>It would be possible also to have a language of consonants only, of mutes and fricatives and nasals. But both would be greatly deficient, as compared with the language we actually use, in distinctness, in euphony, in variety, in the qualities which make utterance the ser- “viceable representative and instrument of thought.</p>
+<p>The one would be sing-song ; the other would be sputter ; the due combination of the two is the universal articulate speech of men; everywhere alike in general character, notwithstanding its great and numerous differences in different communities, as regards both the articulate sounds employed and the proportion and manner of their combination.</p>
+<p>Into the details of these differences, of the construction of syllables as practiced and tolerated in various languages, our present purpose does not require us to - enter.</p>
+<p>I will only remark that, when it comes to allotting to the one or the other syllable the closer sounds which intervene between the opener, there is room for much difference of opinion — partly because one opinion is as good as another, and the question is to be settled by practical convenience rather than by principle.</p>
+<p>Thus, for example, in any, the intervention of the » between the two vowels makes the dissyllable; but the m itself belongs as much to the one syllable as to the other: whether we should write an-y (€n-2) or a-ny (é-ni) is a matter of indifference.</p>
+<p>There is, on the other hand, more reason for assigning the p of apple (c-pl) to the second syllable, because (as was pointed out above, p. 242). the breach of the closure of the p by the following vowel is much more sensible to the ear than the formation of its closure upon the preceding vowel.</p>
+<p>Now, in the system of spoken sounds, there are some which are of so close position, so little clear and resonant, that they are never used save as consonants : that is, they appear in actual speech only as combined in the same syllable with opener sounds.</p>
+<p>Such are, above all, the mutes ; and the two classes of fricatives, the spirants and sibilants, are in a like case.</p>
+<p>We may utter or reiterate av, ath, an s,a zh, as much as we please; we shall not succeed in making upon any ear the impression of syllables.</p>
+<p>Although the mode of formation of the sibilants: is such as to allow of their easy and frequent prefixion or affixion to other consonants, of every class (that is, according to our habits of utterance ; there are languages which would regard all such combinations as unpronounceable), they are not syllabic, even when separated from a vowel by full contact-letters. Whatever force and quantity we may give to the hissing sound in tacks, adze, stain, sky, we cannot make the words into dissyllables. While the 7 of draggled is just as distinctly a vowel as the e of draggeth, nothing that we can do will confer the same value on the s of drag’st, though its position, between two mutes, is the most favorable that can be devised for the development of vocalic capacity.</p>
+<p>On the contrary, the power possessed by the semivowels and nasals — especially by J, 7, » —in virtue of their superior degree of openness and resonance, to assume vocalic value and office under favoring circumstances, has been already sufficiently pointed out and illustrated ; and we have here only to notice in addition that even then they are not always inevitably vocalic; as affixes even to a mute, a certain amount of stress and quantity is required to make vowels of them; they may be so abbreviated and slighted, so subordinated to the preceding syllable, as to form to the ear only a harsh and difficult conto that syllable.</p>
+<p>So in French, in the prose pronunciation of such words as sabre, table, where the “ mute e”’ is really mute, and the words are monosyllables.</p>
+<p>“While predominantly consonantal, they have so much vocalic quality as this: that they are capable of receiving, and in certain situations do receive, in many languages, without any change of articulate form, the full office of a vowel in making syllables.</p>
+<p>The same thing, in its way, is true of the vowels also. There are among them sounds so open that they are always vowels, never occupying the position of adjuncts in the same syllable to another sound which is apprehended as the vowel of the syllable.</p>
+<p>Such is especially a ; and e and o are of the same character.</p>
+<p>But 7 and wu, in their closest form, become y and w on being abbreviated and slighted in utterance ; to maintain their vocalic character, they require something of that protraction and stress which, on occasion, give the vocalic character to / and n. Put w and 7 side by side, and whether their combination shall require to be written wi, or wi, or uy, will depend upon the force and time which are allotted to each respectively.</p>
+<p>Nor is it impossible, by an effort, to pro- -nounce y and w with consonantal value after the somewhat closer semivowels 7, 7 (in such combinations as ary, alw), in a manner truly analogous with sabre, table, as above instanced.</p>
+<p>The discussion of the syllable, therefore, while it shows the high practical importance of the distinction implied in the terms vowel and consonant, at the same time shows that distinction to be not absolute, but only a matter of degree and circumstance.</p>
+<p>Vowel and consonant are the two poles of a compound series, in which are included all the articulate sounds ordinarily employed by human beings for the purposes of speech. ’ An additional reason for appreciating correctly the distinction in question, and especially for arranging and regarding the whole alphabet as a series, is to be found in the light thus cast upon the historic development of the alphabet in the Indo-European family of languages. is well known to all comparative philologists that a and the mutes were the greatly prevailing elements in the earliest speech of this family.</p>
+<p>That speech had no fricative except s; r and 1 were present, but probably undistinguished from one another; y and w were even less separate from 7 and w than at present.</p>
+<p>So likewise in the vowel-system, the only elements besides a were 7 and u, at the farthest remove from it; and they were of vastly less common occurrence than a ; in the Sanskrit, a still makes over seventy per cent. of the whole vowel utterance.</p>
+<p>It appears, then, that both in the alphabet as a whole and in its vocalic division,.the sounds of extreme position, those most broadly and markedly distinguished from one another, were the first to be put to use; and the tendency has been to fill in the intermediate positions, to add the sounds of less differentiation.</p>
+<p>There has been, as we may fairly express it, a progress made in the command obtained over the organs of speech, whereby they have been enabled to do finer and nicer work.</p>
+<p>And, just as obviously, the movement of phonetic transition has been from the two extremities of the alphabet toward the middle: the opener vowels have been changed to closer, the closer consonants to opener; only in special and exceptional cases the opposite way.</p>
+<p>Now what has been the governing motive in all this development and transition?</p>
+<p>The tendency to ease of utterance, is the common answer ; and doubtless, so far as it goes, the true one; only, when we come to ask further wherein lies the greater ease of the new sounds, we get no satisfactory reply, but rather a set of special pleadings: it is found in actual practice that such and such sounds do result from and succeed such and such others; and, as the tendency to ease is the only admissible explanation, the former must be easier than the latter.</p>
+<p>Hence the words light and heavy, hard and soft, strong and weak, and their like, are glibly employed and sagely pleaded as explanations by people who can give no intelligible account of what they’ mean, and, on attempting it, bring forward only what is arbitrary and indefensible.</p>
+<p>Boldly to declare f and v, for example, “easier”? than p and 4, on any ground of their physical difference, is open to the most serious objection. Certainly, young children find p and 6 the easier, and are apt to require considerable experience in speaking before they master the others.</p>
+<p>And it is not likely that the organs of the race in old time, any more than of each new member of it nowadays, would begin with producing the more difficult sounds, and would learn later by practice to produce the easier ones.</p>
+<p>The experience of other races seems to show the same thing: for, in human languages in general, p and 6 are more frequent constituents of the alphabet than fandv.</p>
+<p>It is only when we take duly into account the antithesis of opener and closer sounds, and the constant and rapid transition from the one to the other in articulate utterance, in the formation of syllables, that we find an available principle.</p>
+<p>The transitions between very close and very open positions are longer and more difficult, they require a greater expenditure of muscular force, than those between more medial positions;</p>
+<p>this is (of course, unconsciously) learned by experience, and the organs gradually find out for themselves those medial positions.</p>
+<p>What is easier to the practiced speaker, in the rapid combinations of the phrase, becomes thus the norm of speech: sounds come into being which are harder for the child, but which he by degrees learns to produce, after the example of those whose experience has suggested their advantage.</p>
+<p>The general stream of utterance is narrowed, and the divisions by which it is broken into joints are made less penetratsonants and vowels become to acertain extent assimilated to one another: the consonant is vocalized, or receives an opener position ; and the vowel is consonantized, or receives a closer position.</p>
+<p>Something of the distinctness of articulated utterance is thus sacrificed ; the ruggedness of strong contrasts is exchanged for smoother and more flexible transitions ; grace is won at the expense of force. The process may be carried so far as to amount to an emasculation of the audible part of language: how far it has actually gone in English, the numerical estimates given at the end of the preceding article, if taken in comparison with similar estimates made for other languages, ancient and modern, will give us the means of determining.</p>
+<p><em>Scan pages 295–318 of the <a href="https://archive.org/details/orientallinguist0000wili">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p297-1">
+<p>And this, notwithstanding the opinions of those who hold, with Key, that observations on the chorde vocales lie at the foundation of the whole study of human speech; or, with Farrar, that ‘‘ the physiology of the human voice is the true basis upon which all inquiries into the origin of language and the mutual connection of languages should be built.”’?</p>
+<p>(Comparative Grammar, London, 1869, p. 1.)&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-2">
+<p>have discussed the matter at some length in two articles on the Standard Alphabet of Professor Lepsius, published in the seventh and eighth volumes (1863-65) of the Journ. Am. Oriental Society ; and upon them the present sah is in great measure founded.&#160;<a class="footnote-backref" href="#fnref:p297-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-1">
+<p>If any one insists that y is closer than 7, and to be distinguished from tha Jatter, he may insert it between 7 and gh-kh in the series : so far as the matter here under discussion is concerned, the result is the same.&#160;<a class="footnote-backref" href="#fnref:p300-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-1">
+<p>See the preceding article (p. 213) for the question as to a supplementary action in the throat in the formation of these letters.&#160;<a class="footnote-backref" href="#fnref:p301-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-2">
+<p>Here a w may be inserted by those who choose, asa y in the palatal series.&#160;<a class="footnote-backref" href="#fnref:p301-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-1">
+<p>Lectures, second series, third lecture: p. 189 of the American edition, 138 of the sixth (altered) English edition.&#160;<a class="footnote-backref" href="#fnref:p305-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-1">
+<p>Grundaziige der Physiologie und Systematik der Sprachlaute (Wien, 1856), p. 29.&#160;<a class="footnote-backref" href="#fnref:p306-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-1">
+<p>Lepsius, in his Standard Alphabet, gives the usual vowel-pyramid, though without any explanation of the reasons on which it is founded, and treats the consonants as a separate system, not attempting to define the distinction or relation of the two systems ; and later (in Jour. Am. Oriental Soc. viii. 340, 1865) he insists upon the separation, but still without explaining himself as to the subject.&#160;<a class="footnote-backref" href="#fnref:p307-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-2">
+<p>See the next article.&#160;<a class="footnote-backref" href="#fnref:p307-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-1">
+<p>In his Introduction to Greek and Latin Etymology, second edition, p. 57.&#160;<a class="footnote-backref" href="#fnref:p308-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-2">
+<p>They are pointed out in the next article, at p. 309 seg.&#160;<a class="footnote-backref" href="#fnref:p308-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p312-1">
+<p>I neglect here, as unessential, the fact that, in our ordinary pronunciation of this word, the fourth and sixth syllables would receive the neutral vowel-sound.</p>
+<p>We may represent the three effects rudely to the eye in the following manner: — [Skt.]</p>
+<p>[Skt.] This graphical method may be profitably employed in considerable detail in the illustration of the combination of articulate elements, and of syllabication.&#160;<a class="footnote-backref" href="#fnref:p312-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-elements-of-english-pronunciation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. THE ELEMENTS OF ENGLISH PRONUNCIATION.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. THE ELEMENTS OF ENGLISH PRONUNCIATION.
+</div>
+</div>
+</a>
+<a href="bells-visible-speech.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. BELL’S VISIBLE SPEECH.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. BELL’S VISIBLE SPEECH.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

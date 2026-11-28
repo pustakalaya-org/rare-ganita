@@ -1,0 +1,5935 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-kalasankalita-text/astronomical-tables.html">
+<link rel="prev" href="errata.html">
+<link rel="next" href="indian-chronological-tables.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ASTRONOMICAL TABLES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#astronomical-tables_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ASTRONOMICAL TABLES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Kala Sankalita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kala-sankalita.html" class="md-nav__link">
+<span class="md-ellipsis">
+KALA SANKALITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fragments.html" class="md-nav__link">
+<span class="md-ellipsis">
+FRAGMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary-and-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY AND INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ASTRONOMICAL TABLES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="astronomical-tables.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ASTRONOMICAL TABLES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#astronomical-tables_1" class="md-nav__link">
+<span class="md-ellipsis">
+ASTRONOMICAL TABLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="indian-chronological-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN CHRONOLOGICAL TABLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#astronomical-tables_1" class="md-nav__link">
+<span class="md-ellipsis">
+ASTRONOMICAL TABLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="astronomical-tables">ASTRONOMICAL TABLES<a class="headerlink" href="#astronomical-tables" title="Permanent link">&para;</a></h1>
+<h2 id="astronomical-tables_1">ASTRONOMICAL TABLES<a class="headerlink" href="#astronomical-tables_1" title="Permanent link">&para;</a></h2>
+<p>ASTRONOMICAL TABLES</p>
+<p>REFERRED TO IN THE KALA SANKALITA.</p>
+<p>TABLE I. For finding (In: Initial Feria, and Sydereul beginning of any Solar Year, according lo the Tamul Kalendar: the duration of the year (that of the Aria Siddhanta) being 365d 15: 31v 15p.</p>
+<p>Vachij.</p>
+<p>can yug'</p>
+<p>To be 11"ed w'th a</p>
+<p>4802</p>
+<p>Epoch or “run.</p>
+<p>Druva.</p>
+<p>Secu‘ar</p>
+<p>P0015.</p>
+<p>A_ D, 1700 years.</p>
+<p>100</p>
+<p>(6) 52</p>
+<p>Roots</p>
+<p>(1) 15</p>
+<p>200</p>
+<p>(6) 44</p>
+<p>(a) 46</p>
+<p>300</p>
+<p>(6) 36</p>
+<p>460</p>
+<p>(6) 28</p>
+<p>500</p>
+<p>(6) 20</p>
+<p>(0) 33</p>
+<p>600</p>
+<p>(6) 12</p>
+<p>(1) 4s</p>
+<p>7J0</p>
+<p>800</p>
+<p>(5) 56</p>
+<p>000</p>
+<p>(5) 4s</p>
+<p>(1) 10</p>
+<p>(5) 40</p>
+<p>(5) 35</p>
+<p>1000</p>
+<p>Enmm</p>
+<p>('2) 45</p>
+<p>For the year of the Cali uw 4847 current or</p>
+<p>A. D. 1745.</p>
+<p>Epoch M1700</p>
+<p>(6) 56</p>
+<p>(1)20</p>
+<p>(5) 81</p>
+<p>Root for40 years for 4years</p>
+<p>R561</p>
+<p>(2) 41</p>
+<p>(5) 25 which Root (5) is to be counted from Sunday,</p>
+<p>100</p>
+<p>(6) 52 i. 0. Friday, .Sucmmara. N. B.-_If the beginning of the year 1700 be required</p>
+<p>Subtract Root for 1 year from the Epoch</p>
+<p>Root for</p>
+<p>1 year nginning of Chuitram and year Cal. 4802</p>
+<p>(4) 46</p>
+<p>Thursday, Guru-vara.</p>
+<p>TABLE II. For finding the Initial Feria or &#36;0010 dim: and Syclereal beginning of the Solar years of the Cycle of 90 years, called Grahaparivrithi, a: used in the Southern Province: of the Peninsula, (the year being of 365d 15: 31v 301) that of the Vakia Carma.</p>
+<p>Sillandif. For the beginning of the year Cm. 4847 (1745.)</p>
+<p>EXAMPLE thsochi.s.</p>
+<p>ts fY First El?th cars of the Calculus, according to the Sittandij, X1532“;</p>
+<p>filr'the year Cali yug 4847 current or A. D. 3018 com-</p>
+<p>1115:l iAnwcbm. Cyclos.&gt;Lpochs.</p>
+<p>-tcrminet e</p>
+<p>Roots.</p>
+<p>hears.</p>
+<p>90)1744(1{)</p>
+<p>add</p>
+<p>Answer. 19th Cycle 581h year.</p>
+<p>Epoch Cycle f 19</p>
+<p>Routfim years 50</p>
+<p>Ditto for</p>
+<p>Epoch (5} which being an even your, add + ,,</p>
+<p>Beginning ofyear &amp; Chait. ('5)</p>
+<p>25 31</p>
+<p>From which it appears that the beginning of the year and Chuitram falls after the 5th day from Sunday, i. 2. Friday, at</p>
+<p>‘25: 31'</p>
+<p>after Sunrise, which fraction of day being i less than 30 guddias, marks the time before</p>
+<p>Sun set (at Lanca), and in this case the Civil and Sydereal notation agree.</p>
+<p>(s) 42</p>
+<p>(4) 59 "</p>
+<p>(0) 33</p>
+<p>According to the Vachij, to the Sittandij</p>
+<p>Difference</p>
+<p>452 isto</p>
+<p>101Q paid</p>
+<p>Old the but which times</p>
+<p>April, month which with</p>
+<p>Phrticulnr</p>
+<p>European</p>
+<p>Chaitram, present</p>
+<p>Feb.x</p>
+<p>20212x attention concurs</p>
+<p>101‘ so20212</p>
+<p>July</p>
+<p>55321</p>
+<p>August</p>
+<p>63inha</p>
+<p>August</p>
+<p>August</p>
+<p>3‘21</p>
+<p>Bha'dra</p>
+<p>Auvnni</p>
+<p>Auvani</p>
+<p>1531</p>
+<p>15lMin</p>
+<p>\~gHo</p>
+<p>3055</p>
+<p>5582</p>
+<p>March</p>
+<p>March</p>
+<p>China namesof wt?E-5 bcgmnmg50EM</p>
+<p>IApril</p>
+<p>1225Q</p>
+<p>Poongoni</p>
+<p>March-</p>
+<p>5an5</p>
+<p>April6</p>
+<p>381</p>
+<p>56223</p>
+<p>'2m1 l’oongoniT months,- wrlh;</p>
+<p>April</p>
+<p>April</p>
+<p>Mésha</p>
+<p>March</p>
+<p>5‘16 the the and the the thep"</p>
+<p>312412l</p>
+<p>30Q7221</p>
+<p>27221m2</p>
+<p>242</p>
+<p>Nov.I Signs</p>
+<p>Vaisicha</p>
+<p>Chaitram</p>
+<p>Chaitram</p>
+<p>MayMay</p>
+<p>20531 Tamul R4018" Solar their their</p>
+<p>121tg5</p>
+<p>3136</p>
+<p>5471</p>
+<p>54712</p>
+<p>531</p>
+<p>27161</p>
+<p>Roottoget Erhihiling absolute duration; Zodiac.</p>
+<p>corres.l</p>
+<p>"din</p>
+<p>May</p>
+<p>44‘2</p>
+<p>Oct. Oct.fit</p>
+<p>4)646</p>
+<p>10'1</p>
+<p>241z:X for the the the the corresponding the for</p>
+<p>“I“6g</p>
+<p>June</p>
+<p>June</p>
+<p>Auni</p>
+<p>June June25</p>
+<p>Auni</p>
+<p>312812‘2</p>
+<p>92434</p>
+<p>1837</p>
+<p>241</p>
+<p>Style</p>
+<p>April that out ponding months-5-lo3= iMny</p>
+<p>Ashar</p>
+<p>July</p>
+<p>July</p>
+<p>Audi(3)</p>
+<p>July that taking month taking case, year,</p>
+<p>_3_OP§E months</p>
+<p>Mid’huna</p>
+<p>August</p>
+<p>Sept.</p>
+<p>Sept. Sept.</p>
+<p>48I3</p>
+<p>Nov</p>
+<p>3O11 instead beginning gof</p>
+<p>Vynssei</p>
+<p>VynsSei</p>
+<p>Audi</p>
+<p>7Canye‘t</p>
+<p>Aswina</p>
+<p>111</p>
+<p>Nov.</p>
+<p>. Dec. Dec.V?</p>
+<p>'‘2927</p>
+<p>Tye</p>
+<p>March—In</p>
+<p>Vrisha</p>
+<p>Jyaishtit</p>
+<p>Sravana</p>
+<p>Paratasi</p>
+<p>Paratusi</p>
+<p>September</p>
+<p>Oct.</p>
+<p>Cartiga</p>
+<p>Cartiga</p>
+<p>Dec.</p>
+<p>Feb.1</p>
+<p>5Corcii1a</p>
+<p>Arpesi</p>
+<p>Arpesi</p>
+<p>November</p>
+<p>Vr'mchica</p>
+<p>Margmimg</p>
+<p>Margali</p>
+<p>Margali</p>
+<p>WA:1I</p>
+<p>October</p>
+<p>Cnrtiga</p>
+<p>December</p>
+<p>Dhnnus</p>
+<p>Paushia</p>
+<p>Jan.</p>
+<p>'l‘ye</p>
+<p>Maghé</p>
+<p>Jan. ’Jan.</p>
+<p>Feb.</p>
+<p>8"l‘ulil</p>
+<p>January</p>
+<p>Macara</p>
+<p>February</p>
+<p>Maussi</p>
+<p>Maussi</p>
+<p>Cumbha</p>
+<p>P’halguna signs lstumllfam'0</p>
+<p>Sunto</p>
+<p>Types our‘ll move‘1:</p>
+<p>Meshn findinfy once oftheEul-opean</p>
+<p>;-.Qandcorrespon.</p>
+<p>hasEg</p>
+<p>Eg2 ofg</p>
+<p>‘25. E</p>
+<p>18°3..E</p>
+<p>3:5E</p>
+<p>S.in;</p>
+<p>'theyear the</p>
+<p>1734 taken ih;o’</p>
+<p>when that</p>
+<p>Zodiac</p>
+<p>Sign.</p>
+<p>Roms</p>
+<p>MonthsRoots</p>
+<p>Time each</p>
+<p>Indian</p>
+<p>Indian months taken.</p>
+<p>ascribed collectively</p>
+<p>5'6E of'.13</p>
+<p>211m.2-to them for</p>
+<p>Sign</p>
+<p>186d used</p>
+<p>The</p>
+<p>This</p>
+<p>Longitude division]</p>
+<p>TheHindusas.</p>
+<p>(1745.)mI thes.S.</p>
+<p>5135-</p>
+<p>4847 been found.</p>
+<p>lI.ll u.ll</p>
+<p>III.</p>
+<p>n.c.v.r.l o.c.v.r.n.G.v.1».</p>
+<p>32I, the the the for you sameas first which take</p>
+<p>March are column, III. TABLE separately taken.</p>
+<p>183‘- How to find the beginning of any month in the year, by means of Table I and III.</p>
+<p>EXAMPLE Having found by the Rule given at the foot of Table I, the manner of determining the lst of Chaitram and year, according to the Vachij ; and the same .Table H, according to the Sittandij, let the lat of the Turn] month Paratasi (Indian September) he required.</p>
+<p>RULc.</p>
+<p>Vachij.</p>
+<p>Sttlandij.</p>
+<p>Beginning of</p>
+<p>Annual Epoch vChaitramand year (5) 25</p>
+<p>_(5) Q5 31</p>
+<p>Root Table III, part 3d, for Auvani</p>
+<p>(preceding month)</p>
+<p>complete, N. S.</p>
+<p>(‘2) 26 44</p>
+<p>Root Table 1H,.part 8d, (2) 26 44</p>
+<p>Beginning of Paratnsi (0) 51 56—2;</p>
+<p>Indian September</p>
+<p>(0) 52 15</p>
+<p>Sunday. But if we use the ‘2d part of Table III, instead of part 3d, we would have to begin from the month of Chaitram, and in order to reach the proposed Epoch to sum up successively the Roots for every month up to that of~Paratasi.</p>
+<p>New Style.</p>
+<p>'EXANPLE.</p>
+<p>(5) 25</p>
+<p>“Beginning of Chaitram and year 4847</p>
+<p>6 15 April</p>
+<p>1 for May</p>
+<p>Root for Chaitram, p. 2,</p>
+<p>(ill 55 32</p>
+<p>(1) 90 38 16 May</p>
+<p>Beginning of Vyassei,</p>
+<p>Root for Vyassei,</p>
+<p>(3) 24</p>
+<p>1 for June e Beginning of Anni,</p>
+<p>(4) 44 50 17 June</p>
+<p>Rootfor Anni,</p>
+<p>(3) 36 38</p>
+<p>1 for July</p>
+<p>(1) ‘21 ’28 18July</p>
+<p>Beginning of Audi,</p>
+<p>Root for Audi,</p>
+<p>(8) 28 12</p>
+<p>2 for August</p>
+<p>Beginning of Auvani,</p>
+<p>(4') 49 40 20 August</p>
+<p>Root for Auvani,</p>
+<p>2 10</p>
+<p>1 for September August.-Begiuning of Paratasi,</p>
+<p>(O) 51 50 21 September. The same as before. It need hardly be observed, that the beginning of the ensuing .year may be obtained by going on adding the Roots as far as the month Poongoni.</p>
+<p>TABLE IV. For converting European hours, minute: and secondl, info Hindu guddz'as, viguddiar, purer, aura: ,' and vice versa. European hours, minutes and seconds into</p>
+<p>Hindu guddias, viguddias and paras imo</p>
+<p>Hindu Time.</p>
+<p>European Time. European</p>
+<p>Hindu</p>
+<p>European</p>
+<p>Hindu</p>
+<p>Hindu</p>
+<p>European</p>
+<p>Hindu</p>
+<p>European Time.</p>
+<p>Time.</p>
+<p>Time.</p>
+<p>Time.</p>
+<p>Time.</p>
+<p>Time.</p>
+<p>Time.</p>
+<p>Time.</p>
+<p>burs.</p>
+<p>p v. p.</p>
+<p>p. s. L The use of this Table is familiar to all Mathematicians.</p>
+<p>I ahail, however, give two Examples of its appl icalion.</p>
+<p>Exam“ 1'.</p>
+<p>ExAuru: II'. To convert 15h 21m 355 into Hindu Time.</p>
+<p>To convert 56' 37' 23" into European Time.</p>
+<p>Part 26, 50¢:20</p>
+<p>Part 15!, 10h_-:‘25</p>
+<p>6g: 2</p>
+<p>5":12</p>
+<p>201":</p>
+<p>90v:</p>
+<p>305:</p>
+<p>Answer</p>
+<p>Answer</p>
+<p>TABLE v. For finding the Dominica! I:e_ller,_ Julian and Gregorian account:</p>
+<p>PARTS Fins-r AND Sgcoxn.</p>
+<p>Putt “Ad, Gregorian lst, Julian Secular years.</p>
+<p>Secular years.</p>
+<p>Part5</p>
+<p>Days of</p>
+<p>Days of</p>
+<p>Days of</p>
+<p>1113</p>
+<p>‘he week 4</p>
+<p>'the week g the week chinning :1</p>
+<p>‘lJeginning lit-ginning _j egg a 2‘ ‘5; WW each each century % w-Mw'</p>
+<p>‘Cbristian</p>
+<p>1'; ‘Christian</p>
+<p>315</p>
+<p>Christian</p>
+<p>Julian</p>
+<p>Julian</p>
+<p>Gregori.</p>
+<p>ani- Stfle. 5:</p>
+<p>Style.</p>
+<p>Style.</p>
+<p>7 A, 1)_</p>
+<p>‘ Mnrrh</p>
+<p>March. - 0 Thursday- DC</p>
+<p>4202- llOOISunday' 1A0 3102 3202 100</p>
+<p>Wednes moo-Saturday l4302 3302 ‘200 Tuesday</p>
+<p>14402</p>
+<p>JFF.</p>
+<p>l30(1</p>
+<p>‘riday</p>
+<p>1400 Thursday DC</p>
+<p>Monday 3402 300</p>
+<p>_ i450; 13on 400</p>
+<p>Monda</p>
+<p>Sunday'</p>
+<p>4609</p>
+<p>1500 W('(lll€i</p>
+<p>I‘ll) 500</p>
+<p>274 h‘n‘t'urd y</p>
+<p>Saturday</p>
+<p>4702 360‘!</p>
+<p>l60( l‘uvsday</p>
+<p>1700 Monday 3702 600</p>
+<p>Friday</p>
+<p>Friday</p>
+<p>180“; 700</p>
+<p>1800 Sunday</p>
+<p>Thursday</p>
+<p>490‘)</p>
+<p>l‘l/g»(lnes 800</p>
+<p>Wednel</p>
+<p>.5007</p>
+<p>1900 Qatnrday lnnuay 390‘). 4002 900</p>
+<p>2000 Friday l‘uesday</p>
+<p>'5102 inturdny 41021000</p>
+<p>Monday</p>
+<p>Benn: orfrm: Cowon</p>
+<p>I’arl First. Tnmul Solar years counted from Epoch Cali yugam current. Christian Secular Julian years concurrent with the same. Dip of the week beginning each Christian century 'according to the Julian Kalendu'. 4“ ~D0miuical Letters of Christian Secular years 0. S. Date on which the concurrent Tamul year begins according to the Juliqn Kalendar.</p>
+<p>Part Second. Days of the week on which the Christian century begin! according to the Gregorio): Kalendar. Dominical Letters of Christian Secular years N. S Date on which the concurrent Tgmnl year begins according to the Gregorian Kalendlr.</p>
+<p>TABLE v.</p>
+<p>P11111- 111: T111011.</p>
+<p>Julian Sucular years.</p>
+<p>of the</p>
+<p>Day of the week he-</p>
+<p>Anno Anna. Ante fingghfarfi"l:</p>
+<p>Dominical ginning each Chris}</p>
+<p>Mandi, Christian 1151-11.</p>
+<p>Letter 0.5.</p>
+<p>tian century Julian</p>
+<p>Hmdu year</p>
+<p>St ‘6</p>
+<p>111111.</p>
+<p>begins.</p>
+<p>Ante Cdli yug.</p>
+<p>Fqbruary</p>
+<p>#0022</p>
+<p>4004'</p>
+<p>Thursday</p>
+<p>4000</p>
+<p>-_808.7</p>
+<p>Tuesday</p>
+<p>Post Cali yug.<sup id="fnref:p461-1"><a class="footnote-ref" href="#fn:p461-1">1</a></sup><sup id="fnref:p461-2"><a class="footnote-ref" href="#fn:p461-2">2</a></sup><sup id="fnref:p461-3"><a class="footnote-ref" href="#fn:p461-3">3</a></sup><sup id="fnref:p461-4"><a class="footnote-ref" href="#fn:p461-4">4</a></sup><sup id="fnref:p461-5"><a class="footnote-ref" href="#fn:p461-5">5</a></sup></p>
+<p>TABLE VI.</p>
+<p>For finding the {trio or weekly day which begins any pFoporedyear. This 'hhle igalway:</p>
+<p>Part lat, Julian Style.</p>
+<p>Part 2d, Gregorian Style. to be entered with the odd Christian</p>
+<p>Number of days to be added to the day</p>
+<p>Number of days to be added to the day year current of the of the week beginning the Century for of the week beginning the Century for Century.</p>
+<p>finding the lst weekly day in the given finding the let weekly day in the pro.</p>
+<p>year.</p>
+<p>posed year.</p>
+<p>Olli2l314|5|6</p>
+<p>0| 112|s|4|5l</p>
+<p>Odd years of Centuries.</p>
+<p>Odd year: of Centuries.</p>
+<p>100</p>
+<p>100</p>
+<p>The construction and use of this Table are explained in the first Memoir.</p>
+<p>It is in all cases to be entered with the proposed current odd year of the Century.</p>
+<p>For the years before Christ either Part first or second is to be used, as the given year happens to be a bissextile or a. common one ; a distinction, however, which does not apply to years after</p>
+<p>Christ.</p>
+<p>TABLE vu.</p>
+<p>Showing the Epoch: and Root: of Secular year: from A. D. 0 to 2000. The construction and use of this</p>
+<p>Concur-</p>
+<p>Epochs mark- R not: of the 'lable are explained in the first Me-</p>
+<p>Europeon rentyears in; the begin- 5mm dire.“ Juhan</p>
+<p>Cnliyu.</p>
+<p>beculnr ning of the in; from date in</p>
+<p>The manner of using it istho some Hindu gain com-</p>
+<p>5|?"51‘5l’y l March. moir.</p>
+<p>years.</p>
+<p>mencing.</p>
+<p>year. same as that indicated at the foot of Table I, when the Epoch for 1700,</p>
+<p>310%</p>
+<p>(I) 16 46 )5</p>
+<p>100</p>
+<p>(6) 53 20</p>
+<p>3‘20?</p>
+<p>8 51 marked at the top of the lst column</p>
+<p>200</p>
+<p>3302</p>
+<p>0 56 15 (6) 45 25</p>
+<p>3102</p>
+<p>300</p>
+<p>(O) 53</p>
+<p>(6) 37 3O (6‘) 2: 11' 15", is taken for the reso</p>
+<p>400</p>
+<p>3502</p>
+<p>(O) 45</p>
+<p>(6) 29 35 lution of the beginning of A. Cm.</p>
+<p>500</p>
+<p>3602</p>
+<p>(0) 37 11</p>
+<p>(6) ‘21 4o</p>
+<p>600</p>
+<p>3702</p>
+<p>(0) so 16 15 (6) 13 45 4817(1745).</p>
+<p>700</p>
+<p>3802</p>
+<p>(0) 21 21</p>
+<p>15 (6)</p>
+<p>s 50 The lid column exhibits the proper</p>
+<p>3902</p>
+<p>(0) 13 &#36;6 15</p>
+<p>900</p>
+<p>(5) 57 5</p>
+<p>5 3115mm</p>
+<p>900</p>
+<p>4002</p>
+<p>4102 Roots of the Secular years which in.</p>
+<p>1000</p>
+<p>(5) 57 36 15</p>
+<p>(5) 4,2</p>
+<p>1100</p>
+<p>4202 to) 49 41 15 is) 34 10 dicates at once its beginnings without</p>
+<p>1200</p>
+<p>4302</p>
+<p>(6)41 46 15 (5) 26 15</p>
+<p>4402</p>
+<p>(5) 33 51 15 (5) 13 go the lubtraction of one year from the</p>
+<p>1300</p>
+<p>125</p>
+<p>1400</p>
+<p>4502</p>
+<p>(6) as 56 15 (5) 10 25‘ Epoch for the same year, which is apt</p>
+<p>1500</p>
+<p>4602</p>
+<p>(6) 13</p>
+<p>1 15 (5)</p>
+<p>2 30'</p>
+<p>1600</p>
+<p>4702</p>
+<p>6 15 (4) 64 35 to occasion mistakes.</p>
+<p>(6) 10</p>
+<p>1100</p>
+<p>41102</p>
+<p>2 11 15 (4) 46 40K Tho Roots for the odd years are to</p>
+<p>4909</p>
+<p>1800</p>
+<p>(5) 54 16 15 (4) 33 45</p>
+<p>1900</p>
+<p>5002</p>
+<p>(5) 46 21 15 (4) 30 so be taken out of Table I.</p>
+<p>2000</p>
+<p>5102 l(5) as 26 15 (4) 22 55</p>
+<p>Exam“. Wanted the beginning of A. D. 6‘22, or Cali yug-lm 3724 (545 Saca).</p>
+<p>By Table VII, lst and ‘211 Part, Epoch for A. D. 600</p>
+<p>Root for 20 years, by Table I.</p>
+<p>Do. for 1 year complete Do.</p>
+<p>Beginning of Chlitram and year 3724 Cali yugam or</p>
+<p>54551101</p>
+<p>Friday</p>
+<p>Sucra.vara. The (6) in the &#36;6 rolumn shows at once that the Secular year 3702 Cali yugaln (A. D. 600) began on a Saturday, Sani-vura, answering to the 19th March, 0. S. both Civil and Sydereal accounts.</p>
+<p>TABLE VIII.</p>
+<p>PART F1 1:51.</p>
+<p>For years ascending from the birth of Christ, from 0 lo 100. Years of the First Century B. C. ascending.</p>
+<p>Anno</p>
+<p>Roots indicating</p>
+<p>Cali yu- Ch‘l‘e the beginning of onch Tamul yelr.</p>
+<p>gain.</p>
+<p>The construction and use of this Table are explained in the first Memoir. 3904</p>
+<p>300% 100</p>
+<p>Of this Table it is to be observed, that it 39b}</p>
+<p>30l‘2 3924</p>
+<p>302‘!</p>
+<p>gives the absolute Root for the beginning of 3934</p>
+<p>303‘!</p>
+<p>That is to say, no Epoch is to be years. 3944</p>
+<p>3042 3954</p>
+<p>3052 added to the quantity registered, in order to 3964</p>
+<p>3062 3974</p>
+<p>3072 obtain the Syderul beginning of Chaiter 3984</p>
+<p>3082 and year falling within its limitl. 3994</p>
+<p>3092 3995</p>
+<p>3093</p>
+<p>If the beginning of a. year from 10 to 100 3996</p>
+<p>3094 required, take the Root of the</p>
+<p>B. C. be 3997</p>
+<p>3095 3998</p>
+<p>3096 and complete it with the Root nearest one, 3999</p>
+<p>3097 4000</p>
+<p>3098 the intermediate years out of Table I. 4001</p>
+<p>3099 4002</p>
+<p>3100 4003</p>
+<p>3l0i 4004</p>
+<p>3102</p>
+<p>Enmu. Let the Root for the beginning of the 24th year before Christ be required. Take Root forIQO years, Table VIII</p>
+<p>Do. for 4 years, Table I Beginning of A. Cm. 3078 (B. C. 24) Thursday (4)</p>
+<p>48 _45</p>
+<p>15 TablcVIII,part2. The same by the Epoch. A. D. 0 Ep. For 20 years, 'l‘ablel Do. for 5 years Do. Beginning of Chaitram and year<sup id="fnref:p464-1"><a class="footnote-ref" href="#fn:p464-1">6</a></sup></p>
+<p>TABLE vm.</p>
+<p>PART 1n: Srcoun. For year: unending from the birth of Christ 0, to that of the Creation, according to the filosqic system.</p>
+<p>Years ascending to the Creation.</p>
+<p>Anno</p>
+<p>Concur-</p>
+<p>Begging</p>
+<p>Anno</p>
+<p>Ante rent years</p>
+<p>Epochs</p>
+<p>Roots oi'Solur</p>
+<p>Cali yu-</p>
+<p>Christian</p>
+<p>Mu-ndi.</p>
+<p>of Secular years.</p>
+<p>of Secular years.</p>
+<p>years,</p>
+<p>)Era.</p>
+<p>gain.</p>
+<p>Julian.</p>
+<p>Feby.</p>
+<p>Origin of Time at Noon, Sunday.</p>
+<p>(0) 15 50</p>
+<p>4004</p>
+<p>-903.‘2</p>
+<p>(2) 46 52 30</p>
+<p>(l) 31 21 15</p>
+<p>4000</p>
+<p>__ses.7</p>
+<p>(0) 33 20 15</p>
+<p>(5) 17 55</p>
+<p>3000 lOO4</p>
+<p>102</p>
+<p>(5) 14 16 15</p>
+<p>(3) 58 45</p>
+<p>2000</p>
+<p>2004</p>
+<p>1102</p>
+<p>(3) 55</p>
+<p>(2) 39 35 o 15</p>
+<p>March</p>
+<p>1000</p>
+<p>3004</p>
+<p>2102</p>
+<p>(1) 20 25</p>
+<p>(1) 35 55 15</p>
+<p>900</p>
+<p>3104</p>
+<p>2202</p>
+<p>(1) 12 30</p>
+<p>(2) ‘28</p>
+<p>1 15</p>
+<p>800</p>
+<p>2302</p>
+<p>(2) 20</p>
+<p>3204 o 15</p>
+<p>4 35</p>
+<p>700</p>
+<p>3304</p>
+<p>2402</p>
+<p>(0) 56 40</p>
+<p>(‘2) 12 ll l5</p>
+<p>000</p>
+<p>3404</p>
+<p>2502</p>
+<p>4 16 15</p>
+<p>(0) 4s 45</p>
+<p>500</p>
+<p>2502</p>
+<p>3504</p>
+<p>(1) 56 21 15</p>
+<p>(0) 4o 50</p>
+<p>400</p>
+<p>3004</p>
+<p>2702</p>
+<p>(1) 4s 20 15</p>
+<p>(0) 32 55</p>
+<p>300</p>
+<p>3704</p>
+<p>2802</p>
+<p>(1) 40 31 15</p>
+<p>(0) 25</p>
+<p>200</p>
+<p>3804</p>
+<p>2902</p>
+<p>(1) 32 30 15</p>
+<p>(0) 17</p>
+<p>(1)94 41</p>
+<p>100</p>
+<p>3904</p>
+<p>300?</p>
+<p>9 10</p>
+<p>4001</p>
+<p>3102</p>
+<p>(1) 10 40 15</p>
+<p>1 15 The construction and use of this Table are explained in the last Section of Part lst of the</p>
+<p>Its application differs in nothing from that of Table V“, excepting thntif the first Memoir. Epoch: are used for expounding the beginnings of the Hindu years, one year i: to be addcdinstead of subtracted (for having the complete Solar year ending) to the notation of the proposed year; because the years before Christ are noted increasing whilst ascending, as is exemplified in the Rule at the foot of the preceding page.</p>
+<p>4g4c45’</p>
+<p>20l</p>
+<p>April.I</p>
+<p>30bl</p>
+<p>March.|</p>
+<p>GA'lA5d51I5b5(15g5</p>
+<p>18A8d8f 9'519e9e9A9c919A</p>
+<p>17b175‘17</p>
+<p>18g</p>
+<p>18b 19519A19A19d1919b19d19g19c19e19A19c 20120b20b20e20g</p>
+<p>20c20e20A20d20120b20d</p>
+<p>21124121b21d2'g</p>
+<p>24b21e21A24c21124A</p>
+<p>25|A25c25125b25d25g</p>
+<p>#9d9g9</p>
+<p>I c1717171117d17g</p>
+<p>A17c1717A 18d15g</p>
+<p>18b15d18g</p>
+<p>15c1851sA18c121 v i121121</p>
+<p>21g</p>
+<p>21c21c21121A21</p>
+<p>25d25g</p>
+<p>25b 25</p>
+<p>25g</p>
+<p>‘26A26A25d25126b25d25g</p>
+<p>26'c25526A126c 271127b27b27e27g</p>
+<p>27c27e27A27d27127b27d</p>
+<p>530A30c301soA30&lt;130gab</p>
+<p>\:10e30g 31c| bl4c4g1</p>
+<p>4A4c4 il9g 10c101o10b10d10g</p>
+<p>10b10e10A10c1010A 11AI</p>
+<p>11c11e11A115111</p>
+<p>'11b11d11g</p>
+<p>11b 12e1</p>
+<p>12A12A12d1212b12d12g</p>
+<p>12c12e12A12c</p>
+<p>1313b1:b13e.13g</p>
+<p>13c13513A13(11313b13d 14g</p>
+<p>11c14c1414A14d</p>
+<p>11114b14e14g</p>
+<p>161116e16e16A15c161116A15d ‘</p>
+<p>15g</p>
+<p>15b16e15g</p>
+<p>‘3c3f3A 4d4gl</p>
+<p>5'A5'c 516b5b5c6g6c6e5A6d515b5d 7g7c7c7f7A7d7f7b7e7'g7c7e 8A8d8d8g bl9e</p>
+<p>11g</p>
+<p>23f</p>
+<p>23b3e</p>
+<p>23b3e</p>
+<p>‘23e‘1A</p>
+<p>‘23A</p>
+<p>Q35</p>
+<p>23g24cI</p>
+<p>311</p>
+<p>31d</p>
+<p>31c31A</p>
+<p>31b31e1</p>
+<p>2112e2e2A2c212A2&lt;12g2b2e _2g 3c3f1</p>
+<p>5'5c</p>
+<p>'21e</p>
+<p>21c</p>
+<p>25525e</p>
+<p>May.</p>
+<p>3f3b3d3g3</p>
+<p>“5—e5</p>
+<p>8b8e8g</p>
+<p>8c.8</p>
+<p>14514e</p>
+<p>July.</p>
+<p>l18e</p>
+<p>11g1</p>
+<p>‘23c</p>
+<p>June.</p>
+<p>January,</p>
+<p>August.</p>
+<p>September</p>
+<p>October.</p>
+<p>November</p>
+<p>December v[&lt;‘¢~_1,ru;1ry_ll</p>
+<p>22522o22gi</p>
+<p>26gl</p>
+<p>21112sA28d28l</p>
+<p>__1'29A29d</p>
+<p>22A22d22d</p>
+<p>29|d29g</p>
+<p>'291</p>
+<p>29b29e29</p>
+<p>15A15d15d15g</p>
+<p>15c1515A15d151</p>
+<p>22c22192A22d221</p>
+<p>125b25e28g</p>
+<p>15b15e15g</p>
+<p>22g</p>
+<p>29A‘</p>
+<p>29c29</p>
+<p>1.1‘1d1d1g1b1e1g1c1A1d1</p>
+<p>29c28c</p>
+<p>23c265 for day the the every year. Exhibiting Letter Dominica! TABLE</p>
+<p>Tue!9</p>
+<p>1313(0)O</p>
+<p>‘256</p>
+<p>April31</p>
+<p>April31</p>
+<p>April30</p>
+<p>Friday</p>
+<p>§unday</p>
+<p>1-754</p>
+<p>Chaitmm</p>
+<p>563</p>
+<p>June3;</p>
+<p>May31</p>
+<p>May3‘,</p>
+<p>May32</p>
+<p>Mon</p>
+<p>9015</p>
+<p>Fridayilo</p>
+<p>Tues</p>
+<p>June32</p>
+<p>June3‘</p>
+<p>Vyassei</p>
+<p>Dom.</p>
+<p>Auni</p>
+<p>Thurs</p>
+<p>Satur</p>
+<p>3"Z_'l'ues</p>
+<p>Lap</p>
+<p>0 360 day!</p>
+<p>days</p>
+<p>305</p>
+<p>365</p>
+<p>Common</p>
+<p>Common</p>
+<p>41'9</p>
+<p>Egg fliLthXlS.238</p>
+<p>1:101:10115.6Ei:</p>
+<p>July,3|</p>
+<p>Julyso months.f,‘.</p>
+<p>July3,,</p>
+<p>Mon</p>
+<p>Tues</p>
+<p>Audi</p>
+<p>Friday fructrous. monlhsof someof assumedby</p>
+<p>3°(4)01s45</p>
+<p>&lt;50"9</p>
+<p>162so the the the the Table forms Solar with Style. sharing mean Tnmulyeur, reference Gregorian</p>
+<p>3730</p>
+<p>1'1"",10</p>
+<p>Mon11</p>
+<p>The the</p>
+<p>The the</p>
+<p>Caliyug the</p>
+<p>Caliyug yug</p>
+<p>Nov{,9I</p>
+<p>4856‘ clre</p>
+<p>4915</p>
+<p>1017</p>
+<p>111 year</p>
+<p>April months twelve months</p>
+<p>April</p>
+<p>April</p>
+<p>(6)40 mouthsol'</p>
+<p>year'Cali</p>
+<p>_e'1r</p>
+<p>'l'he‘twelvu</p>
+<p>(’2)921</p>
+<p>Chaitram</p>
+<p>3;Paratasi</p>
+<p>‘255</p>
+<p>330as</p>
+<p>198</p>
+<p>Sept31</p>
+<p>Sept30</p>
+<p>Sept30Arpesi</p>
+<p>321</p>
+<p>29Poongoni</p>
+<p>Nov30</p>
+<p>Nov30Margali</p>
+<p>401</p>
+<p>Feb50 l‘ues8</p>
+<p>Satur8</p>
+<p>Aug31</p>
+<p>Aug</p>
+<p>Aug</p>
+<p>Tues</p>
+<p>OJ30</p>
+<p>Mar</p>
+<p>Mon</p>
+<p>Mar</p>
+<p>Mar</p>
+<p>Sunday</p>
+<p>Friday</p>
+<p>Oct30</p>
+<p>Oct30Cnrtiga.</p>
+<p>3853</p>
+<p>Tues</p>
+<p>Friday</p>
+<p>Tue,</p>
+<p>Tye</p>
+<p>2417</p>
+<p>Thurs</p>
+<p>Friday</p>
+<p>Thurs</p>
+<p>Sutur</p>
+<p>Satur</p>
+<p>Dec</p>
+<p>Dec</p>
+<p>Mon</p>
+<p>Dec</p>
+<p>Jan</p>
+<p>Feb30 z--:5Uz"'21O</p>
+<p>Auvani</p>
+<p>|Ved</p>
+<p>Sunday</p>
+<p>Thurs</p>
+<p>Mon</p>
+<p>Jan</p>
+<p>Jan Mnussi</p>
+<p>Feb</p>
+<p>Satur</p>
+<p>Thurs</p>
+<p>Tue:</p>
+<p>1814</p>
+<p>FridayAIO</p>
+<p>175!)</p>
+<p>Thurs</p>
+<p>“ithCEE3':</p>
+<p>withcE with5-3 i5w am“months, months,</p>
+<p>2'45 months ofE</p>
+<p>'of D</p>
+<p>110015</p>
+<p>Boots'o'f</p>
+<p>Roots</p>
+<p>Names</p>
+<p>01"g</p>
+<p>1“.ca of a”</p>
+<p>beginnings beginnings beg1111|1ngs</p>
+<p>17-15D.c.v.r. _ o.a.Y.r.</p>
+<p>1745n.c.v.</p>
+<p>1746E rB</p>
+<p>1745B TABLE</p>
+<p>1745-0.</p>
+<p>(17551-5.</p>
+<p>(1513-14).</p>
+<p>4848 fractions.;,3</p>
+<p>365</p>
+<p>355 fractions.</p>
+<p>nu4-r:oz-</p>
+<p>(s)s5810</p>
+<p>April,1</p>
+<p>20as16</p>
+<p>Mar31(1)</p>
+<p>April31</p>
+<p>Wed</p>
+<p>Monday1</p>
+<p>Vednes2</p>
+<p>Monday</p>
+<p>323</p>
+<p>956</p>
+<p>Wed23</p>
+<p>2818</p>
+<p>July</p>
+<p>380</p>
+<p>Oct30</p>
+<p>191222</p>
+<p>Aug91(a)</p>
+<p>Mar31</p>
+<p>445O</p>
+<p>June</p>
+<p>Sept</p>
+<p>Oct29(6)</p>
+<p>Nov29</p>
+<p>Nov30</p>
+<p>Feb30(6)</p>
+<p>Mar</p>
+<p>Mar</p>
+<p>Caliyug</p>
+<p>The the</p>
+<p>May</p>
+<p>May</p>
+<p>July31(0)</p>
+<p>Aug31</p>
+<p>Friday</p>
+<p>Nov29 year</p>
+<p>Sept31</p>
+<p>Feb30</p>
+<p>Monday</p>
+<p>3903.</p>
+<p>gundly</p>
+<p>Friday</p>
+<p>Monday</p>
+<p>Jan30(4)</p>
+<p>Jan30</p>
+<p>Saturday twelve months ofE</p>
+<p>801(0)</p>
+<p>Salt"</p>
+<p>Satur</p>
+<p>Sunday</p>
+<p>Friday</p>
+<p>Saturday</p>
+<p>Thursday</p>
+<p>Thursday</p>
+<p>Tuesday</p>
+<p>Sunday</p>
+<p>Satur avC-=P=aU.n=</p>
+<p>Tuesday</p>
+<p>Thursday</p>
+<p>Thursday</p>
+<p>1'15;</p>
+<p>Roots</p>
+<p>Root's‘ ofA</p>
+<p>D06</p>
+<p>Dec</p>
+<p>Tuesday</p>
+<p>Monday beginnings beginnings withE555% with months, months, Formsof the with Style. Tdmul years Julian auume'd reference n.L.F TABLEX, continued.</p>
+<p>Caliyug</p>
+<p>The theyear</p>
+<p>4847.</p>
+<p>tvvelve months</p>
+<p>L.E29</p>
+<p>80230</p>
+<p>'Ponngoni</p>
+<p>Names</p>
+<p>Parataai A</p>
+<p>MargaliTyev1746 Maussi</p>
+<p>Chaitram Vyassei</p>
+<p>Chlitram</p>
+<p>'l‘amul months.</p>
+<p>uvani</p>
+<p>1745 rpesiCartiga udi</p>
+<p>Auni vember,a perplexa which, for the much from</p>
+<p>Style might dates one the</p>
+<p>Caliyug the circumstance and the confusion operation yelr deal great converting</p>
+<p>Car unattended throw remarked, and the</p>
+<p>!iga and computer, construction thatno both that full</p>
+<p>Hindu month gins our</p>
+<p>1745-6,</p>
+<p>June beginning liturgah'</p>
+<p>(Julian our</p>
+<p>Kalendar),</p>
+<p>4847, with our'</p>
+<p>concurrent the into other.</p>
+<p>TABLES or JUPITER. Tables, for computing the rank, name, and beginning of the years of the Cycle of 60 or Vri/zaspati, computed relatively to the commencement of the concurrent Solar Sydereal year, according to the-precept of the Surriah Sidd/zanta and Commentary.</p>
+<p>TABLE XI. Jupiter's mean heliocentric motion for Solar years uncorrected, according to the Surriah Siddhanta.</p>
+<p>It's mean 1112111011.</p>
+<p>It’s menu motion.</p>
+<p>It‘s mean motion. Years.</p>
+<p>Years.</p>
+<p>Years.</p>
+<p>gigns '</p>
+<p>Rev.</p>
+<p>Rev. S.</p>
+<p>100</p>
+<p>9.00</p>
+<p>300</p>
+<p>400</p>
+<p>500</p>
+<p>000</p>
+<p>700</p>
+<p>800</p>
+<p>900</p>
+<p>100</p>
+<p>1000</p>
+<p>2000</p>
+<p>168</p>
+<p>3000</p>
+<p>952 Draw A. Caliyugm complete 4100</p>
+<p>370 11 17 20 o.</p>
+<p>4000</p>
+<p>337</p>
+<p>5000</p>
+<p>421</p>
+<p>TABLE XII. Annual Increment, or Equation of ‘11): mean heliocentric Longitude, according to the Tika, at the rate of 8 Revolution: in a Mafia gag, a: used in present times.</p>
+<p>III</p>
+<p>Years.</p>
+<p>Increment.</p>
+<p>Years.</p>
+<p>Increment.</p>
+<p>Years.</p>
+<p>Increment.</p>
+<p>100</p>
+<p>200</p>
+<p>300</p>
+<p>400</p>
+<p>500</p>
+<p>2' 24</p>
+<p>500</p>
+<p>700</p>
+<p>800</p>
+<p>900</p>
+<p>100</p>
+<p>1000</p>
+<p>2000</p>
+<p>Druva A. Cal. complete 4400 - 2° 56' O”.</p>
+<p>3003</p>
+<p>4000</p>
+<p>5000</p>
+<p>TABLE XllI. For Cnm‘crh'ng Jupiter’s mean heliocentric motion corrected inta mean Solar Syderzal time; the year Letng 365" 1511 31p 31¢"!!</p>
+<p>111</p>
+<p>,232</p>
+<p>411</p>
+<p>4,1570</p>
+<p>2,0003</p>
+<p>0,4744</p>
+<p>12,0344 2 21</p>
+<p>3,3150l 2 0</p>
+<p>4,1330</p>
+<p>24,0500</p>
+<p>13,0130.</p>
+<p>0,2070</p>
+<p>12 23,4232l</p>
+<p>12,4373'</p>
+<p>30,1034 4 43</p>
+<p>37,2077</p>
+<p>10,0310</p>
+<p>8,2772</p>
+<p>43,1300 5 00</p>
+<p>0,1721</p>
+<p>47,3722</p>
+<p>20.7305</p>
+<p>10,3405</p>
+<p>12 12,4157 0; 72</p>
+<p>50,3100:</p>
+<p>21,0474,</p>
+<p>12,2070</p>
+<p>33,2033</p>
+<p>10,5513 3 00</p>
+<p>15,7051,</p>
+<p>1 .35</p>
+<p>30,2753v 7 s1</p>
+<p>20,1053,</p>
+<p>21 (14,4850</p>
+<p>24,2414</p>
+<p>'11,.3210‘i 01108</p>
+<p>37,4212</p>
+<p>10,0230</p>
+<p>48,3103</p>
+<p>25,2000:1 10120</p>
+<p>34,74,13l10 2</p>
+<p>41,5701 10 2</p>
+<p>20,0020 10 2</p>
+<p>10,3443</p>
+<p>23.153120 4 20 240</p>
+<p>0,4030 20 1</p>
+<p>41,3850 20</p>
+<p>0,5507 30301</p>
+<p>41,2320, .10 5</p>
+<p>4,7372120</p>
+<p>2,0713% 30 0</p>
+<p>1,0310</p>
+<p>‘40 s</p>
+<p>40,3103</p>
+<p>22,7710‘110 3</p>
+<p>1,3705</p>
+<p>27,3054 5010</p>
+<p>43,4010 5010</p>
+<p>[5010</p>
+<p>1,7241</p>
+<p>2,1570 00,12</p>
+<p>2,0092</p>
+<p>150112</p>
+<p>0,-17-11l0012</p>
+<p>TABLE XIV. ,Far converting the fraction of the first term 0f the Jyautz'slava 'Rulc into Saurn time, the Solar year being of 300 days, 1'31}:- expressing such a Saura year.</p>
+<p>111</p>
+<p>2. 2</p>
+<p>31,2</p>
+<p>100</p>
+<p>200</p>
+<p>33.0</p>
+<p>300</p>
+<p>400</p>
+<p>300</p>
+<p>500</p>
+<p>115</p>
+<p>1100</p>
+<p>700</p>
+<p>33,4</p>
+<p>134</p>
+<p>15 21</p>
+<p>300</p>
+<p>153</p>
+<p>40,3</p>
+<p>000</p>
+<p>172</p>
+<p>12.0</p>
+<p>100</p>
+<p>1000</p>
+<p>102</p>
+<p>Ex 111101.: TABLE IXlV.</p>
+<p>Let it be required to convert the fraction ’T’Pfiinto Snura time.</p>
+<p>,By-Tnblc XIV,</p>
+<p>- 1000</p>
+<p>102‘</p>
+<p>05 01</p>
+<p>800</p>
+<p>153</p>
+<p>Saura time sought</p>
+<p>TABLE XV.</p>
+<p>Degrees of 9’s motion</p>
+<p>Suura time reduced to degrees, reduced to Saura time.</p>
+<p>50. of 6's motion.</p>
+<p>Dlys,</p>
+<p>' Days,</p>
+<p>Dundal</p>
+<p>Dandas,</p>
+<p>' Castacalas.</p>
+<p>Casta.</p>
+<p>T 84</p>
+<p>108</p>
+<p>12010</p>
+<p>240 Q0</p>
+<p>360 30</p>
+<p>Enuan TABLE XIII. Let it be required to convert 16‘ 44” 24' of Jupiter’s motion, into Solar Sydereal time.</p>
+<p>41,5791</p>
+<p>24,9474</p>
+<p>22,7719</p>
+<p>8,2772</p>
+<p>0,6897</p>
+<p>48,1380</p>
+<p>Solar Syderealtilne sought</p>
+<p>26,4033</p>
+<p>Exmru-z Tun XV.</p>
+<p>Time into Degrees.</p>
+<p>Degrees into Time. Let it be required to convert ‘27'</p>
+<p>Let it be required to convert 11 months (of 30</p>
+<p>31' 6' of the Sun’s motion into Saura time, of 1 day to 1', days or 3300), Oi 13; 121' into degrees.</p>
+<p>240<sup id="fnref:p471-1"><a class="footnote-ref" href="#fn:p471-1">7</a></sup><sup id="fnref:p471-2"><a class="footnote-ref" href="#fn:p471-2">8</a></sup><sup id="fnref:p471-3"><a class="footnote-ref" href="#fn:p471-3">9</a></sup><sup id="fnref:p471-4"><a class="footnote-ref" href="#fn:p471-4">10</a></sup><sup id="fnref:p471-5"><a class="footnote-ref" href="#fn:p471-5">11</a></sup><sup id="fnref:p471-6"><a class="footnote-ref" href="#fn:p471-6">12</a></sup><sup id="fnref:p471-7"><a class="footnote-ref" href="#fn:p471-7">13</a></sup><sup id="fnref:p471-8"><a class="footnote-ref" href="#fn:p471-8">14</a></sup><sup id="fnref:p471-9"><a class="footnote-ref" href="#fn:p471-9">15</a></sup></p>
+<p>TABLE XVI. For converting Saura time of one day to a degree, to mean Solar Sydercal time, the year being 355d15: 31'151».</p>
+<p>III gaura</p>
+<p>Saura</p>
+<p>Saul-a</p>
+<p>Dandas Q</p>
+<p>Days.</p>
+<p>P111113.</p>
+<p>0,8764!</p>
+<p>1,01460</p>
+<p>5'Z,5868|</p>
+<p>45,1736]</p>
+<p>1,75289</p>
+<p>2,02921</p>
+<p>37,7604?</p>
+<p>2,62934</p>
+<p>3,04381</p>
+<p>30,3472?</p>
+<p>3,50575</p>
+<p>4,0584‘2</p>
+<p>22,93402</p>
+<p>5,07303</p>
+<p>4,38‘22’3</p>
+<p>15,52033</p>
+<p>5,25808</p>
+<p>6,08763</p>
+<p>8,1076!</p>
+<p>6,13513</p>
+<p>7,102Q4</p>
+<p>0,694“</p>
+<p>7,01157</p>
+<p>8,11684</p>
+<p>53,28124</p>
+<p>7,8880?</p>
+<p>9,1314!)</p>
+<p>45,86805</p>
+<p>8,76447</p>
+<p>10,14607</p>
+<p>31,736“)</p>
+<p>20,29215</p>
+<p>17,52891</p>
+<p>17,00415</p>
+<p>26,29340</p>
+<p>30,43822</p>
+<p>3,47220</p>
+<p>35,05787</p>
+<p>40,58429</p>
+<p>43,82234</p>
+<p>50,73037</p>
+<p>49,340‘25</p>
+<p>35,?0835</p>
+<p>52,58681</p>
+<p>60,87644</p>
+<p>21.07640</p>
+<p>5394445</p>
+<p>52,81250‘</p>
+<p>100</p>
+<p>38,68055,</p>
+<p>101</p>
+<p>200</p>
+<p>17,36110</p>
+<p>‘202</p>
+<p>300</p>
+<p>304</p>
+<p>56,04165,</p>
+<p>Exua ".1: TABLE XVI. Let it be proposed to convert 355d 49 dandas, 29,95 palas, expreued in Saura time, into Solar Sydereal time, the year being 365‘I 15: 31' 15?.</p>
+<p>Saura.</p>
+<p>Sydareal.</p>
+<p>GU D,</p>
+<p>'lGUD.</p>
+<p>Co1nmul</p>
+<p>300d</p>
+<p>304</p>
+<p>56,04165</p>
+<p>49,34025</p>
+<p>22,93403</p>
+<p>40m.</p>
+<p>35,05787</p>
+<p>7,8880%</p>
+<p>20Pah--</p>
+<p>20.291215</p>
+<p>9,13145</p>
+<p>III</p>
+<p>0,91345</p>
+<p>0,05</p>
+<p>0,05073</p>
+<p>361</p>
+<p>21,64960</p>
+<p>Total in Solar Sydereal time</p>
+<p>TABLE XVII. Exhibiting the progress of Jupiter in degreer, {&#36;0. for Solar year: of 3659 15d 31p 31: car rerponding to Vrihaspa/i year: of 3610 24 4? 4452329 as deduced from the precept: of the Surriah Siddhanta and Tika.</p>
+<p>TCorresponding duration of 11’! time,‘ in year being 3610 2d 4? 4146,2329 of</p>
+<p>Jupiter’s mean heliocentric</p>
+<p>Solar</p>
+<p>Revolution: and parts.</p>
+<p>Years.</p>
+<p>Solar time, the rest being expressed in Solar time.</p>
+<p>Rev.</p>
+<p>Yrs.</p>
+<p>Days. Dan. Pal.</p>
+<p>Signs.</p>
+<p>Cast.</p>
+<p>46,7055</p>
+<p>33,5310</p>
+<p>20,2965</p>
+<p>7,0620</p>
+<p>53,8274</p>
+<p>40,5929</p>
+<p>27,3581</p>
+<p>311</p>
+<p>14,1239</p>
+<p>0,8891</p>
+<p>47,6552</p>
+<p>35,3104</p>
+<p>126</p>
+<p>22,9656</p>
+<p>168</p>
+<p>10,6208</p>
+<p>211</p>
+<p>58,2760</p>
+<p>253</p>
+<p>45,9312</p>
+<p>295</p>
+<p>33,5864</p>
+<p>337</p>
+<p>21,2416</p>
+<p>24,6639</p>
+<p>100</p>
+<p>101</p>
+<p>12,3196</p>
+<p>ExAmu: Tum XVII.</p>
+<p>Vanted the number 01' Jupiter’s mean heliocentric revolutions and parts in 175 Solar years.</p>
+<p>Part I, for 100 Solar year!</p>
+<p>Answer 29 Wanted the time in terms 01' Jupiter’l own year, answering to 175 Solar yearl.</p>
+<p>DAN. P.</p>
+<p>Part 11, for 100 Solar year!</p>
+<p>12,3196</p>
+<p>101</p>
+<p>295</p>
+<p>33,5364</p>
+<p>53,8274</p>
+<p>A: the day: exceed 1 of 11': year:</p>
+<p>176</p>
+<p>378</p>
+<p>39,7834</p>
+<p>4 44,2329</p>
+<p>361 subtract 1 year and add unit to the number 01' yearl.</p>
+<p>Answer 177</p>
+<p>55,5004</p>
+<p>TABLE XVIlI. Exhibiting the Epoch: of expunged year: of the Cycle of 60 years, from the beginning of the Cali yu; to Ag</p>
+<p>5128, in mean Solar Sydereal time. 'tl’s moan</p>
+<p>111’s medn helioren-</p>
+<p>'hclioceu. tric Lon.</p>
+<p>Itric Lon- 455</p>
+<p>83839</p>
+<p>738 3046</p>
+<p>128</p>
+<p>58,0036</p>
+<p>313</p>
+<p>57,6152</p>
+<p>4 4‘21</p>
+<p>400141</p>
+<p>113925</p>
+<p>141</p>
+<p>330</p>
+<p>824 .3960 2 227 2874</p>
+<p>124</p>
+<p>16,8614</p>
+<p>24011</p>
+<p>224130</p>
+<p>338</p>
+<p>910 2788</p>
+<p>313</p>
+<p>59,2603</p>
+<p>121</p>
+<p>54097</p>
+<p>399</p>
+<p>4,659,,</p>
+<p>345</p>
+<p>4,8110</p>
+<p>996 070,,</p>
+<p>84183</p>
+<p>352</p>
+<p>47,2108</p>
+<p>1082</p>
+<p>485</p>
+<p>114269 9616</p>
+<p>117</p>
+<p>24,0581</p>
+<p>359</p>
+<p>29,6007</p>
+<p>1168</p>
+<p>4 7o</p>
+<p>94355</p>
+<p>571</p>
+<p>867</p>
+<p>12,0086</p>
+<p>1254 (2530 2444 5 657</p>
+<p>48,8559</p>
+<p>113</p>
+<p>54441</p>
+<p>54 4075</p>
+<p>874</p>
+<p>1340 2358 8 743</p>
+<p>110</p>
+<p>31,2548</p>
+<p>84527</p>
+<p>829</p>
+<p>108</p>
+<p>13 6537</p>
+<p>331</p>
+<p>36,8064</p>
+<p>1426</p>
+<p>338</p>
+<p>114613</p>
+<p>19,2053</p>
+<p>1512</p>
+<p>24599 2186</p>
+<p>915</p>
+<p>56,0526</p>
+<p>306</p>
+<p>1,6042</p>
+<p>1598</p>
+<p>106</p>
+<p>101</p>
+<p>54785</p>
+<p>440031</p>
+<p>104</p>
+<p>403</p>
+<p>1684 81087 2014</p>
+<p>101</p>
+<p>20,8504 11m, was</p>
+<p>84871</p>
+<p>410</p>
+<p>26,4020</p>
+<p>1770</p>
+<p>3,249, 21259</p>
+<p>45 6482</p>
+<p>' 417</p>
+<p>11 4957 184° 106</p>
+<p>818009</p>
+<p>1856</p>
+<p>95042</p>
+<p>425</p>
+<p>364</p>
+<p>22,1998</p>
+<p>1941 51345</p>
+<p>432</p>
+<p>55128</p>
+<p>361</p>
+<p>4,5987</p>
+<p>-60 2627 1756 113</p>
+<p>28,0471 81431 120</p>
+<p>10.4460 1670 1584'18 111517 21603 1498 127 135</p>
+<p>52,8449</p>
+<p>35,2433 2 20 51689 142</p>
+<p>17 6497</p>
+<p>Vuntcd the year of the</p>
+<p>CllICI'l 1vh1ch concurs with 81775 1326 149</p>
+<p>0,0416</p>
+<p>... Lullyugam J3 complete, or [240 156</p>
+<p>CUTTCRL 212 21947 164</p>
+<p>24,8394 1154 52033 1068</p>
+<p>7,2383 171 82‘19 982 178</p>
+<p>49,6372</p>
+<p>For fl’smeauhel1ocentr1cLong1tude. 112205 896 185</p>
+<p>39,0361</p>
+<p>4 217 35 0 810 27 22291</p>
+<p>Tablei‘flflorfio 193</p>
+<p>14,4350</p>
+<p>‘45 3° 52377 200</p>
+<p>17 56,8330 7.14 Q07</p>
+<p>' 4 7 19 20 30 638 8 LZ463</p>
+<p>39,9328</p>
+<p>Bijah 214 112549</p>
+<p>Table X.“</p>
+<p>2.12 552</p>
+<p>21,6317 222 2 26 5</p>
+<p>4 0 06</p>
+<p>-- 4 7 1' 18 18 3,20 32 229 527131</p>
+<p>Subf-</p>
+<p>4624/3295</p>
+<p>+ 4 7 3°‘°cl'"l’lete‘he 294 236 8 2807</p>
+<p>28,8284 208 1112393</p>
+<p>11,9973</p>
+<p>2 12</p>
+<p>Wanting 10 41 42 ‘243</p>
+<p>Sign, 22979 251 199</p>
+<p>53,696: 58065 258</p>
+<p>86,0251 265</p>
+<p>18,4240,</p>
+<p>T1111: XIII, 1.0</p>
+<p>. 1:20 20 41 34,7413 8 3151</p>
+<p>313 272 11 3837</p>
+<p>0,8299</p>
+<p>1 26 46,3163 136 v41&gt; 222 280 23323</p>
+<p>43,2218</p>
+<p>4,1579 308 287 5‘3409</p>
+<p>25,6207</p>
+<p>1519,7719 83495 394 204</p>
+<p>8,0196</p>
+<p>411382</p>
+<p>10‘ 41' 42' = 128 42 31 52,1296 480 42 301 11 3581</p>
+<p>50,4185</p>
+<p>By Table XVIII 23667 566 309</p>
+<p>32,8174</p>
+<p>52,0636 53753 652 44 316</p>
+<p>15,2163</p>
+<p>Difference of the Tables</p>
+<p>0,0660</p>
+<p>‘r—xgiss: 56 years (71’s.)</p>
+<p>Lastly, The first "pinged year of the Chacra after the Epoch Caliyugnm is, therefore, due when 55y 128° 424 31p 52¢ Solar time, have expired, and 7139 Longitude is precisely t4r) 8:,</p>
+<p>Exaurnn II.</p>
+<p>For the nearest eapunged year of the Chacra to A. Cali yugam 5129.</p>
+<p>For the Bijah.</p>
+<p>Table XI,</p>
+<p>5000</p>
+<p>4’21 Table XII.</p>
+<p>100 5000</p>
+<p>3'20'</p>
+<p>100</p>
+<p>432</p>
+<p>5129</p>
+<p>432 which shows that on the last day of the Solar‘year 5129 the Epoch has passed by 16' 44' 24' of It’s motion, which converted into Solar time by Table XIII, give</p>
+<p>41,5791</p>
+<p>24,0474</p>
+<p>22,7719</p>
+<p>9,2772</p>
+<p>0,6897</p>
+<p>48,1380</p>
+<p>20,4033</p>
+<p>5128</p>
+<p>365</p>
+<p>Epoch of Cahcya when 71’: Longitude is precisely (432') 5' . . . A. Cali yugntn</p>
+<p>5128</p>
+<p>361</p>
+<p>4,5967 For 71’s years 432r&gt;&lt;12+55= 5189 years.</p>
+<p>Hence 5189-.5129 =- 60, which shows that in 5129 Solar Syderenl years, there is a whole cycle or 60 it’s years expunged according to Astro nomical computation.</p>
+<p>Exam“ III. To find the cycles and years of Jupiter, the natural days, guddias, viguddias, the. elapsed of 1 that account on the birth of Christ.</p>
+<p>100</p>
+<p>For the Bijah.'</p>
+<p>TubIeXII.</p>
+<p>8101</p>
+<p>26I</p>
+<p>Bijah Sodium</p>
+<p>3000</p>
+<p>2' 0' 0'<sup id="fnref:p475-1"><a class="footnote-ref" href="#fn:p475-1">16</a></sup> The year sought will be the 44th called Sadharana.</p>
+<p>For the time due to the degrees above complete signs.</p>
+<p>By Table Kill the degrees, 81c. being 8' 27' 3' 36'.</p>
+<p>1&amp;7954</p>
+<p>23,158l</p>
+<p>29,1053</p>
+<p>6,2079</p>
+<p>1,0346</p>
+<p>11,2070 The whole time expired is therefore 3187 years of Jupiter + 101 But it is not necessary to refer to the birth of Christ to find the Vrihaspati year corresponding to any proposed year since that Epoch, and when the name and rank of the Chacra year only are wanted, the Rule is confined to a common addition and division.</p>
+<p>Rune. “ If the Christian year be proposed, find the corre spending one of the Cali yug by adding 310l thereto, the sum will be the last expired year of the same.” “ Divide the expired years of the Cali yug by 86 ; add the quotient to the dividend ; divide the sum by 60, the quotient number of cycles expired again will give the</p>
+<p>; and to the remainder, if the proposed year should fall less than 3l from the last expunged year of the Chacra (found in Table XVIII) add ‘28; but it' it falls in the 55 remaining years of a cycle of 86 years, add 27 years, and the remainder so increased, will indicate the numeral of the current year of the Chacra, and consequently its appropriate name."</p>
+<p>Exauru: I. Let the rank and name of the Chacra year which corresponds with A. D. 1822, be required;</p>
+<p>1822</p>
+<p>4- 3101</p>
+<p>4923 sog4oes(57 By Table XVIII the last expunged year fell on A. C.</p>
+<p>60)1oso(ss</p>
+<p>4871</p>
+<p>4871</p>
+<p>180</p>
+<p>Difference-*5 therefore '27 are to be added. which increased remainder, indicates at once Vijaya, the</p>
+<p>27th year of the Chacra, as the current one.</p>
+<p>Est/mete II.</p>
+<p>A. D. 1951.</p>
+<p>Let the same he wanted for</p>
+<p>1951</p>
+<p>4- 3101</p>
+<p>5052</p>
+<p>By'Table xvm</p>
+<p>86)5052(58 thelast expungerl year fell on A. C.</p>
+<p>60)5110(85</p>
+<p>5042</p>
+<p>504%</p>
+<p>310</p>
+<p>Difl'erence which diti'erence tbeing less than 31) indicate! that 28 are to be added to the remainder after division by 60. The increased remainder indicates at once Grad/1i, the 38th year of the Cycle, as the current 0120</p>
+<p>111111.13 XIX. Exhibz'h'ng Ihe Epoch: of the erpunged gears of the Cycle of 60 years, agreeably la (hie Jyau.‘ tislaz'a, compared with [hose of the Surrz'ab Siddhantajram the birth of Sulivahana.</p>
+<p>Epochsin</p>
+<p>Years from the birth of</p>
+<p>. Christian</p>
+<p>\:5 g‘years</p>
+<p>Years of the Caiiyug.</p>
+<p>Salivnhana.</p>
+<p>11c.</p>
+<p>{2.2-2 cordingto</p>
+<p>E's}; the Jyau</p>
+<p>Jyautia. iEpochs accordingto the Jyau-</p>
+<p>Surriah</p>
+<p>Siddhrunn Diff.</p>
+<p>tava.</p>
+<p>tistava.</p>
+<p>tistava.</p>
+<p>3237</p>
+<p>3239</p>
+<p>363</p>
+<p>0,87662</p>
+<p>153</p>
+<p>3303</p>
+<p>2324</p>
+<p>364</p>
+<p>223</p>
+<p>27,35993</p>
+<p>1115</p>
+<p>3109</p>
+<p>3110</p>
+<p>&gt;|&lt; 931</p>
+<p>361</p>
+<p>45,31653</p>
+<p>309</p>
+<p>3195</p>
+<p>362</p>
+<p>394</p>
+<p>316</p>
+<p>11,80004</p>
+<p>3.105</p>
+<p>3580</p>
+<p>479</p>
+<p>401</p>
+<p>363</p>
+<p>33,28336</p>
+<p>35111</p>
+<p>3667</p>
+<p>3665</p>
+<p>486</p>
+<p>364</p>
+<p>4,76668</p>
+<p>561</p>
+<p>* 571</p>
+<p>3753</p>
+<p>3750</p>
+<p>649</p>
+<p>3939</p>
+<p>657</p>
+<p>361</p>
+<p>49,20659</p>
+<p>735</p>
+<p>31:36</p>
+<p>742</p>
+<p>320</p>
+<p>3925</p>
+<p>3921</p>
+<p>362</p>
+<p>15,08991</p>
+<p>4011</p>
+<p>4006</p>
+<p>363</p>
+<p>905</p>
+<p>42,173.23</p>
+<p>8‘27</p>
+<p>4097</p>
+<p>4091</p>
+<p>912</p>
+<p>364</p>
+<p>8,65659</p>
+<p>990</p>
+<p>* 998</p>
+<p>4133</p>
+<p>4177</p>
+<p>361</p>
+<p>26,61318</p>
+<p>1076</p>
+<p>4269</p>
+<p>4262</p>
+<p>1083</p>
+<p>362</p>
+<p>1161</p>
+<p>83,096.50</p>
+<p>4317</p>
+<p>363</p>
+<p>1168</p>
+<p>19,57992</p>
+<p>1216</p>
+<p>4:155</p>
+<p>4411</p>
+<p>4432</p>
+<p>1253</p>
+<p>364</p>
+<p>46,03614</p>
+<p>1331</p>
+<p>*1339</p>
+<p>4527</p>
+<p>4518</p>
+<p>361</p>
+<p>4,02006</p>
+<p>1417</p>
+<p>4613</p>
+<p>4603</p>
+<p>1424</p>
+<p>362</p>
+<p>1502</p>
+<p>30,50388</p>
+<p>4699</p>
+<p>4688</p>
+<p>1500</p>
+<p>363</p>
+<p>56,98670</p>
+<p>1587</p>
+<p>4785</p>
+<p>4773</p>
+<p>1594</p>
+<p>364</p>
+<p>23,47002</p>
+<p>1672</p>
+<p>4371</p>
+<p>4353</p>
+<p>1679</p>
+<p>365</p>
+<p>49.95325</p>
+<p>1757</p>
+<p>*1765</p>
+<p>4957</p>
+<p>4944</p>
+<p>7,90993</p>
+<p>1613</p>
+<p>361</p>
+<p>5012</p>
+<p>5029</p>
+<p>1850 s62</p>
+<p>34,39327</p>
+<p>1928 12225</p>
+<p>5126</p>
+<p>5104</p>
+<p>1935</p>
+<p>363</p>
+<p>0,87657</p>
+<p>2033</p>
+<p>TABLE XX.</p>
+<p>Of the Sun's mean motion for dag/.7.</p>
+<p>Days.</p>
+<p>Sun’s mean motion.</p>
+<p>Sun’s meh motion.</p>
+<p>Dayl.</p>
+<p>1000</p>
+<p>2000</p>
+<p>3000</p>
+<p>4000</p>
+<p>5000</p>
+<p>(1000</p>
+<p>7000</p>
+<p>8000</p>
+<p>9000</p>
+<p>10000</p>
+<p>20000</p>
+<p>30000</p>
+<p>40000</p>
+<p>50000</p>
+<p>60000</p>
+<p>70000</p>
+<p>80000</p>
+<p>90000</p>
+<p>100</p>
+<p>100000</p>
+<p>200</p>
+<p>200000</p>
+<p>300</p>
+<p>300000</p>
+<p>400</p>
+<p>400000</p>
+<p>500</p>
+<p>500000</p>
+<p>600</p>
+<p>600000</p>
+<p>700</p>
+<p>700000</p>
+<p>800</p>
+<p>800000</p>
+<p>900</p>
+<p>900000</p>
+<p>1000</p>
+<p>1000000</p>
+<p>Sun’s Drum 11‘ 25' 25' 34” 23' A. Cali yugam 4399 complete. Generally, for all the Tables contained in this collection where a Druva is given, if you com. pute the number of natural or Saran days elapsed from the end of the year for which the Drum is given, and add to its Longitude, the Sun, or Planet’s motion due to the said number of days, you will have their mean place in the Hindu Zodiac for the proposed day, at mean midnightuuder the Meridian of Lancu. motionof Node: and The the her the Bijah B/jah both Moon, with being Apogee, mean common</p>
+<p>8315</p>
+<p>56O053</p>
+<p>500</p>
+<p>25O</p>
+<p>'I!IlII eIII oInus.</p>
+<p>Bij</p>
+<p>Days.</p>
+<p>Apogee.</p>
+<p>Node.</p>
+<p>Moon.</p>
+<p>262O3</p>
+<p>2921Q05</p>
+<p>45 2O</p>
+<p>5206</p>
+<p>4O59O0</p>
+<p>110O3</p>
+<p>44O0</p>
+<p>29 319</p>
+<p>14 4l</p>
+<p>2O2</p>
+<p>320O9</p>
+<p>280</p>
+<p>28 73214O</p>
+<p>3O15</p>
+<p>20Ol</p>
+<p>2157O</p>
+<p>21O6</p>
+<p>219</p>
+<p>360</p>
+<p>56O</p>
+<p>4355O</p>
+<p>43O</p>
+<p>193</p>
+<p>120</p>
+<p>4052O14O</p>
+<p>194</p>
+<p>1513</p>
+<p>52O15O</p>
+<p>40OlO8</p>
+<p>48O1</p>
+<p>36O</p>
+<p>118</p>
+<p>5252</p>
+<p>104</p>
+<p>'016</p>
+<p>4947O0l</p>
+<p>47O0</p>
+<p>1007</p>
+<p>386</p>
+<p>470</p>
+<p>57017</p>
+<p>45O5</p>
+<p>200</p>
+<p>540O</p>
+<p>53O0</p>
+<p>2102</p>
+<p>208</p>
+<p>39340O33O134</p>
+<p>50928</p>
+<p>493O</p>
+<p>348550O8</p>
+<p>52O2</p>
+<p>7O6</p>
+<p>4407</p>
+<p>3O0O</p>
+<p>26O3 the butas Node its the Bg‘jah taken move</p>
+<p>4727 latter; antecedentia, subtractive.</p>
+<p>34524O6</p>
+<p>602</p>
+<p>430O</p>
+<p>3903</p>
+<p>1146</p>
+<p>25O85</p>
+<p>17O</p>
+<p>1204</p>
+<p>37 903</p>
+<p>186</p>
+<p>10l</p>
+<p>2840O</p>
+<p>5904674</p>
+<p>1552</p>
+<p>4O8</p>
+<p>17314</p>
+<p>430427198O0760279 XXI. TABLE</p>
+<p>40072052</p>
+<p>27514as112s01154o2111asa</p>
+<p>522470</p>
+<p>2221</p>
+<p>10007</p>
+<p>5520</p>
+<p>555250</p>
+<p>852545</p>
+<p>015057</p>
+<p>700021427545120404020020424001053:715</p>
+<p>41112</p>
+<p>70000024:9o557254a1525s2704051s55124s</p>
+<p>700</p>
+<p>1752141 800</p>
+<p>25751</p>
+<p>52:15</p>
+<p>425245055</p>
+<p>515355</p>
+<p>100</p>
+<p>02415</p>
+<p>220</p>
+<p>114</p>
+<p>122</p>
+<p>010</p>
+<p>225</p>
+<p>155</p>
+<p>140</p>
+<p>025</p>
+<p>001745</p>
+<p>715254725</p>
+<p>217511455</p>
+<p>5000</p>
+<p>8571555 4000</p>
+<p>2118</p>
+<p>72755547</p>
+<p>05175432</p>
+<p>521745</p>
+<p>52122</p>
+<p>501510</p>
+<p>8000</p>
+<p>02040</p>
+<p>01151757</p>
+<p>51145411</p>
+<p>112251515</p>
+<p>5524230</p>
+<p>IaUI</p>
+<p>ItI uIs.</p>
+<p>55134740</p>
+<p>II!s.</p>
+<p>30000010as5140s1120141012s454542052so44</p>
+<p>&#36;0011225420101s2455as052150155a4555</p>
+<p>20002124215so712455557055s155s1050</p>
+<p>Days. WMoon.</p>
+<p>Bijah.</p>
+<p>Node.</p>
+<p>Apogee.</p>
+<p>50000145as4051554522s0144757s24552557</p>
+<p>000042710033925451s0253743a25514755</p>
+<p>200325151533022155542025so01035404</p>
+<p>100000s31171515404440020a514510505315</p>
+<p>01450</p>
+<p>4151s505</p>
+<p>1010235250 50000017352522510s45522s51249142515</p>
+<p>'15s2057</p>
+<p>40000</p>
+<p>50007s5402110s175052o174501017545157 The same continued.</p>
+<p>00011s43055a101440as02504517411048</p>
+<p>20000072s433273020as0501020110414520</p>
+<p>500000217</p>
+<p>4.2505225525as257512502051028</p>
+<p>50011154s40as25404750145511472712</p>
+<p>50031s105252125412014012545025205240</p>
+<p>Drum,|</p>
+<p>17o|</p>
+<p>11s483129i</p>
+<p>129o54;I</p>
+<p>8000003</p>
+<p>149</p>
+<p>379l</p>
+<p>6000007l</p>
+<p>997</p>
+<p>183</p>
+<p>06129o</p>
+<p>4152p</p>
+<p>1447</p>
+<p>A.Cali yug</p>
+<p>4399</p>
+<p>COIDPlch.</p>
+<p>228</p>
+<p>304</p>
+<p>50248</p>
+<p>258</p>
+<p>403</p>
+<p>700000</p>
+<p>390</p>
+<p>557</p>
+<p>276</p>
+<p>800000</p>
+<p>1290</p>
+<p>5598</p>
+<p>4757</p>
+<p>10000015</p>
+<p>118</p>
+<p>44-4</p>
+<p>238</p>
+<p>‘26 2000002</p>
+<p>289</p>
+<p>4656</p>
+<p>435</p>
+<p>879</p>
+<p>275</p>
+<p>1843</p>
+<p>1655</p>
+<p>58 1000000</p>
+<p>527</p>
+<p>9II</p>
+<p>QIII</p>
+<p>900000</p>
+<p>Nil5.</p>
+<p>Days.</p>
+<p>Moon.</p>
+<p>Bijah.</p>
+<p>Node.</p>
+<p>Apogee.</p>
+<p>431</p>
+<p>596</p>
+<p>5748</p>
+<p>8000009</p>
+<p>4000004</p>
+<p>59939 The lame continued.</p>
+<p>OlI</p>
+<p>5000005</p>
+<p>264</p>
+<p>448</p>
+<p>55724</p>
+<p>2439</p>
+<p>104</p>
+<p>574</p>
+<p>900001l</p>
+<p>1192</p>
+<p>‘2837</p>
+<p>5912</p>
+<p>70000086</p>
+<p>3O9</p>
+<p>246</p>
+<p>147</p>
+<p>4109</p>
+<p>316</p>
+<p>‘2275</p>
+<p>282</p>
+<p>TABLE XXII.</p>
+<p>Of the Sun’s Anomalislic Equalz'on. “N. B.-To.fi:rd the Argumcut of this Table, subtract the Sun‘s mean place from that of his Jpogecfur the time given.</p>
+<p>Supplement mean Anomaly.</p>
+<p>+ Os -_ VIs</p>
+<p>+2 __V111</p>
+<p>I +1lt_- V11'</p>
+<p>—1X+111</p>
+<p>Sypplement mean Anomaly.</p>
+<p>TABLE' XXIII.</p>
+<p>0] Ike filoon’: Annmalz'slic Equatitm. N. B.-Tufind the Argument, subtract the Moon‘s mean place from that of her Apogee.</p>
+<p>Supplement mcnn Anomaly.</p>
+<p>"-1- IS _- V118 + 1Is - V111!</p>
+<p>+ 08 -_ VI!</p>
+<p>‘l #52</p>
+<p>0 '59</p>
+<p>Supplement mean Anomaly.</p>
+<p>TABLE XXIV.</p>
+<p>Or Memowue.</p>
+<p>Sol/1r Equal'ionr.</p>
+<p>R uvi I" hula. Extracted from Mr. Davis‘ Paper on the Astronomical Computations of the Hindus.</p>
+<p>Axial. 130;. Vol. ll,pag:e 255.</p>
+<p>Autumn-r, Tm: Sun’s ANOMALY.</p>
+<p>l‘iquali.</p>
+<p>unalinn‘</p>
+<p>Equation l Equation of on of the</p>
+<p>Equation of ofthomean</p>
+<p>Equation of of'the mean the mean to mean the mean tothe to the true the mean to the to the truei the true the true true pine.</p>
+<p>true place.</p>
+<p>motion.</p>
+<p>motion.</p>
+<p>place.</p>
+<p>motion. These, and preceding Tables, were conltructed for the same end.</p>
+<p>The present are adapted to Maracandn’s Rules: the former to Vavilala. Cuchinna’l, with a different Argument.</p>
+<p>Attention is to be paid when using Maraclnde’s, whether the Equation be additive or subtractive.</p>
+<p>Varilala'fl leave no doubt on the subject, but they do not exhibit the Equation from mean to true motion; though the same may be worked by their means.</p>
+<p>TABLE XXV.</p>
+<p>Chandro P'hala.</p>
+<p>Lunar Egualione.</p>
+<p>Vide Notes preceding Table.</p>
+<p>_Aacunnn'r, 'rnn Moon’s ANOMALY.</p>
+<p>Equation</p>
+<p>Equation</p>
+<p>Equation of the of the of the Equation of mean mean to</p>
+<p>Equation of mean to</p>
+<p>Equation of the mean to the (the true the mean tothe</p>
+<p>_1he mean totho, the true the true true place.</p>
+<p>motion.</p>
+<p>true ,pluce.</p>
+<p>motion.</p>
+<p>true place.</p>
+<p>motion.</p>
+<p>516 l 69</p>
+<p>I 70 l 71 l 72 i 66</p>
+<p>57l 48‘</p>
+<p>TABLE XXVI.</p>
+<p>Being thejinl of (he Vakiam process. This Table gives the Drum of the Moon’s true place and her true motion for every day in a Denram, or 248. days.</p>
+<p>Communicated by Andy Sashyn Sastrl.</p>
+<p>4, .E</p>
+<p>E c I?</p>
+<p>H O 5::</p>
+<p>. fig</p>
+<p>Moon’s Flu/.1 q E 5</p>
+<p>Moon’s P/1.ll.7 A E E</p>
+<p>I Moon’s P/m/z A E c</p>
+<p>723</p>
+<p>807</p>
+<p>855</p>
+<p>726</p>
+<p>822</p>
+<p>817</p>
+<p>834</p>
+<p>837</p>
+<p>733</p>
+<p>742</p>
+<p>845</p>
+<p>8’15</p>
+<p>853</p>
+<p>810</p>
+<p>755</p>
+<p>770</p>
+<p>858</p>
+<p>795</p>
+<p>I 42</p>
+<p>859</p>
+<p>784</p>
+<p>779</p>
+<p>800</p>
+<p>857</p>
+<p>761</p>
+<p>816</p>
+<p>850</p>
+<p>751</p>
+<p>829</p>
+<p>842</p>
+<p>739</p>
+<p>840</p>
+<p>831</p>
+<p>730</p>
+<p>817</p>
+<p>725</p>
+<p>850</p>
+<p>857</p>
+<p>802</p>
+<p>722</p>
+<p>859</p>
+<p>786</p>
+<p>724</p>
+<p>858</p>
+<p>728</p>
+<p>771</p>
+<p>853</p>
+<p>756</p>
+<p>736</p>
+<p>847</p>
+<p>28 '26</p>
+<p>741</p>
+<p>747</p>
+<p>835</p>
+<p>. 734</p>
+<p>759</p>
+<p>824</p>
+<p>726</p>
+<p>774</p>
+<p>808</p>
+<p>723</p>
+<p>790</p>
+<p>793</p>
+<p>723</p>
+<p>805</p>
+<p>778</p>
+<p>726</p>
+<p>820</p>
+<p>763</p>
+<p>732</p>
+<p>831</p>
+<p>749</p>
+<p>741</p>
+<p>844</p>
+<p>738</p>
+<p>754</p>
+<p>852</p>
+<p>767</p>
+<p>729</p>
+<p>858</p>
+<p>725</p>
+<p>783</p>
+<p>859</p>
+<p>722</p>
+<p>799</p>
+<p>857</p>
+<p>724</p>
+<p>813</p>
+<p>851</p>
+<p>728</p>
+<p>828</p>
+<p>100</p>
+<p>841</p>
+<p>737</p>
+<p>839</p>
+<p>101</p>
+<p>831</p>
+<p>748</p>
+<p>850</p>
+<p>102</p>
+<p>819</p>
+<p>855</p>
+<p>803</p>
+<p>761</p>
+<p>103</p>
+<p>776</p>
+<p>858</p>
+<p>788</p>
+<p>104</p>
+<p>792</p>
+<p>859</p>
+<p>773</p>
+<p>105</p>
+<p>5 .2 '5</p>
+<p>P ‘5 2</p>
+<p>P‘s 2 I Moon’s P111 I.1 Q E a</p>
+<p>Muon’s P1121: A E g</p>
+<p>11oon’sPlz.17,z A E 5 106</p>
+<p>757</p>
+<p>155</p>
+<p>814</p>
+<p>2134</p>
+<p>34.2</p>
+<p>746</p>
+<p>834</p>
+<p>850 107</p>
+<p>156 103</p>
+<p>136</p>
+<p>157</p>
+<p>820</p>
+<p>206</p>
+<p>857 109</p>
+<p>158</p>
+<p>805</p>
+<p>859</p>
+<p>‘307 110</p>
+<p>150</p>
+<p>790</p>
+<p>208</p>
+<p>858</p>
+<p>732</p>
+<p>160</p>
+<p>771</p>
+<p>909</p>
+<p>853 1 11 112</p>
+<p>759</p>
+<p>845</p>
+<p>7:25</p>
+<p>161</p>
+<p>211)</p>
+<p>747 113</p>
+<p>702</p>
+<p>161</p>
+<p>211</p>
+<p>83-1</p>
+<p>822 114</p>
+<p>163</p>
+<p>736 115</p>
+<p>752</p>
+<p>164</p>
+<p>728</p>
+<p>807</p>
+<p>9.13 116</p>
+<p>165</p>
+<p>714</p>
+<p>792</p>
+<p>9,14</p>
+<p>760'</p>
+<p>722</p>
+<p>215</p>
+<p>776 117</p>
+<p>731</p>
+<p>166 118</p>
+<p>797</p>
+<p>167</p>
+<p>725</p>
+<p>761</p>
+<p>‘116 119</p>
+<p>812</p>
+<p>730</p>
+<p>168</p>
+<p>7‘18</p>
+<p>9.17</p>
+<p>119 120</p>
+<p>169</p>
+<p>739</p>
+<p>218</p>
+<p>737</p>
+<p>8‘26</p>
+<p>170</p>
+<p>751</p>
+<p>219</p>
+<p>723 121</p>
+<p>.250</p>
+<p>848 192</p>
+<p>171</p>
+<p>76—1</p>
+<p>7‘10</p>
+<p>7‘14</p>
+<p>855</p>
+<p>779 1‘23</p>
+<p>2‘21</p>
+<p>H58</p>
+<p>173</p>
+<p>795 1‘14</p>
+<p>241</p>
+<p>7‘25</p>
+<p>558</p>
+<p>810</p>
+<p>223</p>
+<p>I74 1‘25</p>
+<p>7‘19</p>
+<p>855</p>
+<p>175</p>
+<p>738 1‘16</p>
+<p>5‘25</p>
+<p>837</p>
+<p>225</p>
+<p>749 1Q7</p>
+<p>818</p>
+<p>176</p>
+<p>839</p>
+<p>763</p>
+<p>177 1‘28</p>
+<p>8417</p>
+<p>9‘26</p>
+<p>778</p>
+<p>178 1‘29</p>
+<p>8'36</p>
+<p>8135</p>
+<p>2‘17</p>
+<p>818 130</p>
+<p>179</p>
+<p>859</p>
+<p>228</p>
+<p>793</p>
+<p>797</p>
+<p>180</p>
+<p>858</p>
+<p>808 131</p>
+<p>29.9</p>
+<p>855</p>
+<p>230 132</p>
+<p>781</p>
+<p>181</p>
+<p>8251 133</p>
+<p>766</p>
+<p>182</p>
+<p>850</p>
+<p>231 134</p>
+<p>752</p>
+<p>183</p>
+<p>831</p>
+<p>817</p>
+<p>740 135</p>
+<p>184</p>
+<p>233</p>
+<p>853</p>
+<p>8‘28</p>
+<p>732</p>
+<p>185</p>
+<p>813 136</p>
+<p>23-1</p>
+<p>8.58 137</p>
+<p>186</p>
+<p>799</p>
+<p>235</p>
+<p>859</p>
+<p>7‘25 138</p>
+<p>187</p>
+<p>783</p>
+<p>857</p>
+<p>7‘12</p>
+<p>“236 139</p>
+<p>723</p>
+<p>188</p>
+<p>767</p>
+<p>237</p>
+<p>850</p>
+<p>754</p>
+<p>840 140</p>
+<p>189</p>
+<p>238</p>
+<p>7‘23</p>
+<p>734</p>
+<p>Q39</p>
+<p>829 141</p>
+<p>190</p>
+<p>741 142</p>
+<p>746</p>
+<p>732</p>
+<p>240</p>
+<p>816</p>
+<p>191</p>
+<p>757</p>
+<p>IQQ v 10</p>
+<p>800 143</p>
+<p>7‘26</p>
+<p>'141</p>
+<p>773</p>
+<p>193</p>
+<p>723</p>
+<p>781 1451</p>
+<p>788</p>
+<p>723</p>
+<p>770 145</p>
+<p>194</p>
+<p>&#36;1.43 146</p>
+<p>803</p>
+<p>755</p>
+<p>195</p>
+<p>“244</p>
+<p>7‘26 147</p>
+<p>819</p>
+<p>742</p>
+<p>196</p>
+<p>734-</p>
+<p>‘245</p>
+<p>744</p>
+<p>246</p>
+<p>733 148</p>
+<p>831</p>
+<p>197</p>
+<p>526 149</p>
+<p>198</p>
+<p>756</p>
+<p>247</p>
+<p>725</p>
+<p>841-</p>
+<p>851</p>
+<p>199</p>
+<p>771</p>
+<p>248</p>
+<p>723 151)</p>
+<p>857</p>
+<p>786 151</p>
+<p>‘100</p>
+<p>859</p>
+<p>802 152</p>
+<p>‘201</p>
+<p>85:8</p>
+<p>&#36;103</p>
+<p>TABLE XXVII, PART 1. Bclng the eecond used in the Vakiam, or Solar process, and called by the Tamul Aflfanomqr; the Yoghindi Table, fie,</p>
+<p>Equati.</p>
+<p>Equnti.</p>
+<p>on forS ont'or8 days in days in</p>
+<p>Solar months.</p>
+<p>Solar months.</p>
+<p>Dates.</p>
+<p>calas.</p>
+<p>Dates.</p>
+<p>calas.</p>
+<p>Chaitratn.</p>
+<p>Arpesi.</p>
+<p>Vaisa'chn.</p>
+<p>Cartica.</p>
+<p>Vyassei.</p>
+<p>Cartiga.</p>
+<p>Jaisht'n.</p>
+<p>Mnr-gnsiras.</p>
+<p>Auni.</p>
+<p>Margali.</p>
+<p>Paushia.</p>
+<p>A-‘ahaid’ha.</p>
+<p>Audi.</p>
+<p>Tye.</p>
+<p>Night.</p>
+<p>Srarana.</p>
+<p>Auvaui.</p>
+<p>Maussi.</p>
+<p>Bha'dra.</p>
+<p>Phalguna.</p>
+<p>Poongoui.</p>
+<p>Parataai.</p>
+<p>Aswinn.</p>
+<p>Chitra.</p>
+<p>How to find by this Table the Equation due to any proposed day. 19 Convert the number of months and days elapsed since the origin Chaitram, the former into their respective signs, the latter into degree!.</p>
+<p>If the month began in the day (after Sun rise) deduct the guddial as calas, which are want-~ ing to complete the day on which the month begun, whatever he the date in the said month for</p>
+<p>And if it commenced during the night, add the lame.</p>
+<p>Or if during day time ' which you work. subtract 1 degree ; and add the complement of initial root to 60 guddias converted into calas. 3‘) To find the Equation forone day.</p>
+<p>Divide the Equation given in the Table by 8; and either add or subtract the quotient, as the given month may require.</p>
+<p>That is, add from the beginning of Arpesi to the end of Maussi; and subtract from the beginning of Poongoni to the end of Paratasi. Multiply the Equation for one day by the number of day: you require in the interval of 8 days;</p>
+<p>The calas registered in the 4th column, are the sum of the the product is the Equation required.</p>
+<p>Thus 11 cala: found opposite to lst Chaitram, shew time Equations for 8 days given in advance. on the 8th day of that month, 11 cola: will be due.</p>
+<p>TABLE XXVII, PAn-r 2. Containing the Arguments of the Sun's Anomalistz'c Equation for thefirst day of every month in the year; and for finding the same, add hie true diurnal motion for every day in each month by Table XXII or XXIV. Signs Tnmnl</p>
+<p>Bengal names, names,</p>
+<p>Place of the Sun on the 1st of each</p>
+<p>Q’s true diurnal motion</p>
+<p>I‘Iqua.</p>
+<p>month, relatively to his Apogee or Solar</p>
+<p>Solar than his mean, lion. months.</p>
+<p>months.</p>
+<p>Perigee. 1 12 T</p>
+<p>Supplementof Chaitram</p>
+<p>Vilisa'cha</p>
+<p>Anomaly to Vyassei lJaislma</p>
+<p>_ 18th Minimum. Auni</p>
+<p>360°</p>
+<p>A’sha'tl‘ha. Audi irarnna 3 Q5</p>
+<p>Anomaly. Auvnni</p>
+<p>Bha’dra</p>
+<p>1; 18d! 1“ Mum Paratnsi</p>
+<p>Aswinn. 6 2| Arposi</p>
+<p>Distance from</p>
+<p>Cartica Cartiga</p>
+<p>Margasirns</p>
+<p>Perigee.</p>
+<p>+ 18th Maximum. Margali</p>
+<p>Paushia Tye</p>
+<p>40, Distanu from</p>
+<p>Milgisl ‘1 10 m Mausgi l’hnlgunn</p>
+<p>111</p>
+<p>Perigeu, 1"; 11 X Puongoni</p>
+<p>Chitru.</p>
+<p>18“) 2(1 I‘It'ln,</p>
+<p>Explanation and use of the 2d Part. This second. part of Table XX'VII was constructed for the purpose of finding the Sun’s Ano mulistic Equation, his true diurnal motion, his Area. Bhagébala, and that of the Moon, for any day in the year; which the first only supplies in part. The quantities registered in the 5th column are the Arguments of the Sun’s Equation for the first day of every month, to be used either with lele XXII (of Vavilala Cuchinna) or XXIV (of Maracanda). The positive and negative Signs proper to the Equationsought, are to be taken as given in the 6th column and not as in the Tables referred to, observing that they pass from + to _ on or near the 18th of Anni; and from __ to + about the 18th Margali, for the reasons given in the second Part of the Key to the Siddhanta Chandra. Mona; Article 2, page 127. (*)</p>
+<p>40 Anomaly.</p>
+<p>Take Argument lst-Anvani</p>
+<p>Supplcmcnt Anomaly</p>
+<p>20 Argument Table XXII.</p>
+<p>Equation subtractive.</p>
+<p>40 dist. from Perigee +</p>
+<p>Do. 151 Mnussi</p>
+<p>Add</p>
+<p>Anomaly—</p>
+<p>Supplement Anomaly -</p>
+<p>20 Argument Table XXII.<sup id="fnref:p488-1"><a class="footnote-ref" href="#fn:p488-1">17</a></sup> For obtaining the Sun’s Equation and diurnal motion on the intermediate days of each month, hi1 mean motion for days (as given in Table XX) is to be applied i to the. Argument of the first day as it goes on increasing or decreasing in that particular Quadrant of Anomaly. The positiVe and negative Signs registered in the 7th column, indicate whether the Sun’s true be</p>
+<p>And the Equation referring thereto in greater or less than his mean diurnal motion, or 59’ 8'. Tables “XXII or XXIV</p>
+<p>(to be obtained by the same Argument) are to be used accordingly, without any regard to the Signs exhibited in those Tables. The whole of the second part of Table XXV“ is computed for the beginning of the 4911“ Solar year of the Caii'yug (llth April A. D. 1839) when the Sun’s Apogee, according to Hindu</p>
+<p>2' 17' 17’ 20" from the beginning of the Solar Sydereul Zodiac; but it may theory, will lie in be adapted-to any position of the Sun’s Apsis, as follows: As the Apogee is supposed to move at the rate of 1’ in 517 years, its distance from the first point in Mesh:</p>
+<p>T‘ will be 2' 17° 17’ 20‘-+ 1' in the year 4940 -|- 517 complete, for the same reason that it was 2‘ 17° 17' 20" -_ 1' in the year 4910 _._ 517.</p>
+<p>That and all other Arguments are therefore to be rectified on the same scale by 11 rule of proportion. But as in the. 5th column, the (9’: place is given relatively to his Apogeeand Perigee, the incre. ment so obtained is to be added in the 4th and 2d ; and subtracted in the 1st and 3d Quadrants of Anomaly, and the contrary if it be adecrement, or for anterior times.</p>
+<p>EXAMPLI Let the Sun's Equation, true diurnal motion, and Area Bhagz'ibala, as well as that of the Moon, be required for the 15th Chaitram complete of the 494lst year of the Cali yug current.</p>
+<p>Argument of Equation, 1st Chaitrnm, Table "XXVII, part 2</p>
+<p>2 17 17 20</p>
+<p>Subtract Q’s mean motion for 15 days, Table XX</p>
+<p>14 47</p>
+<p>Manda Kendra, 15th Chaitram</p>
+<p>2 30 17 or 62 3O 17 with which Argument, referring to Maracanda’s Table (XXIV) -we find the Sun’s Anomalistic Equation 1' 56' 4', which is positive on account of the sign + in the 6th column of the present Ta. ble, and according to the well known precept the Solar Area Bhagébala will be + [Til—4 : '+ 19'</p>
+<p>1‘ 56‘"</p>
+<p>and the Lunar The Equation of the Sun’s true to mean motion, answering to the same Argument in the some Table, is</p>
+<p>0’11 mean motion</p>
+<p>'Sun’s true diurnal motion, 15th Chaitram N. 13._-1t is to be understood, however, that both parts of Table XXVII only give approxima tions, with which the Tnmul Astronomers are contented.</p>
+<p>(361</p>
+<p>TABLE XXVIII. (If the Sun‘s true motion for 366 days, [(311 offho Valn'am).</p>
+<p>Communicated by R. Judy Sasbyu lirallniini.</p>
+<p>Aswina</p>
+<p>Ath'ul’ha</p>
+<p>Sravana</p>
+<p>Vaisitcha</p>
+<p>Jaishflta</p>
+<p>Bha’drl. Chain-am.</p>
+<p>Vyassei.</p>
+<p>Auui.</p>
+<p>Audi.</p>
+<p>Auvani.</p>
+<p>Paratagi.</p>
+<p>'l'r. motion. 0.</p>
+<p>'l'r. motion. 0. 'Tr. motion motion, n.</p>
+<p>motion. 0.</p>
+<p>motion. 0.</p>
+<p>5‘21</p>
+<p>111</p>
+<p>18v</p>
+<p>Minimum.</p>
+<p>Mean.</p>
+<p>v50</p>
+<p>19J</p>
+<p>11'24</p>
+<p>215</p>
+<p>526 927</p>
+<p>519</p>
+<p>541</p>
+<p>321 This Table answers for the beginning of the year 4924 of the Cali yug (A. D. 1822) when the place of the Sun's Apogee in the Hindu Zodiac was 2' 17' 17’ 18" and its Tropical Longitude (or Ravi Sayana) 3' 7‘ 7’ 43'.</p>
+<p>As the Sun’s Apogee is supposed to move only at the rote of 1’ in 517 years, the Peninsula Astronomers conceive that it anpwen sufiicieutly well for may cen turies post and to come, for computing the Kalendlr.</p>
+<p>Ma'ghl Cdrtiga</p>
+<p>Ma’rgzui’ras</p>
+<p>Paushil</p>
+<p>P’ha’lguna</p>
+<p>Chitra.</p>
+<p>M 1rgaii. Arpesi.</p>
+<p>Cartiga.</p>
+<p>Maussi.</p>
+<p>Poongoni.</p>
+<p>'l‘ye. 0.1'1‘1". motion. 9. Tr. motion. 1). 'Fr. motion</p>
+<p>11. Tr. motion.</p>
+<p>11. Tr. moxion. u</p>
+<p>'l'r. motion.</p>
+<p>1‘21</p>
+<p>41.5:</p>
+<p>Maximum</p>
+<p>Mean.</p>
+<p>118</p>
+<p>I19</p>
+<p>119</p>
+<p>1‘20</p>
+<p>123</p>
+<p>58 '41</p>
+<p>521</p>
+<p>301 toan the the all tally with</p>
+<p>Table subject will those</p>
+<p>B.-This</p>
+<p>Equation result:</p>
+<p>correctly additive cases—with</p>
+<p>3026</p>
+<p>1635523837</p>
+<p>54502</p>
+<p>379629820</p>
+<p>,1328</p>
+<p>13620</p>
+<p>113882725o,</p>
+<p>45U9</p>
+<p>1709</p>
+<p>226</p>
+<p>1708117</p>
+<p>Inlercalaiions.I</p>
+<p>AEpoch:</p>
+<p>380</p>
+<p>114</p>
+<p>113</p>
+<p>1139</p>
+<p>171 yam.</p>
+<p>1709</p>
+<p>Epoch!</p>
+<p>Epoch;</p>
+<p>lntercalalions.</p>
+<p>Intorcalationi.</p>
+<p>49156</p>
+<p>Difference1 0of</p>
+<p>2o%8 Interculafionsof toany the For the the</p>
+<p>1518a26 year</p>
+<p>2725;s</p>
+<p>1519 Epoch: other time. finding Caliyug, mean</p>
+<p>&lt;219 Lum'Jolur monthsfrom</p>
+<p>29:9 as20</p>
+<p>152</p>
+<p>1519</p>
+<p>4741941410</p>
+<p>4928s143630</p>
+<p>Timeof</p>
+<p>Tntercalulion.- g?IE</p>
+<p>111</p>
+<p>Complete</p>
+<p>1709226</p>
+<p>49288143629</p>
+<p>Timeby llowto dueto the</p>
+<p>Cali this</p>
+<p>Part</p>
+<p>179</p>
+<p>150).</p>
+<p>Table</p>
+<p>4923.</p>
+<p>compute yugam</p>
+<p>Hindu</p>
+<p>Rule</p>
+<p>(page meu1'1 intercalalion</p>
+<p>Equation.+</p>
+<p>350</p>
+<p>III.</p>
+<p>948</p>
+<p>37952</p>
+<p>PartI.8181145</p>
+<p>4915</p>
+<p>1071155E</p>
+<p>652750g357</p>
+<p>222725a;190</p>
+<p>1899148410 h</p>
+<p>1172215g</p>
+<p>191s11</p>
+<p>5694134230 01-1</p>
+<p>23305,</p>
+<p>1636</p>
+<p>182861159</p>
+<p>570</p>
+<p>133</p>
+<p>132</p>
+<p>1329 XXIX. TABLE</p>
+<p>3981811</p>
+<p>1041540I595</p>
+<p>40||4</p>
+<p>7591281640</p>
+<p>4767510</p>
+<p>45of</p>
+<p>2217532</p>
+<p>760</p>
+<p>94811125050 CO</p>
+<p>.51110</p>
+<p>949</p>
+<p>94-10</p>
+<p>49156262055</p>
+<p>189710254140</p>
+<p>III for</p>
+<p>Take</p>
+<p>1898.</p>
+<p>4923</p>
+<p>4928</p>
+<p>Hindu</p>
+<p>Rule.</p>
+<p>1899</p>
+<p>1010</p>
+<p>190</p>
+<p>1898</p>
+<p>1897</p>
+<p>379592128208</p>
+<p>49238143240</p>
+<p>L122</p>
+<p>TABLE xxx.</p>
+<p>Trigonomelrz'cal Table, to Radius 3138'.</p>
+<p>I‘ or V“;</p>
+<p>0‘ or Vl'</p>
+<p>11‘ or V111. Signs.</p>
+<p>Signs.</p>
+<p>Sines Cosines V.sines. 5‘: Sines Cosines V. sines.</p>
+<p>Deg. Degrees.</p>
+<p>Sines'Cosines V.sines.</p>
+<p>000</p>
+<p>3438</p>
+<p>2978</p>
+<p>460</p>
+<p>1710 * ISO</p>
+<p>8 171-9</p>
+<p>16 “1078</p>
+<p>1719-</p>
+<p>91910</p>
+<p>313]</p>
+<p>2359</p>
+<p>579</p>
+<p>17 3084</p>
+<p>1520</p>
+<p>1918 3 ~15</p>
+<p>2‘33 7 30</p>
+<p>10 2093</p>
+<p>2728</p>
+<p>. 710 is 3177</p>
+<p>1315</p>
+<p>91°23</p>
+<p>1140!)</p>
+<p>&#36;585</p>
+<p>853</p>
+<p>8333</p>
+<p>1105</p>
+<p>(171</p>
+<p>3.172</p>
+<p>11 21207</p>
+<p>19'3‘350</p>
+<p>4| 800</p>
+<p>3321</p>
+<p>117</p>
+<p>12.243]</p>
+<p>2431</p>
+<p>1007</p>
+<p>‘20 3371</p>
+<p>890</p>
+<p>115 13 45</p>
+<p>5'1105</p>
+<p>182</p>
+<p>18'2585</p>
+<p>2267</p>
+<p>1171</p>
+<p>'21 3372</p>
+<p>071</p>
+<p>2707</p>
+<p>3‘256</p>
+<p>449 2‘2 30</p>
+<p>0 1315</p>
+<p>3177</p>
+<p>231</p>
+<p>14 L27‘28</p>
+<p>2093</p>
+<p>1345</p>
+<p>‘2? 3409</p>
+<p>2989</p>
+<p>7 ‘ 30 26 15</p>
+<p>7 1520</p>
+<p>3084</p>
+<p>15 7859</p>
+<p>1010</p>
+<p>‘23 3431</p>
+<p>295</p>
+<p>354r</p>
+<p>1528'</p>
+<p>3'2l3</p>
+<p>81719</p>
+<p>460</p>
+<p>213438</p>
+<p>000</p>
+<p>2978</p>
+<p>10 2978</p>
+<p>1719</p>
+<p>1719</p>
+<p>3-138 Degrees. 1? Sines Cosines V.sines. é Sines Cosines V. sines.</p>
+<p>Sines Cosines V. sines.: Dug.</p>
+<p>X’ or IV;</p>
+<p>lX'or 111.</p>
+<p>111' or V.-</p>
+<p>1 Signs. Besides the method-by continual bissection of an Arc of 30', and extracting the square root, those who undertake to expound the Surriah Siddhantn have another Rule for computing the com mon Table of Sines. \~The Prathamu Jiva, or Sine of the lst Pindais supposed equal to the Arc itself; or Sine 01'3" 45" \:‘2‘25', the Radius or Sine 01'90' being 3438', and the Cosine of the 1st Piudn, or Cosine 3‘ 45' \: /' 34582 “Ta—:3 =s431'. lf-Av-B; A, and A'+B be three Arcs, whose common difference Bi? 45'. Then the Rule for computing the Table ofSZnes may be expressed in Algebraicnl characters as follows : Sine A + B</p>
+<p>_ Sine AB. \:2 Sine_</p>
+<p>Thus 1a A-B:3' 45' or Max:7- 30’.</p>
+<p>Then Sine 7" zone: 2X275 —</p>
+<p>NOK1101A=7' 30', 13:3' 45', A + 13:11" 15';</p>
+<p>_- Sine 0°:450'—1=449.</p>
+<p>-— 225’=898' — 2' -- 225’2671’.</p>
+<p>And so on of the whole Then Sine 11° l5'=2)&lt;449' -_ Quadrant. To see the reason ofthis Rule more clearly, suppose again 11:13 ;~ then Sine 2 B=Sine A + B</p>
+<p>__Sine 0°=2 Sine B - 1 ; and if A be now any Arc whatever, then tame =2 Sine B -</p>
+<p>Sine A<sup id="fnref:p493-1"><a class="footnote-ref" href="#fn:p493-1">18</a></sup><sup id="fnref:p493-2"><a class="footnote-ref" href="#fn:p493-2">19</a></sup><sup id="fnref:p493-3"><a class="footnote-ref" href="#fn:p493-3">20</a></sup><sup id="fnref:p493-4"><a class="footnote-ref" href="#fn:p493-4">21</a></sup> When the Sines of all the Piudas have been computed, the.Versed Sines are easily found by sub. tracting the Sine of the complement from the Radius. Vhen Sines and Cosines only are required, the Indian Rulesot' Trigonometry appear very seldom to difi'er from those used by Europeans. But for solving those cases wherein Europeans make use of Tangents, the Indian Rule must necessarily be difl'erent, at least in appearance. 1': Let ABC be a plane Triangle, right angled at C, having an oblique sngle at 'A, and one side given, to find the other side, the common Rule is equivalent to this proportion.</p>
+<p>‘Cosine =A : Sine 'A :: AC : CB or Sine A : Cosine A :: CB: AC.</p>
+<p>If the hypothenuse be required from the same data, the Indian-rule is equivalent to</p>
+<p>Cosine A: Radius :: AC : AB or-Sine A : Radius :: BC: AB.</p>
+<p>If the sides be given, to find the oblique Angles, they first find the hypothenuse. I An = v [Tc—11365 and then AB = Radius 3 BC: Sine A or A8: Radius == .-c = Cosine A. 4'} If the hypothenuse amlaside be given, to find the other side they use BC = ‘l 5? As every oblique angled triangle is equal to the sum or difference of two right angled trian. gles, a preposition well known to the Hindus, it may be inferred that they know how to apply Trigonometry to the resolution of oblique _nngled plane triangles; but of this I have met no example. There is in the French Ephemerides (Connoissunce des Tems) for 1808, a curious paper on the</p>
+<p>He observes that Hindu Table of Sines by Mr. Delumbre, to which I refer the reader (p. 447). if in computing therPindus the Hindu divisor 12—11-5- be used and the Radius at 3138’, only the three</p>
+<p>But if 5151; be employed, first would be correct, after which the error n'ould increase rapidly. and Radius 3437,11 be substituted to the former, then the Hindu results would come (with a few and trifling exceptions) the same as exhibited in the preceding Table and as would result from his formula.</p>
+<p>A (1) Sine A = _- {Sine 211A A Sine A = -'t'3Fon I X A A X Sine A. (n</p>
+<p>(Vide Decimal Tables, page 48.) Mr. D. has reeompnted the Hindu Trigonometrical Table on the principle that he proposes,<sup id="fnref:p494-1"><a class="footnote-ref" href="#fn:p494-1">22</a></sup> The following .Problems of Hindu Spherical Trigonometry will illustrate the various cases of Gnomonics given in Part I, Article 8, page 90 and following of the 2d Memoir. A. The modern rules make it appear that the people of India at some former period were well acquainted with the theory of Spherical Trigonometry, if they be not acquainted with it at present.</p>
+<p>Let A B C be a Spherical Triangle, right angled at C, having an oblique angle at A; and a side BC given.‘ To find the other side AC. One of their rules is equivalent to these proportions, us: Sine AB: W First. Sine A</p>
+<p>\: Sine BC</p>
+<p>\:: lladi.</p>
+<p>Rad X Sine BC</p>
+<p>;and</p>
+<p>Cosine BC Secondly.</p>
+<p>Cosine A::SineAB:SiueAC= Cos. A XSine AB_Ra.XCos. AXSinr-BC</p>
+<p>Sine AX cm. ich' A Cosine no</p>
+<p>-1_mb%c—§l— ;and Tang. BC= for Cot. A = This answers to the European method; Radius X Sine BC ltndinsXCosine AXSine BC</p>
+<p>Co Tang. AXTnnzi BC</p>
+<p>; so that Sine AC =</p>
+<p>; which</p>
+<p>SincA X Sine—Bu Cosine BU</p>
+<p>Radius agrees with Napier’s Rule. Another Rule amounts to these proportions, viz.</p>
+<p>Cosine A X Sine BC First. Sine A : Cosine A :: Sine BC : Sine Z =</p>
+<p>, and me A</p>
+<p>RndinsXSine Z leiusXCosine A XSim'BC</p>
+<p>0min: BC = Secondly. Cosine BC: Radius :: Sine Z: Sine AC ==</p>
+<p>Sm A X Come no the same as before. When BC is a small Arc, and of course Cosine BC = Radius nearly, the second proportion</p>
+<p>Cosine A X Sine BC is omitted ; and Sine AC taken equal to Sine Z = conformably to the rule in</p>
+<p>Sine A Plano Trigonometry.</p>
+<p>H the hypothenuse and a side be given, to find the other side, they proceed as follows 2</p>
+<p>/ Sine 2 AB - Sine BC =Sine Z.</p>
+<p>Cosine BC : Radius :: Sine Z : Sine</p>
+<p>Secondly. First.</p>
+<p>AB _ blue AC == _‘LT;ISW_UUSHIC BC x v 5mg</p>
+<p>Radius X Sine Z</p>
+<p>Radius This is a correct value of Sine AC; for S. 2 AB -S. 2 BC =Cosine 2 BC -- Cosine 2 AB;</p>
+<p>H'Rudinisi_ so that Radius 2 -- Cosine 2 AC = and Sine 2 AC == Radius 2 -- Cosine 2 AC;</p>
+<p>Cosine 2 BC X (Em—Y‘an or Cosine 2 BC Radius 2 X Cosine 2 BC _ Cosine 2 AC X Cosine 2 BC :1 Radius 2 X Cosine 2 BC - Radius 2 X Cosine 2 AB, that is Cosine 2 AC x Cosine 2 BC == Radius 2 x Cosine 2 AB; and Cosine AC X Cosine BC = Radius x Cosine AB conformably to Napier’s rule. When BC is a small Arc, and Radius = Cosine BC nearly, they omit the second part of the Operation, and suppose Sine AC = / Sine 2 AB:- Siue 2 BC.</p>
+<p>Let ABD be an oblique angled Spherical Triangle, 'in nhich two sides AB and AD, and the included angle A are given ; to find the third side BD.</p>
+<p>The method is as follows First. Sine AB : Cosine AB :: Cosine AD :- Sine V : PE?th—</p>
+<p>Cosine AB x 01 &#36;9 AD</p>
+<p>\: Sine X : W _ Ting—{BX Sing—AD</p>
+<p>RndinsX Sine W __ Rad.XCns.ABXCos.AP Secondly. Sine AD : Sine W :: Radius</p>
+<p>("M. AXSine ABXSine AD+Rnd.XCos.ABXCOs.AP Thirdly. Cosine A + Sine X : Sine Y =</p>
+<p>Dine AB Xsine Au</p>
+<p>Sine Y X Sine AD</p>
+<p>\: Sine Y :: Sine AD : Sine Z = Fourtlily. Radius lelus</p>
+<p>Cosine A X Sine ABX fline Al) 4.. R'idimXCnsine ABXFmine AI)</p>
+<p>R.uliusX1311|e AB</p>
+<p>Sine Z X Sine AB Fifthly. Radius : Sine Z :: Sine AB: Cosine BD ltauius</p>
+<p>Cosine A X Sine ARX Sine AD + RudimX Cosine ABX Cosine AD</p>
+<p>—_—Rudi us This is a correct value of Cosine BD; but sometimes they bring out the same result in another manner, as follows</p>
+<p>Ra-iins x cunni- An'x Cosine AD Secondly. Find also Sine X =</p>
+<p>Sine AB X Sine Al)</p>
+<p>Radius X Sine AB X Sine AD + lh'linsX Cosine M2 X (‘usino AD Thirdly. Radius + Sine X =</p>
+<p>Sine AB X §llIC—AD Fonrthly. Sine Z - Vers. Sine A = Sine Q -- Radius + Cosine A _-= Sine Y r:</p>
+<p>Cosine A X Sine AB X Sine AD + Radius X Cosine AB X;Cnsine AD</p>
+<p>Sine AUX Sine Al) Lastly. Sine Z, and Cosine BD, are to be found as in the former method.</p>
+<p>When the three sides of a Spherical Triangle are given, to find an angle A, the foregoing operations are reversed, as follows</p>
+<p>Radius X (‘us'me BD</p>
+<p>\: Cosine BD :: Radius : Sine Z = First. Sine AB</p>
+<p>Sine AB</p>
+<p>Rad, X Sine Z</p>
+<p>Radius 2 X Cosine BD Secondly. Sine AD: Sine Z :: Radius : Sine Y =</p>
+<p>Sine ABX Sine AD‘</p>
+<p>Sine AD</p>
+<p>Cosine AB X Cosine AD Thirdly. Sine AB : Cosine AB :: Cosine AD : Sine V =</p>
+<p>Sine All X Sine AD</p>
+<p>Rad. XSine V Fourlhly. Sine AD : Sine V :: Radius : Sine X = '—-—‘s~me</p>
+<p>Radius 2 X Cosine Bi) — Rad. Cosine ABX Cosine AD Fifthly. Cosine A = Sine Y _Sine X:</p>
+<p>5"“: AB X Sm AD The value of Cosine A thus found is correct, and leaves scarcely any reason to doubt of the people of India being possessed of proper rules for solving all the other cases of Trigonometry, although I have not hitherto met with them. The preceding Theorems will be found sulficicnt to demonstrate every case of Hindu Gnomo. nics, as resolved in the second Memoir of this work.</p>
+<p>A SET OF TABLES For facilitating the resolution of Astronomical and Gnomnic Problems, according to the theories delivered in the second Memoir.</p>
+<p>TA BLE XXXI.</p>
+<p>For converting part: of the Equator into Indian time and vice oerm.</p>
+<p>Degrees into Time.</p>
+<p>Time into Degrees.</p>
+<p>‘Guddias.</p>
+<p>ggggéEIGMMm</p>
+<p>Vigud.</p>
+<p>Vig.</p>
+<p>l Paras.</p>
+<p>Par.</p>
+<p>I o'uras-</p>
+<p>Sur.</p>
+<p>120 mauw~| oomqou-auw—</p>
+<p>240</p>
+<p>300</p>
+<p>360</p>
+<p>190</p>
+<p>180</p>
+<p>‘210</p>
+<p>300</p>
+<p>360</p>
+<p>TABLE XXXII. Sheecing the Sun’: Declination, Right Ascension andAmplr'ludc, when his Longitude is I, II and 111 Sign: ,- which quantities are comltml, and applicable to ullpluces.</p>
+<p>Sun’s</p>
+<p>Lignl. Signs.</p>
+<p>Sun’s Longitude.</p>
+<p>Sines.</p>
+<p>Declination.</p>
+<p>Sinel.</p>
+<p>Sines.</p>
+<p>716</p>
+<p>Yekajya or Sine of 30“ cos</p>
+<p>1719</p>
+<p>Dndaya of so</p>
+<p>2978</p>
+<p>1211</p>
+<p>1243</p>
+<p>1397</p>
+<p>1434</p>
+<p>3438 III</p>
+<p>Trijaya of 90 The Chara Condo, and Ullagna, are to be calculated for the specific place computed for°</p>
+<p>TABLE XXXIIL Exhibiting the Latitude: and Longitudes of certain principal place: in India, referred to the Rcc'ha or Meridian of Lancu, ruch asfound in some of the Indian Ephemerides annexed to the Solar and Lani-solar Palms, or Kalendar;; the circumference of the Equatorial Circle being : 5059,3yqjanas.</p>
+<p>Longitude or Dt-sentara.</p>
+<p>Latitudes or Names of Places.</p>
+<p>Acshn. Bngahs.</p>
+<p>In Degrees.</p>
+<p>In Time.</p>
+<p>Yojmnal._</p>
+<p>8 E +0 Delhi Bennrel Ooge-m</p>
+<p>30 E</p>
+<p>177 Culcuttl. Ganjam</p>
+<p>130</p>
+<p>O W_._o Bombl, Poona, o E +1 Chicacole</p>
+<p>114</p>
+<p>45 E Vizngnpatam</p>
+<p>106</p>
+<p>45 E Hyderabad (Golconda) Anagoondy</p>
+<p>45 E Benda near Mnsullpatam Calastri Madras Bangalore</p>
+<p>12 V _0 Mangalore</p>
+<p>0 E +0 Conjevaram</p>
+<p>45 E Sr-ringnpatlln</p>
+<p>33 E Pondicherry Tanjore</p>
+<p>58 E 'l‘rivalore Madura</p>
+<p>50 E Ramissuram Anantnchyam ('l‘ravancore) To have the Longitude of any place eXpressed in yojanas, say, an 360’, to 5059,13, 50 the given Longitude in degrees, to the distance from the first Meridian counted on the Equator, in ynjanas. N. B.--For tine computations the parts of yojanas either in sexagesimals or decimals must be nccounted for.</p>
+<p>Eamon: I. The Longitude of Benares in degrees being 4' 37’. Say 360‘ : 5059,3 :: 4' 37' ; LQ‘BQQL’I 54 38</p>
+<p>02111215.</p>
+<p>Exnurma II. The Longitude of Trivalore in degrees being 3' 32' 58".</p>
+<p>Say 360': 5059,3 :: 3' 32’ 58": 5059.2 X :11- 82' 58'</p>
+<p>= 49,88 ynjanas.</p>
+<p>TABLE xxxw. Exhibiting the Palabah, or Vishama Chuya, the Shadow of the Gnomun at noon-on the day: of the Eq'linures, and the circumference of. the Circle of Longitude called Sen-dealt Paridhi, at dome of the principal places in India,_the Equatorial Circle being taken- to contain 5059,13 ynjanas.</p>
+<p>SPYflJll'S‘J.</p>
+<p>Paridhi.</p>
+<p>Circumfer once of</p>
+<p>Polar</p>
+<p>Circle</p>
+<p>Names of Places.</p>
+<p>Pelabah.</p>
+<p>Longitude.</p>
+<p>Altitude.</p>
+<p>Sines.</p>
+<p>Cosines. Benare!</p>
+<p>148770</p>
+<p>3101',9</p>
+<p>45,1</p>
+<p>456 l',7-~ Oogein</p>
+<p>1352,:</p>
+<p>3100,7</p>
+<p>4651,2 swap</p>
+<p>1319,5</p>
+<p>50,9</p>
+<p>4o72,1 Calcutta. Bombay</p>
+<p>4790,4</p>
+<p>1106,8</p>
+<p>3255,: ijegapatam</p>
+<p>1042,8</p>
+<p>49,2</p>
+<p>3274,!)</p>
+<p>4819,13 Hyderabad</p>
+<p>1030,4</p>
+<p>327s,6</p>
+<p>44,4</p>
+<p>4824,7 Banda (near Mamlipatam)</p>
+<p>96!,6</p>
+<p>29,8</p>
+<p>4855,3</p>
+<p>3‘299,4 Madras</p>
+<p>776,2</p>
+<p>3347,4</p>
+<p>46,8</p>
+<p>4925,!)</p>
+<p>770,2 ss4s,9</p>
+<p>45,5</p>
+<p>402s,2 Bangalore Mangulore</p>
+<p>765,4</p>
+<p>335Q,1</p>
+<p>44,4</p>
+<p>4929,8‘ Seringapatam</p>
+<p>745,9</p>
+<p>335l,6</p>
+<p>40,0</p>
+<p>4936,5- Pondicherry</p>
+<p>7ll,3</p>
+<p>3362,?</p>
+<p>32,2</p>
+<p>4948,4 Tanjore</p>
+<p>643,3</p>
+<p>8376,7</p>
+<p>4900,!</p>
+<p>17,1 Trinlore</p>
+<p>640,4</p>
+<p>3377,1</p>
+<p>15,5</p>
+<p>4909;; Ramissurem</p>
+<p>339!,8</p>
+<p>499l,3</p>
+<p>555,5</p>
+<p>57,9 By help of this Table the Lagna, Chara Cumda, and Ullagna of any place therein registered, my be readily computed. For finding the difierence of Longitude in time under any parallel of Latitude, say: Al circumference of Circle of Longitude at that place, to 60 guddias, (or dandas), so the Longitude in yojanu counted on the Equatorial Circle, to the difference of Longitude in time of the place computed for.</p>
+<p>ExAmLc I.</p>
+<p>For Benerel, the Longitude of which is 64,88 yojanas East of Lance.</p>
+<p>60 X ELSE</p>
+<p>\: 0‘ 51' 10' 5'.</p>
+<p>Teble IV.</p>
+<p>4564,7 : 60‘ :: 64,88 &amp;c.</p>
+<p>Baum: H.</p>
+<p>For Trivalore, its Longitude in yojenes being 49,88 &amp;c.</p>
+<p>4969.3— : 0' w s' 24-,</p>
+<p>50X49,88 kc.</p>
+<p>“69,6 : 60‘== 49,884“ 3</p>
+<p>TABLE XXXV Shezzz'ng the Ayanama for Secular years, from A. D. O, (o the Julian year 2000, concurrent with the years Cali yugam 3101, and 5101 ; or 78 year: before and 1922 after the birth of Salivahana;</p>
+<p>giving at the same time the Sun’s Ravi Sayana or Longitude at the commence. men! of each Secular Syderealyenr.</p>
+<p>Yenrsox. Dale in Julian pired of the Era March Secular</p>
+<p>Table for finding the Ayananaa</p>
+<p>Ayanansa.</p>
+<p>Longitude.</p>
+<p>for odd years.</p>
+<p>years.</p>
+<p>Cali yug.</p>
+<p>'Secoml l’atlah.</p>
+<p>3101</p>
+<p>100</p>
+<p>3201</p>
+<p>200</p>
+<p>3301</p>
+<p>6'11</p>
+<p>30|100</p>
+<p>300</p>
+<p>3401</p>
+<p>400</p>
+<p>200</p>
+<p>3501</p>
+<p>499</p>
+<p>3000</p>
+<p>24! 200!</p>
+<p>Third P041011. (*9</p>
+<p>4001</p>
+<p>500</p>
+<p>3601</p>
+<p>500I</p>
+<p>000</p>
+<p>000</p>
+<p>3701</p>
+<p>700</p>
+<p>3901'</p>
+<p>700</p>
+<p>800</p>
+<p>3901</p>
+<p>800</p>
+<p>4001</p>
+<p>900.</p>
+<p>0' 900</p>
+<p>01000</p>
+<p>4101</p>
+<p>1000</p>
+<p>1100</p>
+<p>4201</p>
+<p>1200</p>
+<p>4301</p>
+<p>1300</p>
+<p>4401</p>
+<p>T yearsarcgivenin thefirst</p>
+<p>4501</p>
+<p>A; only the</p>
+<p>1400</p>
+<p>30 ~54</p>
+<p>Aprile sew]..</p>
+<p>1500</p>
+<p>4501</p>
+<p>1000</p>
+<p>4701 part of</p>
+<p>,his Table order 10 find for In“;</p>
+<p>1700</p>
+<p>4801 odd</p>
+<p>1800</p>
+<p>4991</p>
+<p>European date</p>
+<p>1900</p>
+<p>5001 of the centurie.</p>
+<p>years</p>
+<p>2000 the Ayanansais comput.</p>
+<p>.5101 ed, the beginning of the corresponding Hindu So.</p>
+<p>hr year must be sought ineanl of leiel I Ind</p>
+<p>'Exnnn. How to iind the Ayanann for-the year Cali yugnm 4846 complete, correlpomiing to A. D. 1745, on Friday the 9th April N. S.</p>
+<p>Cali yug.</p>
+<p>4801</p>
+<p>1700</p>
+<p>4846</p>
+<p>1745</p>
+<p>BytheSiddhantaRule</p>
+<p>Difference—4; (4') In the 3d Quadrant of the Aynnansa, the qunm'nh n gin'n in 1h: 41h column shew both the Ayanznu nd the Longitude of the m point in Melba T at the beginning of the year.</p>
+<p>TABLE XXXVI. Being auxiliary to the XXXVlb, for finding the error of the Sun‘s mean Longitude as computed in the Hindu Solar Tables, when referred to the European Tables.</p>
+<p>Years expired Julian since thi</p>
+<p>Table for finding the Ayanansa for odd</p>
+<p>Epoch</p>
+<p>Ayanansa, the Cranti Patagati Secular being supposed 54' 1' 15".</p>
+<p>years. years.</p>
+<p>Cali yug.</p>
+<p>Second Padah.</p>
+<p>III!</p>
+<p>III</p>
+<p>1054115</p>
+<p>701312030</p>
+<p>1911</p>
+<p>3101</p>
+<p>2148230</p>
+<p>801121890 100</p>
+<p>3201</p>
+<p>15 11</p>
+<p>3242345</p>
+<p>9012115130 200</p>
+<p>3301</p>
+<p>433050100130240</p>
+<p>3401</p>
+<p>7 11</p>
+<p>200304100</p>
+<p>5430015 400</p>
+<p>311</p>
+<p>3501</p>
+<p>7301300 430</p>
+<p>0 524</p>
+<p>015</p>
+<p>3600</p>
+<p>845 400008200</p>
+<p>7618</p>
+<p>Third Pedals.</p>
+<p>871210050078010250 500</p>
+<p>3001</p>
+<p>9801115</p>
+<p>0009012300 600</p>
+<p>3701</p>
+<p>01230</p>
+<p>70010301435 700</p>
+<p>3801</p>
+<p>80012 01040</p>
+<p>024 300</p>
+<p>‘20‘18</p>
+<p>3901</p>
+<p>030 30</p>
+<p>3027</p>
+<p>00013 30 18 4s 900</p>
+<p>4001</p>
+<p>049</p>
+<p>02050</p>
+<p>0100015</p>
+<p>4030 1000</p>
+<p>4101</p>
+<p>130</p>
+<p>5045</p>
+<p>4201 1100</p>
+<p>115</p>
+<p>00154 1200</p>
+<p>4301 1300</p>
+<p>4401 1400</p>
+<p>4501</p>
+<p>Table XXXV is to Table XXXVI</p>
+<p>In the constant ratio ofm =— 3,“ 1500</p>
+<p>4001 1600</p>
+<p>4701 1700</p>
+<p>4801</p>
+<p>4901 1800 side Appendix 11. 1900</p>
+<p>5001 2000</p>
+<p>5101</p>
+<p>TIDHI TABLE XXXVII.</p>
+<p>29,2 411</p>
+<p>4313</p>
+<p>54 ‘21</p>
+<p>201 711</p>
+<p>712</p>
+<p>2513 311</p>
+<p>3712</p>
+<p>513</p>
+<p>55 I24 511</p>
+<p>112</p>
+<p>4513</p>
+<p>571121 5911</p>
+<p>1712</p>
+<p>21113 4911</p>
+<p>2712</p>
+<p>5513</p>
+<p>70.22 3311 ’20V 3012</p>
+<p>3113</p>
+<p>521</p>
+<p>013 1211</p>
+<p>2712</p>
+<p>71121 4311</p>
+<p>2513</p>
+<p>72120</p>
+<p>1913</p>
+<p>513</p>
+<p>4513 311 2511</p>
+<p>4313</p>
+<p>741113</p>
+<p>5j13</p>
+<p>75‘15 3511</p>
+<p>2513</p>
+<p>1912</p>
+<p>013 3711</p>
+<p>27112 121</p>
+<p>119</p>
+<p>3113</p>
+<p>481177 51111</p>
+<p>3911‘: 1511</p>
+<p>5313</p>
+<p>27112 5111</p>
+<p>2313</p>
+<p>1712</p>
+<p>40V</p>
+<p>4513 1312</p>
+<p>112</p>
+<p>351 3312</p>
+<p>513</p>
+<p>3712 4512</p>
+<p>2513</p>
+<p>3712 I24 4912</p>
+<p>2912</p>
+<p>4313 4312</p>
+<p>013</p>
+<p>53 .24</p>
+<p>4s 12 NACSHATRA TABLE XXXVIII'.</p>
+<p>53 7313</p>
+<p>55 74112 531</p>
+<p>43 75</p>
+<p>9 35 541</p>
+<p>22175 747 43. 29</p>
+<p>5 54</p>
+<p>53 77</p>
+<p>353</p>
+<p>15 73 211</p>
+<p>29 79</p>
+<p>311 o 191</p>
+<p>50 22 331 YOGA TABLE xxxxx. 014</p>
+<p>1614 43 13 Q3 '21</p>
+<p>54 15 4O 14 25 13</p>
+<p>10 15</p>
+<p>3 13 513</p>
+<p>43 18 13 14</p>
+<p>45 15 4313 4014</p>
+<p>815</p>
+<p>16 13 814 1313</p>
+<p>2915</p>
+<p>4‘2 13 5018</p>
+<p>113</p>
+<p>48 15 181_4 1813</p>
+<p>1313 291-1</p>
+<p>4 15 3514</p>
+<p>1215</p>
+<p>1913 ‘1 18 3714</p>
+<p>Z8 15</p>
+<p>1813 59 13</p>
+<p>3414 34 15</p>
+<p>11 13 11 13 2115</p>
+<p>3714</p>
+<p>5913 1813</p>
+<p>3514 1815 19 18</p>
+<p>51I</p>
+<p>41 18 4115 1318</p>
+<p>2914</p>
+<p>1813 48 15</p>
+<p>5013 1 13</p>
+<p>15 14 2915</p>
+<p>914 42 13</p>
+<p>1813</p>
+<p>4014</p>
+<p>43 13 16 13 8 15</p>
+<p>161 4313 45 15</p>
+<p>13 14</p>
+<p>5 13 2015</p>
+<p>4014 3 1-1</p>
+<p>25 13 1'21 1614 5415</p>
+<p>014</p>
+<p>4313 1‘21</p>
+<p>013</p>
+<p>1414 2‘2 14 9.7 15 015</p>
+<p>21 14 14 14 27 15</p>
+<p>22 14 441 SOLAR TABLE XL. 21613 1291013</p>
+<p>331130145 5215 27</p>
+<p>87 '2</p>
+<p>9 52114 04311341451304613</p>
+<p>88’210</p>
+<p>35181144851528</p>
+<p>414 0647134146 132211352</p>
+<p>32143151530</p>
+<p>2101414 1335313</p>
+<p>9012102014</p>
+<p>37133141521531' 213 0111713 185 2318</p>
+<p>‘2 10 2114</p>
+<p>38 1341140 2915 32</p>
+<p>92|210 2514 018 3213 136 5313</p>
+<p>39:135l1 3</p>
+<p>515 3 015 4713. 188 2; 13</p>
+<p>210 3014</p>
+<p>41.1361137 3715 3</p>
+<p>210 2614 018 139 4913</p>
+<p>421137 136</p>
+<p>715 3 113 0201413 39.52,1411113</p>
+<p>1102114</p>
+<p>44:138134371537</p>
+<p>210 1714</p>
+<p>715 38 0 22 2713 ‘142 33'13</p>
+<p>44 1391133 39:1 53</p>
+<p>210 1014 0 21 3913 1 43 5313 39" 54</p>
+<p>45 140</p>
+<p>3:: 15 39</p>
+<p>1 s1 1451314</p>
+<p>9 5814</p>
+<p>47141</p>
+<p>129 57115 41 o 26 51113 146 3014 213</p>
+<p>9 4514 0 29</p>
+<p>48 142</p>
+<p>1 28 21‘15 42 0 311313 147 4614</p>
+<p>9 3114</p>
+<p>143 126 4415 43</p>
+<p>100 149114</p>
+<p>3101</p>
+<p>291414 0322313</p>
+<p>51144125</p>
+<p>41544 39'58 [1501114</p>
+<p>8 5414</p>
+<p>52 145 123 2215 45 0 35 3.713</p>
+<p>102 391 1512114</p>
+<p>53146</p>
+<p>1 214015 46 0 37 4113‘</p>
+<p>8 3414</p>
+<p>103 391 152 2914</p>
+<p>81114 0 39 4913</p>
+<p>.1 19 5615 47</p>
+<p>104</p>
+<p>147 0415613</p>
+<p>55148 118 1015 49 153 30' 14</p>
+<p>105</p>
+<p>7 46 11 044</p>
+<p>71611 213 154 3814‘</p>
+<p>57 1491116 2315 50</p>
+<p>106 713 1 55 3814</p>
+<p>55 150 114 3515 51 0 46</p>
+<p>107</p>
+<p>6 46'14 0481213</p>
+<p>01614 156 &#36;8 14</p>
+<p>151 112 4515 52</p>
+<p>108 0 501613 157 as 14</p>
+<p>5 4115</p>
+<p>.1 10 53.15 53</p>
+<p>109</p>
+<p>152</p>
+<p>21531911554 401671583314 0521913</p>
+<p>415</p>
+<p>110 0542113 1592714</p>
+<p>42715</p>
+<p>81555</p>
+<p>3'1541</p>
+<p>111</p>
+<p>41551 562113 02614</p>
+<p>34715</p>
+<p>5141556</p>
+<p>112 11014</p>
+<p>3171557 58 2113</p>
+<p>415</p>
+<p>113</p>
+<p>6.156 021 13 15714</p>
+<p>21915</p>
+<p>711571</p>
+<p>11915 58</p>
+<p>114 21913</p>
+<p>13315 2 4214</p>
+<p>31158 o 59 2116</p>
+<p>115 232614181116</p>
+<p>204615</p>
+<p>9'15905721160 41613 61213 614</p>
+<p>159 5315</p>
+<p>11 160 0 552116</p>
+<p>117</p>
+<p>121161 0531916 44614 513</p>
+<p>‘15s 5915</p>
+<p>118 95813 52314</p>
+<p>13167310511716</p>
+<p>{158</p>
+<p>515</p>
+<p>119 ,1115013 55914</p>
+<p>15 163'0 491416</p>
+<p>915</p>
+<p>120</p>
+<p>‘1 57 118 4013</p>
+<p>915 6 3114</p>
+<p>1156</p>
+<p>16; 164 0 47 1016</p>
+<p>121 457912 7114</p>
+<p>24122155 1158013</p>
+<p>915</p>
+<p>17:165045</p>
+<p>516</p>
+<p>25123154 1171713 461802 73114</p>
+<p>181660425916</p>
+<p>715 8114</p>
+<p>201670405216 413</p>
+<p>153</p>
+<p>415 1119 81 ‘2</p>
+<p>124 120 4913</p>
+<p>125 I1515215 8 2114</p>
+<p>168l_0 38 4516 82 ‘2 8 4414</p>
+<p>22 169 '0 36 3716 1 22 9213</p>
+<p>'1 50 41115 48l</p>
+<p>126 211413</p>
+<p>170 0 34 281610 414</p>
+<p>1149 3115</p>
+<p>127</p>
+<p>21171032181611 92114</p>
+<p>1281148 2115 2.5 5413</p>
+<p>81611 27 3113 9 3914</p>
+<p>915</p>
+<p>2617210 30</p>
+<p>129 I1 47 SOLAR TABLE, continued 5.1.32.55-l55 2 31</p>
+<p>146 0 27 571612 5141619]</p>
+<p>3 4715 47' 302 2</p>
+<p>0 20'14 55 216</p>
+<p>259</p>
+<p>81619</p>
+<p>4 2715 46</p>
+<p>303 159 2714 53 0 25 1116 13 217</p>
+<p>160</p>
+<p>11618</p>
+<p>301 15s 3314 52 1611</p>
+<p>415 45 o 23 3 21s</p>
+<p>261 0 21 2016 14 1 10 5316 18,! 262I 219</p>
+<p>5 41 15 44</p>
+<p>905</p>
+<p>1 57 38 14 51 019 716 14</p>
+<p>1 56 3514 4'9 220 1 12 45:16 17'</p>
+<p>263!</p>
+<p>6 16,15 43</p>
+<p>306 , 016 5416 15</p>
+<p>1 55 3814 43 221 1 14 35|16 17</p>
+<p>6 46115 42</p>
+<p>3117</p>
+<p>‘264l .0 14 4016 16</p>
+<p>7 1615 41</p>
+<p>1 54 3314 47 222 1 16 23,16 16</p>
+<p>303</p>
+<p>“265‘ 1 o 12 2516 16</p>
+<p>7 4615 39</p>
+<p>3119 1.533614 45' 223</p>
+<p>266i] 2 1 18 10116 16 0101016 17 119 561615</p>
+<p>81115 38</p>
+<p>\:10 152 29 14 44</p>
+<p>267H 2 22-1 1 21401614</p>
+<p>311 1512114 43 7 551617</p>
+<p>8 3415 37</p>
+<p>265 225 1 23 221614</p>
+<p>1 501114 41‘ 5 401617</p>
+<p>269 226</p>
+<p>8 5-115 36,</p>
+<p>312 125</p>
+<p>41613</p>
+<p>91115 35‘ 3 2416 18,</p>
+<p>313l149</p>
+<p>114 40 227</p>
+<p>270</p>
+<p>314 147 4614 39 816181 1 26 4416 18</p>
+<p>9 3115 31</p>
+<p>271 128 2116 12</p>
+<p>315 146 3014 37 81619, 229</p>
+<p>9 45 15 33</p>
+<p>272;</p>
+<p>316 1451314 36 129 5716 12 3 2-|1619 230</p>
+<p>9 5s 15 31</p>
+<p>273; 1 31 3316 11</p>
+<p>1 43 5314 35</p>
+<p>2 10 1015 :0</p>
+<p>317 5 40:16 201 231</p>
+<p>274</p>
+<p>716 10</p>
+<p>2 101715 29 7 55‘l6 2</p>
+<p>275</p>
+<p>1 42 33 .14 35 232 1 33</p>
+<p>31s 1 34 3716 10</p>
+<p>2 10 2215 28 o 10 .10 16 20 233</p>
+<p>276</p>
+<p>319</p>
+<p>1 41 11 14 32 o 12 2516 26</p>
+<p>277' 2 10 2615 26</p>
+<p>320 139 43'14 31 234 1 36</p>
+<p>7 16 10 014 4016 20</p>
+<p>210 36115 25</p>
+<p>321 188 2314 30 1 37 3716</p>
+<p>979 016 5.116 21</p>
+<p>516</p>
+<p>922:1 36 5314 23 236 1 39</p>
+<p>2791 2 10 28'15 24 019 716 21 1 4o 2</p>
+<p>256|1210 2415 23</p>
+<p>323,135 2314 27 237</p>
+<p>6" 2311210 2015 22 0 212616 21 1 41 5216 235</p>
+<p>324</p>
+<p>1 33 53'14 26 1431516</p>
+<p>2101415 21, 325 132 21(14 24 o 23 3316 21</p>
+<p>239 144 3516</p>
+<p>41519; 326 0 25 45'16 21 216</p>
+<p>233</p>
+<p>1 30 46114 23</p>
+<p>2 10 145 5216</p>
+<p>9 5215181327l1291014 22 0 27 5716 22 241</p>
+<p>294 030 81622 147</p>
+<p>9391517;328l127341420</p>
+<p>916 212</p>
+<p>285 0 321816 22</p>
+<p>9 2111515, 329,1125 5414 19 1 48 211 16 243'</p>
+<p>236 14934161287</p>
+<p>2941514'330124141418 034281622 244 s 441513</p>
+<p>331 122 3214 17 0 36 3716 22 245 1 50 41 16</p>
+<p>293 0 38 4516 22 1 51 5115 59</p>
+<p>3 2415 12</p>
+<p>1 20 4914 16 246</p>
+<p>239</p>
+<p>332</p>
+<p>11510</p>
+<p>333 119 0 40 5216 22</p>
+<p>415 58</p>
+<p>4141-1 247 1 53</p>
+<p>296- 154</p>
+<p>715 58</p>
+<p>1 17171413 0 42 5916 22</p>
+<p>7 3115 218</p>
+<p>291</p>
+<p>334</p>
+<p>915 57</p>
+<p>115</p>
+<p>335 115 301412 0 45 5,16 22 249 l 55</p>
+<p>292</p>
+<p>1 13 4614 11 0 4710116 21</p>
+<p>915 56</p>
+<p>6 3115 250</p>
+<p>293</p>
+<p>935 1 56v</p>
+<p>337111561410 0 491416 21 157</p>
+<p>915 55</p>
+<p>5 5915</p>
+<p>294 251 0 51 1716 21</p>
+<p>515 54</p>
+<p>5 2315 1 58</p>
+<p>338 2521</p>
+<p>295‘</p>
+<p>9 5s 14 0531916 21 153 591553</p>
+<p>44615</p>
+<p>3391</p>
+<p>514 253</p>
+<p>296 055211620 1595315 53</p>
+<p>61214</p>
+<p>615</p>
+<p>3401 254</p>
+<p>297 25512</p>
+<p>41614 o 57 2116 20 0 4615 51</p>
+<p>3 2615</p>
+<p>298</p>
+<p>341 059211620</p>
+<p>2421459</p>
+<p>21914 25612 13315 50</p>
+<p>3421</p>
+<p>299 21915 49</p>
+<p>15714 58</p>
+<p>0 2114</p>
+<p>303 1 19,16 20 257</p>
+<p>343</p>
+<p>344 0 5a 2114 3 1711619 4'15 48</p>
+<p>3011i 2 258‘I 2</p>
+<p>1 10114 56</p>
+<p>SOLAR. TABLE, continued.</p>
+<p>113 345‘ 056 2114</p>
+<p>353! 039 4913 54l</p>
+<p>361' 022 27|13 46' 369 0</p>
+<p>4 311343 546‘ 0542114</p>
+<p>020141346</p>
+<p>037 4113 52</p>
+<p>37010 21613 42</p>
+<p>354</p>
+<p>362</p>
+<p>363' 013</p>
+<p>113 45</p>
+<p>013 41 0 52 1913 59</p>
+<p>355l 0 35 3313 51</p>
+<p>371,0 347‘.</p>
+<p>o 15 min 45' 0 50 1613 53</p>
+<p>0 33 2313 50</p>
+<p>356</p>
+<p>364 34s: 0 48 1213 57 349</p>
+<p>357</p>
+<p>0 31 13.13 50</p>
+<p>365 o 13 32113 44</p>
+<p>011 min 44 046</p>
+<p>029 713 56| 353</p>
+<p>213 49 350</p>
+<p>366 044</p>
+<p>026 5113 4a</p>
+<p>21343 213 55</p>
+<p>950</p>
+<p>367 351 0415613 54</p>
+<p>360- 021 9913 47</p>
+<p>64313 43 352</p>
+<p>308</p>
+<p>TABLE XLI.</p>
+<p>Of the mean motion of Mare, for Jaye.</p>
+<p>Mean motion.</p>
+<p>Mean motion. Days</p>
+<p>Days.</p>
+<p>1000</p>
+<p>2000</p>
+<p>3000</p>
+<p>4000</p>
+<p>5000</p>
+<p>6000</p>
+<p>7000</p>
+<p>3000</p>
+<p>9000</p>
+<p>10000</p>
+<p>20000</p>
+<p>30000</p>
+<p>40000</p>
+<p>50000</p>
+<p>60000</p>
+<p>70000</p>
+<p>30000</p>
+<p>90000 100</p>
+<p>100000</p>
+<p>200000 200 200</p>
+<p>300000 400</p>
+<p>400000 500</p>
+<p>500000</p>
+<p>600600 600 700</p>
+<p>700000 800</p>
+<p>800000 900</p>
+<p>900000</p>
+<p>1000000 1000 Draw 9‘ 21' 35' 23". Epoch for all the Tables A. Cali yug 4399 complete.</p>
+<p>MANGALA mum.</p>
+<p>Sup. Mean Anomaly.</p>
+<p>+ Is__VIIs</p>
+<p>+11-__VIII§ v57‘</p>
+<p>-X'+ IVs</p>
+<p>_XII+VI</p>
+<p>’ _1Xs+111I</p>
+<p>Sup. Mean Anomaly. The. Argument of this Tab“: 1! found by‘subt‘racting Mam’ corrected mean place from that of his Apsis.</p>
+<p>--Lua1®1ao...._ TABLE of'MAas' Amwu. Eon/11mg, and Cam Cuuu. (*).</p>
+<p>ThezArgummt of this Table i: found by subtracting Marr‘ mean place corrected, from-the Sun’; mean place.</p>
+<p>Commutation.</p>
+<p>+1V5</p>
+<p>+111!</p>
+<p>Chill!</p>
+<p>Chili!</p>
+<p>Chili]</p>
+<p>C1 '11</p>
+<p>(71111?!</p>
+<p>Equation, mm“ Equatlon. carna Equatwn. curmr Equation. curua Equation. 1'11an Equation. car‘u:</p>
+<p>11 43 45 548422 55 58 4937 32 481114090 39 34</p>
+<p>3019 36 31 2</p>
+<p>0 5682</p>
+<p>‘2 1874 30</p>
+<p>13 10 20 543124 16</p>
+<p>0 3966 39 58</p>
+<p>17 4846113 5%</p>
+<p>8 ‘2875 34 30</p>
+<p>1 28 52 5678</p>
+<p>1 1743 26</p>
+<p>2 57 16 5667ll4 35 52 5379 25 34 26 4751 34 54 32 3839 40 13 172730 31 53</p>
+<p>1 1618 22</p>
+<p>6150318</p>
+<p>4 26</p>
+<p>01565106</p>
+<p>1 25 5318 26 51 22 465135 53 4? 3708 40 17 86 2585 28 33</p>
+<p>0 5259. 28</p>
+<p>6 401547 36 47 32 3575 40</p>
+<p>2 2440 ‘24 24 3</p>
+<p>54 15'5629 17 26</p>
+<p>1409.15</p>
+<p>2131711</p>
+<p>.5160] 18 49 ‘13 5181 ‘29 19 44 4429 37 37</p>
+<p>7 3440 39 45 49 2295 19 23</p>
+<p>21 54</p>
+<p>20 13</p>
+<p>7 5104 30 81</p>
+<p>3‘2 4327 38 22 24 3303 39</p>
+<p>4 13 215? 13 3</p>
+<p>3?. 5567</p>
+<p>1251</p>
+<p>‘21 35</p>
+<p>6 58</p>
+<p>5 509.3 31 41 54 11210 39</p>
+<p>1 41 316‘2 38</p>
+<p>7 '2011<sup id="fnref:p507-1"><a class="footnote-ref" href="#fn:p507-1">23</a></sup><sup id="fnref:p507-2"><a class="footnote-ref" href="#fn:p507-2">24</a></sup><sup id="fnref:p507-3"><a class="footnote-ref" href="#fn:p507-3">25</a></sup><sup id="fnref:p507-4"><a class="footnote-ref" href="#fn:p507-4">26</a></sup><sup id="fnref:p507-5"><a class="footnote-ref" href="#fn:p507-5">27</a></sup></p>
+<p>TABLE XLII. 0] the mean motion of Mercury, for dayri Mean motion.</p>
+<p>Mean motion. Days.</p>
+<p>Days.</p>
+<p>III</p>
+<p>1000</p>
+<p>2000</p>
+<p>3000</p>
+<p>4000</p>
+<p>5000</p>
+<p>6000 o as</p>
+<p>7000</p>
+<p>8000</p>
+<p>9000</p>
+<p>10000</p>
+<p>23000</p>
+<p>30000</p>
+<p>40000</p>
+<p>50000</p>
+<p>60000</p>
+<p>‘70000</p>
+<p>80000</p>
+<p>90000 100</p>
+<p>100000 200</p>
+<p>200000 300</p>
+<p>300000 400</p>
+<p>400000 500</p>
+<p>500000 600</p>
+<p>600000 700</p>
+<p>700000 800</p>
+<p>800000 900</p>
+<p>900000 1000</p>
+<p>1000000 11):“: 10‘ 26' 48' 9".</p>
+<p>1111 UD. 1" NA 11.1.</p>
+<p>Sup. 1111-1111 Anomaly.</p>
+<p>+o:._ws +1-__vns +1n-1'111-i</p>
+<p>53130</p>
+<p>42.16</p>
+<p>130,03762412148322230</p>
+<p>15'I</p>
+<p>011253</p>
+<p>415</p>
+<p>313</p>
+<p>419 aol</p>
+<p>256-1845</p>
+<p>427</p>
+<p>1] __X11+V1 -x'+1v- _.1xi+111»</p>
+<p>Sup. mean Anomaly. The Argument of this Table is found by subtracting the Sun'splacc corrected b1 guuin 111w (ions from the place of Mercury’s A9515, TABLE of Msacunx’s Assn“. Equnrou, and C111“ (1111111.</p>
+<p>The Argument of Hair Table is found by suétractiug the Sun’s mean place corrected, from Mercury’s mean place corrected.</p>
+<p>111.</p>
+<p>Commutation.</p>
+<p>0th</p>
+<p>1mm;</p>
+<p>+11s chm</p>
+<p>+1Vl</p>
+<p>+111I</p>
+<p>Chiln</p>
+<p>Chila</p>
+<p>Chit-.11 laquahon. unrua EQUQKIOH. can“</p>
+<p>Iflqnltlon‘ ruruu [aquahom mrnn</p>
+<p>[ZQUa-llfln. rarnu</p>
+<p>1LQIlil‘lion._ (hfnu1</p>
+<p>[III</p>
+<p>Io|'_r l_‘VIJ r'fl~.l|il,l</p>
+<p>17 39301915</p>
+<p>01708</p>
+<p>7 56 2911572815</p>
+<p>14213 1‘0</p>
+<p>6 57 2426</p>
+<p>9 10 366‘:</p>
+<p>154515 49</p>
+<p>'l 1706</p>
+<p>8 53 4</p>
+<p>1155121) 31 13 3.584%"</p>
+<p>9 2930 I3 39 49 2370</p>
+<p>15 4699</p>
+<p>9 49 56</p>
+<p>1507 15 33 55 4090 "2.0 55 12 3504 20 35 23 28:31 12</p>
+<p>31 2319</p>
+<p>‘2‘ 277310 18 48 9.275 ‘18</p>
+<p>1 30 4638 10 45</p>
+<p>3 116717 16 19 40°15 ‘21</p>
+<p>11 45 3423 1’0 l 96467-111 39</p>
+<p>7 41??) 17 56</p>
+<p>19 3957 ‘21</p>
+<p>‘13 47 3311.19 91</p>
+<p>15 2697</p>
+<p>‘25 55 “32381 15</p>
+<p>4‘4656 12 32 17 137518 33 ‘29 33869.1 '30 51 325? 18 31</p>
+<p>7 220&#36;|11</p>
+<p>‘28 9.6114 l 4631 13 23 56 432-1 19</p>
+<p>‘24 3813111</p>
+<p>3‘4! 27 .3177 [7 33</p>
+<p>9 “1554</p>
+<p>‘20 4012180]</p>
+<p>6 58 ‘17 410814 13 50 4‘270</p>
+<p>9 309516</p>
+<p>[11 40 50 3738 111 28 b 2187</p>
+<p>2 11</p>
+<p>‘28 62173</p>
+<p>7 56'29 457315</p>
+<p>14913 ‘20</p>
+<p>17 39 3019215</p>
+<p>O 2168. O</p>
+<p>9 10 3662.21</p>
+<p>6 57 12436</p>
+<p>Chila</p>
+<p>Chilu</p>
+<p>Chilu</p>
+<p>611—116 lhquatlon. cum Equatlon. carnn Equatlon. carnu Equation. curuu 1aquahon. CHI‘DZI hquatmn. can,"</p>
+<p>__V1HI</p>
+<p>_.V1I</p>
+<p>--V11!</p>
+<p>Commutation.</p>
+<p>4'56»</p>
+<p>#1111111: iLl'I'I. &gt; 0] Jupiler’: mean mph'on for-days;</p>
+<p>Mean motion. \:Days. Mean molion.</p>
+<p>Days.</p>
+<p>1000</p>
+<p>{2000</p>
+<p>3000</p>
+<p>4000</p>
+<p>5000</p>
+<p>6000</p>
+<p>7000</p>
+<p>8000</p>
+<p>9000</p>
+<p>10000</p>
+<p>20000</p>
+<p>30000</p>
+<p>40000</p>
+<p>50000</p>
+<p>60000</p>
+<p>'70000</p>
+<p>80000</p>
+<p>90000 100</p>
+<p>100000 200</p>
+<p>200000 300</p>
+<p>300000 400</p>
+<p>400000 500</p>
+<p>500000 600</p>
+<p>600000 700</p>
+<p>700000 800</p>
+<p>800000 900</p>
+<p>900000 1000</p>
+<p>1000000 D111“. 10' 15' 45’16'.</p>
+<p>IL 11.</p>
+<p>GURU,</p>
+<p>011 VRIHASPATI P'HALA.</p>
+<p>Sup. Mean Anomaly.</p>
+<p>+ls_VIIs</p>
+<p>+11~__Vms</p>
+<p>00.1000235114Q60JO</p>
+<p>819</p>
+<p>4318</p>
+<p>111511</p>
+<p>5010</p>
+<p>23-10</p>
+<p>4554915</p>
+<p>12051</p>
+<p>333</p>
+<p>213015910445</p>
+<p>5327751,</p>
+<p>5520</p>
+<p>251512172:</p>
+<p>41535</p>
+<p>4250</p>
+<p>5558</p>
+<p>300:23511</p>
+<p>__1X1+111~</p>
+<p>Sup. Mean Anomaly. The Argument is found by subtracting Jupiter‘s corrected mean place, from the place of his Apsis. TABLE of Jurr'rcn's ANNUAL Ham-nos, and CIHLA CARNA.</p>
+<p>The Argument of this Table is found by subtracting Jupiter’s mean place corrected, from the Sun‘s mean place corrected.</p>
+<p>‘2; 111.</p>
+<p>Commutation.</p>
+<p>+111</p>
+<p>+111!</p>
+<p>Chila</p>
+<p>Chila</p>
+<p>01'1.</p>
+<p>0111111</p>
+<p>Equatlom mm“ Lquution. CUIIII</p>
+<p>Equation. cnrna Equation. c111an Equation.</p>
+<p>Equation. 5:131:</p>
+<p>0"llll|.ll"lllr'0l|'ljl(‘, c o 0</p>
+<p>01107 4 4s 49 4040 a 55 14 882711 18 2035061050 57 3159</p>
+<p>6 46</p>
+<p>59 ‘2871</p>
+<p>O 36</p>
+<p>34107</p>
+<p>5 23</p>
+<p>9 20 13 379111 25 47 346110 32 33 311(,~</p>
+<p>5'4021</p>
+<p>5 23.17</p>
+<p>9 43 25 375411 30 15 341710 10 313070</p>
+<p>1 13 24 1101</p>
+<p>5 56 3213999</p>
+<p>5 14 57 2895 l 50</p>
+<p>14099</p>
+<p>6 29</p>
+<p>6 397610</p>
+<p>4 42371611</p>
+<p>9 45</p>
+<p>4 25 44'2807</p>
+<p>31 44 337‘)</p>
+<p>3 3039.</p>
+<p>2 26 2811092:</p>
+<p>0 3B 3951 10 Q3 54 3676</p>
+<p>11. 3O</p>
+<p>7 33?6</p>
+<p>2 “2995</p>
+<p>3 34 36'2793</p>
+<p>4 392910 41</p>
+<p>4033</p>
+<p>7 31</p>
+<p>4 363511 25 25 3Q82</p>
+<p>8 43 45 “1961</p>
+<p>2 42</p>
+<p>8(278‘2</p>
+<p>15 3233</p>
+<p>48 37'2771</p>
+<p>3 38 19 1071</p>
+<p>O 33 3893110 55 58 3593 11 17</p>
+<p>7 43 “2.923</p>
+<p>4 13 47 1056</p>
+<p>8 28 391386011</p>
+<p>8 29 3550 ll</p>
+<p>5 50 3195</p>
+<p>7 93 38 “2818</p>
+<p>O 54 24 ‘1770</p>
+<p>4 48 49 4040</p>
+<p>18 20 3506 10 50 57 315%</p>
+<p>6 46 59 2371</p>
+<p>C 2769</p>
+<p>8 55 14 3827 11</p>
+<p>Equatmn. can,“ Eqnahon. mm“ Equatlon. warn; Equation. will“: Equation.</p>
+<p>C11</p>
+<p>C11.»</p>
+<p>Equation.</p>
+<p>011111.</p>
+<p>(1111.1</p>
+<p>_V'1b</p>
+<p>-Vll</p>
+<p>._Xis</p>
+<p>-_1Xs</p>
+<p>_.V111I</p>
+<p>Commutation.</p>
+<p>TABLE xuv. Of the mean motion of Venus, for days. Mean motion.</p>
+<p>Mean motion. Day;</p>
+<p>Days.</p>
+<p>1000</p>
+<p>2000</p>
+<p>8000</p>
+<p>5'21</p>
+<p>4000</p>
+<p>5000</p>
+<p>6000</p>
+<p>7000</p>
+<p>8000</p>
+<p>9000</p>
+<p>10000</p>
+<p>IOOOO</p>
+<p>30000</p>
+<p>40000</p>
+<p>50000</p>
+<p>60000</p>
+<p>70000</p>
+<p>80000</p>
+<p>90000 100</p>
+<p>100000 200</p>
+<p>200000 300</p>
+<p>800000 400</p>
+<p>400000 500</p>
+<p>500000 600</p>
+<p>600000 700</p>
+<p>700000 800</p>
+<p>800000 900</p>
+<p>900000 1000</p>
+<p>1000000 Draw. 8‘ 22' 20' 19'.</p>
+<p>911.</p>
+<p>SUCRA P’IIALA.</p>
+<p>Argument. "</p>
+<p>' 1+os._ws +I!_Vll‘ +Il'_Vll1'1</p>
+<p>451</p>
+<p>15I</p>
+<p>50 ‘3</p>
+<p>'l_Xl=+Vs—-X*+IVI_1X|+HIs</p>
+<p>Argument. * The Argument is found by subtracting the Sun': corrected place, from the place of Venus' Apm.</p>
+<p>WED—— TABLE of Vzuus‘ ANNUAL Equmxox, and ClllL C1111“.</p>
+<p>The Argument of this</p>
+<p>Table is found by subtracting the Sun’c mean place correctld, from I’emu’ mean place currccted.</p>
+<p>9 111.</p>
+<p>Commutatioh.</p>
+<p>+ 115</p>
+<p>+ 111</p>
+<p>+Iv1</p>
+<p>\~011115</p>
+<p>011115</p>
+<p>Chiln</p>
+<p>Chila</p>
+<p>Chila</p>
+<p>Chilu carua qumon. carnn</p>
+<p>Equlhon. can,“ Equauon. mrna</p>
+<p>Equation. CELIHZA</p>
+<p>Equation. (arm</p>
+<p>H 16 371786</p>
+<p>5930 12 33 19 5734 24 48</p>
+<p>44 27 SO 3075</p>
+<p>3‘2 5152 S5 51</p>
+<p>3‘2 4241</p>
+<p>IQODQCIbui-‘O</p>
+<p>593614</p>
+<p>Q6 10 4Q 5055 37</p>
+<p>6 55 4107</p>
+<p>9 17 2916</p>
+<p>34 201630</p>
+<p>6 13 568i</p>
+<p>"27 38 23 495i138 21</p>
+<p>45 44 45 2755</p>
+<p>5995 15 38 50 562%?</p>
+<p>3970</p>
+<p>7 591481</p>
+<p>ODOQOA</p>
+<p>3 34 4846 39 32</p>
+<p>5909 17 11 18 5558 ‘29</p>
+<p>3828</p>
+<p>9 56 2594</p>
+<p>45 591341|</p>
+<p>5886 18 42 21 5487</p>
+<p>30 27 3Q 4734 40139</p>
+<p>5 2432</p>
+<p>14 131213</p>
+<p>3681</p>
+<p>16 ‘23</p>
+<p>5857 20 14 13 5412! 31 51 24 4617 41 43</p>
+<p>46 22 3‘2 @269</p>
+<p>17 201101</p>
+<p>3536</p>
+<p>‘5822 21 44 40 5331</p>
+<p>33 12 47 45196 42 43 41 3385</p>
+<p>3 43 2106</p>
+<p>47 301013</p>
+<p>578123 14 ‘25 5244 34 33</p>
+<p>7 437143 38 36 3231</p>
+<p>45 23 171945</p>
+<p>956</p>
+<p>5734 24 43 32 5152 35 51</p>
+<p>3‘2 4241 44 Q7 30 3075</p>
+<p>44 16 37 1786</p>
+<p>936</p>
+<p>Chila</p>
+<p>Chila</p>
+<p>Chila</p>
+<p>Chila</p>
+<p>Chiln</p>
+<p>Equation. carnn Equatlon. carufl cuma Equatlon.</p>
+<p>Equation. came:</p>
+<p>carna</p>
+<p>“1113111011- can);</p>
+<p>- Vllll</p>
+<p>-- VIII</p>
+<p>__ Vls</p>
+<p>__ 1X11</p>
+<p>Commutation.</p>
+<p>TABLE XLV. Of Salurn'a mean motionfor dayl. Mean motion.</p>
+<p>Moan motion. Days.</p>
+<p>Days.</p>
+<p>1000</p>
+<p>2000</p>
+<p>3000</p>
+<p>4000</p>
+<p>5000</p>
+<p>6000</p>
+<p>7000</p>
+<p>8000</p>
+<p>9000</p>
+<p>10000</p>
+<p>20000</p>
+<p>30000</p>
+<p>40000</p>
+<p>50000</p>
+<p>60000</p>
+<p>70000</p>
+<p>80000</p>
+<p>90000 100</p>
+<p>100000 200</p>
+<p>200000 300</p>
+<p>300000 400</p>
+<p>400000 500</p>
+<p>500000 600</p>
+<p>600000 700</p>
+<p>700000 800</p>
+<p>800000 900</p>
+<p>900000 1000</p>
+<p>1000000 Draw 2' 23' 53’ 32'.</p>
+<p>b 11.</p>
+<p>SAN! P’HALA.</p>
+<p>Sup. Mean Anomaly.</p>
+<p>+os._vn</p>
+<p>+Ii—VIIl</p>
+<p>+11-__V111@</p>
+<p>151</p>
+<p>__xs+1v=</p>
+<p>__1x§+111-</p>
+<p>Sup. Mean Anomaly. The Argument is found by subtracting Satum’s corrected mean place, from the place of his Apsls.</p>
+<p>m.‘°1®16060_ TABLE of SATURN’I Anon. EQUATION, and C11an CARNA.</p>
+<p>The Argument of this Table ilfound by subtracting Salurn’s mean place corrected, from the Sun’s mean place.</p>
+<p>I) III.</p>
+<p>Commutation.</p>
+<p>+ III</p>
+<p>+ 111'</p>
+<p>+ 1V1 crina w“</p>
+<p>0mm</p>
+<p>Chm.</p>
+<p>Chiln</p>
+<p>Chila</p>
+<p>Chili l Equation. cama Equation. carna qullllon. cnrna Equation. carna Equation. carna Equation. carna</p>
+<p>03811</p>
+<p>23117</p>
+<p>2 5‘2</p>
+<p>213769</p>
+<p>5 11 35 3643</p>
+<p>6 20 21 3459</p>
+<p>5 47 52 3265</p>
+<p>3 28</p>
+<p>22810 o 22</p>
+<p>5 24 49 3523 o 22 20 3434</p>
+<p>4 253104126</p>
+<p>3 12</p>
+<p>113758</p>
+<p>5 35 56 2.242</p>
+<p>0 44</p>
+<p>5 92 19 3221</p>
+<p>2 39 52 3099. 22</p>
+<p>3 3809</p>
+<p>8 31 Q3 3745</p>
+<p>5 36 52 3601</p>
+<p>6 22 36 3409</p>
+<p>O 3806</p>
+<p>3 5O</p>
+<p>5 47 37 3579</p>
+<p>9 3384</p>
+<p>0 3200</p>
+<p>‘2 14 313083</p>
+<p>9 3731</p>
+<p>6 91 151</p>
+<p>8113716</p>
+<p>1 Q7 47 3801</p>
+<p>5 57</p>
+<p>6 17 59 3359</p>
+<p>1 48 ‘26 3077</p>
+<p>3 3556</p>
+<p>4 50</p>
+<p>4 3181</p>
+<p>1 49 19 3795</p>
+<p>4 25 27 3699</p>
+<p>7 3531</p>
+<p>7 3335</p>
+<p>4 31 39 3162</p>
+<p>1 Q1 46 307‘2‘ ll</p>
+<p>6 13</p>
+<p>Q 10 33 3788</p>
+<p>4 41 50 3682</p>
+<p>6 11 45 3509</p>
+<p>(1 99 3313</p>
+<p>4 11 44 3146</p>
+<p>O 51 413063</p>
+<p>6 16 513484</p>
+<p>Q!) 3779</p>
+<p>4 57 13 3663</p>
+<p>5 58</p>
+<p>3 50 2913131</p>
+<p>0 27 23 30061 151</p>
+<p>'2 31</p>
+<p>2'3‘289</p>
+<p>5 47 5Q 3265</p>
+<p>‘2 3769 ll 35 3643</p>
+<p>‘26 21 3459</p>
+<p>3 28</p>
+<p>2 3117</p>
+<p>0 3065</p>
+<p>Chiln</p>
+<p>()hiln</p>
+<p>Cliiln</p>
+<p>Equation. cnfllu luqualion. carna Equation. carnn Equation. curna Equation. cnruflEquation. can“.</p>
+<p>._ vnn</p>
+<p>__ V11-</p>
+<p>Commutation.</p>
+<p>TABLE XLVI. Shewing the Lagna, Chara Cumda, and Ullagna for every Sign of the Ecliptic ; calculated for the Latitude 01' 16'15'; being that of Banda, near Masulipatam; to which the Commentary refers.</p>
+<p>+ II and III Quadrants.</p>
+<p>-- l and IV Quadrants.</p>
+<p>IVS or X5. V5 or VIII! V‘l' or Vllh'</p>
+<p>I; [a or Xlll.</p>
+<p>II! or Xli.</p>
+<p>III! or X5. Lagna</p>
+<p>1670'</p>
+<p>1795'</p>
+<p>1935'</p>
+<p>1935'</p>
+<p>1795»</p>
+<p>1670' Chara Culnda</p>
+<p>208</p>
+<p>169</p>
+<p>208</p>
+<p>169</p>
+<p>2005</p>
+<p>135; Ullagna</p>
+<p>1462</p>
+<p>1865</p>
+<p>1872</p>
+<p>16-26 For the Sun’s Declination, Rieht Ascension, and Amplitude, when hil Longitude is I, II, and “1 Signs.</p>
+<p>See Text, page 97, 98, 101, and 102.</p>
+<p>TABLE XLVII.</p>
+<p>Being the 4th of the Vakiam process. For reducing the Moon’s place as computed for the time of Sun rising~ at Lanca, to what it is at a similar instant at another place, stated to be Trivalore near Taojore, the Longitude of which is 3' 48’ 45' East of Lance, and Latitude 10' 41’ N. Communicated by Sami Nada Sashiaof Pondicherry.</p>
+<p>Andre. vica.</p>
+<p>Tam l</p>
+<p>I" for an</p>
+<p>The Desentara calas are always addi.</p>
+<p>51:39:; Hindu names names?“</p>
+<p>' day in a]:</p>
+<p>tive ; and are to be taken for the month las</p>
+<p>\:rtlfgfiiriscegliagjut for thh the com' of Solar months. bSolar months.</p>
+<p>same month.</p>
+<p>The andra vicalas are for any day in Yaliafim ghalmlm the month the computation is made for.</p>
+<p>ANS" Ada}? w:</p>
+<p>They are to be used as multiples of the</p>
+<p>Aug!</p>
+<p>odd degrees, minutes and seconds of the may?“ d</p>
+<p>Sun’s true place or Sputa Graha, at Sun puns".</p>
+<p>rising on the given day; the product of 1A,,“ _.rapa a</p>
+<p>Aara “i”</p>
+<p>the degrees giving vicala: or seconds; “21:32:”</p>
+<p>0:19:22"</p>
+<p>that of the minutes, tarparics or thirds, and so forth.</p>
+<p>This latter Equation is to be applied Zapslhla'</p>
+<p>.ll'gflrgah to the Moon’s uncorrected place, 15 égglga'una</p>
+<p>“7:155; Chain:</p>
+<p>Poongoni unheated 1n the .l'able.</p>
+<p>Exaurnc. Let the Sun’s Sputa Graha or true place in the Hindu Zodiac on the 24th Audi</p>
+<p>3 22 59 complete (or 25th at Sun rising) be And the</p>
+<p>D’s uncorrected place at the same instant</p>
+<p>3 57 13 Desentara calas for the month Auni</p>
+<p>(col. 3) for any day in Audi are + 2. The andra vicalas</p>
+<p>The odd degrees of the Sun’s Longitude are</p>
+<p>22' 59’ 3"</p>
+<p>therefore</p>
+<p>45‘ 58"l G“ or say + 46 j’s place corrected for Descntara, 21th Audi<sup id="fnref:p516-1"><a class="footnote-ref" href="#fn:p516-1">28</a></sup></p>
+<p>TABLE XLVlII. For the Solar Ahargana from the beginning of the Cali gag, the mean Solar Sydnx-al year being 1111435341 or 3054 151; 31' 3111 24'.</p>
+<p>First Part, according to the Surriah Siddhanta.</p>
+<p>Time due to corres.</p>
+<p>Time due to corrés-</p>
+<p>Time due to each manilflfi'ggg:</p>
+<p>’Numcs of 501111 pending periods.</p>
+<p>pending periods.</p>
+<p>month. Yoavs.</p>
+<p>Yours.</p>
+<p>r151, Siddha‘nm {3,</p>
+<p>SurriahSiddhanta (supnutely).</p>
+<p>36525 52 32 20</p>
+<p>365 15 31 31 24</p>
+<p>100</p>
+<p>730 31</p>
+<p>2 48</p>
+<p>900</p>
+<p>73051 45</p>
+<p>4 40</p>
+<p>30 55 32</p>
+<p>2 39</p>
+<p>1165113 masa.</p>
+<p>109577 37 37</p>
+<p>1095 46</p>
+<p>311 34</p>
+<p>300</p>
+<p>Vri’sha m,</p>
+<p>524</p>
+<p>2 44</p>
+<p>1461</p>
+<p>5 36</p>
+<p>400</p>
+<p>146103 30</p>
+<p>9 29</p>
+<p>Mid’huna m.</p>
+<p>31 36 3S</p>
+<p>1826 17 37 37</p>
+<p>500</p>
+<p>182629 22 41 40</p>
+<p>31 28 1%</p>
+<p>‘2 42</p>
+<p>0111051111111.</p>
+<p>‘000</p>
+<p>219155 15 14</p>
+<p>1111119 m.-</p>
+<p>2 10</p>
+<p>2 40</p>
+<p>2191 33 s 24</p>
+<p>2556 48 40 39 45</p>
+<p>700</p>
+<p>255681</p>
+<p>7 46 90</p>
+<p>Canyi m.~</p>
+<p>0 18 40</p>
+<p>29 54</p>
+<p>4 12 11</p>
+<p>800</p>
+<p>292207 l'uli m.</p>
+<p>2 35</p>
+<p>29:12</p>
+<p>3287 19 43 42 36</p>
+<p>99 30' 24</p>
+<p>'900</p>
+<p>3‘2873‘2 5‘2 51</p>
+<p>Vrischim, m_</p>
+<p>9 33</p>
+<p>3052 35</p>
+<p>1000</p>
+<p>365%08 45 fl. Q0</p>
+<p>Dhanus m,</p>
+<p>29 20 53</p>
+<p>2 31</p>
+<p>Macaw m.</p>
+<p>305.10 30 ‘28</p>
+<p>730517 30 46 40</p>
+<p>29 27 16</p>
+<p>2 3‘2</p>
+<p>‘2000</p>
+<p>10957 45 45 42</p>
+<p>3000</p>
+<p>1095776 16 10</p>
+<p>Cumbhl. mu</p>
+<p>29 48 21</p>
+<p>2 33</p>
+<p>14610 21</p>
+<p>0 56</p>
+<p>4000</p>
+<p>30 230 21</p>
+<p>1461035</p>
+<p>1 33 70 .Min m.</p>
+<p>Q 36</p>
+<p>18262 56 16 10</p>
+<p>5000 11826293 46 56 40 5'Kalendarnamestcullectivcly) End of With</p>
+<p>6000 :219155i 32 20</p>
+<p>"21915 31 31 m‘mm'</p>
+<p>25568</p>
+<p>0 46 38</p>
+<p>7000 12556811 17 43 20 Vm-fmch,“</p>
+<p>3° 55 8*</p>
+<p>2 29</p>
+<p>6219 4f)</p>
+<p>29220 42</p>
+<p>8000 2922070</p>
+<p>1 52</p>
+<p>0 40103151113"</p>
+<p>9000 3287923 48 so 01“)?"</p>
+<p>3287s 17 17</p>
+<p>93 J6 2-</p>
+<p>01 10000 3052587 33 53 20 lawful 100</p>
+<p>36525 52 32 20</p>
+<p>‘5 1‘15 24 3* 1° 46</p>
+<p>Bhadrapada</p>
+<p>&#36;1 156 26 41 13 ‘26‘</p>
+<p>11,0 186 54</p>
+<p>6 16</p>
+<p>‘ A'swinn.</p>
+<p>e 215 48 13 18 39 For the Solar Ahargana frum the beginning of the Cali Caniga Jug, the mean Solar bydcreal year being liggg.g_gg-gfl- 32:233'1”</p>
+<p>6 46 2 or 3654151; 81v 1511.</p>
+<p>Miiglm</p>
+<p>V? 305</p>
+<p>‘10 28 48</p>
+<p>2:: 334 55</p>
+<p>P'hul’</p>
+<p>unit</p>
+<p>Ix 365 15 31 81 a] Second Part, 0600: (1mg to the Ana. S1d11hant11..1</p>
+<p>Chailrgaq</p>
+<p>Time of correspond-‘</p>
+<p>Time of correspond YPUS-</p>
+<p>Yul“-</p>
+<p>1ng PeriOds-</p>
+<p>Aria Siddhanta (svparatoly).</p>
+<p>i"11! Perioils-<sup id="fnref:p517-1"><a class="footnote-ref" href="#fn:p517-1">29</a></sup><sup id="fnref:p517-2"><a class="footnote-ref" href="#fn:p517-2">30</a></sup><sup id="fnref:p517-3"><a class="footnote-ref" href="#fn:p517-3">31</a></sup></p>
+<p>TA 131.1“, X 1.1K. For 11¢ Lunmalar Ahargnna, from the beginning of the Caligag, the mean Lunalfcn b1 in; 4gg§¥§§§§1 or 29d 31; 50' up 591,78.</p>
+<p>First Part, according lo the Surrz'ah Siddhrmta.</p>
+<p>Time due to the end</p>
+<p>Timc due to</p>
+<p>Time due to</p>
+<p>Lnna_ of the respective mean</p>
+<p>Years. corresponding periods.</p>
+<p>Lunar months. Years.</p>
+<p>corresponding periods.</p>
+<p>iioru.</p>
+<p>S54 22</p>
+<p>1 23 57,14</p>
+<p>100</p>
+<p>35436 42 19 55 14</p>
+<p>708 44</p>
+<p>2 47 51,98</p>
+<p>200</p>
+<p>70873 24 39 50 28</p>
+<p>29 31 50</p>
+<p>6 59,78</p>
+<p>1063</p>
+<p>4 11 51,42</p>
+<p>300</p>
+<p>106310</p>
+<p>6 59 45 42</p>
+<p>3 40 13 59,56</p>
+<p>1417 ‘28</p>
+<p>5 35 48,56</p>
+<p>400</p>
+<p>141746 49 19 40 56</p>
+<p>SS 35 30 20 59,34</p>
+<p>1771 50</p>
+<p>6 59 45,70</p>
+<p>500</p>
+<p>177183 31 39 36 10</p>
+<p>118</p>
+<p>7 ‘20 27 59,12</p>
+<p>2126 12</p>
+<p>600</p>
+<p>212620 13 59 31 24</p>
+<p>8 23 42,841</p>
+<p>147 39 10 84 58,90</p>
+<p>2480 34</p>
+<p>9 47 39,981</p>
+<p>700</p>
+<p>0 41 58,68</p>
+<p>9.48056 56 19 26 38</p>
+<p>177 11</p>
+<p>2834 56 11</p>
+<p>800</p>
+<p>9.83493 38 39 21</p>
+<p>206 42 50 48 58,46</p>
+<p>11 37,191</p>
+<p>900</p>
+<p>318930 20 59 17</p>
+<p>3189 18</p>
+<p>1‘2, 35 34,916,</p>
+<p>9.36 14 ‘10</p>
+<p>5'5 58,94</p>
+<p>35113 40 13 59 31,40,</p>
+<p>1000</p>
+<p>354367</p>
+<p>3 19 12 20</p>
+<p>“4365 46 31</p>
+<p>‘2 58,01</p>
+<p>7087 20 ‘27 59</p>
+<p>2000</p>
+<p>708731</p>
+<p>6 38 21 40</p>
+<p>195 18 21</p>
+<p>9 57,80</p>
+<p>10631</p>
+<p>O 41 58 34,2</p>
+<p>3000</p>
+<p>1063101</p>
+<p>9 57 37</p>
+<p>324 50 11 16 57,56</p>
+<p>14174 40 55 58</p>
+<p>4000</p>
+<p>1417468 13 16 49 ‘20</p>
+<p>354 22</p>
+<p>57,36</p>
+<p>17718 21</p>
+<p>9 57 37,0</p>
+<p>5000</p>
+<p>1771835 16 36</p>
+<p>1 40</p>
+<p>383 53 51 30 57,14</p>
+<p>2126202 19 55 14</p>
+<p>1 Q3 57</p>
+<p>6000</p>
+<p>“215362</p>
+<p>7000</p>
+<p>514805 41 37 56 39,8</p>
+<p>2480569 ‘12 14 26 9.0</p>
+<p>28349</p>
+<p>8000</p>
+<p>“2834936 26 33 38 40</p>
+<p>‘21 51 56</p>
+<p>11,2!</p>
+<p>31893</p>
+<p>5 55 42,6</p>
+<p>9000</p>
+<p>3189303 99</p>
+<p>5‘2 51 100</p>
+<p>35436 4’2 19 55 11,0</p>
+<p>10000</p>
+<p>35-13670 33</p>
+<p>3 20‘ For the Limi-salar Ahargana from the beginning of. the Cali gag, the mean Lunuliou being lgg-ggg-j-glar 29121; 50' 5p 40,21, m.</p>
+<p>Second Part, according 10 (he Aria Siddhrmla.</p>
+<p>Time due to the end</p>
+<p>Time due to</p>
+<p>'Time due to</p>
+<p>1m,“ 01' the respeciive mean corresponding periods.</p>
+<p>Years. corresponding periods.</p>
+<p>Lunar months. 1 Years.</p>
+<p>11011:.</p>
+<p>354 2?.</p>
+<p>100</p>
+<p>35436 41 58 24 20</p>
+<p>708 44</p>
+<p>2 16</p>
+<p>200</p>
+<p>70873 23 46 48 40</p>
+<p>29 31 50</p>
+<p>5 40,21</p>
+<p>3 4011 20,42</p>
+<p>3 24</p>
+<p>300</p>
+<p>106310</p>
+<p>5 40 13</p>
+<p>1063</p>
+<p>4 32 10,4</p>
+<p>400</p>
+<p>141746 47 33 37 20</p>
+<p>111117 28</p>
+<p>88 35 30 17</p>
+<p>0,63</p>
+<p>1771 50</p>
+<p>5 40 13,0</p>
+<p>500</p>
+<p>177183 29 27</p>
+<p>1 40</p>
+<p>118</p>
+<p>7 90 ‘22 40,81</p>
+<p>600</p>
+<p>212690 11 £0 26</p>
+<p>2126 12</p>
+<p>6 48 15,6</p>
+<p>1-17 39 10 ‘18 21,06</p>
+<p>2180 34</p>
+<p>700</p>
+<p>248056 53 13 50 90</p>
+<p>0 34</p>
+<p>7 56 18,2</p>
+<p>177</p>
+<p>1,38</p>
+<p>£831 56</p>
+<p>800</p>
+<p>6283193 35</p>
+<p>7 14 ~10</p>
+<p>4 20,8</p>
+<p>2106 ‘12 50 39 41,50</p>
+<p>3.189 18 10 12 23,4</p>
+<p>900</p>
+<p>318930 17</p>
+<p>O 39</p>
+<p>14 ~10 45 21,79.</p>
+<p>236</p>
+<p>3543 40 11 20 20,0</p>
+<p>1000</p>
+<p>354366 53 54</p>
+<p>\:s 20!</p>
+<p>205 46 no 51</p>
+<p>1,94</p>
+<p>7087 20 22 40 5‘Z,0</p>
+<p>9000</p>
+<p>708733 57 48</p>
+<p>6 401 10</p>
+<p>‘395 18 20 56 49,16</p>
+<p>10631</p>
+<p>0 31</p>
+<p>3000</p>
+<p>1063100 56 4‘2 10</p>
+<p>324 50 11</p>
+<p>2 22,38</p>
+<p>18,0</p>
+<p>14174 40 45 21 44,0</p>
+<p>4000</p>
+<p>1417467 55 36 13 90‘</p>
+<p>354 29</p>
+<p>2,60</p>
+<p>17718 20 56</p>
+<p>4‘]. 10,0</p>
+<p>1771831 54 30 16 40</p>
+<p>383 53 51 13 112,852</p>
+<p>.5000</p>
+<p>21262</p>
+<p>2126901 53 Q4 20<sup id="fnref:p518-1"><a class="footnote-ref" href="#fn:p518-1">32</a></sup><sup id="fnref:p518-2"><a class="footnote-ref" href="#fn:p518-2">33</a></sup><sup id="fnref:p518-3"><a class="footnote-ref" href="#fn:p518-3">34</a></sup><sup id="fnref:p518-4"><a class="footnote-ref" href="#fn:p518-4">35</a></sup><sup id="fnref:p518-5"><a class="footnote-ref" href="#fn:p518-5">36</a></sup><sup id="fnref:p518-6"><a class="footnote-ref" href="#fn:p518-6">37</a></sup><sup id="fnref:p518-7"><a class="footnote-ref" href="#fn:p518-7">38</a></sup></p>
+<p>Use. and Arrucuton of Tums tXLVIII and XLlX.</p>
+<p>TABLE XLVHI.</p>
+<p>Exam“ I.</p>
+<p>Wanted the Solar Ahargana for the beginning of the Solar year 4924 of the Call yug, or 4928 complete, (A. D. 1822), according to the Surriah Siddhanta.</p>
+<p>By Table XLVIII, part-1, vve have for 4000</p>
+<p>1451035</p>
+<p>328732</p>
+<p>1900</p>
+<p>7305</p>
+<p>1095</p>
+<p>1798168</p>
+<p>SubtractSodhyam, or conltant Equation</p>
+<p>Ahargana, lat Vaisaicha 1‘, which divide by 7)1798166 (42</p>
+<p>Remainder which counted from Friday, gives Soota dina Thursday.</p>
+<p>Wanted the Ahargana for the lst of Vrischica masn, or Bengal Mérgaairas, ot' the same year.</p>
+<p>Ahargana for lst Vaisficha, above found</p>
+<p>1798166</p>
+<p>Add collective number of days registered in the last column down to Cartiga</p>
+<p>216</p>
+<p>Aharganu, lst Margusiras 112, vvhich divide by ‘7)179838; (30</p>
+<p>Remainder which counted as usual from Friday, gives Soota dina Thursday.</p>
+<p>Exam“ If.</p>
+<p>Wanted the lame, according to the Aria Siddhanta.</p>
+<p>By T111115 XLVIII, part2, vvohive for 4000</p>
+<p>1401034</p>
+<p>325732</p>
+<p>000</p>
+<p>7305</p>
+<p>1095</p>
+<p>1798168</p>
+<p>Subtract Sodhyam</p>
+<p>Ahargans, lat Chaitram 7‘, which divide by 7)1798166 (20</p>
+<p>Remainder which counted from Friday, gives Soota dina Thursday. But here the Civil beginning by the respective accounts will differ, on account of the fraction of days, which by the Surriuh Siddhanta is 42: 38' 71’, exceeding 30; and by the Aria Siddhanta. 205 1‘2' 3011 below 30.</p>
+<p>Hence the feria of the first Civil day in the year will be, viz. by the Surriah, Friday; and by the Aria, Thursday.</p>
+<p>Vanted the Ahargana for the lat Cartiga (Tamul denomination) of the same year.</p>
+<p>Ahargana for lst Chaitram, above found</p>
+<p>1798166</p>
+<p>Add collective number of day! registered in the last column down to Arpesi</p>
+<p>216</p>
+<p>Same Aharganl, as by 1114 Surriah Siddhauta</p>
+<p>8 125 s:</p>
+<p>1798383 abject to the some diflereuce of Civil reckoning.</p>
+<p>TABLE xux;</p>
+<p>Exnrnz I.</p>
+<p>Wanted the Loni-solar Ahargnnl according to the Surriah Siddhanta, for the end of the 4923d year of the Culi yug.</p>
+<p>The Solar Ahargana for the beginning of the year 4924 beingv 17081666 42: 38' 7?. Use Solar Ahargnna as</p>
+<p>By Table XLIX, part 1, as an Index.</p>
+<p>column 2, for</p>
+<p>4000</p>
+<p>1417468 4924</p>
+<p>1798166</p>
+<p>900</p>
+<p>313930</p>
+<p>1714549</p>
+<p>Column 1,</p>
+<p>7037</p>
+<p>1063</p>
+<p>530'":</p>
+<p>35436</p>
+<p>(1) 174-4549</p>
+<p>Intercllations.</p>
+<p>Column 2,</p>
+<p>18181</p>
+<p>100 (2)</p>
+<p>35436</p>
+<p>17718</p>
+<p>Column 1,</p>
+<p>50 (3)</p>
+<p>17718</p>
+<p>354</p>
+<p>354</p>
+<p>3 Lunar months (5)</p>
+<p>109</p>
+<p>1798147</p>
+<p>Remamder 21 WhICh “pg‘mt'</p>
+<p>Loni-solar Ahargana sought 1798148 and for the Scots. dina, or day of conjunction</p>
+<p>7)l798148"(°256878 weeks.</p>
+<p>Remainder counted from Thursday, gives Saturday.</p>
+<p>ExAm-Lz II.</p>
+<p>The same, according to the Aria Siddhanta.</p>
+<p>By Table XLIX, part 2, The Solar Ahargnna is the same as in the pre-column 2, for</p>
+<p>4000</p>
+<p>1417467 55 36 13 20</p>
+<p>900 ceding article</p>
+<p>318930 17</p>
+<p>0 39 as to the number of days.</p>
+<p>The</p>
+<p>7087 20 22 40 52 same Index might there-</p>
+<p>1063</p>
+<p>3 ‘24<sup id="fnref:p520-1"><a class="footnote-ref" href="#fn:p520-1">39</a></sup><sup id="fnref:p520-2"><a class="footnote-ref" href="#fn:p520-2">40</a></sup><sup id="fnref:p520-3"><a class="footnote-ref" href="#fn:p520-3">41</a></sup></p>
+<p>TABLE L. This Table alum the Root or Character of every month in the Mohammedan year, according as that of Maharum is 1, 2, 3, 4, 5, 6, or 7.</p>
+<p>It is therefore always ta be entered with the Raut gz'un in Table l.</p>
+<p>Number</p>
+<p>Names of the months.</p>
+<p>of dais</p>
+<p>Roots.</p>
+<p>m 11.11 h month.</p>
+<p>Mahorum</p>
+<p>Sepher, or sum</p>
+<p>Rabi-1-I.Avul</p>
+<p>Rubi-el-Aukefl'</p>
+<p>Ciumadi ; or</p>
+<p>Giumuasn</p>
+<p>§e1.Avu1</p>
+<p>Qi‘"“"‘"fi“g el-Ankeer</p>
+<p>(numaasd</p>
+<p>Rog-b; or Regihab</p>
+<p>781111111)“</p>
+<p>Rhamadan</p>
+<p>Shawal</p>
+<p>VZnolcada ; or</p>
+<p>Zoolcayadah</p>
+<p>Zook-dgee; or</p>
+<p>Zech'agiadah N. B.-_The month of Zooledgee, consists of 29 or 30 days, according as the year is a. common or an intcrcalary one. ‘Table LI helpl to determine vrhat Hindu-Solar year concurl at its beginning with any proposed year of the llejire ,~ end inverlelyto indicate, in what year of- the llr-jira any'proposed Solar year happens to begin. Thus any Hindu Solar year commencing between A. Hejirn l and 81 has for limits, the 18th (one day less than the 19th, registered in the 3d column of the second Section of Table LI), and the 21st (one day more than the 20th), March of its concurrent European year, Julian style. Any Hindu Solar yenr falling between the 906th and lOOch year of</p>
+<p>Ilejira cannot the commence earlier than the 26th (one day less than the 27th), and later than the 28th (one day more than the 27th), of March, Old style; or before the 5th and after the 7th April, New style.</p>
+<p>TABLE Ll. Exhibiting the respective beginning: of the qur‘ra, and Hindu Solar, concurrent with European Secular yegrr.</p>
+<p>Yrars of Hejirl concurrent</p>
+<p>‘ Hindu Solar years concurrent with Europem Secular years.</p>
+<p>with European Secular years.</p>
+<p>Anne</p>
+<p>Year of</p>
+<p>Christian</p>
+<p>Beginning</p>
+<p>B‘s-ginning<sup id="fnref:p522-1"><a class="footnote-ref" href="#fn:p522-1">42</a></sup><sup id="fnref:p522-2"><a class="footnote-ref" href="#fn:p522-2">43</a></sup><sup id="fnref:p522-3"><a class="footnote-ref" href="#fn:p522-3">44</a></sup><sup id="fnref:p522-4"><a class="footnote-ref" href="#fn:p522-4">45</a></sup><sup id="fnref:p522-5"><a class="footnote-ref" href="#fn:p522-5">46</a></sup><sup id="fnref:p522-6"><a class="footnote-ref" href="#fn:p522-6">47</a></sup><sup id="fnref:p522-7"><a class="footnote-ref" href="#fn:p522-7">48</a></sup><sup id="fnref:p522-8"><a class="footnote-ref" href="#fn:p522-8">49</a></sup><sup id="fnref:p522-9"><a class="footnote-ref" href="#fn:p522-9">50</a></sup><sup id="fnref:p522-10"><a class="footnote-ref" href="#fn:p522-10">51</a></sup><sup id="fnref:p522-11"><a class="footnote-ref" href="#fn:p522-11">52</a></sup><sup id="fnref:p522-12"><a class="footnote-ref" href="#fn:p522-12">53</a></sup><sup id="fnref:p522-13"><a class="footnote-ref" href="#fn:p522-13">54</a></sup><sup id="fnref:p522-14"><a class="footnote-ref" href="#fn:p522-14">55</a></sup></p>
+<p>TABLE LII.</p>
+<p>PART n11: Fmsa‘. Sharing»7 the Sun’s mean Longitude on the 1st of January of each Secular year of the Julian Kalendnr, from A. A. C. 4000 to A. D. 4000, constructed by means of Dclalnndc's Solar Tables! and 11 (Edition of 1764) for noon time under the Meridian of Paris.</p>
+<p>111.</p>
+<p>(9’5 motion for Years before Christ.</p>
+<p>Year; after Christ.</p>
+<p>Bissextile years. Solar</p>
+<p>Solar</p>
+<p>6’: mean</p>
+<p>Q’s mean</p>
+<p>G’s motion for 4 ymra</p>
+<p>Q's mean Julian</p>
+<p>Julian</p>
+<p>Yum Secular motion.</p>
+<p>Secular mot'wn.</p>
+<p>motion.</p>
+<p>either ascending or dCSCt'ildiflg. years.</p>
+<p>years.</p>
+<p>Yea" “scend'ng' 4000 a</p>
+<p>7 19 59</p>
+<p>7 57</p>
+<p>1 50,02</p>
+<p>1st Common year - 4-1' 48',8 3000</p>
+<p>8 14 59 15</p>
+<p>100</p>
+<p>8 43</p>
+<p>3 40,45 2000</p>
+<p>'200</p>
+<p>‘28 56</p>
+<p>5 30,68</p>
+<p>929,3 1900</p>
+<p>300</p>
+<p>1-1 52</p>
+<p>7 20,90</p>
+<p>9 10</p>
+<p>9,81,</p>
+<p>3 ‘23 1800</p>
+<p>3 21 10 ‘23</p>
+<p>400</p>
+<p>9,11</p>
+<p>0 48</p>
+<p>50,2</p>
+<p>9 11,13</p>
+<p>4th Bissextile 1700</p>
+<p>8'24 56 19</p>
+<p>500</p>
+<p>9 ll 46 .43</p>
+<p>1,86</p>
+<p>. Years descending. 1600</p>
+<p>8 ‘15 42</p>
+<p>600</p>
+<p>9 1% 32 39</p>
+<p>181. Corn. year. +131'QQ'45'40',5</p>
+<p>12 51,553</p>
+<p>+11 29 31 21,0 1500</p>
+<p>3 26 28 10</p>
+<p>700</p>
+<p>9 13 18 35</p>
+<p>14 41,80 2d</p>
+<p>(10. +11</p>
+<p>8 27 14</p>
+<p>800</p>
+<p>4 30</p>
+<p>16 321,03 3d</p>
+<p>9 14</p>
+<p>‘29 17 1-100</p>
+<p>4th Bissextile. +.O.</p>
+<p>8 28</p>
+<p>900 1300</p>
+<p>9 14 50 26</p>
+<p>18 22,96</p>
+<p>1 50,2</p>
+<p>“fpmm‘ut'” '1‘?“ 1200 s as 45 57'</p>
+<p>1000</p>
+<p>9 15 30 22</p>
+<p>20 12,40</p>
+<p>8 29 31 53</p>
+<p>2,72 Collective number of days at the 1100</p>
+<p>1100</p>
+<p>9 16 2'2 17</p>
+<p>9.- 0 17 45 cadet each Solarmomh 1000</p>
+<p>1200 a 13</p>
+<p>23 52,95</p>
+<p>9 17 900</p>
+<p>1800</p>
+<p>9 17 54</p>
+<p>25 43,17</p>
+<p>Tamul a Number</p>
+<p>3 44</p>
+<p>Bengal namel; g; of 11.1,. _ 800</p>
+<p>9 "I 49 40</p>
+<p>9 18 4O</p>
+<p>27 33,40</p>
+<p>_ flui</p>
+<p>.1400 names.</p>
+<p>vyts'srzim g . 700</p>
+<p>2 35 35</p>
+<p>1500 o 10 26</p>
+<p>29 23,03 fli'ana 500</p>
+<p>7 27</p>
+<p>1700</p>
+<p>9 20 57 51</p>
+<p>4,08</p>
+<p>Audi‘</p>
+<p>125 400</p>
+<p>4 53</p>
+<p>1800</p>
+<p>9 9.1 43 47</p>
+<p>34 54,30</p>
+<p>Bhadrapada Au'ani</p>
+<p>1‘56 300</p>
+<p>1900</p>
+<p>30 41,53</p>
+<p>A15wina</p>
+<p>5 39 13</p>
+<p>9 2‘1</p>
+<p>Paramsi</p>
+<p>186</p>
+<p>216</p>
+<p>3s 34,70 “352,,” 200</p>
+<p>0 25 14</p>
+<p>2000</p>
+<p>0 23 15 as 100</p>
+<p>3000</p>
+<p>5,1 54</p>
+<p>40 24,99</p>
+<p>246 i 88</p>
+<p>Cartiga</p>
+<p>7 s7</p>
+<p>51,4000</p>
+<p>8 34 11</p>
+<p>I 92</p>
+<p>42 15,21 Agrahayan</p>
+<p>Pr'i</p>
+<p>300</p>
+<p>2 17 46,98</p>
+<p>5,43 Mgfh'f</p>
+<p>1.21?“ i, :35</p>
+<p>3 42,01 100 r 45 55,66 mgrgum muss,</p>
+<p>400</p>
+<p>Poongoni x</p>
+<p>500</p>
+<p>3 49 ”b&gt;3011“200</p>
+<p>1 31 51,32 Chaitra</p>
+<p>3155 Applir‘atinn of this Table for finding the Sun’s mean Longitude on the lst January of any Bisscxlile Julian year, and on the 3151. December of any Common year of the same style.</p>
+<p>Exurru; 11.</p>
+<p>EXAMPLE III.</p>
+<p>Exnurm-z 1. Vantml the Sun’s mean Longi- NVanted the same for A. D. 542, “'lnted the same for A. D. 1816, tude torA. A. C. 720, aBisaextile. a common year.</p>
+<p>.a Bissextile year. By col.1A.A.C.7OO 0 a as 35</p>
+<p>ByColJI A.D.500,91146 43,0</p>
+<p>By 601.11 A.D.1800, 9 '21 48 47,0 Col. 11110r 20 years —</p>
+<p>,9 11,13 Col. 111 for 40 years,</p>
+<p>18 02,96 ,Col. 111 for 16 years,</p>
+<p>120,9 Mean Long. sought 9 2 26 v23,87 COI'Ivrorzycarslifig_illg_ Mean Long. sought 9 ‘21 51 and the year being a Bissextile mean Long'59u3ht 0 usiiiilqiaml the year being a Bissextile one, the Longitude :0 found is for and the yea‘rheing anmnionone, one, the Longitude so found the lst January at noon A. A. C. the Longitude 50 found is for the-tor lst January A. D. 1816. p/20.</p>
+<p>31st December 541.</p>
+<p>1801</p>
+<p>TABLE LU.</p>
+<p>PM": tun Saooso. Showing the Sun'o mean motion for days, hours, minutes and seconds, constructed by mean: 0!</p>
+<p>The Supplemwhry Table being Dt-lalande'o Solar Table: III and 11' (Edition of 1761). for deducing the European monthly date from any number of day: elapsed of the Julian your.</p>
+<p>III.</p>
+<p>iurrnnxrrsra.</p>
+<p>1n Tun.</p>
+<p>menu'</p>
+<p>Shavingthe-col.</p>
+<p>Q's mean</p>
+<p>'menu mean mean lectin numbel moti.</p>
+<p>motion motion.</p>
+<p>motion motion.</p>
+<p>of days clunseil the end each European</p>
+<p>'month.</p>
+<p>0 59</p>
+<p>2 2,7,8 no 25,51</p>
+<p>1“ 0,0</p>
+<p>1 5s10,7~</p>
+<p>4 55,7</p>
+<p>41 53,4</p>
+<p>2 57 25,0</p>
+<p>7 23,5</p>
+<p>44 21,2 s ‘_0,1 310</p>
+<p>Day:</p>
+<p>January 4io a 50 33,3</p>
+<p>F-obruary-</p>
+<p>9 51,4</p>
+<p>40 40,1l</p>
+<p>1219,2 20 40 16,9</p>
+<p>4 55 41,0</p>
+<p>March</p>
+<p>5 54 50,0}</p>
+<p>5144,8</p>
+<p>A prii</p>
+<p>'14 41,1</p>
+<p>120</p>
+<p>May 10- 6 53 58,3</p>
+<p>17 14,9 22</p>
+<p>5112,11</p>
+<p>J une‘</p>
+<p>181</p>
+<p>753</p>
+<p>212</p>
+<p>56 40,5</p>
+<p>July-</p>
+<p>19 42,8</p>
+<p>0 22 10,5 24 50</p>
+<p>August</p>
+<p>243 s 5215,11</p>
+<p>September 273 100</p>
+<p>‘ 10 24 38,5</p>
+<p>October</p>
+<p>304 o 51 23,8</p>
+<p>10 0 1 20019 4240,15,} 11 27</p>
+<p>1 20 o</p>
+<p>November 384</p>
+<p>12 29 34,21 hDecember 365 {F— 1~ &#36;253212</p>
+<p>58,5 40</p>
+<p>13 52</p>
+<p>40 ll</p>
+<p>N. B.-Jn Bis. 119, 1,5 50,5</p>
+<p>14 34 29,9</p>
+<p>50 2</p>
+<p>3,2} 50, m-xtile year-9, 501 219V 3 19,8‘</p>
+<p>60 2</p>
+<p>00 £92,5il</p>
+<p>30 57,7</p>
+<p>21,8 one day in to be added the respective sum; 702</p>
+<p>8 59 43,1 302 18 51</p>
+<p>For an eaplanahon of the first put of this'lable and from February downwards. 9.62 28 49' 29,7 particularly of its 4th column, see Delalunde's Astra.</p>
+<p>323 53,0 numy, book VI, vol. I, art. 994 and following: the " 90016 17»</p>
+<p>7 4510 second part is self-evident, and tbcrefore require: no 3009 25 41 29,0.</p>
+<p>But as those who may have occasion to explanation. 1150 there Table! may not have that work at their disposition, it may he pyoper to ltate that for the sake of conveniency they were arranged on the following principle. If you have the Sun’s mean Longitude for any annual Epoch and you want itfor the next, add his motion for 365 days, which is 11' 29' 45’ 40",5, if the following be a Common year: but if it be a Leap one,add ourmorc, the 6’s mean motion (on one day, i. e. 59’ 8',3, in all 44' 435,3 “0,1115 Longitude l0 obtained‘n'ill be for the lat January in all Birserli'lc, and for the 315C member in all.- Qommon your.</p>
+<p>The; aggregateyof‘l, 2', 3 and4 years eqhation is given '3; column 4th, part lsf,of thin Table, “111810 be “applied as follows, for'deacending years!</p>
+<p>Enuru IV. Let the. 511111 mean Longitude on the .lst Junmry 1816, be found to MI s 21 43 47</p>
+<p>9 e1 43 47</p>
+<p>9' 21 4s 47</p>
+<p>9 21 43 47 S</p>
+<p>Ill.</p>
+<p>La 1129 3121</p>
+<p>A I, ’0 A_I,_1129 452,3</p>
+<p>Luster) 17 wmrvrfi' 1817- o 21 29 27,5</p>
+<p>1820. s 21 4s 37,5</p>
+<p>1818 . 9 21 is</p>
+<p>1819. 9 21</p>
+<p>Common</p>
+<p>Common</p>
+<p>Common</p>
+<p>Bissextile 31st Detember 1816.</p>
+<p>Slst December 1817.</p>
+<p>31” December 1818.</p>
+<p>lst January 2820. On the same principles the Equntions for sending years, such as those before Christ, are to be applied to the Longitude due to the given Epoch with contrary Signs.</p>
+<p>Exam-u: V. Let the Sun's mean Longitude on the 1st January A. A. C. 190., be (Ex. I.)</p>
+<p>si- 2- was,”</p>
+<p>s 2v so 20,87</p>
+<p>9 e 20 23.8?</p>
+<p>9 2 26 23,87</p>
+<p>III.</p>
+<p>n. 0. "ti i‘?z~:’i 13.01-311.552.</p>
+<p>m - g l 55 514,67 721-9 1 41 35,07</p>
+<p>7234- 9 2 10 14,07</p>
+<p>7‘24 - 9 2 24 33,64</p>
+<p>'bommon</p>
+<p>Common</p>
+<p>Common</p>
+<p>13l§29xtile 31st December 720.</p>
+<p>31st December 7'21.</p>
+<p>Slst December 722.</p>
+<p>Ist January 724. I shall now give Examples to shew how to find the Sun's mean Longitude for any particular day or instant, both according to Delnlnnde’s Tables, and Table L11.</p>
+<p>By Dolalunde’s Tables. N. B.-ln Essex-tile years it the proposed date falls in January or February, retrench one day therefrom.</p>
+<p>EXAMPLE VI. Wanted the Sun’s mean Longitude for the llth March A. ll. C. 720, It 6" 49’ 10' p. in.</p>
+<p>By- Etample l, @‘s mean Longitude 1st Janulry A. A. C.</p>
+<p>‘2 26 23,81</p>
+<p>By Delalando’s Table Ill, Q’s motion 11th March</p>
+<p>8 59 43,];</p>
+<p>Table IV, for 6 hours</p>
+<p>‘14v 47,l</p>
+<p>49 minutes</p>
+<p>10 seconds</p>
+<p>‘.@‘s~1nea-nL0ngitudesought</p>
+<p>11 11 42 56,17 Here there Would be no di'fi’erence in the process if, instead of Dt-lalande's, We had used Table LII, because in counting the number of days elapsed from the beginningof the year to the llth March, we would take 31 dlys in January, 29 in February, and It in March :' in all 71 days. But because the proposed year is a Bissextile one, and consequently the Sun’s men-n Longitude at is given for the 1st January at noon, onev day is to be retrenched from the sum; its beginning, the remainder is therefore 70 days, with which referring to the 1st column of the second part of TulgeMIJlL we find 2' 8' 59' 43‘,l, the same quantity as is given in 'Delalnnde’l Table for the art</p>
+<p>Exurru: VII.</p>
+<p>By Table LIL But if the number of days elapsed are not to be found at once in Table LU, then it must be divided into twoParts or more, as the case may require, thus Let the Sun‘s Longitude be required for the l‘bth March, at 0“ 0,’ 0" A. D. 1817.-We litre , In January 31‘, in February 28, in March 15, sum 71 days.</p>
+<p>By Example 1V, Q's mean Longitude 31st December 1816</p>
+<p>9 21 29 27,5</p>
+<p>By Table Lil, part 2, col. 1, for 70 days</p>
+<p>8 59 43,1</p>
+<p>4 days</p>
+<p>3 56 33,3</p>
+<p>Q’s mean Longitude sought</p>
+<p>0 '4 9.5 43,9 The same result would have been obtained by Delalande’s Tables, by the addition of only two quantities:</p>
+<p>(D’s mean Longitude 31st December 1816</p>
+<p>9 21 .29 27,5</p>
+<p>By Table 111, 15th March</p>
+<p>2 12 56 10,4</p>
+<p>Same Longitude as before</p>
+<p>4 25 43,9 There remains only to shew how, by means of the same Tables, the time may be deduced from the Sun's mean Longitude, which is only the couvurse of the preceding operations, but. is to be done by trials when the year is known.</p>
+<p>EXAMPLE Vll‘l'. Let the proposed Sun's mean Longitude be 7‘ 5° 38' 42' and the year A. D. 542.</p>
+<p>By Example 11, @‘s mean Longitude 31st Dec. 541</p>
+<p>9‘1 1' 86' 26",?</p>
+<p>By Delalaade's Table Ill</p>
+<p>9 23 43 21,4 25th October,</p>
+<p>Table 11’</p>
+<p>‘17 14,9</p>
+<p>7 hours.</p>
+<p>1 36,1 39 minutes.</p>
+<p>2,4 59 seconds.</p>
+<p>5 3B 426 Longitude,</p>
+<p>25th October, 7" 39' 59', corresponding to</p>
+<p>The same by Table LII. The operation by Table LII is a little longer than by those of Delalande’s, owing to the Sun's motion uotbeing registered in it {or every day in the year, but it isto be performed by the same process.</p>
+<p>Q’s mean Longitude 3lst December 511</p>
+<p>9 ll</p>
+<p>6 26,2</p>
+<p>Table Lll, part 2, column I</p>
+<p>6 17, 7 46,0 200 day s.</p>
+<p>a es 4: 29,7</p>
+<p>7 53</p>
+<p>O 17 14,9</p>
+<p>7 hours.</p>
+<p>40 minutes Os.</p>
+<p>1 38,6</p>
+<p>\~ 298 days, 7' 40' 0'</p>
+<p>7- 5 22 42,0 Now by the Supplementary Table, part ‘2, we have</p>
+<p>To the end of September</p>
+<p>273 daysr</p>
+<p>Number of days above fo'und</p>
+<p>298</p>
+<p>25th.</p>
+<p>October The difference of the results by the two sets of Tables is therefore only 1 second of time. XIII-(1 not be obSeerd, that those who possess Delalaudc’s Tables, 'will find them the must come, nient of the two'.</p>
+<p>Of the Supplementary Table, Part the First. ' Suppose that 298 days have elapsed of the Christian year 542, let it be required to find the 1111111115141" Syderenl date answering to that period nhirh, by the preceding Example, we have found to answer to the 25(h October of the said _rear. Having determined by the usual process that the Hindu year began on the 191h March, say; from the beginning of the your to the said date there have elapsed 78 days.</p>
+<p>But the days expired by proposition are '</p>
+<p>‘298 submct</p>
+<p>220</p>
+<p>_By the Supplementary Table, part I, to the end of Arpesi</p>
+<p>216</p>
+<p>'lttmaindrr which shows that the 213th October 542, answers to the 4th of the Tam 111 month ('arti'ga; ,or of List» Bengal one Alargus/rlts.</p>
+<p>n’sa’it</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0453.jpg" alt="Page 453 of the scan: a picture, a plate or a page with little text." loading="lazy" width="887" height="1155">
+<figcaption><strong>Scan page 453.</strong> Page 453 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0454.jpg" alt="Page 454 of the scan: a picture, a plate or a page with little text." loading="lazy" width="887" height="1158">
+<figcaption><strong>Scan page 454.</strong> Page 454 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0457.jpg" alt="Page 457 of the scan: a picture, a plate or a page with little text." loading="lazy" width="887" height="1160">
+<figcaption><strong>Scan page 457.</strong> Page 457 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0467.jpg" alt="Page 467 of the scan: a picture, a plate or a page with little text." loading="lazy" width="887" height="1156">
+<figcaption><strong>Scan page 467.</strong> Page 467 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0468.jpg" alt="Page 468 of the scan: a picture, a plate or a page with little text." loading="lazy" width="887" height="1161">
+<figcaption><strong>Scan page 468.</strong> Page 468 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0479.jpg" alt="Page 479 of the scan: a picture, a plate or a page with little text." loading="lazy" width="887" height="1160">
+<figcaption><strong>Scan page 479.</strong> Page 479 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0481.jpg" alt="Page 481 of the scan: a picture, a plate or a page with little text." loading="lazy" width="887" height="1161">
+<figcaption><strong>Scan page 481.</strong> Page 481 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0486.jpg" alt="Page 486 of the scan: a picture, a plate or a page with little text." loading="lazy" width="887" height="1163">
+<figcaption><strong>Scan page 486.</strong> Page 486 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0491.jpg" alt="Page 491 of the scan: a picture, a plate or a page with little text." loading="lazy" width="887" height="1160">
+<figcaption><strong>Scan page 491.</strong> Page 491 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0492.jpg" alt="Page 492 of the scan: a picture, a plate or a page with little text." loading="lazy" width="887" height="1156">
+<figcaption><strong>Scan page 492.</strong> Page 492 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0502.jpg" alt="Page 502 of the scan: a picture, a plate or a page with little text." loading="lazy" width="886" height="1160">
+<figcaption><strong>Scan page 502.</strong> Page 502 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0503.jpg" alt="Page 503 of the scan: a picture, a plate or a page with little text." loading="lazy" width="886" height="1172">
+<figcaption><strong>Scan page 503.</strong> Page 503 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0504.jpg" alt="Page 504 of the scan: a picture, a plate or a page with little text." loading="lazy" width="886" height="1171">
+<figcaption><strong>Scan page 504.</strong> Page 504 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0508.jpg" alt="Page 508 of the scan: a picture, a plate or a page with little text." loading="lazy" width="886" height="1169">
+<figcaption><strong>Scan page 508.</strong> Page 508 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0510.jpg" alt="Page 510 of the scan: a picture, a plate or a page with little text." loading="lazy" width="886" height="1168">
+<figcaption><strong>Scan page 510.</strong> Page 510 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0512.jpg" alt="Page 512 of the scan: a picture, a plate or a page with little text." loading="lazy" width="886" height="1169">
+<figcaption><strong>Scan page 512.</strong> Page 512 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0514.jpg" alt="Page 514 of the scan: a picture, a plate or a page with little text." loading="lazy" width="886" height="1193">
+<figcaption><strong>Scan page 514.</strong> Page 514 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 453–526 of the <a href="https://archive.org/details/KalaSankalita">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p461-1">
+<p>102</p>
+<p>3M0</p>
+<p>1004</p>
+<p>Saturdpy,</p>
+<p>20001</p>
+<p>2004</p>
+<p>1102</p>
+<p>Wedm’sdny</p>
+<p>lath“</p>
+<p>JIL?</p>
+<p>3004</p>
+<p>1000&#160;<a class="footnote-backref" href="#fnref:p461-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p461-2">
+<p>011d?</p>
+<p>210‘!</p>
+<p>900</p>
+<p>3104</p>
+<p>2202</p>
+<p>Satur ay</p>
+<p>300</p>
+<p>3204</p>
+<p>2302</p>
+<p>Friday</p>
+<p>700</p>
+<p>2402</p>
+<p>330-1</p>
+<p>'l'hplsday</p>
+<p>000‘</p>
+<p>0502</p>
+<p>Wednesday</p>
+<p>310-1</p>
+<p>2602</p>
+<p>500</p>
+<p>3501</p>
+<p>Tuesday,</p>
+<p>400</p>
+<p>3604</p>
+<p>2702</p>
+<p>Monday,</p>
+<p>300</p>
+<p>3704</p>
+<p>2802</p>
+<p>Sunday</p>
+<p>200</p>
+<p>3804</p>
+<p>2902</p>
+<p>'Sanird'uy'</p>
+<p>100</p>
+<p>3001</p>
+<p>3002</p>
+<p>Friday</p>
+<p>4004</p>
+<p>3102</p>
+<p>Thursday</p>
+<p>Surrneunn'r. iJulian Secular Dl‘minn Julian'hs-Pcular Domi‘ni. 1111111" 811011101 1).." 1111' Julian Secular Donhnh</p>
+<p>"all Ln</p>
+<p>ars from</p>
+<p>years from</p>
+<p>real In-</p>
+<p>years from</p>
+<p>years frnm</p>
+<p>Lel-</p>
+<p>val A A.C. 1000. 1" 0- S- A. A. C. 1000. l" 0- S- A. A. C. 1000</p>
+<p>- r 0- 5- A.A.C.1000. 1" 0- B,</p>
+<p>4000</p>
+<p>3100</p>
+<p>2200 A.</p>
+<p>1300</p>
+<p>2100&#160;<a class="footnote-backref" href="#fnref:p461-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p461-3">
+<p>" ‘1'900&#160;<a class="footnote-backref" href="#fnref:p461-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p461-4">
+<p>3000</p>
+<p>3000</p>
+<p>3800</p>
+<p>2900</p>
+<p>2000</p>
+<p>1100</p>
+<p>3700</p>
+<p>2800</p>
+<p>1900</p>
+<p>1000</p>
+<p>3600</p>
+<p>2700</p>
+<p>1800</p>
+<p>3500</p>
+<p>1700</p>
+<p>‘2600</p>
+<p>3400</p>
+<p>2500</p>
+<p>1600</p>
+<p>3300</p>
+<p>2100</p>
+<p>1500</p>
+<p>3900</p>
+<p>2300&#160;<a class="footnote-backref" href="#fnref:p461-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p461-5">
+<p>100 0') fort. Royal account.&#160;<a class="footnote-backref" href="#fnref:p461-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-1">
+<p>the same as before (') Port Ruyal account, It may be worth noticing, that in calculating the beginning of the Solar Sydereal year of the Creation according to the Mosaic system, by the Hindu formula, it fall! on: Sunday, 8th February, very near noon, the clitference being only 20 minutes Eumpean time.&#160;<a class="footnote-backref" href="#fnref:p464-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-1">
+<p>months&#160;<a class="footnote-backref" href="#fnref:p471-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-2">
+<p>30&#160;<a class="footnote-backref" href="#fnref:p471-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-3">
+<p>days&#160;<a class="footnote-backref" href="#fnref:p471-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-4">
+<p>gud.&#160;<a class="footnote-backref" href="#fnref:p471-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-5">
+<p>so&#160;<a class="footnote-backref" href="#fnref:p471-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-6">
+<p>15</p>
+<p>o 50&#160;<a class="footnote-backref" href="#fnref:p471-6" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-7">
+<p>vig.</p>
+<p>Time sought</p>
+<p>330&#160;<a class="footnote-backref" href="#fnref:p471-7" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-8">
+<p>10</p>
+<p>or 11 months of 30 days 0d 131.‘' 12'.&#160;<a class="footnote-backref" href="#fnref:p471-8" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-9">
+<p>27 31</p>
+<p>Dagree!’ &amp;c' sought&#160;<a class="footnote-backref" href="#fnref:p471-9" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p475-1">
+<p>100 ‘261[5 )3le Sodium 8132 60)3138(5‘2 I8 the years of the remain</p>
+<p>138</p>
+<p>der to be counted from</p>
+<p>Vijaya the 27th inclu Remainder</p>
+<p>sin.&#160;<a class="footnote-backref" href="#fnref:p475-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p488-1">
+<p>Equation additive.&#160;<a class="footnote-backref" href="#fnref:p488-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p493-1">
+<p>'7 Sil‘e A'— B, 51"“ Sine A + B + Sine A— 15 :2 Sine A+B=2 Sine A suit-&#160;<a class="footnote-backref" href="#fnref:p493-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p493-2">
+<p>Sine 11 X Cosine B Sine A 29inc B—l&#160;<a class="footnote-backref" href="#fnref:p493-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p493-3">
+<p>Sine B A_ Sine B [Skt.] X</p>
+<p>= Sine A X</p>
+<p>[Skt.] -Sine A X</p>
+<p>Sun: 15&#160;<a class="footnote-backref" href="#fnref:p493-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p493-4">
+<p>Sine A x Cosine B. and the only sensible ditl‘erences fell on Hindu iFrrneh - Fonnnln. l-‘ormnln .1315 l3l5,56 1520 1520,59 “Radium” # 2977,47 21978&#160;<a class="footnote-backref" href="#fnref:p493-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p494-1">
+<p>3177</p>
+<p>3176,30 “hit h ditl'erent' =. he observes, are so trifling, that they do not nfi'rct his proposition.</p>
+<p>t“) A A being equal to 3’ 45'.&#160;<a class="footnote-backref" href="#fnref:p494-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p507-1">
+<p>1209&#160;<a class="footnote-backref" href="#fnref:p507-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p507-2">
+<p>16 45 5528&#160;<a class="footnote-backref" href="#fnref:p507-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p507-3">
+<p>43 45 5484&#160;<a class="footnote-backref" href="#fnref:p507-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p507-4">
+<p>55 58 4937- 32 48 11- 4090 39 34&#160;<a class="footnote-backref" href="#fnref:p507-4" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p507-5">
+<p>3019 36 31 22 1874</p>
+<p>O 1194</p>
+<p>Chiln</p>
+<p>Chiln</p>
+<p>Chila</p>
+<p>Chila</p>
+<p>- Chiln</p>
+<p>Cl '1</p>
+<p>IEquatlon. carna Equation. carna Equation. carna Equation. carna Equatmn. carna 131111311011. ca‘r‘n:</p>
+<p>_ X15</p>
+<p>_1xs</p>
+<p>__ vus</p>
+<p>Commutation. (') Chila Cnrna meani the true distance of 1 Planet from the Earth, in contradiatinction to its mean diitance, or nuliu of the Dcferent.&#160;<a class="footnote-backref" href="#fnref:p507-5" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p516-1">
+<p>59 There only remains the Equation of the Arca Bhlga'tbala to he. applied to the Moon‘s corrected place, to have her Sputu Graha or true place,at Sunrise on the 25th [Skt.] place computed for. N. B._The common Kalendar makers use indiscriminately the above Table for any place in these South Eastern Provinces.</p>
+<p>0) This Table is accidentally inserted out of it: place ; it. should be the XXVIllth.&#160;<a class="footnote-backref" href="#fnref:p516-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p517-1">
+<p>lighmmm</p>
+<p>Tl 30</p>
+<p>365</p>
+<p>100</p>
+<p>36525</p>
+<p>15‘l</p>
+<p>730</p>
+<p>200</p>
+<p>730.51</p>
+<p>l vynssei</p>
+<p>1095</p>
+<p>300</p>
+<p>109577</p>
+<p>451</p>
+<p>400</p>
+<p>146103</p>
+<p>1461</p>
+<p>Audi.</p>
+<p>Ann";</p>
+<p>500</p>
+<p>182029</p>
+<p>1820'</p>
+<p>600</p>
+<p>219155</p>
+<p>2191</p>
+<p>pal-Mas}</p>
+<p>700</p>
+<p>255081</p>
+<p>2550</p>
+<p>I Gama“</p>
+<p>2092</p>
+<p>800</p>
+<p>202206</p>
+<p>5287</p>
+<p>000</p>
+<p>328732</p>
+<p>Marg'ali</p>
+<p>8052</p>
+<p>1000</p>
+<p>305258</p>
+<p>Tye</p>
+<p>2000</p>
+<p>730517</p>
+<p>Maussi</p>
+<p>7.105</p>
+<p>10957</p>
+<p>3000</p>
+<p>1095776</p>
+<p>poongoni</p>
+<p>14610</p>
+<p>4000</p>
+<p>1451034</p>
+<p>(Collectively) End of each month.</p>
+<p>Chaitmm</p>
+<p>18262</p>
+<p>5000</p>
+<p>1826293</p>
+<p>vyamr</p>
+<p>21915</p>
+<p>6000 2191552&#160;<a class="footnote-backref" href="#fnref:p517-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p517-2">
+<p>7000 2556810</p>
+<p>25508</p>
+<p>Anni</p>
+<p>29920</p>
+<p>8000</p>
+<p>2922069</p>
+<p>1AM“,</p>
+<p>&lt;5 125</p>
+<p>Q 155</p>
+<p>32873</p>
+<p>9000 3287628 100</p>
+<p>36525</p>
+<p>10000</p>
+<p>36552586</p>
+<p>1m 180</p>
+<p>Paratasi</p>
+<p>9.1216</p>
+<p>Arpesi&#160;<a class="footnote-backref" href="#fnref:p517-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p517-3">
+<p>246 (1') The same Solar yelr according to the copies of the Aria Sid‘</p>
+<p>carllgl. dhnnta prt'fit‘rvfll in Bengal, is ligatiaifi=365p 151131? 173 6* 1‘11"?“</p>
+<p>I 275</p>
+<p>Poongoni</p>
+<p>365 this year in unknown in the Peninsula.</p>
+<p>igaeussi</p>
+<p>5‘65&#160;<a class="footnote-backref" href="#fnref:p517-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p518-1">
+<p>36,0</p>
+<p>6000</p>
+<p>24905 41&#160;<a class="footnote-backref" href="#fnref:p518-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p518-2">
+<p>23</p>
+<p>7000</p>
+<p>2480569 52 18 23 20“</p>
+<p>28349 21&#160;<a class="footnote-backref" href="#fnref:p518-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p518-3">
+<p>28,0</p>
+<p>8000</p>
+<p>283492.") 51 12 ‘26 4O</p>
+<p>31893&#160;<a class="footnote-backref" href="#fnref:p518-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p518-4">
+<p>42&#160;<a class="footnote-backref" href="#fnref:p518-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p518-5">
+<p>54,0</p>
+<p>9000</p>
+<p>818930;). 50&#160;<a class="footnote-backref" href="#fnref:p518-5" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p518-6">
+<p>30 100</p>
+<p>35436 41 53 24 20,0</p>
+<p>10000</p>
+<p>35431369 49&#160;<a class="footnote-backref" href="#fnref:p518-6" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p518-7">
+<p>33 20 (1') The Pcninsuh Aslrnmmwrs, Tv11ingn as we11as '1‘amn1, invariably use in 1111;11' compnmlium the &#36;011“ Jhargana according lo 111c Aria, and the Lunar according to the Surriah, Siddhamas,&#160;<a class="footnote-backref" href="#fnref:p518-7" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p520-1">
+<p>fore serve. 4924</p>
+<p>1798166</p>
+<p>(1) 1744548 39&#160;<a class="footnote-backref" href="#fnref:p520-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p520-2">
+<p>57 19,8</p>
+<p>35436 41 53 21 20</p>
+<p>714543</p>
+<p>100 (2)</p>
+<p>5‘: 42 10</p>
+<p>552618</p>
+<p>Intercalationl.(</p>
+<p>35-136</p>
+<p>_L3 Lunar months(5)&#160;<a class="footnote-backref" href="#fnref:p520-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p520-3">
+<p>35 30 17</p>
+<p>1Q182</p>
+<p>1798146 [39 24 28 53,0</p>
+<p>17718</p>
+<p>464</p>
+<p>_314</p>
+<p>1798147</p>
+<p>110</p>
+<p>Proceeding as in Example I, for the Soota time, it will be</p>
+<p>found to fall on Friday. N. B.-The Tamul Astronomers, though computing in Solar time, use in preference the Luui Solar Ahargana. according to the Surriah Siddhante: and for the Solar, the Aria Siddhunla.&#160;<a class="footnote-backref" href="#fnref:p520-3" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-1">
+<p>Emellor Afjno bal'vahana sarrlrrkri'ynrtlrrn bcclnnmsyufiam-</p>
+<p>in March.</p>
+<p>years.</p>
+<p>in April.</p>
+<p>0. S.&#160;<a class="footnote-backref" href="#fnref:p522-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-2">
+<p>July&#160;<a class="footnote-backref" href="#fnref:p522-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-3">
+<p>3724 545</p>
+<p>622</p>
+<p>700 ‘26 February 3802 181&#160;<a class="footnote-backref" href="#fnref:p522-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-4">
+<p>February 3902 723</p>
+<p>800 237&#160;<a class="footnote-backref" href="#fnref:p522-4" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-5">
+<p>January 823 288; :20 December 4002 4102&#160;<a class="footnote-backref" href="#fnref:p522-5" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-6">
+<p>December 923</p>
+<p>1000 494&#160;<a class="footnote-backref" href="#fnref:p522-6" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-7">
+<p>November 4202 1023</p>
+<p>1100 597 p 12 October 4302</p>
+<p>1200 700 l6 September 4402 1223</p>
+<p>1300 303&#160;<a class="footnote-backref" href="#fnref:p522-7" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-8">
+<p>August 4502</p>
+<p>1400 1323 4602</p>
+<p>1500 906 ‘28 July 1423 I O. S. 1009&#160;<a class="footnote-backref" href="#fnref:p522-8" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-9">
+<p>July&#160;<a class="footnote-backref" href="#fnref:p522-9" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-10">
+<p>July [Skt.] 1523</p>
+<p>1600 1112&#160;<a class="footnote-backref" href="#fnref:p522-10" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-11">
+<p>June 4802 1023</p>
+<p>1700&#160;<a class="footnote-backref" href="#fnref:p522-11" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-12">
+<p>May 1Q15 490? 1723</p>
+<p>1800&#160;<a class="footnote-backref" href="#fnref:p522-12" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-13">
+<p>May 1318 5002 1823</p>
+<p>1900&#160;<a class="footnote-backref" href="#fnref:p522-13" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p522-14">
+<p>April&#160;<a class="footnote-backref" href="#fnref:p522-14" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="errata.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ERRATA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ERRATA
+</div>
+</div>
+</a>
+<a href="indian-chronological-tables.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDIAN CHRONOLOGICAL TABLES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDIAN CHRONOLOGICAL TABLES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
