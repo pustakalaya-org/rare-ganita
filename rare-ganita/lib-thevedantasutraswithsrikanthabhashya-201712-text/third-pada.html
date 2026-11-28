@@ -1,0 +1,646 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-thevedantasutraswithsrikanthabhashya-201712-text/third-pada.html">
+<link rel="prev" href="second-pada.html">
+<link rel="next" href="the-fourth-pada.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. Third Pada - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-third-pada" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. Third Pada
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vedanta Sutras With Sri Kantha Bhashya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-adhyaya-first-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. First Adhyaya – First Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Second Adhyaya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Second Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. Third Pada
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="third-pada.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. Third Pada
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-third-pada" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Third Pada
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Fourth Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-adhyeea-first-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Third Adhyeea – First Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Second Pada (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-pada-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Third Pada (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-adhyaya-fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Third Adhyaya – Fourth Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya-first-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Fourth Adhyaya – First Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya-second-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Fourth Adhyaya – Second Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya-third-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Fourth Adhyaya – Third Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya-fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Fourth Adhyaya – Fourth Pada
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-third-pada" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Third Pada
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-third-pada">Chapter 4: Third Pada<a class="headerlink" href="#chapter-4-third-pada" title="Permanent link">&para;</a></h1>
+<h2 id="41-third-pada">4.1 Third Pada<a class="headerlink" href="#41-third-pada" title="Permanent link">&para;</a></h2>
+<p>All the course of reasoning which has been adopted by the rival systems of thought has been set aside. Again, in the remaining part of the adhyaya, the Sutrakara proceeds to explain apparent contradictions in the Siddhanta itself:</p>
+<p>Akasa is not (born), there being no sruti. (II. iii. 1)</p>
+<p>As having no parts, akasa may seem to be unborn; and therefore a doubt arises as to whether the birth of akasa is reasonable or not.</p>
+<p>(Purvapaksha): It seems that akasa is not born. For, it is not so declared in the Sruti. To explain: In the Chhandogya-Upanishad, creation of elements commencing with light is declared in the words. “Existent alone. My dear, this at first was … It created light.” There no mention is made of the birth of akasa.</p>
+<p>As to the passage “from Atman, akasa was born,” occurring in the Taittiriya, it must be understood only in a figurative sense; for it is difficult to trace the material cause etc., which could give rise to akasa. Wherefore, akasa is not born any more than Jiva.</p>
+<p>As against the foregoing, we hold as follows:</p>
+<p>But there is (II. iii. 2)</p>
+<p>Akasa has a birth, because the Sruti says “Thence, from the Atman, is akasa born,” and so on. But Atman has no birth, because it is denied in the words. “The knower is not born, He does not die.” There is no Sruti which denies the birth of akasa. Wherefore akasa is born.</p>
+<p>As to the assertion that the passage speaking of the birth of akasa should be understood in a figurative sense, the Sutrakara explains the opponent’s position as follows:</p>
+<p>It is figurative, because of the impossibility and the Sruti (II. iii. 3)</p>
+<p>Because the Sruti declares that light was first created in the words, “It created light,” * the passage “Akasa was born” † should be understood in a figurative sense, in as much as it is impossible that the akasa which has no parts can ever be born, and that the sruti declares it to be eternal in the words, “the air and the ether, both these are imperishable.” ‡ [* Chha. Up. 6-2; † Taitt. Up. 2-1; ‡ Bri. Up. 4-3] And like word ‘Brahma’ it is possible for one word to be used both ways.</p>
+<p>It is possible for one word ‘born’ to be used in a figurative sense when predicated of akasa, and in its primary meaning when predicated of others, though used in one and the same context, as it is possible when a word is repeated in two different passages in the sruti. The word ‘Brahman’, for instance is used in a figurative sense when spoken of as Prakriti or the material cause, in the following passage:</p>
+<p>“Thence, this Brahman (the Prakriti) is born as name, form and food.” § [§ Mundaka Up. 1-1]</p>
+<p>And the same word is used in its primary sense when repeated in the following passage.</p>
+<p>“By meditation Brahman grows.” § [§ Mundaka Up. 1-1]</p>
+<p>So also here. Wherefore it does not stand to reason to hold that akasa is born.</p>
+<p>Now follows the refutation of the opponent’s position. The original proposition can be upheld by non-distinctness (II. iii. 5)</p>
+<p>“Whereby what is not heard becomes heard.” || [|| Mund. Up. 1-1] This proposition that from a knowledge of the one comes a knowledge of the whole can be maintained only when the akasa etc. are not distinct from Brahman as being produced out of Brahman. Therefore it cannot be that the word “born” is used in a figurative sense, since it would lead to the giving up of the original proposition. The passage should be so construed as not to militate against the original proposition.</p>
+<p>From texts (II. iii. 6)</p>
+<p>Light is regarded as the first object of creation simply because akasa is not mentioned in the Sruti “It created light.” This cannot prevent one from holding that akasa has a birth as declared in the passage, “from Atman akasa was born.” The division, however, is meant for the whole creation, as in ordinary speech. (II. iii. 7)</p>
+<p>“All this is made up of this Atman.” From these words, we may understand that even akasa etc., are to be regarded as created; and therefore we are to conclude that the mention of objects of creation from light onwards points to the whole created existence. In ordinary speech, for example, a man says that he has ten children and then speaks of the birth of a few only of them. So, too, here. Wherefore it is quite reasonable to maintain that akasa had a birth.</p>
+<p>Thereby the air has been explained. (II. iii. 9)</p>
+<p>In the Sutra II. iii. 10, the Sutrakara is going to speak of light; and accordingly, the air is separately considered here.</p>
+<p>A doubt arises as to whether, like akasa, the air has a birth or not.</p>
+<p>(Purvapaksha): - The air has no birth; for, in the Chhandogya-Upanishad, creation commences with light, and no creation of the air is spoken of; and in the Brihadaranyaka- Upanishad it is said to have no birth in the words. “The air is a being which never disappears.” * On all accounts, the air is not born. [* Br. Up. 3-5-22]</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: Though, in the Chhandogya-Upanishad, the air is not said to have been born, yet on the principle that we may understand in one place what has been declared in another place on the same subject; the birth of the air which has been spoken of in the Taittiriya-Upanishad may be taken to have been declared in the Chhandogya-Upanishad as well. The words that “this being never disappears” used with reference to the air are meant as a mere praise, as it occurs in a section treating of the contemplation (upasana) of the air. Wherefore, the air, too, has a birth. The existent has no birth indeed, because it cannot be explained. (II. iii. 9)</p>
+<p>It has been shown that from Brahman, the Existent, akasa etc. have been born, as the sruti says: “The Existent alone, my dear, this at first was.” * [* Chha. Up. 6-2.] Now a doubt arises as to whether Brahman, the Existent, the cause of all, Himself takes His birth from some cause, or not.</p>
+<p>(Purvapaksha): - Now, it is maintained that Brahman, too, has a birth, just as the akasa, which is a cause, has a birth. Only it being declared that “the Existent at first was,” it had its birth before all objects of creation. If you ask what its cause is, we say it is the non-existent, because the sruti says “Non-existent this at first was; thence verily was born the Existent.” * [* Chha. Up. 6-2.] Therefore, Brahman, too, the Existent is born.</p>
+<p>(Siddhanta): - Brahman is not born; for it is emphatically declared that Siva, Brahman, alone was in the following passages:</p>
+<p>“The Existent alone, my dear, this at first was, one alone without a second.” * [* Chha. Up. 6-2.]</p>
+<p>“When there was no darkness, no day nor night, no existence and non-existence, Siva alone was, isolated from all.” § [§ Svet. Up. 4-18.]</p>
+<p>He has therefore no birth, as the existence of all else is thus denied. All else has a birth, since the contrary is impossible.</p>
+<p>(Objection): - Just as Brahman is declared to be the cause of all, so the sruti speaks of something else as the cause of Brahman in the following words:</p>
+<p>“Non-existent alone this at first was; thence verily the existent was born.” † [† Tai. Up.</p>
+<p>Thus the non-existent is the cause of the existent.</p>
+<p>(Answer): - It is wrong to say so, because it is denied in the words “How can the existent be, born from the non-existent.” ‡ [‡ Chha. Up. 6-2] If the existent should be born out of the existent, it would involve the fallacious view that a thing is based in itself. Wherefore Brahman alone the Existent has no birth; while all else has a birth, because, otherwise, the proposition that all becomes known when the One has been known becomes untenable.</p>
+<p>Hence (comes) light, so indeed, it says. (II. iii. 10)</p>
+<p>Here a doubt arises as to whether the air and other objects of creation are born of Brahman directly, or of the causes which immediately precede them.</p>
+<p>(Purvapaksha): - Each of them is born of the cause immediately preceding it. To explain: From the scriptural passage. “From akasa is the air born.” * [* Taitt. Up. 2-1.] It is seen that the air is born of akasa, not of Brahman directly. So, also, light is born of the air. Accordingly, the Sruti says “Light is born of the air.”</p>
+<p>Waters. (II. Iii. 11)</p>
+<p>“From fire comes waters:” † in these words the Sruti says that waters, too, come from fire. [† Ibid.]</p>
+<p>Earth (II. Iii. 12)</p>
+<p>“From waters comes earth:” * this Sruti declares that earth comes from waters alone.</p>
+<p>Wherefore the elements (bhutas) are not born of Brahman directly. [* Ibid.]</p>
+<p>Because of the section, color, and other passages (II. iii. 13)</p>
+<p>In the Chhandogya also, it is earth that is spoken of as ‘food’ in the passage “they created food;” for, the section treats of creation of elements (bhutas), and the Sruti speaks of the color in the words, “The black color pertains to the food;” † and there is a distinct Sruti, “from waters (was born) earth.” Wherefore it is earth that is born of waters. On this principle, Brahman is not directly the cause of all, but it is only indirectly that He is their cause.</p>
+<p>Siddhanta is stated as follows: He (is the cause) verily because of His characteristic mark, namely, His act of willing (II. iii. 14)</p>
+<p>It is indeed from Brahman alone that all the elements take their birth. Accordingly in the passage beginning with the words “From him, from this Atman verily, was akasa born,” ‡ [‡ Taitt. Up. 2-1] it is not declared that the elements beginning with air and ending with earth are each born of that which just precedes it; on the other hand, it is declared that it is from Brahman, the cause, assuming the form of akasa etc, that all the succeeding effects such as air are produced, each in its turn. Thus it is Siva alone, the Paramatman, who is the direct generator of all elements; for, as in the passage “It (the Existent) willed ‘may I become many’”, so in the passages “That light willed ‘may I become many,”, and “those waters willed” ‘May I become many,”* [* Chha. Up. 6-2] there is His characteristic mark, namely, the act of willing. It is from Brahman assuming the form of Sadasiva, etc., from the Atman dwelling in sound etc., that air are born, as declared in the following passage:</p>
+<p>“Sadasiva is of the form of sound, Isvara is of the form of touch; Rudra is of the form of light; Janardana is of the form of sapidity itself; the Four-faced (Brahma) is of the form of smell; these are the five forms.”</p>
+<p>These, verily, Sadasiva etc., designated as the five Brahmans, the Atmans dwelling in the five elements, constitute the body of the Parabrahman. From Parabrahman, verily, embodied in the five Brahmans, proceed the creation etc., of the universe. These, Sadasiva etc., having become the five elements, are born of Paramatman.</p>
+<p>(Objection): - The passages such as “akasa was born,” speak of the birth of the elements alone; creation of Sadasiva etc., is not directly spoken of.</p>
+<p>(Answer): - It is in fact declared. It has to be understood from other Srutis. Accordingly, the birth of Brahma etc., as well as of the sense-organs is declared along with that of the elements in the Atharvasikha as follows:</p>
+<p>“One should contemplate Isana; all this should be contemplated (as Isana). From Him they are born, Brahma, Vishnu, Rudra and Indra, and all the sense-organs, along with the elements. The Cause of causes is not the contemplator; the Cause is ever to be contemplated, He who is endued with all powers, the Lord of all, Sambhu who dwells in the midst of akasa (of the heart).”</p>
+<p>It is thus declared that Sambhu should be contemplated in the middle of the supreme akasa as the cause of causes. Hence the conclusion that the birth of all effects proceeds directly from Brahman assuming the forms of the various causes. And the order contrary to this (order of creation) can also be explained.</p>
+<p>(II. iii. 15)</p>
+<p>Here a doubt arises as to whether the order of creation indicated in the preceding adhikarana is reasonable or not.</p>
+<p>Purvapaksha: It is not so indeed. For, in the Mundaka-Upanishad, it is declared that prana etc., are born before akasa etc., in the following words:</p>
+<p>“Hence is born prana, manas, and all the sense-organs; akasa, air, light water, and earth which maintains all.” * [* Mundaka-Up. 2-3]</p>
+<p>Andin the Atharvasikha, a simultaneous birth of Brahma etc., as well as of elements and sense-organs is declared in the words, “They are born, Brahma, Vishnu, Rudra and Indra, and all the sense sense-organs, along with the elements.” Wherefore it is held that the foregoing order of creation of akasa etc., is not reasonable.</p>
+<p>Siddhanta: - The foregoing factor of creation is quite reasonable. In the words “Manas, indeed, my dear, is made up of food (earth), prana is made up of water, and speech is made up of light,” † [† Chhandogya-Up. 6-8] the Upanishad teaches that prana etc., is made up of elements, so that they are comprehended in the elements and therefore no separate order of creation need be mentioned in their case. Brahma etc. are said to be born simultaneously with the elements because the former are embodied in the latter and are therefore comprehended in them. Wherefore there is no inconsistency whatever in the foregoing order. If you say that the intellect and manas come between them in order, (we say) no, because they are all alike. (II. iii. 16)</p>
+<p>(Objection): - The Mundaka sruti declares, indeed, that the sense-organs and manas are successively born midway between prana and the elements; and this is pointed to by the sruti describing the elements – such as “ether, air. Light” – as have been created in the same order in which they are said to be created in another sruti. Wherefore the Mundaka-sruti also points to a definite order of creation.</p>
+<p>(Answer): - No, for the words “Hence is born,” have to be construed alike separately along with all entities beginning with akasa and ending with earth. Therefore, Isvara alone is the cause of all. Hence the puranic saying:</p>
+<p>“All things beginning with Sakti and ending with earth are born from the principle of</p>
+<p>Siva. The whole is pervaded by that one Being, just as a pot is pervaded by clay.”</p>
+<p>The existence of a definite order, too, points to the birth of all from the principle of Siva. Wherefore it is proper to maintain that Brahman is the cause of all.</p>
+<p>The designation of Brahman by words denoting the moving and the unmoving objects is not secondary, because of His having cherished the idea of becoming those objects (II. iii. 17)</p>
+<p>In a former section it was shown that Brahman is spoken of as akasa etc. This forms the subject of discussion here.</p>
+<p>A doubt arises as to whether the words designating things animate and inanimate, moving and unmoving, is directly applicable to Brahman or not.</p>
+<p>(Purvapaksha): - It cannot be directly applied to Brahman, in as much as a word designation one thing cannot be directly applied to another. To explain: in the expressions<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">1</a></sup> because of some resemblance such as similarity in form, but not directly. Here also, in such expressions as “That light willed,” Brahman, the sentient Being dwelling in light etc., is merely indicated indirectly by the words ‘light’ etc., in as much as the insentient light cannot possess the power of willing; just as it is in the case of the expression “the sofas (i.e., people occupying the sofas) are crying.” Therefore, it is only by a figure of speech that Brahman dwelling in akasa is spoken of as akasa etc.</p>
+<p>Against the foregoing we hold as follows: The designation of Brahman by words applicable to moving and unmoving objects of creation is not secondary; on the other hand, they are directly applicable to Brahman; for, for the differentiation of names and forms of all things, Brahman is said to have cherished the idea of entering into them as their respective Atman, as their indwelling soul, as the following sruti declares:</p>
+<p>“Of these beings there are three germs, and three only, the egg-born, the womb-born, and the earth-born. That Divine Being willed, “Ah! I will myself enter these three</p>
+<p>Divine entities in the form of this live, as their Atman, and differentiate name and form.” * [* Chhandogya-Up. 6-3.]</p>
+<p>The sacrificial post and the like cannot be spoken of as the sun etc., directly, in as much as there is no reason for it. In the case of the sofas, the people lying therein cannot be directly spoken of as the sofas because they merely abide in them. But here, in as much as Brahman has entered into the universe as its very Atman, He can be directly spoken of by the word denoting it. Atman for instance, who has entered into the body of a Brahmin and so on is directly spoken of as a Brahmin and so on; otherwise, the sacraments of upanayana and the like enjoined in the words “one should initiate a Brahmin of eight years”† [† Gautama- Dharmasutras 8-23] would apply to the body alone, and it would follow that Atman is not regenerated by the sacrament, and then the text, - namely, “He who has undergone these forty sacraments and who is endued with the eight attributes of Atman will attain unity with Brahman;” ‡ [‡ Ibid.] – which holds out a certain result to the Atman who has passed through the sacraments, would be meaningless. Moreover, such injunctions as “let the Brahmin sacrifice,” would be vain. Therefore Brahman is directly designated by the words denoting all moving and unmoving objects of creation into whose bodies He has entered. Atman is not (born), as the Sruti says, and because of his eternality as declared by them (Srutis) (II. iii. 18)</p>
+<p>In a former section, Akasa etc., are said to have been born directly from Brahman, Here a doubt arises as to whether, on the same principle, jiva also is born to Brahman or not.</p>
+<p>(Purvapaksha): - Jiva is born of Brahman; for the sruti declares emphatically that Brahman alone existed prior to creation and that there was neither the existent nor the non-existent, in the following words:</p>
+<p>“When there was no darkness, neither day nor night, neither the existent nor the non-existent, then was Siva alone.” § [§ Svetasvatara-Up. 4-18.]</p>
+<p>“One alone, secondless.” * [* Chha.-Up. 6-2.]</p>
+<p>Therefore jiva is born of Brahman at the time of creation. The illustration by sparks of fire is also consonant with the birth of jivas, the sruti declaring as follows:</p>
+<p>“Just as from fire, small sparks proceed in a number, just so from this Atman, all lives, all worlds, all Devas, all beings, all Atmans proceed in a number.” † [† Bri-Up. 4-</p>
+<p>1-10.]</p>
+<p>Wherefore as sparks are born of fire, so are Atmans born of Brahman.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: Atman is not born; for the sruti declares, “the Intelligent has neither birth nor death;” ‡ [‡ Katha-Up. 2-18.] and he is also declared to be eternal in the following srutis:</p>
+<p>“The eternal among the eternals, the sentient among the sentients.” § [§ Katha-Up. 5-</p>
+<p>“Knowing and unknowing are the two, the unborn, the Mighty and the weak.” || [||</p>
+<p>Sveta-Up. 1-9.]s</p>
+<p>“The emphatic declaration of the unity of Brahman prior to creation is due to the Jiva as well as the insentient matter having been resolved into Brahman, and to their names and forms having been consequently undifferentiated, but not the non-existence of jivas in their essential nature. The Sruti illustrating creation by sparks of fire only points to their manifestation in name and form, but not to their birth; otherwise it would involve the fallacy of one’s deeds being destroyed without yielding their fruits, and to other such fallacies. Wherefore jiva is not born of Brahman.</p>
+<p>Hence is he a knower. (II. iii. 19)</p>
+<p>In the preceding section it has been shown that Jiva is eternal. Again, a doubt arises as to whether he has knowledge inherent in him or not.</p>
+<p>(Purvapaksha): - Jiva is not endued with knowledge inherent in his nature. For, in the sruti “The two, the one knowing and other unknowing,” it is declared that jiva is ignorant. Therefore quite unknowing is jiva who is mere consciousness (chaitanya) in essence. But in virtue of the power of Maya, he is endued with the body and sense-organs and is bound by egoism, which makes him regard himself to be a man or a god and perceive such objects as a cloth and a pot to be external to himself. Thus he passes from world to world. As possessing knowledge only in the state of samsara, jiva is not a knower in his essential nature. Otherwise, how can he attain salvation?</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows. This Atman (jiva) is a knower. Manas is the knowledge constituting his essential attribute, as may be seen from the following srutis:</p>
+<p>“He who feels ‘I smell this,’ he is Atman,...he sees by manas those objects of desire which are in the region of Brahman and is delighted.” * [* Chha-Up. 8-12.]</p>
+<p>“Manas is his divine eye.” * [*Chha-Up. 8-12.]</p>
+<p>Wherefore he is a knower in himself.</p>
+<p>As to the contention that the virtue of the power of Maya, he is a knower in the state of samsara, we admit that it is true. By association with material manas, jiva indeed transmigrates as the enjoyer of pleasure and pain, as the knower identifying himself with the body and the egoism, while his inherent power of intelligence is overpowered by the power of Maya. But, when he shakes off the connection with the triple dirt by knowledge and constant contemplation of Brahman, then he becomes equal to Brahman, and, with his inherent unsurpassed attribute to knowledge then manifesting itself, he is said to be liberated.</p>
+<p>Moreover, ‘the sruti,’ “Delighting in prana and enjoying in manas,” * [* Taitt-Up. 1-6] gives us to understood that Brahman has a natural sense-organ in the form of manas by which He perceives His own unsurpassed bliss. From this we may understand that the liberated jiva, as possessed of similar attributes, is endued with manas, an internal sense-organ quite independent of the external organs of sensation, and which is a means of enjoying his own inherent bliss. The sruti which speaks of the two as “the knowing and the unknowing” implies only that jiva is of limited knowledge. It declares that Paramesvara who is not a samsarin is omniscient. Wherefore, while in samsara, Atman is of limited knowledge and when liberated he is omniscience. Thus Atman is a knower. (As the sruti speaks of his) departure, going and returning, (Atman is very small). (II. iii. 20)</p>
+<p>As the Atman, who has been proved to be a knower in the preceding section, is declared to have a departure and so on, he must be very small (anu) in size. Here a doubt arises as to whether this holds good or not.</p>
+<p>(Purvapaksha): - He cannot be very small (anu), As the Sruti “This Atman is, indeed, great and unborn” † [† Bri-Up. 6-4.] shows that jiva is all-pervading, and as the sruti “I have surpassed the whole universe” ‡ [‡ Taitt-Up. 3-20.] shows that, by pervading all, he has surpassed the whole universe; this Atman must be all-pervading from all standpoint of view.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: This Atman is anu, i.e., extremely small, because the sruti speaks of his departures, his going and returning. His departure is thus declared: “With the flash, that Atman departs.” § [§ Bri-Up. 6-4.] “His going is declared in the following words; those who depart from this world go to the moon.” || [|| Kaushitaki-Upanishad, 1-2] His return is thus spoken of: “From that world they come back to this world of action.” ¶ [¶ Bri-Up. 5-4.] If jiva be all-pervading, his departure, going and returning cannot be explained.</p>
+<p>It is true that Atman, though all-pervading, may be said to depart when separated from the body; but going and returning cannot thus be explained as the sutrakara says: And (because) the last two (can be accomplished) by himself (II. iii. 21)</p>
+<p>Atman must be extremely small, in as much as the last two, namely, going and returning, can be accomplished only by himself. As to the sruti “Atman is great and unborn,” it occurs in a section treating of Isvara, and does not therefore refer to jiva. As to his surpassing the whole universe by his all pervasiveness; it has to be explained as referring to the liberated jiva whose sakti or intelligence coming into manifestation on the removal of the veil of dirt, sends out its rays everywhere. Therefore Atman is quite small.</p>
+<p>Sutrakara raises an objection and answers: (If you say that He is) not small because of the sruti teaching the contrary,</p>
+<p>(we say) no, because it is a different section. (II. iii. 22)</p>
+<p>(Objection): - The sruti “That Atman is indeed great and unborn” shows that jiva is not small.</p>
+<p>(Answer): - No; because this sruti occurs in a section treating of Paramesvara, commencing thus:</p>
+<p>“He who knows and contemplates Atman, etc.” * [* Bri-Up. 6-4-13.]</p>
+<p>And because of the very word and measure (II. iii. 23)</p>
+<p>He is spoken of as anu, as extremely small, in the following sruti:</p>
+<p>“This extremely small Atman can be known by the mind he in whom prana has entered five-fold.” † [† Mundaka-Up. 3-1-9.]</p>
+<p>And his measure is also given in the following sruti:</p>
+<p>“The lower one is indeed known to be in size like the point of the iron thong at the end of a whip.” ‡ [‡ Sveta-Up. 5-8.]</p>
+<p>Thus Atman is extremely small. Measuring consists in citing a thing which is like an atom and declaring that Atman is of that size.</p>
+<p>If jiva be very small, whence then is the experience of a feeling all over the body? The Sutrakara says:</p>
+<p>There is no incongruity as in the case of sandal (II. iii. 24)</p>
+<p>Just as a drop of sandal ointment, though remaining in one place, yet produces extending over the whole body, so too, here there is nothing incongruous.</p>
+<p>Again, the sutrakara raises an objection and answers: If you say (that the two cases are not similar) because there is a special abode (in the case of sandal) (we say) no, because we admit it (in the case of jiva) indeed (jiva is said to abide) in the heart. (II. iii. 25)</p>
+<p>(Objection): - The sandal ointment abides in a special abode.</p>
+<p>(Answer): - This objection cannot apply to us; for we admit that Atman also has a special abode, as the sruti says:</p>
+<p>“In the heart, indeed, is this Atman.” * [* Prasna-Up. 3-6.]</p>
+<p>“He who is within the heart, in the pranas, full of consciousness, that light which pervades, full of consciousness, that light which pervades all.” † [† Bri-Up. 6-3-7.]</p>
+<p>So (i.e., by the illustration of sandal-ointment) do some Vedantins explain (how a small thing can produce a feeling extending all over the body.)</p>
+<p>The Sutrakara states his own view as follows:</p>
+<p>Or by his attributes as in the case of light. (II. iii. 26)</p>
+<p>Atman experiences – by pervading the whole body – by means of intelligence which constitutes his inherent quality; just as a gem illumines an adjacent object, by way of pervading it by means of its own light. Therefore, there is no incongruity whatever light. Therefore, there is no incongruity whatever.</p>
+<p>As to the contention that intelligence and Atman are not distinct, the sutrakara says: There is a distinction as in case of odour; so in indeed, the sruti declares</p>
+<p>(II. iii. 27)</p>
+<p>Just as we say that earth is that which has odour so when we say ‘I know’ we perceive intelligence to be an attribute of Atman. Accordingly there is a distinction between intelligence and Atman. The sruti declares the distinction in the following words:</p>
+<p>“This person does know.”</p>
+<p>Because of its being mentioned separately. (II. iii. 28)</p>
+<p>Intelligence is mentioned separately from Atman in the following sruti:<sup id="fnref:p151-1"><a class="footnote-ref" href="#fn:p151-1">2</a></sup></p>
+<p>Thus it has been shown that Atman has the attribute of intelligence which is eternal. Then, how is it that, while Atman has intelligence for his attribute, he is spoken of as intelligence itself? The sutrakara answers as follows: Indeed because that is his chief attribute, he is given that designation, like the Wise. (II. iii. 29)</p>
+<p>Because Atman’s chief attribute is intelligence, the designation of intelligence is given to him – not because he is mere intelligence itself, - just as the Wise (Prajna, Brahma) is spoken of as “Truth, Intelligence,” though He is one possessed of intelligence. Therefore there is nothing wrong in designating Atman as mere intelligence.</p>
+<p>Again he explains as follows: Because it is co-extensive with Atman, there is nothing wrong, as we do see it (elsewhere). (II. iii. 30)</p>
+<p>As intelligence inheres in the nature of Atman, it is not wrong to designate him by it. We do find an individual cow designated as cow in virtue of the attribute of cow-ness, merely because that attribute inheres in her. Accordingly in as much as the attribute of intelligence inheres in Atman, he is designated as intelligence.</p>
+<p>How can intelligence which does not exist in sleep (Sushupti) and other states, be said to be co-extensive with Atman? The Sutrakara says:</p>
+<p>As in the case of virility, it may exist (in Sushupti) and come into manifestation (thereafter). (II. iii. 31)</p>
+<p>Intelligence does inhere in the essential nature of Atman, because, while existing Unmanifested in Sushupti and the like, intelligence springs into manifestation in Jagrat or the waking state and so on; just as the seventh principle, (namely, the semen), which constitutes the characteristic ingredient of a human, body of the male sex, though present even in childhood manifests itself only in youth. Wherefore, it is not wrong to maintain that intelligence is intimately associated with Atman’s nature.</p>
+<p>The sutrakara now speaks of the purpose served by maintaining that Atman is a knower and is infinitesimally small. Otherwise, there would be an eternal perception and non-perception, or, either of them exclusively. (II. iii. 32)</p>
+<p>Otherwise, i.e., if Atman were omnipresent and mere consciousness, then because he is eternal and subject to no limitations, there would be a constant perception, of him; and Atman being ever in the same condition his non-perception too, must be constant. The same objection applies to the theory that Atman is all-pervading and that his intelligence is only accidental; for, all Atmans being alike present everywhere, the causes of perception, such as conjunction with manas, are common to all. If the cause of perception be adrishta, something unseen (such as past karma), even this cause is common to all, and there is nothing which goes to restrict it. Or perception and non-perception being quite opposed to each other, the causes (referred to) may either give rise to perception exclusively, or to non-perception exclusively. Then, there would be either the one or the other exclusively.</p>
+<p>Wherefore, what was declared above alone holds good.</p>
+<p>(Atman is the) doer as the Sastra must have a purpose (II. iii. 33)</p>
+<p>It has been shown that Atman is a knower and is infinitesimally small. A doubt arises as to whether or not he is a doer.</p>
+<p>(Purvapaksha): - Atman, who is immutable, cannot be a doer. Properly speaking, either the buddhi (intellect) or Prakriti (the root of all matter) must be the doer. Atman appears to be the doer by falsely assuming to himself the agency of the other. Therefore it is not right to say that Atman is the doer.</p>
+<p>(Siddhanta): - Atman is no doubt the doer; for the Sastra must have a purpose. Otherwise the Sastra which enjoins and prohibits would serve no purpose. And because of the declaration of his taking and wandering (II. iii. 34)</p>
+<p>He is the doer, undoubtedly; for it is declared that he takes and wanders, as in the following sruti:</p>
+<p>“Thus, verily, does he take these pranas and wanders as he likes in the body.” * [* Bri-</p>
+<p>Up. 4-1-18.]</p>
+<p>As to the contention that agency pertains to the buddhi and the Prakriti, the sutrakara argues against the agency of the buddhi in the following words: And because of its declaration in reference to the ritual. If not, there would be a difference in declaration. (II. iii. 35)</p>
+<p>“Consciousness achieves sacrifice”: † [† Taitti-Up. 2-5] in such words as these, Atman is spoken of as the agent, and therefore he is certainly the doer.</p>
+<p>(Objection): - The word ‘consciousness’ denotes the buddhi, not the Atman.</p>
+<p>(Answer): - No. If so, the wording would be different, in the form “with the consciousness” Elsewhere when the buddhi has to be spoken of, we find the word ‘consciousness’ used in the instrumental case, as in the sruti “Having taken, with the consciousness, the consciousness of these pranas (senses).” ‡ [‡ Bri-Up. 4-1-17.] Hence the conclusion that buddhi, being an instrument, cannot be an agent.</p>
+<p>The sutrakara objects to the view that Prakriti is the agent:</p>
+<p>As in perception, there could be no restrictive (II. iii. 37)</p>
+<p>If Prakriti were the agent, then, as it is common to all, there would be nothing to restrict the result (of an act to an individual), any more than in the case of perception already discussed.</p>
+<p>And because of a reversal of the potentiality (II. iii. 38)</p>
+<p>If Prakriti were the agent, then, in as much as the agent of an act should also be the enjoyer of its fruits, Prakriti would itself be the enjoyer. Thus, then, Atman would cease to be the enjoyer.</p>
+<p>And because of the absence of the contemplation. (II. iii. 39)</p>
+<p>Moreover, if Prakriti were itself the agent, there would be no room for the contemplation that “I am distinct from Prakriti.” Wherefore, Atman is the agent.</p>
+<p>And like a carpenter he (proceeds) in both ways. (II. iii. 39)</p>
+<p>If Atman is the agent, he acts when he wills to act and he ceases to act when he does not will to act; and thus there is here a defined order of procedure, as in the case of a carpenter’s procedure in his own calling.</p>
+<p>(Objection): - Possibly, the will to act also pertains to buddhi; and thus here alike, the definite procedure can be explained.</p>
+<p>(Answer): - No; for, will is the attribute of a sentient being. Wherefore, it may be concluded that Atman is the agent, but not the buddhi nor Prakriti.</p>
+<p>From the Supreme indeed because of the declaration. (II. iii. 40)</p>
+<p>I has been shown that Atman is the knower and the agent. Now, a doubt arises as to whether this agency abides in himself or is dependent on the Isvara.</p>
+<p>(Purvapaksha): - It abides in himself. Otherwise, as impelling jiva to good and evil acts, Isvara would be guilty of partiality and so on. Moreover, if the activity of jiva be dependent on Isvara, then, jiva would no longer be the agent; and thus all scriptural injunctions and prohibitions would be vain. Wherefore Jiva’s activity is dependent on jiva himself.</p>
+<p>(Siddhanta): - Jiva’s agency is dependent on Paramesvara, upon himself, because of the sruti, “He who being within, controls Atman.”</p>
+<p>Now, as to the contention that Isvara, as impelling jiva to action, would be guilty of partiality and the like, and that all scriptural injunctions and prohibitions addressed to him would be vain, the sutrakara says: But with a view to the efforts made (by jiva), in order that the injunctions and prohibitions may not be purposeless, and so on (II. iii. 41)</p>
+<p>Jiva, of his own accord, makes an effort towards activity or cessation of activity, in virtue of his karma having become ripe. With reference to this effort made by Jiva which lends to activity or cessation from activity, the Supreme Being impels jiva to action by giving His consent, as may be seen from injunctions and prohibitions having a purpose to serve and from the grace and punishment meted out by him. Just as a boy who, with the help of a stronger person, manages to convey a very heavy beam of wood, is still amenable to injunctions and prohibitions so far as his own efforts is concerned, so, though Jiva engages in activity with the help of the Paramesvara, he is himself amenable to injunctions and prohibitions. Accordingly, as acting solely with reference to the efforts made by jiva, Isvara, who impels jiva to acts, is not guilty of partiality; and in as much as, even in the case of jiva, there exists as activity for which he has to rely on himself, it cannot be, we may conclude, that injunctions and prohibitions are purposeless. (Jiva is) an integral part (of Brahman), because of the declaration of a distinction. And it is even otherwise; that (Brahman) is one with fishermen and so on, some to declare (II. iii. 42)</p>
+<p>It has been shown in the foregoing sections that Jiva is eternal, intelligent, and extremely small; that he is an agent engaging in action with the help of Paramesvara. Here, a doubt arises as to whether jiva is Paramesvara Himself, or His integral part.</p>
+<p>(Purvapaksha): - Jiva is Paramesvara Himself. Paramesvara Himself is manifested in the form of jiva on account of the multifarious upadhis or media of manifestation, just as the one akasa manifests itself in various forms and is limited in space owing to the upadhis such as a pot. Accordingly the sruti says “This Atman is Brahman.” * [* Bri-Up. 4-5-19.] Therefore, Isvara Himself has become jiva owing to ajnana or nescience.</p>
+<p>(Siddhanta): - The Jivatman is indeed an amsa of Paramesvara, an integral part of His body, as the sruti declares a distinction between them in the following passages:</p>
+<p>“Entering into them in the form of this jiva, i shall differentiate name and form.” † [†<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">3</a></sup></p>
+<p>“Know then Prakriti is Maya, and the Mahesvara the possessor of Maya. This whole world is filled with what constitutes a member of His.” || [|| Ibid, 4-10.]</p>
+<p>As to the contention that Brahman Himself is jiva because of the sruti teaching “This Atman is Brahman,” the sutrakara says as follows: The oneness has to be explained otherwise. From such passages as “That thou art,” “this Atman is Brahman,” we are to understand that jiva and Brahman are a unity because one pervades the other. Moreover, some clearly declare a unity of this sort in the following words. “The fishermen are Brahman, the servants are Brahman, these rogues are Brahman.” Thus though jiva is an integral part of Brahman, he may be spoken of as Brahman, as pervaded by the latter, just as a faggot or the like, pervaded by fire, is spoken of as fire itself. Still, fire and faggot are not, indeed, one and the same. Therefore an integral of Brahman in himself, jiva attains to the form of Brahman. If we assume that Brahman Himself becomes jiva by ajnana or nescience, it is impossible to avoid contradicting many a passage in the sruti.</p>
+<p>Because of the mantra. (II. iii. 43)</p>
+<p>“A foot Thereof are all beings:” this Mantra gives us to understand that jiva is only a part (amsa) of Brahman. The sruti, - namely,</p>
+<p>“Know then Prakriti is Maya, and Mahesvara the possessor of Maya. This whole world is filled with what constitutes a member of His.” – Declares that Maya is the prakriti or material cause, that Mahesvara is endued with that Maya, and that the whole universe constitutes His member. Wherefore, Purusha or Jiva is only a small portion of Paramesvara who is endued with Maya.</p>
+<p>It is even declared in the smriti. (II. iii. 44)</p>
+<p>“Atman is the eighth form of Siva, the Paramatman, which penetrates other forms; the universe, therefore, is Siva Himself.”</p>
+<p>From this passage in the smriti, Atman is only one portion of Siva’s body.</p>
+<p>But as in the case of lustre etc., not thus is the Supreme. (II. iii. 45)</p>
+<p>Though jiva is a portion of Brahman, yet the Paramesvara is not of the same nature and form as jiva. On the other hand, He is indeed endued with omniscience etc – How? – Like lustre etc. Just as the lustre of gems etc., which possess it as their attribute constitutes a part thereof an, integral part of the composite whole, so, as embodied in Jiva, Brahman has jiva as an attribute of His, and the jiva forms a portion of Brahman. – The word “etc.” (in the phrase “lustre etc.” is intended to bring under the same category jati (genus) and guna (quality) which always constitute attributes of substance, - Though attributes, as integral parts of the substances, constitute part and parcel of these substances, yet it involves no contradiction to maintain that they are distinct things, as shown by such passages of the sruti as the following:</p>
+<p>“He who abides in Atman.”</p>
+<p>And so the smriti also declares. (II. iii. 46)</p>
+<p>“The body of the God of Gods is this universe, moving and unmoving. This thing the souls (pasus) knows not, owing to the strong bond (pasa).” And so on the smriti says. Wherefore, jiva is only a portion (amsa) of Brahman. Brahman being the possessor of the portion, there is an essential distinction between them. Permission and prohibition is due to connection with the body, as in the case of light etc. (II. iii. 47)</p>
+<p>(Objection): - Though all jivas are alike portions of Brahman, how is it that permission to study the Vedas etc., is accorded to some, while it is prohibited in the case of others?</p>
+<p>(Answer): - This may be explained as due to the connection with the Brahman body and so on, just as a distinction is made in the case of fire according as it is found in the house of a pious man or in the cremation ground.</p>
+<p>As limited in space, they are all alike. (II. iii. 48)</p>
+<p>As different in the different bodies, as limited here and there in their atomic size, and thus not pervading everywhere, knowledge, pleasure and the like are of one sort in the case of those who identify themselves with the bodies feeling thus: ‘I am stout’ ‘I am lean;’ ‘I am happy;’ ‘I am miserable;’ ‘I am a Brahmin;’ ‘I am a Kshatriya;’ – What is this tantamount to saying? – Because those who identify themselves with the body are alike limited in extent, their limited knowledge, pleasure etc., which are peculiar to samsara, are of one and the same sort and do not get intermixed. From this it follows that in the case of those liberated souls who cease to identify themselves with the body, and who, by their all-pervasive nature, have risen to universal egoism, the samsaric knowledge etc., given place to the inherent knowledge etc., which are eternal and infinite.</p>
+<p>As to the contention that Brahman Himself becomes associated with ajnana and upadhi, the sutrakara replies that, in all that case, there would be no definite order of things:</p>
+<p>And it is a mere semblance. (II. iii. 49)</p>
+<p>The arguments adduced on behalf of both the theories, - namely that Brahman Himself becomes jiva when bound by an upadhi, be it real or unreal, - are only semblances of reasoning.</p>
+<p>To explain:</p>
+<p>Because it cannot be defined by adrishta. (II. iii. 50)</p>
+<p>If Atmans or jivas be the creatures of real or unreal upadhis, then, since ajnana and upadhi pertain to Brahman Himself, the relative positions (of Brahman and jiva, or of jivas among themselves) cannot be defined even by adrishta (the unseen effect of actions) generated by them.</p>
+<p>And so too, in the case of purposes etc. (II. iii. 51)</p>
+<p>So, too, even as regards purposes which are the causes of adrishta (the unseen effects</p>
+<p><em>Scan pages 141–157 of the <a href="https://archive.org/details/TheVedantaSutrasWithSriKanthaBhashya_201712">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p146-1">
+<p>such as “The sun is the sacrificial post” * [* Taitt. Brahmana 2-1-5.] and “the sacrificer is the stone” † [† Taitt. Brahmana 3-3-9.] The sacrificial post etc., are spoken of as the sun etc., merely</p>
+<p>Page 146 of 298&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-1">
+<p>“There is no failure of the intelligence of the intelligent one.” ‡ [‡ Bri-Up. 3-3-30.]</p>
+<p>Page 151 of 298&#160;<a class="footnote-backref" href="#fnref:p151-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>Chha. Up. 6-3-2] “He who dwelling in the Atman....” ‡ [‡ Bri. Up. 5-7-22.] “Thinking of the Atman and the Impeller as separate....” [Skt.] Svetasvatara-Up. 1-6.]</p>
+<p>Page 155 of 298&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="second-pada.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. Second Pada">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. Second Pada
+</div>
+</div>
+</a>
+<a href="the-fourth-pada.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. The Fourth Pada">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. The Fourth Pada
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

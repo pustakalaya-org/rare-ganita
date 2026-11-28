@@ -1,0 +1,621 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-thevedantasutraswithsrikanthabhashya-201712-text/second-adhyaya.html">
+<link rel="prev" href="first-adhyaya-first-pada.html">
+<link rel="next" href="second-pada.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. Second Adhyaya - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-second-adhyaya" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. Second Adhyaya
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vedanta Sutras With Sri Kantha Bhashya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-adhyaya-first-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. First Adhyaya – First Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. Second Adhyaya
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="second-adhyaya.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. Second Adhyaya
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-second-adhyaya" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 Second Adhyaya
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="second-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Second Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Third Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Fourth Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-adhyeea-first-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Third Adhyeea – First Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Second Pada (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-pada-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Third Pada (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-adhyaya-fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Third Adhyaya – Fourth Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya-first-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Fourth Adhyaya – First Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya-second-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Fourth Adhyaya – Second Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya-third-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Fourth Adhyaya – Third Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya-fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Fourth Adhyaya – Fourth Pada
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-second-adhyaya" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 Second Adhyaya
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-second-adhyaya">Chapter 2: Second Adhyaya<a class="headerlink" href="#chapter-2-second-adhyaya" title="Permanent link">&para;</a></h1>
+<h2 id="21-second-adhyaya">2.1 Second Adhyaya<a class="headerlink" href="#21-second-adhyaya" title="Permanent link">&para;</a></h2>
+<p>(Answer): - We should not proceed thus. For here, the word “manyu” means ‘knowledge.’ Or, it does not matter even if we understand the word in the sense of ‘wrath’; for ‘wrath’ being a quality inhering in the Prakriti which has been voluntarily put on by Him, it has nothing to do with Paramesvara.</p>
+<p>The marks which serve to indicate the main drift of the Puranas etc. point of the inevitable conclusion that they, treat of Siva, the Paramesvara associated with Uma, who, as the Atman of all, is the being denoted by the several designations such as Brahma and Vishnu; who is Omniscient and Omnipotent; who is above all; whose glory is unequalled; the being to whom the name Brahman can be fully applied and who forms the final import of all the Vedantic texts interpreted in harmony with each other.</p>
+<p>As to the contention that these occur in the ritualistic portion, we have only to say in reply that it is but right that ‘section’ must be made to yield to characteristic marks’ in determining the main drift of the teaching. On the same principle, wherever in the Vedas and other authoritative texts a sentient or an insentient being is declared as the cause of the universe and so on, we are to understand that it is Siva, the Atman thereof, who is there referred to. Wherever we find such attributes as mutability and nescience are predicated, it is a sentient or an insentient being forming the body of Para-Brahman that is meant. Thus everything becomes explicable when properly understood.</p>
+<p>End of the first Adhyaya.</p>
+<p>SECOND ADHYAYA. If (you urge that) it would lead to the fallacy of making no room for the smriti, (we reply) no because (otherwise) it would lead to the fallacy of making no room for the other smritis. (II. i. 1).</p>
+<p>It has been shown that all Vedantic texts as well as the smritis which are common with their teaching, point, as the main drift of their teaching, to the most highly merciful Siva, the Para-Brahman, who is Existence, Intelligence, and Bliss in His essential nature; who by nature is omniscient, omnipotent, and so on; who has been defined by His occasional attributes, that He is the Being from whom the universe is born, and so on; who is distinct from all, the Atman of all; who voluntarily assumes the beautiful form, diverse-eyed; dark and yellow, dark-necked, and so on; and who is known by such specific designations as Bhava, Siva, Mahadeva, Paramesvara. Now, this adhyaya is intended to answer objections on the ground of the said construction being opposed to the smritis and arguments which point to a different conclusion from that of the Vedanta.</p>
+<p>The main subject of discussion in the whole of this adhyaya is the construction of the Vedanta made out in the preceding adhyaya.</p>
+<p>Firs a doubt arises here as to whether the Vedic teaching thus made out has to be modified or not in accordance with the teaching of the Sankhya-smriti – How? – The Veda teaches that Brahman is the cause of the universe, while Kapila’s smriti declares Pradhana to be the cause of the universe. Kapila is indeed, one of great wisdom (tapas), and, therefore, his word, too, is an authority. And the Blessed Veda is the Sovereign authority of all and cannot so much as smell of untruth. Accordingly a doubt arises as to which of them should prevail against the other.</p>
+<p>(Purvapaksha): - Now, the Sankhya-smriti serving no other purpose, is stronger in its claim to be considered as an authority in this matter; whereas, the Veda serves its purpose as teaching Dharma (ritual) and is therefore weaker in its claim. Thus it is but right to modify the Vedic teaching in the light of the smriti.</p>
+<p>(Siddhanta): - We say, no – Why? – Because, other smritis, such as that of Manu, which are unopposed to the Veda, would then receive no recognition. To the Sankhya-smriti whose foundation lie in a sruti of which the very existence has to be inferred from the existence of the said smriti, the orthodox, enquirer should prefer that smriti which says “waters alone did He create in the beginning, and in them did He cast His energy,” * [* Manu 1.8.] and thus declares that Brahman is the cause, as taught in the now extant srutis such as the following:</p>
+<p>“He saw the Hiranyagarbha being born.” † [† Mahanarayana Up. 10.]</p>
+<p>And because it is not found (in the Smritis) of others. (II. i. 2.)</p>
+<p>Since Kapila’s doctrine that the Pradhana is the cause of the universe etc., is not recognized in the smritis of the omniscient teachers such as Manu, it is but right to say that the doctrine of the Pradhana has no foundation in the sruti. Hence no necessity for modifying, in the light of the Sankhya-smriti, the given construction of the Vedic teaching.</p>
+<p>Thereby has Yoga been answered. (II. i. 3.)</p>
+<p>The Smriti of Hiranyagarbha, too, which treats of the means of attaining yoga speaks of the Pradhana as the cause; so that a doubt arises as to whether the construction of the Vedic teaching has to be modified or not in the light of that smriti, though it has to undergo no modification such as may be caused by its opposition to the Sankhya-smriti declaring that the Pradhana is the cause.</p>
+<p>(Purvapaksha): - We say that modification is necessary. – Why? – In the Svetasvatara – Upanishad Yoga-Vidya is elaborately described as a means to the sakshatkara or intuitive perception of Brahman. So that, though the Sankhya-smriti is founded only on a sruti whose very existence is a matter of mere inference, it would seem proper to modify the construction upholding the doctrine that Brahman is the cause, in the light of Hiranyagarbha’s smriti which declares that Pradhana is the cause and which is founded on an extant sruti.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows. The given construction of the Vedic teaching has to undergo no modification in the light of the yoga-smriti. From the sutra “yoga is the restraint of the thinking principle,” onwards, it is devoted to the exposition of the Vedic yoga with its eight angas or subsidiary stages, as the main point of its teaching, but not also the non-vedic doctrine that Pradhana is the cause. If it should lay stress on this doctrine also it is but right to reject it as we have rejected the Sankhya smriti. Wherefore, it quite stands to reason that the construction of the Vedic teaching as tending to the inculcation of the doctrine that Brahman is the cause should undergo no modification in the light of Hiranyagarbha’s smriti which teaches that Pradhana is the cause.</p>
+<p>Again the sutrakara first sets forth and then refutes an objection on the ground that the given construction of the Vedantic teaching should be modified in the light of the Sankhya’s course of reasoning. (The universe is) not (an emanation of Brahman); being quite distinct. And that it is so (is known) from the Word. (II. i. 4.)</p>
+<p>A doubt arises as to whether the given construction of the Vedanta has, or has not, to undergo a modification in the light of the Sankhya’s reasoning, while it need not undergo any modification in the light of his smriti.</p>
+<p>(Purvapaksha): - From all points of view, the doctrine that Brahman is the cause has to be modified in the light of reasoning – How? – The universe being of a quite distinct nature from Brahman, it cannot be an emanation of Brahman. If you ask how this distinction has come to be known, we reply, it is from the Sruti itself. For, the sruti “Intelligence as well as non-intelligence,” * and so on, describes the universe as subject to change, as unintelligent, as something not to be sought for by man. It is, therefore, distinct from Brahman who is Existence, Intelligence and Bliss. How can they be related as cause and effect, any more than the cow and the buffalo? [* Tait. Up. 2-6.] Because of the specific mention and of association it is only a mention of the presiding Intelligence (II. i. 5.)</p>
+<p>Objection against the Purvapaksha: - If this universe be insentient and, as such, distinct from the intelligent Brahman, then how is it that the created objects are spoken of as sentient, in the following passages:</p>
+<p>“Him, the earth addressed.” * [* Tait. Samhita, 5-5-2.]</p>
+<p>“The waters, verily, desired.” † [† Tait. Brahmana, 3-1-5.]</p>
+<p>“Listen, O wise stones.” ‡ [‡ Tait. Samhita, 1-3-13.]</p>
+<p>Wherefore, the whole of this universe is sentient. Hence no distinction between Brahman and the universe as sentient and insentient.</p>
+<p>Purvapakshin’s answer: - Not so. For we are to understand such a mention of an intelligent procedure in every such case as referring to the Devata or Intelligence associated with the object, the word ‘Devata’ being specifically mentioned in such passages as the following:</p>
+<p>“Ah! I shall enter into these three Devatas and differentiate name and form.” § [§ Chha. Up. 6-3.] And the constant association, with the material object, of the presiding Devata or Intelligence being expressly stated in the following passage:</p>
+<p>“Agni became speech and entered the mouth.” || [|| Aitareya-upanishad, 1-2-4.] Wherefore, owing to its insentiency etc., the universe is quite distinct from Brahman. Thus the construction that makes Brahman the cause, and this universe the effect, should be given up in the light of reason.</p>
+<p>It is, however, seen. (II. i. 6.)</p>
+<p>(Siddhanta): - Though distinct in their nature, Brahman and the universe can be related as cause and effect, because the sentient scorpion is seen to take its birth in the insentient cow-dung, and that the insentient hair is found growing out of sentient man. Hence the conclusion that mere unaided reasoning cannot prevail against the exegetical interpretation of the sruti.</p>
+<p>Again an objection is raised answered: (If you urge that the effect would be) non-existent, (we reply) no, because it is a mere denial. (II. i. 7.)</p>
+<p>(Objection): - The cause and the effect being distinct from each other the effect does not exist in the cause; and so the Sruti, says “Non-existent, verily, this in the beginning was.”</p>
+<p>(Answer): - You should not say so. For, the sruti merely declares that the cause and the effect are not necessarily of the same nature. It does not, therefore, detract from the theory that the cause and the effect are one thing essentially. Because of His being subject to them like it in dissolution. It is not right.</p>
+<p>If, in accordance with the doctrine that the effect exists in the cause before manifestation and after disappearance, it be held that the universe and Brahman are one thing essentially, then a doubt arises as to whether the harmonious teaching of the Upanishads as to Brahman has to be rejected or not in the light of reasoning.</p>
+<p>(Purvapaksha): - It has to be set aside. – Why? – Because it has been said that the universe and Brahman are essentially one thing. Then indeed it is an inevitable conclusion that, like the universe, Brahman is subject to all such evils as change and ignorance. Accordingly what is taught by one accordant voice in all the Vedantic texts become incongruous. Thus, the given interpretation of the Vedantic teaching must be rejected.</p>
+<p>But as, because there is an analogous case (II. i. 9.)</p>
+<p>The word “no” shows that the Purvapaksha has to be rejected. Such passages in the sruti as “Whose body is Atman,” “whose body is Avyakta,” and such sayings in the Puranas as “The body of the God of gods in this universe, moving and unmoving; this thing, the pasus (jivas) know not in virtue of the bond (pasa);” such passages show that chit and achit, the sentient and the insentient, are the body of Siva, the Parabrahman. Though He exists as both the cause and the effect, there is no incongruity whatever in the doctrine taught in one harmonious voice in all the Vedantic texts, since there is an analogous case as to the proper distribution of good and evil. – How? – Just as when the human body and the like pass through the states of childhood, youth, and dotage, childhood and other changes of condition pertain only to the body, and pleasure etc., pertain only to the Atman; so, here, such evils as ignorance and change which are found in the sentient and the insentient beings forming the body of Brahman pertain only to the sentient and the insentient being forming the body; and such attributes as faultlessness, immutability, omniscience, and unfailing will pertain only to the Paramesvara, the Atman. Because of this analogy, there is no incongruity whatever in the teaching of the Sruti concerning Brahman.</p>
+<p>And because of inconsistency on his own side. (II. i. 10).</p>
+<p>By trusting to reasoning alone the Pradhana-vadin will find the mutual confusion of the attributes of Prakriti and Purusha difficult to explain according to his theory which folds that Prakriti acts in the mere presence of Purusha who is immutable. Purusha, immutable as he is, is not capable of this act of confusion which consists in attributing in thought the properties of one thing to another; and Prakriti which is insentient is altogether incapable of thought. Therefore, the theory which holds that Pradhana is the cause should itself be set aside in the light of reasoning.</p>
+<p>Because of the infinality of inference. (II. i. 11.)</p>
+<p>Inference being not a final test in itself, and the doctrine of Pradhana being founded thereon, and it being possible to infer even to the contrary, it is the doctrine of Pradhana, not the doctrine of Brahman, that has to be rejected. (If you say that It) has to be inferred otherwise, (we say) even then there can be no deliverance. (II. i. 12).</p>
+<p>It is not right to maintain that the Pradhana should be so inferred in another way that there can be no room for an inference to the contrary. For, even then, it is possible to suppose a contrary inference to this inference; and therefore there can be no release of the test of inference from the defect of being not a final test. Wherefore properly speaking, it is the doctrine of Pradhana, based as it is on bare inference which has to be rejected, but not the doctrine of Brahman based on the strong authority of the sruti. By this, even the heterodox doctrines have been explained. (II. i. 13.)</p>
+<p>Just as the Sankhya system has been rejected as being founded on inference, as not being final, and so on, so also, and on the same ground, it may be held that the heterodox systems of Kanada, Akshapada, etc., have to be rejected. That is to say, even the atomic doctrine of Kanada and others has here been refuted.</p>
+<p>(If you say that) as He would become an enjoyer, there will be no distinction, (we reply) there can be (a distinction) as in the word. (II. i. 14.)</p>
+<p>As to the declaration in the preceding adhyaya of the Visishta Sivadvaita or the unity of the conditioned Siva as based on the ground that Siva without a second, associated with sentient and insentient universe, is Himself cause and effect, a doubt arises as to whether this idea of unity derived by an exegetical interpretation of the Vedantic texts will have to be set aside as opposed to reason.</p>
+<p>Now the purvapakshin says: If it be admitted that Paramesvara has for His body the sentient and the insentient universe, then he becomes an embodied being. Being thus embodied, like the jiva He too may become subject to pain and pleasure attendant upon contact with the body. Then there will be no distinction between Paramesvara and the jiva who is in a state of bondage. Thus since nothing serves to distinguish the one from the other, it cannot be proved, on the theory of Paramesvara’s being intimately associated with the universe, that He is by nature free from all evil.</p>
+<p>Siddhanta: - There is no incongruity whatever. A distinction can be made between Jiva and Paramesvara in as much as His form is free from all taint and blessed in every way. One becomes subject to evil not because one is embodied, but because one is subject to the control of another. For example, in the human world, the king who is an embodied being is not subject to punishment consequent upon the disobedience of his own command, simply because he is not subject to the control of another. Thus He is not an enjoyer in the same way that the other is. The independence of Iswara and the dependence of Jiva are self-evident, as the Sruti says:</p>
+<p>“Knowing and unknowing are the two, the powerful and the powerless.” * [* Sveta. Up.</p>
+<p>Hence no absence of a distinction between Paramesvara who is independent and Jiva who is a dependent being though they are alike embodied.</p>
+<p>Although a distinction can be made between jiva and Paramesvara on account of their mutually opposed attributes of independence and dependence and the like, still, it may be shown that, as cause and effect, they are one, not distinct from each other. They are not distinct because of the word ‘creation’ and so on. (21. i. 15.)</p>
+<p>A doubt arises here as to whether it is reasonable or not to maintain that Brahman and the universe, the cause and the effect, are not distinct, as the Srutis declare in one voice. This doubt arises because they are marked off from each other by the mutually opposed attributes of sentiency and insentiency.</p>
+<p>(Purvapaksha): - How can their unity be explained? In the preceding adhikarana, Paramesvara and jiva have been distinguished from each other, the one being possessed of omniscience etc., the other being ignorant and subject to enjoyment and suffering. As so the insentient beings, they being of a quite different nature, there is no shadow of reason to hold that it is not distinct from Brahman. The fact of their being related to each other as cause and effect cannot prove that they are not distinct from each other; for we hold that the cow-dung and the scorpion are distinct from each other notwithstanding that they are related as cause and effect. Even in the case of clay and the pot, we find that they are quite distinct from each other because they are found in experience to serve quite distinct purpose, and so on. Or thus: if the cause and effect are quite identified, the universe and Brahman must be quite homogeneous, so that we should not experience any distinction among things, such as we daily make between an act, its agent, and the object sought to be attained.</p>
+<p>As against the foregoing we hold as follows: The universe, as an effect, is not distinct from Brahman, its cause. – How do you know it? – From the word ‘creation,’ and so on, in the following passages:</p>
+<p>“A creation by speech is change as well as name; what is called clay is alone real.” *</p>
+<p>[* Chhandogya Upanishad 6-1.]</p>
+<p>“Existent alone, my dear, this at first was, one only without a second…</p>
+<p>It willed ‘may I be many, and be produced’…..All this is ensouled by It; That is real;</p>
+<p>That is Atman; That thou art, O Svetaketu.” † [† Ibid.]</p>
+<p>“The whole being, the variegated world, what has become in many forms, and what is becoming, all this is Rudra.” ‡ [‡ Mahanarayana Up. 16.]</p>
+<p>As to the contention that the relation of cause and effect cannot prove unity, the Sutrakara says: And because of the perception (of the cause) during the existence (of the effect). (II. i. 16.)</p>
+<p>During the existence of the effect as the pot, we perceive that the very substance of clay is the pot. Therefore, the effect is not distinct from the cause. The same thing is taught also in the following passage:</p>
+<p>“A creation by speech is change as well as name. What we call clay is alone real.” § [§ Chha. Up. 6-1.]</p>
+<p>That is to say, change of state as well as name merely enable us to speak of a thing and to use it for certain actual purposes. The very substance of clay, when assuming the form of a pot and named as ‘pot,’ serves certain actual purposes and enables us to speak of it in that form. In point of fact, the pot is real only as clay, so far as logical proof is concerned; for apart from clay, we find that no pot exists. Or, the above passage may be explained as follows: The effect, namely the pot, exists in so far only as we speak of it. It is the very substance of clay, and it is not a distinct substance, - only undergoing a change in state to serve certain purposes in our actual life. It is because the pot is mere clay – but not a distinct substance – that the term “clay” applied to the pot refers to a real substance, a substance whose existence can be proved by proper evidence. Because a pot is nothing but clay, therefore the effect is not distinct from the cause. As to the difference in the purposes they serve in actual life, it can be explained as due to their being different states of the same substances, while they (clay and pot) are in fact one in substance. Wherefore, like clay and pot, Brahman and the universe are one in substance, the one pervading the whole of the other. Hence the Puranic saying:</p>
+<p>“From the Sakti down to earth, everything comes from the principle of Siva. By Him alone is it pervaded, as the pot etc., are pervaded by clay.”</p>
+<p>(Objection): - We hold that the pot is pervaded by clay because we cognize that the pot is mere clay. Not so do we cognize that this universe is Brahman; and therefore the universe cannot be said to be pervaded by Brahman.</p>
+<p>(Answer): -</p>
+<p>We do find that Brahman as the existent pervades the universe, as we cognize that a pot exists, that a cloth exists, and so on everywhere. If the universe were not pervaded by Siva in His aspects as the existent and the conscious, then how could we cognize that a thing exists and becomes an object of consciousness, detached as it is from existence and consciousness? It cannot be a reality at all. Wherefore, it may be concluded that as the pot etc. are pervaded by clay, so this universe, as the effect, is pervaded by Siva, the cause, and is one with Him.</p>
+<p>And because of the existence of the other. (II. i. 17.)</p>
+<p>Because the effect exists in the cause, the effect is not distinct from the cause. It is<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">1</a></sup> (If you hold that it is not so) because of its being mentioned as non-existent, (we say) no; because it is due to a different condition, as shown by the sequel by analogy, and by other passages. (II. i. 18.)</p>
+<p>(Objection): - The effect does not exist in the cause, because the Sruti says that the effect was non-existent:</p>
+<p>“Nothing whatever of this (universe) existed at first.” * [* Tait. Brahmana 2-2-9.]</p>
+<p>(Answer): -</p>
+<p>No. The universe is mentioned to have been non-existent because it was in a different condition, i.e. in a subtle form as opposed to its present gross form. – How do you know? – Because in the sequel the Sruti says “While non-existent, it though ‘may I be.’” Even thinking is possible only in an existent thing. There is also an analogy pointing to the conclusion that the mention of the universe as non-existent is due only to a change of state. It is only in reference to the clay’s mutually opposed, but positive, states of being as lump, as pot, and as potsherd, that we say that the pot did not exist before, that it now exists, and that it will not exist at a certain time in the future. When we thus see how clay itself which exists in all these states may be spoken of as a pot non-existent, it is unnecessary to assume a state of ‘abhava’ or “nullity,” a different state of being altogether, corresponding to a pot non-existent. Accordingly the Sruti says elsewhere:</p>
+<p>“This, verily, existed then undifferentiated: it was (since) differentiated in name and form.” † [† Bri. Up. 3-4-7.]</p>
+<p>The main conclusion may be stated as follows: At first Siva is pure, endued with the Parasakti, the Supreme Energy inseparable from Himself, and composed of the sentient and the insentient existence in so subtle a form that they cannot be differentiated in name and form. Then He projects out of himself and evolves that Sakti, which is Himself, in a gross form as opposed to the previous state, in the form of the sentient and the insentient existence capable of being differentiated in name and form. When the Energy is withdrawn from manifestation, then takes place pralaya or dissolution; when it is manifested, creation takes place. Accordingly, the authorities say:</p>
+<p>“It is, verily, the Divine Being Himself; the Chidatman who manifests the whole objective existence out of Himself from within like a yogin, by His will, without resorting to an upadana.”</p>
+<p>That is to say, without resorting to an upadana external to Himself, by Himself becoming the upadana or material cause. Wherefore, the created universe is one with the Supreme cause, Siva the Parabrahman.</p>
+<p>Another example is given as follows:</p>
+<p>And like a cloth (II. i. 19.)</p>
+<p>Small when folded, a cloth becomes when extended a large one, and in the form of a hut becomes an effect. So, too, Brahman is the cause when contracted, and when extended in form He becomes the effect.</p>
+<p>And like prana and the like (II. i. 20.)</p>
+<p>Just as the Vayu, one in itself, assumes different forms as prana or upward breath and so on, according to its several activities, so too, Brahman, in virtue of the various activities of Sakti assumes manifold form such as Sadasiva and so on. Wherefore it is but right to maintain that the universe as the effect is one with Brahman, the cause.</p>
+<p>The Sutrakara raises and refutes an objection to the foregoing theory:-</p>
+<p>(Jiva) being mentioned (to be one with) the other, there follows an incongruity such as neglecting what is good. (II. i. 21.)</p>
+<p>(Objection): - Because in the words “That thou art,”*[* Chha. Up. 6-8.] and “This Atman is Brahman,”† [†Mandukya. Up. 1] Jiva, the effect, is mentioned as one with Brahman, the cause, it has been shown that they are not distinct from each other. In that case it would follow that the all-knowing and all-pervading Paramesvara undoes the universe for His own good and creates it for His own evil. Then it may be asked, how is it that Isvara, who is all-knowing and of unfailing will, and who knows that the pain of Jiva who is no other than Himself is His own pain, engages in the creation of the universe, which as leading to samsara is an evil, and does not abstain from creation for His own good. Accordingly once it is proved that Jiva and Paramesvara are one, there follows this incongruity, that Paramesvara, though all-knowing, is guilty of a want of sense in so far as He abstains from what is good to Himself and engages in what conduces to His own evil. Wherefore it does not stand to reason that Jiva and Isvara, the cause and effect, are one.</p>
+<p>(Answer): - In reply we say as follows:</p>
+<p>But (the Cause is) superior, because of the mention of a distinction.</p>
+<p>(II. i. 22).</p>
+<p>Though the cause and effect are one, the Cause is declared in the Sruti to be superior to the effect, to the sentient and insentient universe, in such passages as the following:</p>
+<p>“Superior to the universe is Rudra the Mighty Sage.” * [* Mahana. 10.]</p>
+<p>So, a distinction is also made between Jiva and Paramesvara in the following passages:</p>
+<p>“But he who controls both, knowledge and ignorance, is another.” * [* Sveta. Up. 5-1.]</p>
+<p>“The one God rules the perishable (Pradhana) and Atman.” † [† Ibid. 1-10.]</p>
+<p>“Thinking that Atman is different from the Mover (the Lord).” ‡ [‡ Ibid. 1-6.]</p>
+<p>“Two birds, inseparable friends, cling to the same tree.” § [§ Ibid. 4-6.]</p>
+<p>“Two Brahmans ought to be known, the superior and the inferior.” || [|| Maitrayani Up. 6-</p>
+<p>“There are two, one knowing, the other not-knowing; both unborn, one strong, the other weak.” ¶ [¶ Sve. Up. 1-9.]</p>
+<p>“He is the eternal among eternals, the sentient among the sentient.” ** [** Ibid. 6-13.]</p>
+<p>“Having entered within, He is the Ruler of the creatures.” †† [†† Tait. Ara. 3-11.]</p>
+<p>“Know then Prakriti is Maya, and the great Lord the Mayin.” ‡‡ [‡‡ Sveta. Up. 4-10.]</p>
+<p>“From that the Mayin sends forth all this; in that the other is bound up through that</p>
+<p>Maya.” §§ [§§ Ibid. 4-9.]</p>
+<p>“When he sees the other, the Lord, contented…then his grief passes away.” || || [|| ||</p>
+<p>Ibid. 4-7.]</p>
+<p>“He is the master of nature and of man, the Lord of the three qualities.” ¶¶ [¶¶ Ibid. 6-</p>
+<p>“Of these creatures (pasus), the Pasupati is the Lord.” *** [*** Tait. Samhita, 3-1-1.]</p>
+<p>Wherefore quite superior to the universe is Brahman, otherwise called Siva.</p>
+<p>(Objection): - By establishing non-duality in II. i. 15, and duality in II. i. 22, you have only proved duality and non-duality of Brahman and the universe.</p>
+<p>(Answer): - No; we do not establish that sort of Visishtadvaita which takes the form of duality and non-duality. We are not the advocates of an absolute distinction between Brahman and the universe as between a pot and a cloth, because of its opposition to the sruti declaring that they are not quite distinct from each other. Neither are we the advocate of an absolute identity as of the mother-p’-pearl and silver, one of them being illusory; for, it is opposed to the sruti which points to a difference in the inherent attributes of Brahman and the universe. Nor do we hold to duality and non-duality, which is opposed to the nature of things. On the other hand, we maintain that the unity of the conditions Brahman – as the cause and the effect – is like that of the body and the embodied, or like that of the substance and its attribute. By unity of Brahman and the universe, we mean their inseparability like that of clay and the pot as cause and effect, or like that of the substance and its attribute. A pot, indeed, is not seen apart from clay nor is the blue-lotus seen apart from the color blue. Similarly, apart from Brahman, no potentiality of the universe can exist; nor is Brahman ever known apart from His potentiality of the universe just as fire is not seen apart from its heat. Whatever is not known apart from something else, the former must ever be conditioned by the latter, and this latter is naturally one with the former.</p>
+<p>Wherefore Brahman who is in no way separable from the universe is said to be one with the other. And there is a natural distinction between the two; so that the supreme Brahman is ever higher than the universe. As to their distinction as the cause and effect, it has been already explained in II. i. 9. Wherefore this theory is quite unopposed to the Srutis declaring as well as non-distinction.</p>
+<p>And as in the cause of stone etc; it is incongruous. (II. i. 23.)</p>
+<p>(Objection): - Under all conditions, Jiva and Isvara are one, because of the srutis declaring non-duality.</p>
+<p>(Answer): - No, because of an incongruity. Jiva and Isvara cannot be identical, because, like the insentient stone, timber, grass, etc, the jiva also is, on account of ignorance etc, said to belong to quite a distinct class from the Isvara who is possessed of such attributes as omniscience. Therefore Isvara is a distinct entity from Jiva. Thus even the Jiva, sentient as he is, cannot be identical with Isvara owing to this difference, that that latter is superior. Much less can the insentient existence which is essentially different be identical with Isvara. From all standpoint of view, by Sruti, Smriti and reasoning, we see that the omniscient and omnipotent Paramesvara is quite superior to the whole universe, sentient and insentient though, as His own emanation, it is not altogether distinct from Him. (If you urge that) it is not so, because we see an assemblage, (we say) no; as in the case of milk, indeed. (II. i. 24.)</p>
+<p>In such passages as “One alone, without a second;” and “The one God, producing heaven and earth”; we are told that one alone, Paramesvara, is the cause of the world. Is it reasonable or not that He, one alone as He is, is the cause of the variegated world?</p>
+<p>Such a doubt arising, the Purvapakshin says: It is not reasonable, as involving an incongruity. This creation, made up as it is of ether, air, fire and water, is various. How can this be without the causes being variegated? Indeed, we find an assemblage of many factors in producing such things as car. Wherefore it cannot be that the cause is one.</p>
+<p>Siddhantin says: Such a view cannot be maintained. It is possible for even a single cause to be transformed into an effect, as, for example, in the case of milk which, alone, becomes transformed into curd. Wherefore the universe is the effect of the single cause, Brahman.</p>
+<p>As to the contention that variety in the effect presupposes a variety in the cause, we say it is wrong, because we see the formation of a variegated effect such as hair, nail, etc., out of the one sentient man. Wherefore in producing the variegated effect of the universe, Brahman requires no other cause. Now, the sutrakara says that everything is possible for the mighty.</p>
+<p>And also, as in the case of Devas etc., in the world. (II. i. 25).</p>
+<p>Just as the Devas, of whose powers we are told in the Sastras, can put on as many forms as they like, so also, in the case of Paramesvara, of whose powers we are told in the Sastras, everything is possible. The sruti declares that the power of Paramesvara is infinite, in the following words:</p>
+<p>“He who rules these worlds by His highest creative and ruling powers.” What is impossible for Him?</p>
+<p>Either it leads to the whole (becoming the effect), or there will be contradiction of the teaching as to partlessness (II. i. 26).</p>
+<p>Now, there arises a doubt as to whether the aforesaid doctrine that Brahman becomes transformed into the universe, is consistent or not with reason?</p>
+<p>(Purvapaksha): - How can we reconcile with reason the doctrine that the One alone is transformed into the universe? In case that He becomes entirely transformed into the universe, as milk is transformed in its entirety into curd, then it would follow that Brahman as a whole becomes the effect, that no Brahman is left as such. Or, if it be only in part, it will contradict the Sruti which declares that Brahman has no parts. Wherefore Brahman’s transformation is not consistent with reason.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows:</p>
+<p>But (it is so) by Sruti, revelation being the only source. (II. i. 27).</p>
+<p>The doctrine that the universe is a transformation of Brahman is quite explicable, because the sruti says so Sruti is the sole authority on the matter, there being no other authority. Because it is taught in the sruti, the doctrine is not stultified by Brahman’s possession of uncommon powers. He being quite different from all the things we know of from other sources of knowledge. Thus it is quite possible for Him who is quite full to be Himself the cause as well as the effect. The doctrine of genus, for instance, holds that the one genus is present as a whole in each of the individuals of infinite number and utmost variety; no objection being allowed in the matter on the analogy of other things. Hence no incongruity whatever. Revelation being the only source of knowledge regarding the nature of Brahman.</p>
+<p>And so in Atman. They are, indeed, various (II. i. 28)</p>
+<p>Simply because Jivatman belongs to a distinct class, we find him possessed of the attributes of the sentient as opposed to the attributes of the insentient existence. Even the individual objects of the insentient class such as fire, water, etc., are found to be possessed each of a distinct class of attributes, and are therefore quite various. Accordingly Brahman, too, of whom our knowledge is based solely on the authority of the Revelation, is possessed of various and infinite potentialities. Hence no contradiction whatever.</p>
+<p>And because of an incongruity in his own theory. (II. i. 29).</p>
+<p>As to the incongruities, such as the whole cause having to become the effect, they can vitiate the theories of Pradhana and other such causes, which are said to be without parts and which are brought under the category of the insentient existence, but not the theory of Brahman based solely on the authority of Revelation.</p>
+<p>The Sutrakara proceeds to declare that everything is explicable because Brahman is omnipotent.</p>
+<p>And His Sakti is all-embracing as declared in the sruti. (II. i. 30)</p>
+<p>We are given to understand that all potentiality is centered in Brahman, in the following passages:</p>
+<p>“His Supreme Energy (Para-Sakti) is declared to be various, His inherent energy of knowledge and strength.”</p>
+<p>“Let it be known that Maya is the Prakriti, and that the Maya is the Mahesvara. By His limb, as it were, is all this universe pervaded.”</p>
+<p>Wherefore, possessed as He is of all powers, what is not possible for Him? If you say He cannot be (the cause) as having no sense-organs, (we reply) it has been answered. (II. i. 31)</p>
+<p>(Objection): - Brahman is said to be without sense, organs in the following passage.</p>
+<p>“For Him there exists neither body nor the senses.” Wherefore He cannot be the cause.</p>
+<p>(Answer): - No; this objection has already been answered by saying that Brahman should be known as declared in the Sruti which is the sole authority in the matter. The Holy Divine Sruti – such as “Let it be Known that Maya is the Prakriti, and that the Maya is the Mahesvara; by His limb, as it were, is all this universe pervaded;” – is the sole authority as to Paramesvara, endued with the Supreme Sakti of Maya possessed of various and infinite potentialities, - assuming the form of the universe by a piece of His Sakti, while in Himself He is beyond the universe. On this subject the Purana also has the following:</p>
+<p>“Bow to Him, whose thoughts are various and rise higher and higher above the universe; in a piece of whose power the whole is comprehended; whom, as the Master of all paths, the path-knowers declare as the Path; who is distinct from the whole universe.”</p>
+<p>Thus there is no room whatever for any discussion as to what is possible or what is impossible in Siva, the Paramesvara, the Parabrahman, who is devoid of all taints, and whose omnipotency is based on the sole authority of Revelation.</p>
+<p>Again, the Sutrakara raises an objection and answers as follows:</p>
+<p>No because of every action having a purpose (II. i. 32)</p>
+<p>It has been decided that Brahman who, as the Sastra says, possesses all powers can be the cause of all effects. Still, all activity having some purpose in view, a doubt raises as to whether it is consistent or not to hold that Paramesvara who has attained all desires engages in the creation of the universe and other such acts.</p>
+<p>(Purvapaksha): - How is that possible? Indeed, Siva is said to be the unsurpassed Bliss itself and is contended, in such passages as the following:</p>
+<p>“Bliss is Brahman.”</p>
+<p>“All-pervading Consciousness and Bliss; formless and wonderful; associated with</p>
+<p>Uma.”</p>
+<p>How can He engage in creation and other activities without any purpose in view? If His activity should have a purpose in view, then he could not be ever contented; if not, He would be doing something out of the way like a senseless being.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows:</p>
+<p>Still, as in the world, it is a mere sport (II. i. 33)</p>
+<p>It cannot be urged that the Ever contented Brahman cannot consistently engage in the creation of the universe and other such acts, which, having no purpose to serve, must be purposeless. Even purposeless activity is consistent on the part of Paramesvara, as a mere matter of sport. Just as, in the world, such activity as the beating of a ball goes on as a matter of mere sport without any purpose in view, so also Paramesvara, though He has attained all desires, engages in creation etc., as a matter of mere sport. Hence no incongruity whatever.</p>
+<p>No partiality nor mercilessness, because of reference to an external standard. So indeed the Sruti declares. (II. i. 34).</p>
+<p>It has been shown that, notwithstanding the absence of all purpose, Paramesvara engages in the creation of the universe etc., as a mere matter of sport. Here again a doubt<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">2</a></sup></p>
+<p>(Purvapaksha): - The act of creation, even as a matter of sport, is not consistent on the part of Paramesvara, who, as all – full, is devoid of likes and dislikes.</p>
+<p>As equal to all, Paramesvara must be quite indifferent. Creating happy bodies, like those of the Devas etc., for some beings, and painful bodies like the human for some others, He cannot but be guilty of partiality. Moreover, creation being preceded by destruction, Paramesvara who instantaneously destroys the whole, is also guilty of mercilessness. Therefore of what avail to Paramesvara is the act of creating the universe which brings on what is undesirable?</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: All things considered, Paramesvara cannot be charged with partiality and mercilessness when He creates the universe, in as much as variety in the creation is determined by Karma. So the sruti says:</p>
+<p>“Those of good conduct attain good birth, and those of evil conduct attain evil birth.” If you urge that no Karma exists because of the absence of differentiation, (we reply), no, because it is beginningless. It is quite consistent and found in experience. (II. i. 35).</p>
+<p>(Objection): - Before creation there is no karma, because of the absence of kshetrajnas (jivas); and the absence of these is indicated by the state of non-differentiation, declared with a determinateness in the words, “Existent alone, my dear, this at first was.”</p>
+<p>(Answer): - No; just the Jivas are beginningless as declared in the sruti, “one knowing and the other unknowing are the two, the unborn, one strong, and the other weak,” so also their Karmas are beginningless. Indeed, we do see that Samsara is the result of a continuous stream of Karma. Paramesvara, indeed, omniscient as He is, sees the various Karma of the jivas; and by means of Sakti He creates the seat of enjoyment, the body of a Deva or the like, just suited to their respective Karma. Thus, variety in creation is due to Karma. And the destruction of the universe cannot render Paramesvara guilty of mercilessness, in as much as, like sleep it is a source of rest to those jivas who are oppressed with the mundane life.</p>
+<p>(Objection): - If Karma alone is to decide the happiness and misery of the jivas, of what avail is Paramesvara, useless being?</p>
+<p>(Answer): -</p>
+<p>Even Karma being subject to His control, it does not detract from His independence. Against this it should not be urged that, like a thief who wants to evade payment of toll arriving at dawn at the very toll station after wandering the whole night with a view to get beyond the city limits by an uncommon route, this contention again makes the Paramesvara guilty of partiality and mercilessness, in as much as Karma is not independent of Him. For, Paramesvara merely assorts the infinite Karmic potentialities latent in Maya. Karma being, thus, by its own power, the cause of variety in creation, there can be no partiality on the part of Him who merely assigns to each Jiva his respective Karma.</p>
+<p>(Objection): - The insentient Karma being unable to create the bodies of jivas when uncontrolled by the sentient, it should be admitted that Paramesvara who is a sentient being, is the sole efficient cause. How can it be that Paramesvara, so merciful, again unites the jivas with the body which is the cause of samsara, though they have been free from all pain of Samsara with all the organs of enjoyment destroyed?</p>
+<p>(Answer): - Without Karma becoming ripe no knowledge can arise in the jivas; without knowledge, there can be no Moksha, the unsurpassed bliss; and Karma cannot become ripe without enjoyment of fruits. With a view to the enjoyment of the fruits of Karma, the all-benign Paramesvara again creates the body etc., for the jivas. When Karma thus becomes gradually ripe, He enables the pure-minded jivas to attain to a knowledge of Himself, and manifests to them the wealth of Moksha, the unsurpassed bliss.</p>
+<p>(Objection): - Paramesvara being thus mighty and extremely merciful, why should He not instantaneously cause the Karma of all Jivas to ripen and manifest bliss of Moksha to all alike?</p>
+<p>(Answer): -</p>
+<p>Yes, Paramesvara is equally benign to all. But those of ripe mala (sin) are alone liberated, while those of unripe one have still to bide their time. Though, for instance the rays of the sun are equally distributed, it is only the ripe lotus that open, but not the unripe ones. Thus, Paramesvara, blessed in Himself, does everything for the sole benefit of others. Accordingly the Purana clearly sets forth the whole of the foregoing doctrine by way of showing that Paramesvara is all-benign:</p>
+<p>“As without the sun all this world would be dark, so would this whole world be dark without Siva. As without a physician unhappy patients would suffer, so without Siva, the world would be unhappy and suffer much. As medicine is by nature an antidote to diseases, so, it is in the nature of Siva to be an antidote to all evil of Samsara. As this terrible sphere of samsara has been in time without a beginning, so Siva, the Deliverer from samsara, has been in time without a beginning.”</p>
+<p>Wherefore it is possible that Paramesvara, who acts only for the benefit of all, engages in the creation of the world and other activities.</p>
+<p>And because of the applicability of all attributes. (II. i. 36)</p>
+<p>In short, whatever attributes cannot be applied to Pradhana, to the atoms, to Karma, to Time or the like, are all of them applicable to Brahman. Wherefore it is but right to say that Brahman, who is above all, is the cause of the creation of the world, and so on.</p>
+<p>End of the first Pada in the second Adhyaya.</p>
+<p>SECOND PADA The inferred (Pradhana) cannot be (the cause), because then there can be no creation; and because of its possibility (in the presence of a sentient agent.) (II. ii. 1)</p>
+<p>In the preceding Pada, the Vedantin’s own theory has been established by answering</p>
+<p><em>Scan pages 110–126 of the <a href="https://archive.org/details/TheVedantaSutrasWithSriKanthaBhashya_201712">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p117-1">
+<p>because the pot etc. were clay itself before, that we now perceive the pot etc. to be mere clay.</p>
+<p>Page 117 of 298&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>arises whether this is possible or not.</p>
+<p>Page 124 of 298&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="first-adhyaya-first-pada.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. First Adhyaya – First Pada">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. First Adhyaya – First Pada
+</div>
+</div>
+</a>
+<a href="second-pada.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. Second Pada">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. Second Pada
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

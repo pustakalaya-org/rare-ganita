@@ -1,0 +1,791 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-thevedantasutraswithsrikanthabhashya-201712-text/third-pada-2.html">
+<link rel="prev" href="second-pada-2.html">
+<link rel="next" href="third-adhyaya-fourth-pada.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=e331aad9b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. Third Pada (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-third-pada-2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. Third Pada (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vedanta Sutras With Sri Kantha Bhashya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-adhyaya-first-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. First Adhyaya – First Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Second Adhyaya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Second Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Third Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Fourth Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-adhyeea-first-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Third Adhyeea – First Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-pada-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Second Pada (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. Third Pada (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="third-pada-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. Third Pada (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-third-pada-2" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 Third Pada (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="third-adhyaya-fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Third Adhyaya – Fourth Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya-first-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Fourth Adhyaya – First Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya-second-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Fourth Adhyaya – Second Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya-third-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Fourth Adhyaya – Third Pada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya-fourth-pada.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Fourth Adhyaya – Fourth Pada
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-third-pada-2" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 Third Pada (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-third-pada-2">Chapter 8: Third Pada (2)<a class="headerlink" href="#chapter-8-third-pada-2" title="Permanent link">&para;</a></h1>
+<h2 id="81-third-pada-2">8.1 Third Pada (2)<a class="headerlink" href="#81-third-pada-2" title="Permanent link">&para;</a></h2>
+<p>In the preceding portion of the work has been determined the nature of the Pasu, the worshipper (upasaka), spoken of as ‘thou’ (in “Thou art That”), and endued with the attribute of eternality etc,; as also of Siva, the Lord (Pati), the object of all worship, spoken of as ‘That’, and endued with omniscience and other attributes. Now a question arising as to how to worship Him, the answer comes in the sequel: What is enjoined in all Vedas (is the same) because of the absence of all difference in the command etc. (III. iii. 1)</p>
+<p>In all the Vedantas (Upanishads) the Dahara-upasana and the like are treated. A doubt arises as to whether the upasana treated in different Upanishads is one and the same or differs with the different recensions.</p>
+<p>(Purvapaksha): - As context (prakarana) differs with difference in recension (Sakha), the upasana differs with different sakhas. Now, in the Chhandogya and the Taittiriyaka, the Dahara-upasana is treated. In the one, such attributes as sinlessness are described in the passage which begins with the words, “The Atman who is free from sin, free from old age, free from death,”* etc. [* Op. Cit. 8-7-1.] In the other, in the passage “The right, the true,” † [† Mahana. 11.] etc., such attributes as dark-brown-ness are mentioned. Here, owing to the difference in the attributes, the upasana differs. In the Chhandogya, again, the Panchagni- Vidya (the contemplation of Five Fires) is designated as Kauthuma, while it is designated as Vajasaneya in the Brihadaranyaka. Here, owing to the difference in the designation, the upasana differs. In the Mundaka-sakha is spoken of a rite called Sirovrata (the ceremony of carrying fire on the head) in the words,</p>
+<p>“Let a man tell this Brahma-vidya (science of Brahman) to those only by whom the siro-vrata has been performed according to the rule.” † [† Mahana. 11.]</p>
+<p>Sirovrata is a special ceremony connected with the study of the Vedas and it is enjoined on the Atharvanikas (the students of the Atharva-Veda), not on others. Owing to this difference in the rite, the upasana differs. Thus, the upasana differs owing to the difference in the sakha etc.</p>
+<p>(Siddhanta): - The Dahara-upasana and the like, taught in all the different Upanishads, are one and the same; for, as in the case of injunctions of sacrificial works, so here, the words of injunction (chodana), the results to be attained, the form of the Devata, and the designations (of the upasanas) are all same. In the first place, the terms of injunction – such as “let him know”, “let him contemplate” – are same in the different sakhas. Even the results to be attained, - such as the attaining of Brahman, - are same. The objects of worship, too, are</p>
+<p>Page 196 of 298 same, such as the Vaisvanara-Brahman. And even the designations are same, such as the Vaisvanara-Vidya and so on. Therefore the Upasana is one and the same. Notwithstanding the use of different verbs – such as ‘let him know’, ‘let him contemplate’, - the upasana does not differ. In the Chhandogya, the Dahara-Vidya is enjoined in the words, “What exists within that small ether, that should be sought for;” * [* Op. Cit. 8-1-1.] and the Taittiriya enjoins it in the words “What is there within, that should be contemplated.” † [† Mahana. 10- 23.] In this case, since the seat of contemplation etc., are same, since Brahman, the object of contemplation, is the same, and since the attributes mentioned in the two Upanishads are not opposed to one another, the Vidya (upasana) is the same. The Brihadaranyaka and the Chhandogya-Upanishad described the nature of the five fires to be contemplated, - namely, heaven, rain, earth, man and woman; and the nature of these fires is described in the same way in both. Hence no distinction in the vidya (upasana). If (you say it is not so) because of the distinction (implied), (we reply that the distinction is possible) even (when the upasana is) one. (III. iii. 2)</p>
+<p>(Objection): - Repetition of the same thing, combined with difference in the context (prakarana) or sakha, points to a difference in the upasana. Therefore the upasana taught in different sakhas is not one and the same.</p>
+<p>(Answer): - Though the upasana is one and the same, repetition of the same upasana in a different context (prakarana) or sakha can be accounted for by the fact of the people who learn the vidya from that other sakha being different. Therefore, the fact does not point to a distinction in the upasana. (The siro-vrata) pertains to the recitation of the text, because as such, indeed, it is treated of in the ritualistic section. And as in the case of sava, it is restricted to them. (III. iii. 3)</p>
+<p>The siro-vrata enjoined in the Atharva-Veda in the words “To them alone let him tell this Brahma-Vidya” ‡ [‡ Munda.Up. 3-2-10.] is intended as an appendage to the recitation of that Veda (svadhyaya), not as an appendage to the Vidya or Upasana; for, the passage “He shall not study it who has not performed the rite” § [§ Ibid. 3-2-11.] shows that the rite pertains to the recitation of the Vedic text, and in the samachara-grantha, i.e., in the work called Samachara (ritual) it is declared to be a Veda-Vrata – a ritual pertaining to the Vedic recitation – in the words “This, too, has been treated by the treatment of the Veda-Vrata.” In the phrase ‘Brahma-Vidya’, the word ‘Brahman’ means Veda. Therefore just as the Savahoma is confined to the followers of the Atharva-Veda, so is the siro-vrata confined to them alone, so that it does not point to any distinction in the Vidya or Upasana itself.</p>
+<p>The (Sruti) also declares. (III. iii. 4)</p>
+<p>The Sruti itself shows the unity of upasana. In the section of the Dahara-Vidya, the Mahopanishad and the Kaivalya-Upanishad described the form of the Isvara as follows:</p>
+<p>Page 197 of 298</p>
+<p>“The Right, the True, the Supreme Brahman, in person dark-brown, chaste, divers eyed.” * [* Mahana. 12.]</p>
+<p>“Associated with Uma, the Paramesvara, the Lord, Three-eyed, Nilakantha (dark-necked, tranquil.” † [† Kaivalya. Up.]</p>
+<p>From this one may think that, as a corporeal being, the Isvara is subject to sin, decay, death and the like. It is to prevent this supposition that the Chhandogya-Upanishad declares that He is possessed of the eight attributes mentioned in the passage beginning with the words “Now, as to the small lotus in the city of Brahman” etc.” ‡ [‡ Op. Cit. 8-1-1.] In these cases repetition can be accounted for by different attributes being spoken of in different sakhas. So, there is no room for the supposition that it points to a difference in the Vidya itself. Accordingly, since the terms of the injunction are identical, i.e., owing to the absence of a difference in the terms of injunction, etc., pointing to a difference in the Upasana, the Upasana taught in all the Upanishads is one and the same.</p>
+<p>The sutrakara now proceeds to state what is aimed at in showing the unity of the Upasanas enjoined in all the Upanishads: A collection (should be made of attributes) owing to identity of the purpose. As in the case of the appendages of an injunction, so, too, in the case of (an</p>
+<p>Upasana which is) similar (in kind). (III. iii. 5)</p>
+<p>Here, though oneness of Upasana has been established, a doubt arises as to whether the attributes mentioned in one sakha should be gathered in another sakha or not.</p>
+<p>(Purvapaksha): - They should not be gathered. To explain: in the Chhandogya are mentioned in the Dahara-Vidya the attributes such as sinlessness, but not in the Taittiriya- Upanishad. The attributes mentioned in the Chhandogya-Upanishad should not be gathered in the Taittiriya, because they are not mentioned in the latter. As to the purpose of the Upasana, they are served by the attributes mentioned there, namely ‘dark-brown’ etc. What need is there for the gathering of attributes mentioned elsewhere, for which there is no direction in the sruti?</p>
+<p>(Siddhanta): - As against the foregoing we hold as follow: In all cases, where the Upasana is one, such attributes as sinlessness mentioned in the Chhandogya in connection with the Dahara-Vidya etc., should be gathered together elsewhere in connection with the Daharavidya etc., taught in the Taittiriyaka and other Upanishads, in as much as the purpose of these attributes is the same, namely, to subserve the upasana. Just as the subsidiary acts (angas) enjoined (in different sakhas) as parts of one main act enjoined are gathered together in the case of the Agnihotra and the like, so in the case of the Dahara-Upasana or the like, where the terms of injunction etc., are same, the attributes (mentioned in different sakhas) should be gathered together. Wherefore, it stands to reason that the attribute mentioned in different sakhas in connection with the same Upasanas should be gathered together.</p>
+<p>Page 198 of 298 (If you maintain) that they are different because of the scripture, (we reply)</p>
+<p>no, because of the non-distinction. (III. iii. 6)</p>
+<p>In the Brihadaranyaka-Upanishad and in the Chhandogya-Upanishad, the contemplation of the Udgitha song as Prana, leading to the enemy’s defeat, is enjoined. A doubt arises as to whether there is, or there is not, a unity of upasana in this case.</p>
+<p>(Purvapaksha): - Since the terms of injunction etc., are same, there is a unity of upasana.</p>
+<p>(Objection): - The object of the upasana as Prana enjoined in the Brihadaranyaka is the agent in the act of singing, i.e., the one that sings the Udgita, as may be known from the following passage:</p>
+<p>“Then they said to the breath in the mouth: ‘Do thou sing for us.’ ‘Yes,’ said the breath, and sang.” * [* Bri. Up. 1-3-7.]</p>
+<p>But in the case of the Chhandogas the object of contemplation is the Udgitha, itself which is sung, i.e., which is the object of the act of singing, as may be seen from the following passage:</p>
+<p>“Then comes this breath (of life) in the mouth. They meditated upon the Udgitha as that breath.” † [† Chha. Up. 1-2-7.]</p>
+<p>Therefore, the upasanas are different.</p>
+<p>(Answer): The opening statements in both are the same. The Brihadaranyaka opens the section with the following words:</p>
+<p>“There were two kinds of descendants of Prajapati, the Devas and the Asuras. Now the Devas were indeed the younger, the Asuras the elder ones. The Devas who were struggling in these worlds, said ‘Well, let us overcome the Asuras at the sacrifices by means of the Udgitha.” ‡ [‡ Op. Cit. 1-3-1.]</p>
+<p>The Chhandogya opens the section with the following words: -</p>
+<p>“When the Devas and Asuras struggled together, both of the races of Prajapati, the</p>
+<p>Devas took the udgitha thinking they would vanquish the Asuras by it.” § [§ Op. Cit. 1-</p>
+<p>Therefore as the opening statements are same, the upasanas are identical.</p>
+<p>(Siddhanta): - The sutrakara states the conclusion as follows:</p>
+<p>Page 199 of 298 Or (they are) not (one) owing to a difference in the context, as (in the contemplations of the udgitha) as greater than the great, etc. (III. iii. 7)</p>
+<p>The Vidyas taught in the Upanishads are not one and the same, because of a distinction in the context (prakarana). Now, the contemplation taught by the chhandogas refers to the Pranava which is a part of the udgitha as declared in the passage “Let a man meditate upon the syllable Om, (a part of) the Udgitha.” * [* Chha. Up. 1-1-1.]</p>
+<p>But the contemplation taught by the Vajins refers to the whole udgitha. Thus owing to a distinction in the way they begin, the forms contemplated upon are different, and the upasanas, therefore, are also different. Just as among the Udgitha-upasanas taught in one and the same sakha, the contemplation of the udgitha as ‘greater than the great’ differs from the contemplation of the same as ‘golden,’ so, too, here the upasanas differ.</p>
+<p>The Sutrakara raises an objection and answers: If (you think they are same) owing to (an identity in) the designation, that (is answered by what) has been said (above). This (identity in designation)</p>
+<p>is possible indeed. (III. iii. 3)</p>
+<p>It should not be contended that the upasanas taught in the two sakhas are same because of the identity in the designation ‘Udgitha Vidya.’ For, though the things enjoined are different, the identity of designation is possible. For instance, in the case of the daily Agnihotra and the Agnihotra pertaining to the Kundapayin’s sacrifice, though the names are same, the rites are different. So here also. Hence no discordance.</p>
+<p>And because (of the Pranava being mentioned as the object of contemplation) throughout, it is but right (to say that Pranava is the object of contemplation). (III. iii. 9)</p>
+<p>In the Chhandogya it is said “Let a man contemplate the syllable ‘Om’ the Udgitha.” * [* Op. Cit. 1-1-1.] Now, a doubt arises as to whether the contemplation here enjoined refers to Udgitha and Pranava as two distinct objects of contemplation comprehended for facility’s sake in one act of contemplation, or it refers to one of them only.</p>
+<p>(Purvapaksha): - It is true that Pranava and Udgitha are grammatically in the same case, put in apposition to each other and thus referring to one and the same thing; and this is possible when one of them is the substantive and the other an attributive qualifying it. Still, there is nothing to show either that the Pranava is the substantive qualified by the Udgitha, or that the Udgitha is the substantive qualified by the Pranava. The contemplative therefore relates to them as two distinct things comprehended in one act of contemplation.</p>
+<p>Page 200 of 298</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: the contemplation does not relate to the Pranava and the Udgitha as two distinct things comprehended in one single act of contemplation. In the first prapathaka of Chhandogya, the upakrama or the opening words of the section are, “let a man contemplate the syllable ‘Om’ the Udgitha; for, with ‘Om’ * [* This shows that ‘Om’ is the thing to be contemplated upon.] people begin to sing the Udgitha.”† [† Op. Cit. 1-1-10.] As in the opening words, so, even in the sequel, the Pranava is pointed to as the object of worship here intended; “Such indeed is the full account of this very syllable.” Thus the Pranava is here the substantive qualified by Udgitha, ‡ [‡ This is to say that Pranava which occurs in the Udgitha song should be contemplated here.] and it is therefore right to hold that the Upasana refers to Pranava alone. Accordingly, Pranava alone is the object of contemplation here enjoined. Owing to identity in all respects, these (should be understood) elsewhere.</p>
+<p>(III. iii. 10)</p>
+<p>“He who knows the oldest and the best becomes himself the oldest and the best. Prana (breath) indeed is the oldest and the best:”* [* Chha.Up. 5-1-1. and Bri. Up. 8-1-1.] in these words do the Chhandogas and the Vajins, when enjoining the contemplation of Prana, speak of Prana as the oldest and so on, as also the Kaushitakins. By all the three, the seniority of Prana has been explained in one way, namely, on the ground that the stay of speech and all other sense-organs as well as their functions depend entirely on Prana. That Prana partakes of the richness of the sense-organ of speech and so on is declared in the Chhandogya and Brihadaranyaka in the following words:</p>
+<p>“Then the tongue said to him: ‘If I am the richest, thou art the richest’ The eye said to him: ‘If I am the firm rest, thou art the firm rest.’ The ear said to him ‘If I am success, thou art success.’ The mind said to him: ‘If I am the home, thou art the home.” † [†</p>
+<p>Chha. Up. 5-1-13.]</p>
+<p>Now, a doubt arises as to whether the Kaushitakins should or should not include in their contemplation attributes such as richness and so on which are not taught in their Upanishad.</p>
+<p>(Purvapaksha): - Those attributes should not be included, in as much as such attributes alone as are spoken of in the Kaushitaki-Upanishad are emphatically prescribed for contemplation, in the words “He who contemplates thus,” etc. ‡ [‡ Op. Cit. 4-20.]</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: Though not mentioned in their Upanishad, richness and other attributes should be included by the Kaushitakins in their contemplation of Prana; for, by the word ‘thus’ even those attributes which are not mentioned in their Upanishad are referred to as well as those mentioned therein; and Prana, - of which all these attributes are predicated – being one and the same, all its attributes are naturally present in the mind. Just as Devadatta who was once seen to teach the Vedas in the city of</p>
+<p>Page 201 of 298 Madhura is recognised as a teacher of the Vedas when afterwards seen in the city of Mahismati though here he does not actually teach the Vedas, so also, Prana, described in the Chhandogya and other Upanishads as rich and so on, comes up again elsewhere to the mind as possessed of the same attributes though not there described as possessed of those attributes. Therefore, as they are referred to by the word ‘thus’, richness and other attributes should be included by the Kaushitakins in their contemplation of Prana. Bliss and other (attributes should be gathered together, owing to the identity) of the main thing. (III. iii. 11)</p>
+<p>“Owing to identity”: these words should be understood here. In treating of the contemplation of the Supreme, bliss and other attributes are spoken of in connection with Brahman, - ‘the main thing,’ the chief object of contemplation, - in the following passages:</p>
+<p>“Real, consciousness, infinite is Brahman.” * [* Taitt. Up. 2-1.]</p>
+<p>“Bliss is Brahman.” † [† Ibid. 3-6.]</p>
+<p>“Right, real, the supreme Brahman, is Purusha, dark and brown.” ‡ [‡ Mahana. 12.]</p>
+<p>“Brahman whose body is akasa, whose nature is true, whose delight is life, whose manas is bliss, who is replete with peace, who is immortal.” § [§ Tai. Up. 1-6.]</p>
+<p>A doubt arises as to whether it is necessary or not necessary to think of all of them in all contemplations of the Supreme.</p>
+<p>(Purvapaksha): - It is not necessary to gather them all together in all cases; for, Brahman is one, and if many different attributes are predicated of Him, He becomes many different attributes making different substantives. – Or thus: It is not necessary to gather all attributes together because the contemplation of the Supreme as taught in one Upanishad is perfect in itself on embracing the attributes mentioned therein.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: Brahman, the object of contemplation, and of whom these attributes are predicated, is one and the same, and therefore bliss and other attributes should be gathered together in thought in all contemplations of the Supreme, wherever taught. Black, white, red; broken-horned and fullhearted: it is only such sets of opposite attributes as these that make the substantive different; but not such sets of attributes as ‘black, sweet-smelling, big lily.’ Therefore the several attributes of Brahman being not opposed to one another, they do not make Him different. Accordingly, owing to the identity of Brahman, of whom these attributes are predicated in all the several Upanishads, bliss and other attributes occurring here and there should all be brought together.</p>
+<p>Page 202 of 298 No room for such (attributes) as joy-headedness; for, increase and decrease result from differentiation. (III. iii. 12)</p>
+<p>“Joy, verily, is His head”, * [* Ibid. 2-5.] in such passages as these, joy-headedness and the like are spoken of as these, joy-headedness and the like are spoken of as the attributes of Brahman. A doubt arises as to whether even these should be included in the contemplation of the Supreme, like bliss and other attributes.</p>
+<p>(Purvapaksha): - What objection is there to including these also, along with the attributes such as “of unfailing will?”</p>
+<p>(Siddhanta): - We reply as follows: Joy-headedness and the like should not be gathered together in the contemplation of the Supreme; for, they cannot be regarded as attributes of Brahman, in the same way as we can regard the attribute, “of unfailing will.” To class them among the attributes of Brahman is to regard Him as composed of parts; and this will subject Him to increase and decrease. If joy-headedness and the like be the inherent attributes of Brahman, He will be differentiated. These attributes cannot therefore be taken into account in connection with the contemplation of the Supreme.</p>
+<p>There is no such objection in the case of omniscience and the like attributes, in as much as they are inherent in the very nature of Brahman. So, the Sutrakara says: But the others (should be gathered together in thought), because of the similarity in the nature of things. (III. iii. 13)</p>
+<p>The others, - namely, omniscience, ever-contentedness and so on – are inherent in the very nature of Brahman. As such, they are all similar (to bliss and the like) in their nature and should therefore be brought together; whereas joy-headedness and the like are not inherent in the nature of Brahman and cannot therefore be included in the contemplation of the Supreme. (The annamaya and others need not be contemplated) because of the absence of use in the devout contemplation. (III. iii. 14)</p>
+<p>Now, a doubt arises as to whether it is absolutely necessary or not necessary to contemplate the annamaya (physical) and other Atmans also, in the same way that we should contemplate the Anandamaya or Blissful Atman above referred to.</p>
+<p>(Purvapaksha): - Their contemplation is absolutely necessary, because it is impossible to contemplate the Innermost Anandamaya or Blissful Atman as the Innermost Being dwelling in the annamaya and other Atmans, without contemplating at the same time the annamaya and other Atmans themselves.</p>
+<p>Page 203 of 298</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: The contemplation of the annamaya and the like is not quite necessary, because it is of no use. The purpose of their exposition is only to show clearly the nature of Brahman, the Blissful (anandamaya). Accordingly it is necessary to reflect upon the annamaya and the like only till Brahman is reached. Their contemplation is therefore not absolutely necessary.</p>
+<p>And because of the word Atman. (III. iii. 15)</p>
+<p>“Having united with the annamaya-Atman.” * [* Tai. Up. 2-8.] etc. In this and the subsequent passages the word ‘Atman’ is used along with each; and this shows that ‘annamaya’ and other words denote the intelligences functioning in the physical body and so on. Since all intelligences other than Brahman are excluded as unworthy of contemplation by the seekers of liberation, they should not form objects of contemplation at the time of Meditation (of the Supreme). Accordingly the Atharvasiras says, “Siva the Beneficent alone should be meditated upon, abandoning all the rest.” This passage declares that none other than Siva should be meditated upon by the seekers of liberation. Therefore it is not necessary to contemplate the annamaya and others.</p>
+<p>Atman is referred to, as in the other case, (as shown) by the sequel.</p>
+<p>(III. iii. 16)</p>
+<p>Here, the passage, “Yet another inner Atman is the blissful,” † [† Ibid. 2-5.] refers to the Atman, the Supreme Soul (Atman), not to the Pratyagatman or the individual soul, just as the word ‘Atman’ refers to the Supreme Soul in the passage “From Atman is the ether born.” ‡ [‡ Ibid. 2-1.] This is proved by the sequel, “Having united with the Blissful Soul (Atman).” * [* Ibid. 3-10.] Therefore the contemplation of the Blissful Soul is the paramount one, being the contemplation of Brahman Himself.</p>
+<p>If it be urged that because of the constant presence (of Atman the annamaya, etc., also should be contemplated), we reply that we still hold to our view because of the special stress. (III. iii. 17)</p>
+<p>(Objection): - Since the word ‘Atman’ is used even along with annamaya and so on, there is nothing wrong in contemplating them also as the Paramatman, as the Supreme Soul.</p>
+<p>(Answer): - No; for, from the words “yet another inner Atman is the Blissful,” we understand that the Blissful, - the Paramatman, Siva, - is distinct from the annamaya and so on; and the passage “Siva, the Beneficent, alone should be meditated upon, abandoning all else,” † [† Atharvasikha-Up.] emphatically declares that Siva alone should be contemplated, all others being abandoned. By the word ‘Siva’ here is denoted the Supreme Brahman as devoid of all taints, as the repository of all beneficent qualities. Indeed, mukti, the attainment of equality with Brahman, accrues from a continuous contemplation of Him who is Divers-eyed (Virupaksha) and Dark-brown (Krishnapingala) So that, since...fruit corresponds to worship, the contemplation of beings other than Siva, and who are therefore not beneficent, cannot lead to the state of Siva. Therefore, the Blissful Siva alone should be meditated upon.</p>
+<p>Page 204 of 298 The new one (is intended) here, because that alone is said to be the act enjoined. (III. iii. 18)</p>
+<p>“He who knows the first and the best”: ‡ [‡ Bri. Up. 6-1-4...14] the section beginning with these words teaches later on, - in answer to the Prana’s question “what shall be dress for me?” – that water is the dress for the Prana and then proceeds to say: “therefore the Srotriyas who know this, rinse the mouth with water when they are going to eat, and rinse the mouth with water after they have eaten, thinking thereby they make the breath dressed (with water).” – What is the thing enjoined here? – Is it the rinsing of the mouth with water as well as the contemplation of Prana (breath) as dressed with water? Or is it only the latter?</p>
+<p>(Purvapaksha): - Both are enjoined here, as there is nothing to show that the one or the other alone is meant.</p>
+<p>(Siddhanta): - Since the rinsing of the mouth with water is a thing already known to us through current practice based on Smriti, it is only the meditation of Prana as dressed with water that is enjoined here, since it is the thing which we have not as yet known and which we learn here for the first time. What is not known to us otherwise has alone to be learnt from the Sruti. Where the now thing is not expressly enjoined and the Sruti takes the form of anuvada, a restatement of what is already known, we should understand an injunction with references to it. Therefore, we should understand that the meditation of Prana as dressed with water is alone enjoined here, as a thing not known to us before.</p>
+<p>(The Vidya is one and the same) as (some of the attributes mentioned in both) are identical, as also because of the absence of any distribution (in others). (III. iii. 19)</p>
+<p>In the Agnirahasya and the Brihadaranyaka the Sandilya-Vidya is taught. In the one it is taught as follows:</p>
+<p>“Let a man contemplate Atman, formed of thought, embodied in life, luminous in form, of unfailing will, and of the nature of other (akasa).” * [* Madhyandinasakha.]</p>
+<p>In the other it is taught as follows:</p>
+<p>“That Person (Purusha) formed of thought, being light indeed, is within the heart, like a grain of rice or barley; He is independent, the ruler of all, the lord of all, - He rules all this, whatsoever exists.” † [† Bri. Up. 5-6.]</p>
+<p>A doubt arises as to whether two different Vidyas are taught in the two places, or one and the same Vidya is taught in both.</p>
+<p>Page 205 of 298</p>
+<p>(Purvapaksha): - In the one place the Purusha, the object of contemplation, is great, being ‘of the nature of ether (akasa)’; whereas in the other He is small ‘like a grain of rice or barley.’ In the one, again, He is said to be ‘of unfailing will,’ whereas in the other He is said to be ‘independent’ and so on. Thus the attributes being different, the Vidyas taught in the two places are different.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: In both alike, the Purusha is described as manomaya (formed of thought) and so on; and so far the attributes described in both are identical. As to His being described to be of the nature of ether (akasa), it may be explained as intended to show that He is pure like akasa, or to praise Him by way of showing how glorious He is. The attribute of independence and the like cannot be in any way distinguished from the attribute expressed in the words, “of unfailing will,” and are therefore identical. Hence the identity of Vidya.</p>
+<p>So also elsewhere, because of (His) relation (to both alike). (III. iii. 20)</p>
+<p>In the Brihadaranyaka, in the section beginning with the words “That Person who is in the orb there and He who is in the right eye here,” the Sruti declares that the true Brahman embodied in the Vyahritis – the utterances (such as Bhuh, Bhuvah, Suvah), - should be contemplated as dwelling in the solar orb and in the eye; then the Sruti assigns, in the words “His secret name is Ahah” a secret name to him as dwelling in the cosmos as a whole, and assigns in the words “His secret name is Aham” another secret name to Him as dwelling in the individual organism.</p>
+<p>A doubt arises as to whether both the names should or should not be thought of in each case.</p>
+<p>(Purvapaksha): - The object of worship being the same in both, namely Brahman, one and the same vidya is taught in both. Therefore, in each case both the names should be thought of.</p>
+<p>(Siddhanta): - The Sutrakara says as follows:</p>
+<p>Or, not so, because there is a distinction. (III. iii. 21)</p>
+<p>Here there is no identity in the Vidya, because the object of worship is in each case different, as related to such different seats as the sun and the eye. Therefore each name is appropriate in its own place.</p>
+<p>And (the sruti) reveals (identity) (III. iii. 22)</p>
+<p>The Mandala-Vidya or the contemplation of the orb is taught in the Chhandogya and the Brihadaranyaka. Is the Vidya identical or different?</p>
+<p>Page 206 of 298</p>
+<p>(Purvapaksha): - The Chhandogya teaches as follows: -</p>
+<p>“Now, that golden Person who is seen within the sun, with golden “beard and golden hair, golden altogether to the very tips of His nails,” and so on.</p>
+<p>In the other, having – in the words “He that golden Person who dwells in the sun within,” – spoken of the golden Person dwelling in that person who dwells within the orb which is made up of the three Vedas, the sruti concludes as follows: -</p>
+<p>“All is Rudra...Homage to the Golden-armed, to the Golden Lord, to the Lord of</p>
+<p>Ambika, to the Lord of Uma; homage to Him again and again.” † [† Mahana. 13...18.]</p>
+<p>Thus the Taittiriyaka speaks of the Person as golden-armed, and the Lord of Uma. Now, since in the one He is described as golden in all parts of the body and in the other as golden only in the arms, there is a difference in the form. Again, in the one He is described as the All, while in the other He is described as the Lord of all worlds, and thus there is a difference in the attributes. Hence no identity in the vidya.</p>
+<p>(Siddhanta): - The Vidya is not different. Identity of His place as dwelling ‘within the sun’‡ [‡ Chha. Up. 1-6-6.] points to identity in the vidya. As the Taittiriya-Upanishad§ [§ Maha. 13.] speaks of the Person as golden in the opening words of the section, the description in the sequel that He is golden-armed is only a synecdoche, and therefore even in the concluding passage the sruti means that He is golden in all parts of the body. We have shown that Though He is the Lord of the world, it is right that He is one with the world, because of His having entered into it. Therefore as one and the same entity is referred to in both the places, such attributes as being the Lord of Uma and so on should all be included in the contemplation in each case.</p>
+<p>And hence too, the accomplishment and the pervasion of heaven.</p>
+<p>(III. iii. 23)</p>
+<p>The Ranayaniyas in their khilas or supplementary texts read as follows:</p>
+<p>“Brahman accomplished mighty deeds of valour; Brahman, the Supreme, in the beginning, permeated heaven; even before the souls did Brahman exist; with that</p>
+<p>Brahman, who is there fit to complete?” * [* Taitt. Bra. 2-4-7.]</p>
+<p>The acts known to all people, - namely, the act of burning the three worlds, the act of swallowing the deadly poison, and so on, - unsurpassed by any, and very hard for others to achieve, have been achieved by the Supreme Brahman in the form of Sri-kantha, - that Brahman who is Superior to Hari, Hara, and Hiranyagarbha and so on, and who lay pervading the abode of Supreme Heaven even prior to their creation. The question is, is it necessary or not necessary to think of this accomplishment of mighty deeds of valour and this pervasion over heaven, in all our contemplations of the Supreme Being?</p>
+<p>Page 207 of 298</p>
+<p>(Purvapaksha): - Because these are, like others, attributes of Brahman, and because these are not spoken of with reference to any particular injunction, they should be thought of in all our contemplation of the Supreme.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: The permeation of the Divine Being through the supreme heaven should not be thought of in all our contemplations. By the very nature of the thing, it should be thought of only when we contemplate Brahman in abodes other than the small ones. “The Devas verily went to the region of Svarga, and they asked Rudra who He was:” * [* Atharvasiras.] here the Sruti speaks of the Supreme Abode, which is Superior even to the abodes of Brahman and others, and which, as the seat of unsurpassed bliss, is called Svarga. Therefore, the permeation through heaven should be thought of in contemplating Brahman in abodes other than small ones, i.e., in contemplating the Vaisvanara and the like. As associated with it, even the accomplishment of mighty deeds of valour should be thought of in those cases only. And so too in the Purusha-vidya, because of the absence of mention of others. (III. iii. 24)</p>
+<p>Purusha-Vidya is taught in the Chhandogya and the Taittiriyaka Upanishads. “Purusha (man), verily, is sacrifice. The twenty-four years of his life is the pratas-savana or morning sacrifice,” * [* Chha. Up. 3-16.] and so on: in these words the Purusha-Vidya is taught in the one; and in the other it is taught in the following words: “He who thus knows, - his self is the sacrificer in the sacrifice, his faith is the wife, his body is the fuel, his breast is the altar.” † [† Mahana. 52.] A doubt arises as to whether the Vidyas taught in the two Upanishads are identical or different.</p>
+<p>(Purvapaksha): - Because the Vidyas in both Upanishads alike are named Purusha- Vidya, and because the different members of the sacrifices are imagined alike in both, the Vidyas are identical.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: The Purusha-Vidyas taught in the two places are different; for, the members of the sacrifice declared in the Taittiriyaka – namely, the sacrificer, his wife, etc., - as also the three savannas are not mentioned in the Chhandogya, whereas in the latter the three savannas are represented in quite a different way. In the Taittiriyaka the three savannas are represented in the following manner: “What we call evening, morning and noon are the savannas;” while in the Chhandogya man’s life-period is divided into three parts and these parts are represented as the savannas. In the Taittiriya, moreover, no specific fruit is declared. “For the Light of Brahman, one should utter ‘Om’ and contemplate Atman;” ‡ [‡ Ibid. 51.] in these words Brahma-Vidya has been taught, and the fruit thereof has been declared in the words “He attains Brahman’s greatness;” and then is taught Purusha-Vidya in the words “He who thus knows, - his self is the sacrificer in the sacrifice.” Thus the Purusha-Vidya is only an appendage of Brahma-Vidya, the subject of discourse, and its fruit is therefore the attainment</p>
+<p>Page 208 of 298 of Brahman. In the Chhandogya, the fruit of the Purusha-Vidya is declared in the words “He lives sixteen hundred years, indeed.” * [* Chha. 3-16-6.] Therefore, owing to a different in the fruit and in the representation of the members of the sacrifice, the Vidyas are not identical. Because the act of piercing and other things are different. (III. iii. 25)</p>
+<p>At the commencement of the Taittiriya-Upanishad occur the following Mantras:</p>
+<p>“May Mitra be propitious to us, and may Varuna be propitious.” † [† Tai. Up. 1-1.]</p>
+<p>“May He protect us both.” ‡ [‡ Ibid. 2-1.]</p>
+<p>A doubt arises as to whether these Mantras form part of the Vidya or not.</p>
+<p>(Purvapaksha): - Owing to their proximity to the Vidyas, they form part of these Vidyas.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: just as the mantra which is read at the beginning of the Upanishad of the Atharvanikas forms part of the abhichara or magical rite intended to bring about death of the enemy because the mantra speaks of the piercing of the heart etc., - or just as the rites of Mahavrata and Pravargya treated of at the commencement of the Upanishads of the Aitareyins and the Vajasaneyins are, in virtue of express injunctions, parts of sacrificial rites, so, these two mantras form mere appendages of the act of reciting the Veda as shown by the words. “The true shall I utter” “Efficient may our study prove.” They are not parts of the Vidyas, because they are intended for a different purpose. Mere proximity (sannidhi) is invalid when compared with sruti (direct declaration), ling (indicative mark), and Vakya (context). But where the getting rid of (good and evil) is mentioned. (we should understand the obtaining of good and evil by others) because the declaration of the former is subservient to the latter as in the case of the</p>
+<p>Kusas the metres, the praises and the singing. It has been explained</p>
+<p>(already) (III. iii. 26)</p>
+<p>In one section (Sakha) of the Veda, the sage who attains Brahman is said to be released from merit and demerit. In another section (Sakha) of the Veda it is declared that, of the merit and demerit from which he has been thus released, the former enters into the friends and the latter into the enemies. In a third section (Sakha) again, both the release from them and the places of their entrance are spoken of. All this is no doubt meant for contemplation. Here a doubt arises as to whether in all places both the release and the places of entrance should be contemplated or only one of them at one’s option.</p>
+<p>Page 209 of 298</p>
+<p>(Purvapaksha): - What is the prima facie view that suggest itself to us? – In the Satyayayanaka, it is said that “His sons comes by his property, his friends come by his merit, and his enemies come by his sins.” The Tandins say, “shaking off all evil, as a horse shakes his hairs, and as the moon frees herself from the mouth of Rahu” * [* Chha. Up. 8-13.] The Atharvana-upanishad says, “then he is wise, and shaking off good and evil he reaches the highest oneness free from passions.” † [† Mund. Up. 3-1-3.] Here, in the sruti which declares release from merit and demerit, we should not understand as declared the places into which the merit and the demerit enter, for the mere reason that the sruti which speaks of the release does not expressly speak of the matter.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: When the release alone is declared, or when the places of entrance alone are mentioned, it stands to reason that we should understand both as declared in conjunction, not one of them alone. The passage which speaks of the entrance is supplementary which speaks of the entrance is supplementary to that which speaks of the release, and should therefore form an appendage to it; for, as declaring where the abandoned merit and demerit enter the former passage necessarily presupposes the latter.</p>
+<p>(Objection): - How can a passage which occurs in one section of the Veda be an appendage to that which occurs in another section?</p>
+<p>(Answer): - Just as the passage “you Kusas, the children of the Udumbara-free”, is supplemented by the passage which occurs elsewhere and which serves to particularise the Kusas; or just as the passage “by the metres of the Devas and the Asuras” is supplemented by the passage, “the metres of the Devas should come first,” which occurs elsewhere; or just as the passage “he should offer the stotra of the shodasin-rite” is supplemented by the passage “he should offer the stotra of the shodasin-rite when the sun has half risen;” * [* Taitt. Sam. 6- 6-11.] or just as the passage “the ritviks should sing” is supplemented by the passage “the Adhvaryu priest should not sing,” † [† Ibid. 6-3-1.] which excludes some of the ritviks from the operation of the injunction, - so also, when it is possible to make out the passage speaking of the entrance as one serving to supplement the passage which speaks of release from merit and demerit, it is not reasonable to say that one or the other of them should alone be contemplated.</p>
+<p>It has been said in the first or ritualistic section of the Mimamsa as follows: “It should on the contrary form a supplement to the other statement, since the adoption of one alone is unreasonable.” Here in the present case the passage speaking of the entrance serves to praise or magnify what is stated in the other.</p>
+<p>(Objection): - How can one supplementary passage (arthavada) presuppose another supplementary passage occurring in quite a different context?</p>
+<p>(Answer): - This does not detract from the validity of our contention. For, we find that the supplementary passage, “The twenty-first from here is the sun we see,” which is intended to praise the contemplation of Saman, presupposes another supplementary passage, which</p>
+<p>Page 210 of 298 occurs in the sattra section of the Taittiriya-samhita and which serves to determine how the sun is the twenty-first. This latter passage reads as follows:</p>
+<p>“Twelve are the months, five the seasons, three the worlds we see, and the twenty-first is the sun we see before us.” ‡ [‡ Taitt.Sam 5-1-10.]</p>
+<p>In these words it has been there determined how the sun constitutes the twenty-first in number. Therefore, though an arthavada, the passage speaking of the merit and the demerit of the sage entering into his friends and enemies respectively should be understood as declared. Moreover, both the release and the entrance are mentioned in one passage in the Kaushitaki- Upanishad in the following words:</p>
+<p>“And there he shakes off his good and evil deeds. His beloved relatives obtain the good, his un-beloved relatives the evil he has done.” § [§ Kaushi. 1-4.]</p>
+<p>Hence the conjunctions of the two. (It should be thought of) at the time of departure, because of the absence of anything to be reached. So, indeed, others declare. (III. iii. 27)</p>
+<p>A doubt arises as to whether the release from good and bad deeds should be thought of as taking place at the time of separation from the body or on the path to Brahman.</p>
+<p>(Purvapaksha): - In one place, the release from good and bad deeds is said to take place at the time of departure from the body, in the following words:</p>
+<p>“Shaking off all evil as a horse shakes off his hairs...and then shaking off his body...”</p>
+<p>* [* Chha. 9-13.]</p>
+<p>In another place it is said to take place on the path:</p>
+<p>“He comes to the river Viraja, and crosses it by the mind alone, and there shakes off his good and evil deeds.” † [† Kaushi. 1-4.]</p>
+<p>Though thus there are two passages speaking of the matter in two different ways, the release should be regarded as taking place only at the time of departure from the body, in as much as there exists no enjoyment of pleasure or pain to be brought about by karma at a subsequent period, the attainment of Brahman alone having yet to be achieved. So, indeed, do others declare:</p>
+<p>“For him there is only delay so long as he is not delivered. Then he will be perfect.” ‡</p>
+<p>[‡ Chha. 14-2.]</p>
+<p>Accordingly, soon after departure from the body, Brahman is attained.</p>
+<p>Page 211 of 298</p>
+<p>(It may be interpreted) according to our will, because there is no contradiction to both. (III. iii. 28)</p>
+<p>The Sruti speaks of the release from good and bad deeds as taking place at the time of departure from the body; and it speaks of the attainment of Brahman as taking place after the release. In order that these two srutis may not be contradicted, we should understand the passage, “there he shakes off his good and evil deeds,” according to the meaning, as suited to the context. That is to say, we should construe the passage as occurring prior to the passage “having reached this path of gods.” § [§ Kaushi. 1-3.] || (The journey on the path of gods is still) justifiable because we find a similar thing (taking place even after the attainment of Brahman), as in ordinary life. (III. iii. 29)</p>
+<p>[|| This sutra is intended to explain how the liberated soul’s journey on the path of Gods is possible if he has been liberated from all Karma at death and therefore freed from body and the senses.]</p>
+<p>Despite the exhaustion of all Karma at the time of departure from the body, the journey on the path is quite justifiable in the case of the worshippers of Brahman. For we do find it said that (even after attaining Brahman) the liberated soul walks about enjoying. It has been said:</p>
+<p>“He becomes an autocrat (svaraj), he walks about at will in all worlds.” *</p>
+<p>[* Chha. 7-25-2.]</p>
+<p>It is like what takes place in ordinary life. In ordinary life, the protégés of kings obtain all things which are beyond the reach of others. † [† That is to say, in virtue of the Brahmavidya and by the Divine Grace all the things mentioned here are possible as the liberated soul is then invested with a spiritual body and with spiritual senses.] Similarly the passage which speaks of the path can also be explained. Though the whole karma has been exhausted at the time of departure from the body, still, in virtue of the Vidya, the linga-sarira or subtle body remains, and therewith the journey on the path and the attendant acts may be effected, since then it is possible to walk about in the places located on the path, to converse with the Moon, and to do the other things spoken of in this connection.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows:</p>
+<p>The passage serves a purpose when the release takes place on both occasions; otherwise, indeed, there is a contradiction. (III. iii. 30)</p>
+<p>The passage of the soul on the path of the Gods (Devayana) serves a purpose only when the exhaustion of Karma is held as taking place on both the occasions, - on the occasions of departing from the body as well as on the occasion of crossing over the river Viraja. Otherwise, i.e, if the whole karma has been exhausted only at the time of departure from the body, the soul would be immediately liberated and the passage on the path of the Gods would serve no purpose at all; and this is inconsistent with the sruti which speaks of the</p>
+<p>Page 212 of 298 passage on the path of Gods as well as with the sruti which, in the words “he unites with the supreme Light and attains to his own true being,” ‡ [‡ Chha. 8-3-4.] declares that the soul attains, to his true nature by way of attaining the illumination of intellect only after attaining to Brahman by the path of Gods. Therefore, though the soul’s wandering in the several places, his conversation with the moon, and his passage on the path of Gods are all possible in virtue of the Vidya or wisdom, just as the subsequent wandering is possible in virtue of the Vidya, still, the samsara, taking the form of intellectual narrowness, and containing till Brahman is attained, cannot be explained as due to the power of Vidya. Wherefore it is necessary to admit the continuance of a part of Karma as forming the root of the samsara. It cannot be maintained that this continuance of the samsara is due – not to Karma, but – to the will of the Paramesvara or Supreme Lord; for we hold that the very will of the Lord constitutes the soul’s Karma. Certainly, according to our theory, there exists no merit or demerit except the will of the Supreme Lord as governed by the doing of acts enjoined or of those prohibited by the sruti.</p>
+<p>(Objection): - If the manifestation of the soul’s true nature in the form of intellectual illuminations should take place after the attainment of Brahman, then the Karma which causes intellectual narrowness should continue till the attainment of Brahman. How can the exhaustion of Karma take place the moment after the crossing of the river Viraja?</p>
+<p>(Answer): - The very act of crossing over the limits of the boundary line of the material universe constitutes the attainment of the abode of the Paramasiva, which is the Paramakasa, the supreme Light; and this is the attainment of Brahman which is spoken of in the words “having united with the Supreme Light.” The river Viraja, connected with the abode of Vishnu, constitutes the boundary line of the material universe. The yogins, who are free from all taint of Karma on entering into the river, pass beyond Vishnu’s abode and enter the spiritual abode of Siva which is full of supreme bliss. Accordingly the sruti says:</p>
+<p>“He reaches the goal of the path, and it is the supreme abode of Vishnu.”</p>
+<p>Hence no incongruity whatever.</p>
+<p>The stay of the office-holders continues as long as the office lasts.</p>
+<p>(III. iii. 31)</p>
+<p>It has been said above that the Upasakas or devotees of Brahman obtain release from good and bad deeds and attain to Brahman. Now a doubt arises as to whether those in office do or do not attain to salvation in addition to their enjoying of the office.</p>
+<p>(Purvapaksha): - It would at first seem that there is no salvation at all to the office-holders such as Vasistha, in as much as the Puranas and other scriptures speak of their birth. Therefore the conclusion is that of the knower of truth, some attain salvation, and others do</p>
+<p>Page 213 of 298</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: The office-holders have to enjoy fruits other than salvation even after the death of their body, till the Karma which has invested them with their respective offices is exhausted. Accordingly, till the termination of the offices, they have to stay there (in the samsara) to enjoy the fruits of the Karma which has invested them with the offices; they cannot till then pass on to the path of Light (archiradimarga). The Prarabdha-karma of even those who have attained knowledge is exhausted only by the enjoyment of its fruits. Thus, those in office attain salvation on the termination of the office, and therefore the knowers of truth invariably attain salvation. No restriction as to any Vidya; and hence no contradiction to the Sruti and the Smriti. (III. iii. 32)</p>
+<p>The Sruti speaks of the path of Light in connection with the Upakosala-Vidya and the like. A doubt arises as to whether the path is restricted to the devotees of that Vidya alone or is open to all devotees (upasakas).</p>
+<p>(Purvapaksha): - In the Chhandogya, the Path of Light is mentioned in connection with the Upakosala-Vidya and the Panchagni-Vidya alone; in the Atharvasiras it is slightly hinted at in connection with the Pasupata. It is not mentioned in connection with the Sandilya-Vidya and the like. The Path of Light must be restricted to those Vidyas, in connection with which it has been mentioned; it cannot be extended to others.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: There is no rule that the path is restricted to those Vidyas with reference to which it has been mentioned. On the contrary it extends to all Upasanas. Then alone will the Sruti and the Smriti be contradicted. In the Panchagni-Vidya the Sruti extends the path to all without exception, in the words “And those who in the forest devote themselves to austerity and penance, they proceed towards Light.” * [* Chha. 5-10-1.] The Smriti also (Bhagavadgita VIII 24) extends the path to all without exception. Therefore the Path of Light is as a rule open to all Upasakas alike.</p>
+<p>Some interpret the Sutra as follows: There is no rule that the Path of Light is trodden by all Upasakas alike. Thus alone can the Sruti and the Smriti be absolved from all contradictions.</p>
+<p>This interpretation also is unobjectionable; for, those who contemplate Nirguna Brahman, Brahman devoid of all attributes have nothing to do with the path.</p>
+<p>Page 214 of 298 The inclusion of (negative) conceptions concerning the Indestructible is necessary, because Brahman is the same and there is (a purpose served); as for instance in the case of the mantra of the upasad. This has been explained (before). (III. iii. 33)</p>
+<p>In the Gargi-Brahmana, while imparting a knowledge of Brahman, certain denials are made in the words “Neither gross, nor line, nor short,” * [* Bri. Up. 3-8-8.] and so on. In the Atharvana also they are found in such passages as the following:</p>
+<p>“That which cannot be seen nor seized, which has no family and no caste,” † and so on. [† Mund. 1-1-6.]</p>
+<p>A doubt arises as to whether, like bliss, etc., these should be comprehended or not in contemplation Brahman.</p>
+<p>(Purvapaksha): - At first sight it would seem that those denials need not be comprehended in all contemplations of the Supreme, in as much as, unlike bliss, etc., they are not attributes.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: It is proper to include in all contemplation of the Supreme the conception of denials relating to the Akshara, the Indestructible, since Brahman, the possessor of the attributes, is the same in all places. It is, indeed, by means of these attributes, and in no other way, that a contemplation of Brahman as distinguished from all else becomes possible. For bliss and other attributes to distinguish Brahman from the pratyagatman, they must be such as are unassociated with any mean qualities. And it is the very nature of attributes to always accompany the main thing of which they are spoken of as attributes. For instance: though the mantra “O Agni, know the Hotri’s deed, and the sacrifice,” which is enjoined in connection with the upasad of the purodasa in the Jamadagnya sacrifice of four nights, - occurring in the Samaveda, has, as such,* [* The rule is that in sacrificial rites the mantras of the Samaveda should be recited aloud while those of the Yajur-Veda should be recited in a whisper.] to be recited aloud, still, in as much as it should follow the main thing, - namely, the upasad be recited in a whisper. This principle has been declared in the former or ritualistic section III. iii. 9.</p>
+<p>From this it does not follow that all attributes will have to be included in the contemplation, as the Sutrakara says: This much (alone should be comprehended), on account of thorough contemplation. (III. iii. 34)</p>
+<p>‘Thorough contemplation’ means the contemplation to which one takes readily. Those attributes alone are to be comprehended everywhere, by which a contemplation of Brahman as distinguished from all else is possible. Accordingly it is necessary to comprehend in the contemplation of Brahman only those negative attributes, namely, “not gross,” etc., which are</p>
+<p>Page 215 of 298 mentioned in connection with the Akshara-Brahman, because they are attributes which serve to distinguish Brahman from all else; but it is not necessary to include also such attributes as “who does all deeds, who has all desire, who has all smells, who has all tastes.” † [† Chha. 3-4- If you hold that in the (passage speaking of Him who is) within (all) (the sruti refers to) one’s own self possessed of the aggregate of the elements, and that otherwise the difference cannot be explained, (we say), no, as in the case of the teaching (of the Sad-Vidya). (III. iii. 35)</p>
+<p>In the Brihadaranyaka Upanishad, Ushasta asks: “Yajnavalkya, tell me the Brahman who is visible, not invisible, the Atman, who is within all.” The answer is given in the following words: “He who breathes in the up-breathing, he is thy Atman and within all. He who breathes in the down-breathing, he is thy Atman, and within all...Everything else is of evil.” ‡ [‡ Bri. Up. 3-4.] Then again Kahola asks “Yajnavalkya, tell me the Brahman who is visible, not invisible, the Atman who is within all.” But the answer is given in the following words: “He who overcomes hunger and thirst, sorrow, passion, old age, and death. When Brahmanas know that Atman...they wander about as mendicants...Everything else is of evil.”* [* Ibid. 3-5.] Here a doubt arises as to whether the two Vidyas are one ore different.</p>
+<p>(Purvapaksha): - Now, Ushasta’s question refers to the pratyagatman or the individual soul united to the aggregate of elements. Otherwise it would be difficult to explain the difference between the entity spoken of in the answer to that question and described as “He who breathes in the up-breathing, he is thy Atman,” and the entity referred to in the answer to the question of Kahola and described as having overcome hunger, etc.</p>
+<p>(Siddhanta): - As against the foregoing supposition the sutrakara states the Siddhanta or final conclusion as follows: You should not say so. This section is like the teaching (of the Sadvidya): † [† Chha. 6] “That Atman who is within all;” in these words the question was asked in both cases alike; and therefore in both cases, the Paramesvara Himself is the entity referred to in the question. And He alone can be the entity who is absolutely the cause of up-breathing, etc., and who has absolutely overcome hunger, etc., as stated in the answers to the questions. As in the case of the teaching of the Sad-Vidya, contemplation of Brahman as Existence, the repetition of question and answer refers to one and the same subject. A difference in the questioner and in the form does not produce a change in the Vidya. Accordingly the sutrakara says: An exchange (should take place); for (they both) qualify (Brahman), as in the other case. (III. iii. 36)</p>
+<p>Once the identity of the subject has been established, a mutual exchange of ideas should be affected between the two questioners. That is to say, Ushasta also hold contemplate Brahman as one who has overcome hunger, etc., while Kahola also should contemplate Him</p>
+<p>Page 216 of 298 as the cause of up-breathing, etc. For, the passages occurring in both the sections specify the Paramesvara, as in the other case of Sad-Vidya. Wherefore as one and the same entity is spoken of in the questions and the answers, there is no difference in the Vidya. Repetition is intended to remove doubts, as in the case of “That, thou art.” The same (Deity is spoken of); for ‘real’ etc., (are repeated). (III. iii. 37)</p>
+<p>As to the Sad-Vidya also, which has been cited to illustrate the conclusion arrived at in the preceding adhikarana, there arises doubt as to whether the Vidya is one or different.</p>
+<p>(Purvapaksha): - As a repetition is found in the questioning, and as a difference is found in the answers, at each turn a different Vidya must have been taught.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: There is no difference in the Sad-Vidya. The same Mighty, Deity, referred to in the words “This Devata,” etc., * [* Chha. 6-3-2.] occurs in every question and in every answer. “That is real, That the Atman, That thou art;” in these words, again and again, reality and other attributes are found repeated. Therefore, the Entity being one and the same, the Vidya is one and the same. (The attributes such as the possession of unfailing) desires should be comprehended in the several cases, because of the abode, etc., (being the same). (III. iii. 38)</p>
+<p>The Dahara Vidya, - contemplation of the Divine in the heart – is taught in the Chhandogya, in the Taittiriyaka, in the Brihadaranyaka, and in the Kaivalya Upanishads. Are they all one and the same, or are they different?</p>
+<p>(Purvapaksha): - In the Chhandogya, the eight chief attributes, including sinlessness, of the Being dwelling in the small lotus of the heart, and spoken of as Dahara-akasa, are declared in the passage which begins with the following words:</p>
+<p>“There is this city of Brahman (in the body) and in it the palace, the small lotus (of the heart), and in it that small ether.” † [† Op. Cit. 8-1-1.]</p>
+<p>In the Taittiriyaka the attributes of the Divine Being dwelling in the small lotus of the heart – as the One designated by the word ‘Sound (Nada)’ which is the root of the Pranava, as the One denoted by the term the “Mighty Lord (Mahesvara), as the One who is dark-brown, as the One who has divers eyes – are declared in the passage “small, sinless,”‡ [‡ Maha. 10.] etc. In the Brihadaranyaka Upanishad are mentioned the attributes such as lordship, in the<sup id="fnref:p217-1"><a class="footnote-ref" href="#fn:p217-1">1</a></sup></p>
+<p>In the Kaivalya-Upanishad the attributes of the Supreme Being dwelling in the heart-lotus – as the three-eyed, as the dark-necked, as consciousness and bliss, as having Uma for His mate, and so on – are declared in the following passage:</p>
+<p>“Regarding the heart-lotus unstained and quite pure, and in its centre contemplation</p>
+<p>Him who is ... all-pervading; who is intelligence and bliss, the formless, the wonderful; Him whose help-mate is Uma; who is the supreme Lord, mighty, three-eyed, dark-necked, serene.”</p>
+<p>Now, since dark-neckedness and the like are the attributes of the body and since reality, etc., are the attributes of the body and since reality, etc., are the attributes of Atman, they are two opposed sets of attributes and caused therefore be included in one contemplation. Therefore they are different Vidyas.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: Because the same abode of the heart-lotus is mentioned in the several places, the vidya is one and the same. Therefore the attributes – such as “whose desires are true” – should be comprehended in all cases. Sinlessness and other attributes mentioned in the Chhandogya, lordship and other attributes mentioned in the Brihadaranyaka, the attributes of being designated by the Pranava and other attributes mentioned in the Taittiriyaka, the attributes of being consciousness and bliss is essence and other attributes mentioned in the Kaivalya-Upanishad, - all these attributes of Brahman should be comprehended in the Dahara-Vidya. The attributes of Brahman, described in the Kaivalya-Upanishad in the words “whose help-mate is Uma,” “one who has three eyes,” are identical in meaning with those of Brahman which are described elsewhere in the words “one who is dark-brown,” and “one who has divers eyes.” Repetition here is calculated to produce a high regard. The same construction should be put upon all attributes which are thus repeated. The Brahman is the being of whom all these attributes are predicated, and as such He alone is the object of worship in all cases, so that the Supreme Brahman should be contemplated in the middle of the small heart-lotus as endued with sinlessness and so on, as the lord of all, as the thing denoted by the syllable ‘one’, as one whose help-mate is Uma, as Three-eyed, as Dark-necked, as Consciousness and Bliss, as Infinite, Immortal, Wonderful. Accordingly this contemplation is the most essential in all contemplations of the Supreme. In the Chhandogya and the Kaivalya-Upanishads, it is said that he who devotes himself to this contemplation is said to attain, as the fruit thereof, to the Supreme Brahman Himself, the subject of all worship, transcending the region of Prakriti or the material universe:</p>
+<p>“Having reached the Highest Light he appears in his true form.” * [* Chha. 8-3-4.]</p>
+<p>“Having reached thus, the sage reaches Him who is the womb of all beings, the</p>
+<p>Witness of all, transcending darkness.’ † [† Kaivalya-Up.]</p>
+<p>Thus, as the attributes of dark-neckedness and the like as well as the attributes of sinlessness and the like are ever present in Brahman, and as each set of attributes presupposes the other, nothing stands in the way of our comprehending them all in one act of contemplation. The denials would be quite out of place if there were no occasion for them.</p>
+<p>Page 218 of 298 On seeing the Supreme Brahman described as possessed of a body having three eyes, one would naturally attribute to Him other attendant attributes of the body, such as sin, old age, death, hunger, thirst, vain desires, vain purposes; and it is to prevent this that the sruti declares that He is devoid of all sin, and so on. Though the Supreme Brahman is endued with a body having three eyes and so on, still, He is free from all sins, free from old age, free from grief, free from hunger, free from thirst, His desires are true, his purposes are true, He is consciousness and Bliss. Hence no incongruity.</p>
+<p>(Objection): - If in the form of Brahman there should exist such parts of the body as would entitle Him to be described in the words “dark-necked,” and so on, as He is described in the words “love is His head,” then He would be subject to growth and decay and would therefore cease to be “dark-necked.”</p>
+<p>(Answer): - The sutrakara says:</p>
+<p>Because of high regard, there is no failure. (III. iii. 39)</p>
+<p>In the preceding sections it has been determined that Brahman has a form described as dark-necked, etc., that He is associated with the Supreme Power (Parama Sakti) designated as Uma, and that He has all the attributes including unfailing will and so on. Now a doubt arises as to whether at any time these attributes cease to exist in the Supreme Brahman, or they never cease.</p>
+<p>(Purvapaksha): - At first sight it would seem that they cease at some time, in as much as they are merely imagined in the Supreme Brahman for the sake of contemplation.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: They never cease to exist in the Supreme Brahman because of the high regard the sruti shows for them by way of repeating in all cases His association with Uma and other attributes. Hence the description of the Supreme Brahman as one of unfailing potentialities. – Where are they repeated with high regard? – We answer, everywhere. Though it has been declared that He is dark-brown and divers-eyed, still, again, to show indeed its high regard for them, the sruti repeats “Whose help-mate is Uma, who is the Supreme Lord, the Master of all, who has three eyes.” * [* Kaivalya-Up.] In the Sruti treating of the contemplation of the Divine Being in the solar orb, He is, again, out of high regard, described as the Lord of Uma, in the words “Homage to the Golden-armed, to the Lord of gold, to the Lord of Ambika, to the Lord of Uma.”† [† Mahana. 18.] Elsewhere, again, that the Isvara is dark-necked, is, for the sake of regard again repeated in the word “whose neck is dark, to the black-throated,”‡ [‡ Tait. Sam. 4-5.] and so on. It is only to inspire high regard that the attributes of unfailing will and the like are repeated again although they have been once mentioned. Wherefore, on account of the high regard for them which the sruti shows by way of repeating them again and again, the attribute of being the Lord of Uma and such other attributes never cease to exist in the Supreme Brahman.</p>
+<p>Page 219 of 298</p>
+<p>In this case of Dharma and Brahman, - the subjects that are unknowable from any other source of knowledge, - those who follow the authority of the sruti should accept whatever that Divine sruti says as to their nature. Otherwise, if we follow that line of reasoning which is opposed to the sruti, it can never be established that Brahman is the material cause of the Universe, and so on. Accordingly, after having declared that Brahman is Existence and Consciousness and the Infinite, in the words “Existence, Consciousness and the Infinite, is Brahman,” § [§ Tait. Up. 2-1.] the sruti itself again declares with reference to Him.</p>
+<p>“The Right, the Real, is the Supreme Brahman, the Person who is dark and brown, whose semen is held above, who has divers eyes....” || [|| Mahana. 12.]</p>
+<p>i.e., the sruti declares Brahman’s conditioned form, that He is three-eyed and that He is associated with Uma, the Supreme Power (Paramasakti). And again, in the words “that is the one bliss of Brahman,” ¶ [¶ Tait. Up. 2-8.] the sruti says that He is possessed of unsurpassed bliss. With reference to Him again, the sruti says</p>
+<p>“Whose body is akasa, whose nature is true, whose delight is life whose manas is bliss, who is replete with peace, who is immortal.” ** [** Tait. UP. 1-6.]</p>
+<p>This means that Brahman shines forth with consciousness, that He delights in Himself, that He exults in the Supreme Bliss which can be experienced by the antah-karana or inner sense alone divorced from all organs of external sensation, that He is untainted with any kind of evil, and that He is free from all bondage from time without a beginning. By describing Him s “freed from all sins”* [* Chha. 8-1-5.] the sruti wards off all evils that may be supposed to pertain to Him, - as they pertain to a Jiva, - owing to His connection with a body described as diverse-eyed and so on. In the words “who is the omniscient, the all-knower,” † [† Mund. 1-1-10.] “He has a Supreme Sakti,” ‡ [‡ Sveta. 6-8.] “To the Lord of all,” § [§ Tait. Sam. 4-5-2.] and the like, the Sruti speaks of His omniscience, His omnipotence, His independence, and so on. Thus the Sruti itself, which stands at the head of all authorities, proclaims everywhere that Brahman is Existence, Consciousness, and Bliss; that He is infinite, omniscient, ever-satisfied, independent, that His manifestation has had no beginning, that He is possessed of infinite and undecaying powers; that He delights in Himself, that His bliss is enjoyed by the inner consciousness alone, that He is tranquil, immortal, dark-necked, diverse-eyed, associated with Uma; that the Supreme Brahman is the soul of all, and the means of Salvation. Who can stand in the way of the Sruti? Wherefore the essential attributes described above never cease to exist in the Supreme Brahman.</p>
+<p>Page 220 of 298 (The said Brahman is attained by the liberated) since the latter is said to attain freedom because of the (self-realisation accruing) on the attainment of Brahman. (III. iii. 40)</p>
+<p>Now a doubt arises as to whether it is the Brahman described in the last section that is attained by the liberated soul, or something else.</p>
+<p>(Purvapaksha): - One thing suggests itself to us at first. – The Sruti declares the unconditioned Brahman in the passages such as the following:</p>
+<p>“Who is without parts, without actions, tranquil, without fault, without taint.” * [*</p>
+<p>Sveta. 6-12.]</p>
+<p>“He who knows Brahman becomes Brahman Himself.” † [† Mund. 3-2-9.]</p>
+<p>In these words, the Sruti says that liberation consists in the liberated soul attaining to Brahman’s state. Wherefore it is the unconditioned Brahman, not anything else, that is attained by the liberated.</p>
+<p>(Conclusion): - As against the foregoing we hold as follows. It is the state of the Conditioned Brahman that is attained by the liberated soul. For, the Sruti declares that the liberated soul secures his relatives at will and attains equality with the Supreme Brahman – as declared in the passages of the Sruti and the Smriti, such as “he moves about there eating, playing, and rejoicing, be it with women, carriages or relatives;” (1) “he attains prefect equality;”[(1) Chha. 8-12-3.] (2) “the liberated soul shall become equal to Siva – only as a result of his attaining to his own true state on attaining to the Supreme Brahman, “on uniting with the Supreme Light” [(2) Mund. 3-1-3.] (3) as the Sruti says, - the Divers-eyed, contemplated within the small heart-lotus. Wherefore the form of the Supreme Brahman described above as Dark-necked is the very form to which the liberated soul attains; it does not pertain to samsara, to the mundane existence, since that form is said to be free from all conditions of mundane existence in the words “Who is freed from all Sins.” [(3) Chha. 8-3-4.] (4) The highest wisdom, therefore, concerning the Supreme is one that comprehends Him as possessed of attributes. When the Sruti describes Brahman as one “who is without parts, who is without actions,” it is only the evil attributes that are denied, but not the auspicious qualities. To explain. The words “Who is without parts, who is without actions” and “The Lord of Nature and Souls, the Ruler of Gunas” [(4) Ibid. 8-1-5.] (5) describe Brahman both as unconditioned and conditioned, as Nirguna and Saguna; but from the passages – such as “Who is the omniscient, the all-knower’, “Who is freed from all sins” – which speak of the specific nature of Brahman, we understand that the Sruti speaking of Brahman as devoid of qualities, means only absence of evil qualities, and that of the Sruti speaking of Brahman as possessed of qualities refers to the auspicious qualities that He possesses. [(5) Sveta. 6-16.]</p>
+<p>Moreover, there is a passage in the scripture itself which teaches that the Saguna is attained as the result of liberation.</p>
+<p>Page 221 of 298</p>
+<p>“He attains all pleasures with Brahman the Wise.” * [* Taitt-Up. 2-1.]</p>
+<p>That is to say, the liberated soul attains all pleasures with the omniscient Brahman. The word ‘with’ shows that the enjoyment of bliss is coeval with Brahman’s. Wherefore the fruit attained by the liberated soul is none other than the Saguna Brahman.</p>
+<p>No absolute necessity for the observance of directions about such contemplations, because so we find. As a separate fruit indeed is non-obstruction (declared). (III. iii. 41)</p>
+<p>A doubt arises as to whether the directions concerning the contemplations taught in connection with the Udgitha and such other angas or constituent parts of sacrificial rites should invariably be attended to or not.</p>
+<p>(Purvapaksha): - It would seem that those contemplations should, of necessity, be gone through in performing the sacrificial rites, because such contemplations form part and parcel of those rites. Though they are taught outside the section which treats of the sacrificial rites themselves, still, through other things mentioned in connection with them, they may be connected with those rites. Though, for instance, the direction that the ladle (juhu) should be of parna tree † [† Tait. Sam. 3-5-7.] is given without any specific reference to a sacrificial rite, still, in as much as the ladle is invariably associated with a sacrificial rite, the specific direction that the ladle should be of the parna tree refers to a sacrificial rite. Similarly, from the statements “He that sings aloud thus regarding;” ‡ [‡ Chha. Up. 1-1-8.] “He who chants saman, thus regarding,” § [§ Ibid. 1-7-9.] speaking of the contemplations as associated with the Udgitha, the Saman, etc., which are invariably associated with sacrificial rites, we understand that the contemplations also are connected with sacrificial rites. Therefore, the contemplation of the Udgitha and son are absolutely necessary in the sacrificial rites.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: These contemplations are not absolutely necessary, any more than the milk-pail, etc. To explain: The scripture says, “Let him convey water in the chamasa vessel, - but in the milk-pail (godohana) in the case of one who seeks cattle.” Here the milk-pail is prescribed for conveying water, not in the interests of the sacrificial rite itself, but in the interests of the sacrificer, and the observance of the direction is therefore optional, not absolutely necessary like the act of conveying water. Similarly, the contemplation connected with the sacrificial rites are not prescribed in the interests of the sacrificial rites themselves, in as much as these rites may be performed without the contemplations, as the following passage shows:</p>
+<p>“Both he who knows this (the true meaning of the syllable Om) and he who does not know, perform the same sacrifice.” * [* Chha. Up. 1-1-10.]</p>
+<p>Again, the sruti says:</p>
+<p>Page 222 of 298</p>
+<p>“The sacrifice which a man performs with knowledge, faith, and meditation of the Devata, is more powerful.” † [† Ibid.]</p>
+<p>Here, though the verb – ‘performs’ – is in the present indicative, still we assume that the sruti means an injunction, that he who seeks to make the rite more powerful should observe the directions regarding the contemplations as a means of achieving his object. For a sacrificial rite to become more powerful is to produce its fruit soon without encountering obstruction from other stronger forces in action. Further, these contemplations are said to yield distinct fruits of their own, such as objects of desire and rain; and they cannot therefore be indispensable in the interests of the sacrificial rites themselves. (The Upasanas are different) exactly as in the case of the offerings. This has been explained. (III. iii. 42)</p>
+<p>It has been declared that in all the several upasanas of the Supreme, the one Siva, the Supreme Brahman, should be thought of differently as endued with the different attributes specifically in the several contexts. Now, a doubt arises as to whether this stands to reason or not.</p>
+<p>(Purvapaksha): - It would appear that, notwithstanding a difference in attributes, Brahman, who is possessed of those attributes, is one and the same, and that therefore there can be no change in His upasanas. No change is perceived in the one prince, whether engaged in business, exercise or eating, whether he is seated or engaged in hunting or fighting, though he may put on different ornaments on different occasions, and though he may be seated on the throne or in any other place. So also, notwithstanding the difference in the abodes such as the heart, and not-withstanding the difference in the attributes with which He is endued, Brahman is one, and His upasana must therefore be one alone.</p>
+<p>(Siddhanta): - As against the foregoing, we hold as follows: Though there is no change in the essential nature of the one Siva, the Parabrahman, still, there is a difference corresponding to the difference in the qualifying attributes, the Supreme Being being endued with different attributes in the several upasanas; and the manner of His contemplation therefore differs by contemplating Him as endued with different attributes. In the case of offerings to Indra, different purodasas are offered according to the difference in the attributes, as the sruti says, “To Indra, the king, let the purodasas of eleven dishes be offered; as also to Indra, the over-lord, and to Indra the self-lord.” * [* Tait. Sam. 2-3-6.] Accordingly, the Samkarsha-Kanda says, “The deities are separate because they are separately conceived” † [† Op. Cit. 14-2-15.] So, here, though the Supreme Brahman is one, the upasana differs with the difference in attributes. As to the illustration of the prince who remains one though his dress and seat may change, even there the manner of service rendered by the servants differs with the change of dress and place, though he remains essentially the same all the while.</p>
+<p>Page 223 of 298 (The Supreme Brahman associated with Uma is to be contemplated in all upasanas) because of the predominance of the indicatory marks. That, indeed, is stronger; and it has been explained also. (III. iii. 43)</p>
+<p>It has been established in the foregoing articles that, in all Highest Vidyas (or upasanas), Brahman should be contemplated. The purpose of this adhikarana is to determine specifically the nature of the Brahman to be contemplated. The Taittiriya says:</p>
+<p>“All verily, is Rudra. To that Rudra be this obeisance. Purusha, indeed, is Rudra, the</p>
+<p>Existence, the Splendour. I bow to Him, bow to Him.”</p>
+<p>“All being, the variegated world, that which has been born and is being born in various forms; all this, indeed, is this Rudra; and to that Rudra be this bow.”</p>
+<p>“To excellent Rudra, to the extremely wise, to Him, who rains all blessings, to the</p>
+<p>Adorable, to the Heart, we shall address this happiest word: ‘All this verily is Rudra, and to that Rudra be this homage’”</p>
+<p>“Homage to the Golden-armed, to the Lord of gold, to the Lord of Ambika; to the</p>
+<p>Lord of Uma be this bow, and again this bow.” * [* Mahana. 16-18.]</p>
+<p>Now a doubt arises as to whether the Supreme Brahman, - who is here declared to be one with all and so on, and to the Lord of Uma, - should be contemplated only in the upasana relating to the solar orb with which the present section is concerned, or in all contemplations of the Supreme.</p>
+<p>(Purvapaksha): - At first sight it would appear that such Brahman should be contemplated only in connection with the upasana of the solar orb with which the present section is concerned, in as much as it will not do to do any violence to the main subject of the section.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: This Brahman, the Supreme, associated with Uma should be contemplated as such in all upasanas of the Supreme, owing to the predominance (in this section) of the passages treating of the indicatory marks or attributes mentioned in the several other upasanas of the Supreme. To explain: The passage “All, verily, is Rudra,” evidently refers to the attribute of the Supreme that has to be contemplated in the Sandilya-vidya: “All this is Brahman. Let a man meditate on the (visible world) as beginning, ending, and breathing in that Brahman.” † [† Chha. 3-14- 1.] “Purusha, verily, is Rudra”: these words repeats the characteristic attributes mentioned in the Purusha-Sukta and the Upakosala-vidya. “The existence”: this corresponds to the attribute of Brahman to be contemplated in the Sad-Vidya, “Existence, alone, my dear, this at first was.” ‡ [‡ Ibid. 6-2-1.] The word ‘Mahah (Splendour)” refers to the attribute of Brahman to be contemplated in the Vyahriti-Vidya, which says “’Mahah’: this is Brahman, this the Atman; its limbs are other Devatas.”* [* Tait-Up. 1-5.] “The most beneficent one in the heart:” these</p>
+<p>Page 224 of 298 words refer to the heart, and thus allude to the attributes of Brahman to be contemplated in the Dahara-vidya. “The the Golden-armed:” these words refer to the attribute of golden form to be contemplated in connection with the solar orb. – “The Lord of Uma:” this is to show that Brahman described here should be contemplated in all upasanas of the Supreme. As expelling (Sk. Root dru) the disease (Sk. ruj) of samsara, Siva the Paramatman is called Rudra. Thus from the very words of the passages occurring in the section, it may be determined that Siva, the Parabrahman, the Lord of Uma, should be contemplated in all Vidyas or Upasanas of the Supreme. This agreement in the words if passage should certainly prevail as against the general subject matter of the section (which would go to restrict the attributes to the one particular Vidya with which that section is concerned), as has been shown in the Purvamimamsa III. iii. 14. Hence the conclusion that the Supreme Being, the Lord of Uma, the expeller of the disease of samsara, should be contemplated in all upasanas of the Supreme.</p>
+<p>As an alternative for the preceding, they should form (parts of) the ritualistic sacrifice, because of the section (in which they occur), as in the case of the mental cup. (III. iii. 44)</p>
+<p>In the Agnirahasya-Brahmana it is said,</p>
+<p>“It saw thirty-six thousand shining fire-altars, belonging to itself, made of mind, built of mind.” † [† Satapatha-Brahman, Agnirahasya, 5-3. Many other passages are quoted in the sequel from the same section.]</p>
+<p>Further on the sruti speaks similarly of other fire-altars built of speech, built of breath, built of sight, built of hearing, built of action, built of fire. It man’s life-span extending over one hundred years, there are thirty-six thousand days. Computing the whole function of mind in a day as one fire, there are thirty-six thousand fires. These should be regarded as the Pratyagatman, the Inner Self. So too in the case of fire-altars built of speech, etc., Now a doubt arises as to whether they form part of the sacrifice of knowledge or part of the sacrifice of ritual.</p>
+<p>(Purvapaksha): - These imagined fires – such as those made up of speech, those made up of mind, etc., - enter into the sacrifice of ritual, whereof the fire built of bricks, just spoken of, forms a supplementary part. Accordingly, these fires are only alternatives for the fire built of bricks as in the case of ‘mental cup.’ The explain. The cup offered on the tenth day, called avivakya, of the Soma sacrifice occupying twelve days, - the earth being regarded as the vessel, Prajapati regarded as the Deity, and the ocean being regarded as the substance (soma), - forms part of a ritualistic sacrificed, though it is a mental cup, because the taking up of it, the putting down in its place, the offering of it the taking of the remaining liquid, the invitation to drink it, and the drinking of it can be achieved only in mind: similarly, though mental, these fires form part of the ritualistic sacrifice.</p>
+<p>Page 225 of 298</p>
+<p>And because of the extended application. (III. iii. 45)</p>
+<p>These fires form part of the ritualistic sacrifice, because the particulars connected with the fire built of bricks are extended to them, in the words of the Sruti, “each one of them is commensurate with the one mentioned above.”</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: (They are), indeed, knowledge alone, because of the determination and of the Revelation. (III. iii. 46)</p>
+<p>They are knowledge alone; i.e., they form parts of the sacrifice of knowledge. Though it is known that these are fires formed of knowledge because of their being merely imagined as fires, the Sruti determines the same thing in the words “these, verily, are built only of knowledge”; and this determination shows that they form parts of the sacrifice of knowledge. And the Sruti expressly declares that it is only a sacrifice of knowledge, in the following words:</p>
+<p>“They were built of mind; in these the offering were taken by mind; they praised in mind, and they extolled in mind. Whatever act was done in the sacrifices and whatever act pertained to the sacrifice, all this was done by mind in mental forms, in the mental fires built of minds.”</p>
+<p>Wherefore they are parts of the sacrifice of knowledge. And because of the greater force of the direct declaration, etc., this view cannot be set aside. (III. iii. 47)</p>
+<p>Our view cannot be set aside on the mere authority of the ‘section (prakarana)’, because it is weak when compared with ‘indicatory mark (linga)’, with the ‘wording of the passages (Vakya)’ and with the ‘direct declaration (Sruti)’. The sruti says:</p>
+<p>“These, verily, are only built of knowledge; and by him who regards them thus always, all beings are won. Even though he be asleep, these fires are built up in knowledge in the case of him who regard them in this way.”</p>
+<p>(Objection): - “In these, the offerings were taken up in mind:” in such passages as these there is no particle denoting injunction; and therefore there is no sacrifice of knowledge as distinguished from the ritualistic sacrifice.</p>
+<p>(Answer): - The Sutrakara says: From the supplementary (statements), we learn that these are distinct from the ritualistic sacrifice), as the other (sacrifices of) knowledge are distinct.</p>
+<p>It is also seen (elsewhere). This has been explained. (III. iii. 48)</p>
+<p>Page 226 of 298</p>
+<p>“The offerings were taken by mind”: from this and other such supplementary statements in connection with the sacrifice, as also from such direct declarations s “these, verily, are piled by mind,” we understand that there is here an injunction of a sacrifice of knowledge. Just as the Dahara-Vidya and the like are regarded as sacrifices quite unconnected with any of the ritualistic ones, so, from the supplementary passages and from direct declarations such as those cited above, we understand that the sacrifice of knowledge is also unconnected with any of the ritualistic sacrifices. And there are instances where passages which merely assert are construed into injunctions, as for instance, “what one does with knowledge, that surely is more powerful.” * [* Chha. 1-1-10.] This principle has been well explained in the Purva-Mimamsa III. V. 21. Wherefore it is but proper to maintain that these fires are only parts of a sacrifice of knowledge.</p>
+<p>The Sutrakara now supposes an objection and answers it as follows: (This view is in) no (way objectionable) because (the transfer of particulars from one to another) is seen even on account of some similarity, as in the case of death. No occasion indeed for the relation of space. (III. iii. 49)</p>
+<p>“Each one of them is commensurate with the one mentioned above:” in these words the particulars connected with the fire built by bricks are transferred to the mental fires simply because of the similarity of results. The same fruit that accrues from the fire built of bricks through the sacrifice with which it is connected accrues also from these mental fires which form part of the sacrifice of knowledge. The Sruti does not certainly mean that these mental fires occupy the same amount of space as the fire built of bricks. We find particulars connected with one thing being extended to another on account of some point of resemblance, whatever that point of resemblance may be. The passage “He verily is death, He who is the person dwelling in this orb,” identifies the person dwelling in the sun with Death simply because both are alike destroyers. Here, certainly, the person dwelling in the orb does not occupy the same space as Death. Thus, the identification being possible on account of any point of resemblance whatever, no objection can be taken to our view.</p>
+<p>The Sutrakara states another reason as follows: And from the sequel, such is the meaning of the passage; and they are appended because of the preponderance. (III. iii. 50)</p>
+<p>From what follows in the Brahman, we understand that the passage speaking of mind built fire and so on means that these fires exist only in knowledge. The passage referred to runs thus: “that piled fire is this world, indeed,” and so on. In this passage, the Sruti enjoins a Vidya (upasana) productive of a distinct fruit. The mind-built fire and the like are treated in a ritualistic section simply because of the details to be imagined in connection with these fires abound in that section. Therefore, these fires form part of the sacrifice of knowledge.</p>
+<p>Page 227 of 298</p>
+<p>Some (hold that it is not proper) because of the existence of the self</p>
+<p>(Atman) in the body. (III. iii. 51)</p>
+<p>Now a doubt arises as to whether it is proper or not to contemplate in all meditations of the Supreme, the nature of Brahman as described above.</p>
+<p>(Purvapaksha): Some hold as follows:</p>
+<p>As the worshipper dwells in the body and manifests himself as the actor and the enjoyer, it is not proper to contemplate, in the meditations of the Supreme, the Paramesvara as the Self of such a one, - to contemplate as such Him who is Three-eyed and so on.</p>
+<p>(Siddhanta): - As against the foregoing contention the Sutrakara says: The opposite (should be contemplated because the self-realisation) depends thereon, as in the case of the realisation (of Brahman). No (incongruity)</p>
+<p>whatever. (III. iii. 52)</p>
+<p>It is not that the Paramatman should be contemplated as the Self of the worshipper who manifests himself as the actor and the enjoyer. On the contrary, it is the opposite nature, as manifested in the one liberated from the mundane life, - i.e., in the one by whom all sins have been shaken off, and so on – that should be contemplated, because the realisation of the true nature of the Self depends upon such contemplation. The realisation of the true nature of Brahman, for instance, depends on the contemplation of Brahman as He really is. The Sruti says:</p>
+<p>“According to what his will is in this world, so will he be when he has departed this life.” * [* Chha. Up. 3-14-1.]</p>
+<p>Accordingly, in as much as the worshipper should be contemplated as liberated from mundane life, as free from all sins, and so on, there is no incongruity whatever in contemplation the Paramesvara, - who has to be contemplated as the Self of the worshipper, - in His nature as the Three-eyed, and so on. What are connected with the subsidiary parts are not (confined to them alone). They are indeed common to all Vedas in all their recensions.</p>
+<p>(III. iii. 53)</p>
+<p>A doubt arises as to whether those things which are enjoined in certain parts of the Vedas in connection with the subsidiary parts of the contemplation should be regarded or not as forming parts of all contemplations.</p>
+<p>Page 228 of 298</p>
+<p>(Purvapaksha): - Now a repetition of the Pranava in connection with the Dahara- Upasana is enjoined in the Kaivalya-Upanishad as follows:</p>
+<p>“Having made the Atman the (lower) arani, and the Pranava the upper arani, by repeated churning the wise man burns up the bond.” † [† Op. Cit. 11.]</p>
+<p>In the Atharvasiras the smearing of the ashes is enjoined in connection with the Pasupata-Vidya (the contemplation of the Pasupati, the Lord of the souls), as follows:</p>
+<p>“With the Mantra, ‘Fire is the ashes’ and so on, let him take up the ashes, rub on the limbs (with it) and touch them all. This is therefore the vow relating to the Pasupati, for the liberation of the soul from bondage.”</p>
+<p>Elsewhere the wearing of the ashes in three lines is enjoined in the words “Let him make three lines.” * [* Kalagnirudra-Up.] As oneness with Siva is declared to be the fruit of this kind of worship, it must form a necessary part of the worship of the Supreme. Such things as are thus enjoined as parts of the worship of Brahman should (according to the Purvapakshin) be observed by the worshippers only in the case of those kinds of worship which are enjoined in the particular parts of the Veda referred to, because of their context; they cannot be common to all.</p>
+<p>(Siddhanta): - As against the foregoing we hold as follows: There is no rule that the smearing of the ashes and the like which are enjoined in connection with the worship of Brahman should be confined to the students of those particular parts of the Veda in which they occur. On the contrary, they should be observed by all worshippers of Brahman, whatever Veda they study and whatever recension they follow. The sruti or direct declaration should prevail against what we may make out from mere proximity or context.</p>
+<p>Or, no incongruity as in the case of the incantations, etc. (III. iii. 54)</p>
+<p>Just as there is no incongruity whatever in using, in connection with a sacrificial rite common to all recensions, those incantations (Mantras) which occur only in certain recensions of the Veda in connection with that sacrificial rite, so too here. The whole is essential, as in the case of the sacrificial rite. So, indeed, the</p>
+<p>Sruti teaches. (III. iii. 55)</p>
+<p>Now a doubt arises as to whether, in the case of the Vaisvanara-Vidya, the contemplation should be practised in separate parts or as a whole.</p>
+<p>(Purvapaksha): - The sruti teaches that the heavenly region, the Sun, the Air (Vayu), the Ether (Akasa), Water, and Earth should be regarded respectively as the head, the eye, the vital air, the trunk, the urinary organs and the foot of the Vaisvanara, the Universal Man. A contemplation of each of these parts separately has also been enjoined in such words as the following, occurring in connection with the contemplation of the heavenly region, and so on.</p>
+<p>Page 229 of 298</p>
+<p>“And whoever meditates on that Vaisvanara Self eats food, sees his desire, and has spiritual lustre in his house.” † [† Chha. Up. 5-12-2.]</p>
+<p>Accordingly, in as much as the word ‘contemplate’ and the declaration of the fruit mentioned in connection with each separately, it is but proper to practise the contemplation of each part separately.</p>
+<p>(Siddhanta): - We say that the contemplation of the whole is essential. – To explain: After declaring that the heavenly region, etc., are the head, and so on, of the Vaisvanara who has to be contemplated as having the three regions for his body, the Sruti declares further that the realisation of Brahman is the result of the contemplation:</p>
+<p>“But he who worships the Vaisvanara Self as a span long, and as identical with himself, he eats food in all worlds, in all beings, in all self’s.” * [* Chha-Up. 5-18-1.]</p>
+<p>Now, the contemplation of the Vaisvanara as a whole is essential, as founded on proper authority when compared with the contemplation of Him only in part; for it is said that the former alone leads to the realisation of Brahman. The Sruti is not quite earnest when speaking of the contemplation of the Vaisvanara in part, or of its fruit. After enjoining, for instance, the sacrificial rite in the words “when a son is born one should offer an oblation of twelve dishes to Vaisvanara,” the Sruti goes on: “What has been offered in eight dishes purifies him, as Gayatri, with spiritual lustre;” and so on. Just as the sruti is not quite earnest in speaking of the oblation of eight dishes or of its fruit, so too here (in the case of the Vaisvanara-Vidya). And the Sruti expressly declares that the contemplation of the whole is surely essential. In the section referred to, after the questions, “What Self, O son of Upamanyu, dost thou worship.”...”What Self, O Prachinayogya, dost thou worship?”, the answers are given in the words “I worship the Heaven, O Lord, O King.” Having in these words taught the contemplation of the constituent parts, the sruti has declared here and there the fruits thereof in the words “He eats food, he sees desire,” and so on. All this notwithstanding, the Sruti declares that evil would result from the contemplation of the separate parts, in the following words of the King:</p>
+<p>“That, however, is but the head of the Self, and thus your head would have fallen (in a discussion), if you had not come to me.” † [† Chha. 5-12-17.]</p>
+<p>Wherefore, surely, the contemplation of the whole is essential.</p>
+<p>They are different, because of the difference in the designation, etc.</p>
+<p>(III. iii. 55)</p>
+<p>Here a doubt arises as to whether in the contemplation of the Supreme we should combine together all the various descriptions of the Supreme, or contemplate each separately.</p>
+<p>Page 230 of 298</p>
+<p>(Purvapaksha): - In the contemplation of the Supreme, we should combine all together, in as much as Brahman, the object of contemplation, is one and the same, though various contemplations are taught severally in the several recensions of the Veda.</p>
+<p>(Siddhanta): - As against the foregoing, we hold as follows: Because of the impossibility of combining together the infinite number of contemplations taught in the Vedic texts which are infinite in number, the several contemplations are distinct from one another, since Brahman, though one in Himself, has distinct attributes. It has been shown that there may be such a distinction in the worship of one and the same Being, just as different cakes are offered to one and the same Indra when endued with different attributes, i.e., according as He is addressed as the Kind and so on, or just as the sacrificial fire is worshipped differently according to the place occupied, as Garhapatya, and so on. Hence the conclusion that, because of the distinction in the designation and other such appendages, the contemplation of the Supreme taught in different recensions are different. This special section has been devoted to the same subject, only with a view to refute the theory that the Vedas do not enjoin contemplation or knowledge (jnana). They are so many alternatives, because their fruits are all alike. (III. iii. 57)</p>
+<p>Thus, the contemplations of the Supreme in different forms have been treated of. A doubt arises as to whether, in the case of a devotee, they form so many alternative courses, or they should one and all be practised.</p>
+<p>(Purvapaksha): - What is the prima facie view? It would seem proper that the Dahara- Vidya (the contemplation in the heart), the Sad-Vidya (the contemplation of the One Existence) and the like, should be practised in conjunction, because it is possible that more effort produces more fruit. There is nothing to show that they are so many alternatives.</p>
+<p>(Siddhanta): - As against this view, we hold as follows: As regards one and the same individual, all the several contemplations of the Supreme form so many alternative modes of worship – Why? – because the realisation of the unsurpassed Bliss of Brahman, which is the fruit of the intuitive perception of Brahman, is the same in all cases. If the aim is attained by one upasana only, why should one resort to others which are of no use? Moreover, by one upasana, the immediate perception of the true nature of Brahman is attained in most intense meditation, because the devotee firmly regards himself as one with Brahman. By abandoning one and resorting to another, there will be only a wandering of the mind. Hence it is that they are all so many alternative courses.</p>
+<p>Page 231 of 298 The interested ones, however, may be conjoined together at will, or not, because of the absence of the foregoing reason. (III. iii. 53)</p>
+<p>Now, a doubt arising as to whether the principle laid down in the last preceding Adhikarana applies to the contemplation (Vidyas) which are intended to produce results distinct from the intuitive realisation of Brahman, we hold as follows: The principle established in the foregoing adhikarana does not apply to such contemplations; for, there is a distinction between the two kinds of contemplation. “Becoming a God, he goes to the Gods:” * [* Bri. Up. 6-1-2.] in these words the sruti gives us to understand that, in all contemplations of the Supreme in which the Supreme is contemplated as the Self of the devotee, the realisation of Divinity is attained while still alive, as a result of intense meditation. There is no evidence whatever to show that in the same way the interested (Kamya) contemplations, such as the contemplation of ‘name’ as Brahman, produce such intuitive realisation. As the interested contemplations are not calculated to produce the result spoken of, it would seem proper to practice as many of such contemplations as possible, with a view to produce a proportionately greater result. Hence the conclusion that one may resort to either one alone of such contemplations, or more. In the case of the members (of sacrificial rites), they follow (the rites) to which they relate. (III. iii. 59)</p>
+<p>Now, again, a doubt arises as to whether the Upasanas connected with members of sacrificial rites, such as the Udgitha and the like, form part of the rites concerned, or they are independent.</p>
+<p>(Purvapaksha): - Such a doubt having arisen, the argument on behalf of the prima facie view is stated by the Sutrakara as follows: The Upasanas relating to the Udgitha and such other members of sacrificial rites do, like those members themselves, form part of the sacrificial rites concerned, since, as in the case of the milk-pail and so on, no result is said to accrue from such Upasanas where the Sruti speaks of them.</p>
+<p>And because of the commandment. (III. iii. 60)</p>
+<p>Because there is an injunction implied in the words “let him contemplate the Udgitha,” * [* Chha. 1-1-1.] and because no injunction is implied in the words “whatever he does with contemplation (Vidya),” † [† Chha. 1-1-10.] etc., we conclude that the Upasanas<sup id="fnref:p232-1"><a class="footnote-ref" href="#fn:p232-1">2</a></sup></p>
+<p>Because of the rectification. (III. iii. 61)</p>
+<p>“He who knows that the Udgitha is the Pranava, and the Pranava the Udgitha, rectifies, from the seat of the Hotri priest, any mistake committed by the Udgatri in performing the Udgitha;” ‡ [‡ Chha. 1-5-5.] in these words the Sruti impresses the necessity of conjoining the Upasana. For this reason, too, these Upasanas form parts of the sacrificial rites. The mistakes referred to consists in performing the Udgitha without knowledge or contemplation (Vedana). The Sruti, which speaks of rectification by other means in the absence of the knowledge, certainly points to the necessity of conjoining the knowledge or contemplation with the sacrificial rite. Because of this necessity, the Upasanas referred to, form parts of the sacrificial rites.</p>
+<p>Because of the declaration that the attribute is common.</p>
+<p>(III. iii. 62)</p>
+<p>“By that (syllable) does the threefold knowledge proceed. ‘Om,’ thus does the Adhvaryu priest give an order; ‘Om’; thus does the Hotri recite; ‘Om’; thus does the Udgatri sing.” Thus the Pranava is associated everywhere; and since the Upasana is here spoken of as an attribute of the Pranava, it may be concluded that the Upasana is necessary part of the sacrificial rie. The word ‘that’, (occurring in the passage quoted above) referring to something that has just been spoken of, must here refer only to the Pranava combined with Upasana. Wherefore it cannot be made out that the Upasana connected with the Udgitha and the like do not form necessary parts of the sacrificial rites concerned.</p>
+<p>(Siddhanta): - As against the foregoing the Sutrakara states the Siddhanta as follows:</p>
+<p>Certainly no, because of the absence of the declaration that they go together. (III. iii. 63)</p>
+<p>For the Upasanas to go together with the sacrificial rites is to form necessary parts of them. Because this is not declared in the sruti, the Upasanas do not form parts of the sacrificial rites. “What a man performs with knowledge that alone is more powerful:” * [* Chha. 1-1-10.] in these words we are told that such Upasanas are the means of producing distinct results of their own; they cannot therefore form parts of sacrificial rites. “Let him sing the Udgitha”: here the sruti teaches merely that the Upasanas are related to the Udgitha; and therefore those Upasanas which are connected with the members of sacrificial rites are not necessary parts of those sacrificial rites.</p>
+<p>And because of the revelation. (III. iii. 64)</p>
+<p>“A Brahman priest who knows this saves the sacrifice, the sacrificer, and all the other priests:” † [† Chha. 4-17-10.] thus speaking of all being saved by the Brahman priest’s knowledge, the sruti shows that the knowledge is quite necessary for the Udgatri and the other priests and that it does not therefore form a necessary part of the sacrificial rite. Wherefore it is but right to hold, as we have done above, that the Upasanas are not absolutely</p>
+<p><em>Scan pages 196–233 of the <a href="https://archive.org/details/TheVedantaSutrasWithSriKanthaBhashya_201712">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p217-1">
+<p>following passage “There is ether within the heart. In it there reposes the ruler of all, the lord of all, the king of all.” [Skt.] Bri. Up. 4-4-22]</p>
+<p>Page 217 of 298&#160;<a class="footnote-backref" href="#fnref:p217-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-1">
+<p>referred to, do form part of the sacrificial rites.</p>
+<p>Page 232 of 298 necessary for the sacrificial rites. Page 233 of 298&#160;<a class="footnote-backref" href="#fnref:p232-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="second-pada-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. Second Pada (2)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. Second Pada (2)
+</div>
+</div>
+</a>
+<a href="third-adhyaya-fourth-pada.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. Third Adhyaya – Fourth Pada">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. Third Adhyaya – Fourth Pada
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
