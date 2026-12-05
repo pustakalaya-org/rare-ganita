@@ -1,0 +1,709 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-240865-text/text.html">
+<link rel="prev" href="notes-on-pronunciation.html">
+<link rel="next" href="../lib-ic-241076-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction-2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Short History of Indian Literature (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES ON PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-2" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-2" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-2">INTRODUCTION (2)<a class="headerlink" href="#introduction-2" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 44–44 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Short_History_of_Indian_Literature/nid=240865">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>direction and Vedie exposition, but, in a later age, made it a divine law to be consulted in every question of conscience and religion.</p>
+<p>T ie Pftndavas, having gained a powerful ally in King Drupada, now demanded their rightful share of Kuruland.</p>
+<p>Dhritarashtra agreed to assign them the barren waste west of the River Jumna where Yudhishthir, the eldest brother, built the city of Delhi.</p>
+<p>The Kauravas, on the other hand, held sway over the fertile plains between the Jumna and Ganges.</p>
+<p>The gradual territorial expansion and national prosperity of the Pandava state aroused Duryodhan’s jealousy, and he re­ volved a dark scheme in his mind when he invited his cousins to some Court festivities to be held at Hastihapur.</p>
+<p>Yudhishthir, accepting a friendly challenge to a game of dice, staked gold and silver, chariots and elephants, but always lo s t; and the heavy losses only added to his gambling spirit. Duryodhan, by unfair means, won all his opponent’s wealth, cheating him out of palaces and cities, land and people, and his royal crown.</p>
+<p>The unfortunate P&amp;ndavas were homeiess again.</p>
+<p>The stipulation was that they should be wanderers for twelve years, and if the Kauravas failed to espy them during an additional twelvemonth of settled life, that then Yudhishthir should receive his country back.</p>
+<p>And, again, the five brothers set out on their pitiful journey, seeking the wild jungle and lonesome river banks where none would mock them in their sore affliction.</p>
+<p>Draupadi went with them, no longer in rich garments, but a barefooted beggar-maid. “ And they killed the forest red-deer, hewed the gnarled forest wood, Prom the stream she fetched the water, cooked the humble daily food.” “ Rishis came to good Yudhishthir, sat beside his evening fires, Many olden tales recited, legends of our ancient sires.” 1</p>
+<p>The forest life of the brothers, full of hard­ ship and adventures, is told in the V ana Parva or Jungly Book which, with its beautiful stories and sage instructions, is one of the most attractive portions of the Mahft-Bhafata.</p>
+<p>In the thirteenth year of banishment, the Pandava Princes came to Matsyaland in menial disguise.</p>
+<p>One was clad as a cowherd, another found employment in the royal kitchen, a<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">1</a></sup></p>
+<p>King Virata’s stables, and fair Draupadi was accepted into the,</p>
+<p>Queen’s Household as a waiting-woman.</p>
+<p>Ten un­ eventful months passed by, and the exiles rejoiced that their days of adversity would soon be over.</p>
+<p>But as the year was drawing to its close, the commander of the Matsya forces caught sight of Draupadi and made love to the Princess.</p>
+<p>When she would not listen to his gallant addresses, he was rude enough to insult her, and Bbmia, the second brother, not suffering the affront, killed the nobleman in a frenzy of passion.</p>
+<p>In the meantime, Duryodhan’s emissaries were searching every city of Hindustan with­ out being able to trace the banished Princes.1 But the spies brought intelligence of the Matsya disturbances, and also reported that VirMa and the pick of his soldiers had left for the south of Matsyaland to repel a hostile tribe from the borders.</p>
+<p>The wily Kauravas, profiting by this state of affairs, planned an<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">2</a></sup> immediate raid into the</p>
+<p>King’s northern •provinces famous for their fine breed of sheep and horses.</p>
+<p>Young Uttara, the son of Virata, was too inexperienced to make adequate preparations for the pursuit of the Kaurova marauders and the recovery of the captured cattle.</p>
+<p>Axjun was ordered to drive the • Prince’s chariot, but the unaccustomed sight of the enemy disheartened the youth, and his courage failed him.</p>
+<p>In this emergency, the charioteer called out: “ I am A rjun!” and begged Uttara not to be despondent, but to trust in him</p>
+<p>And Arjun, defying all danger, like fierce Patroclus,</p>
+<p>“ rushed along the plains</p>
+<p>With foaming coursers and with loosened reins,” and blew his deafening conch-shell on en­ countering the</p>
+<p>Kauravas.</p>
+<p>His colossal strength and fearlessness struck terror into their lines, and they fled in wild confusion like crowded kine before the lion’s roar.1</p>
+<p>Ancient warfare often commenced with Cattle raids, transformed: by the saga-teller to heroic deeds of chivalry.</p>
+<p>The Cuchulain. epic, which sparkles with all the brilliant fancy of Irish romance, is founded on the creaghs of the Connaught and Ulster men, just as the forays of the Kuru clans were worked into the MaM- Bharata.</p>
+<p>When King Vir&amp;ta returned, and was told who his five retainers really were., he welcomed them cordially, and being under a special obligation to Arjun, readily offered his friend­ ship and alliance,</p>
+<p>And now the time had come for Yndhishthir to reclaim his forfeited realm, but Duryodhan evaded a direct answer, merely observing that Arjun had been seen within the appointed time.</p>
+<p>The P&amp;ndavas then summoned a council of war at Vir&amp;ta’s capital.</p>
+<p>Their cousin. Krishna came over from Gujarat, and many con­ federates were present.</p>
+<p>King Drapada, who had not forgotten the humiliation he had received at Dhritarhshtra’s hands, made a warlike speech, and recommended that the allied troops should be mobilised at once. After him the wise</p>
+<p>Krishna rose and addressed the council: “ First sue for honour­ able peace/’ said he.</p>
+<p>“ Should the Kauravas decline to give up the land which my noble cousins claim, there will be time enough to declare war.”</p>
+<p>The force and directness of the appeal had the desired effect, and the assembled Rfijas decided to negotiate for peace, but if no concessions were made, to prepare for war.</p>
+<p>The Kauravas were no less anxious than " the Pandavas to have Krishna on their side. Duryodhan, as well as Aryan, endeavoured to gain the support of their powerful relative. The poem narrates that both arrived in his palace at the same hour.</p>
+<p>It was very early in the morning, and Krishna was still asleep. Duryodhan rudely pushed his way into the bedchamber and took a seat at the head of Krishna’s couch ; but Arjun followed meekly, and remained standing at the foot of the bed. When the Prince awoke, his eye fell first on Arjun.</p>
+<p>After listening to the request of his cousins, Krishna declared that he personally would not fight against his kinsfolk; be would join neither side, but was willing to lend his soldiers to one party, and his advice to the other.</p>
+<p>As he had noticed Arjun first, he called on him to take his choice.</p>
+<p>Pull of reverence for Krishna, the young P&amp;ndava begged to he favoured with his cousin’s ripe counsel, and Duryodhan was exceedingly glad to secure a strong reinforcement of troops on such easy terms.</p>
+<p>At Arjun’a special wish, Krishna went to Hastina Town to try once more to avert the impious war, and bring about a friendly understanding.</p>
+<p>Sh0rt History of Indian Literature k J U “ Unto thee, 0 Dhritarishtra j Panda's sons in homage bend, And a loving, peaceful message through my willing lips they send. “ Take their love, 0 gracious monarch ! Let thy closing days he fair, Let Duryodhan keep his kingdom, let the P&amp;ndavs have their share. “ Call to mind their noble suffering, for the tale is dark and long Of the outrage they have suffered, of the insult and the wrong.”</p>
+<p>The Kauravas were stirred by the eloquent appeal, except Duryodhan, who flatly refused to restore the confiscated land.</p>
+<p>The good old king had tears in his sightless orbs as he said<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">3</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">4</a></sup></p>
+<p>3 chieftains, by expatiating on the justice of the Pandava cause.</p>
+<p>But all his persuasion was in vain.</p>
+<p>Kama disdained to he faithless to the Kaurava standard to which he had pledged his honour.</p>
+<p>And now war was imminent.</p>
+<p>Bhtshma, the venerable uncle of Pandu and Dhritarashtra, marched at the head of the Kauravas, while Draupadi s brother was made commander-inchief of the P&amp;ndava forces.</p>
+<p>The armies met not far from Delhi, and gave each other battle on the memorable plains of Kurufeshetra.1<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">5</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">6</a></sup></p>
+<p>The carnage was fearful, and fortune favoured Duryodhan’s side.</p>
+<p>The P&amp;ndava host was routed wherever Bhishma fought. . The aged warrior-priest stood tranquil on his chariot, which, bore a lofty palm stem with the Kura flag— five pale silver stars sewn on to a golden ground.</p>
+<p>Arjun, unwilling to slaughter his kith and kin and the old friends of his boyhood, held aloof from the deadly fray until Krishna gently rebuked the Prince, and admonished him to serve his country like a good kshatriya,</p>
+<p>“ You must learn to sacrifice lower to higher duties. Fight, cousin! grieve neither for the living nor the dead,</p>
+<p>Life cannot slay nor is life ever slain.” 1</p>
+<p>And Arjun’s ape-bannered car drawn by a team of milk-white steeds, flashed in the brunt of battle, and, like a forest fire, the mighty archer consumed his foes.</p>
+<p>And as the surge of victory rose and fell, the various camps resounded with shouts of joy or wailing.</p>
+<p>Such havoc had been wrought in the Pandava ranks that, on the evening<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">7</a></sup></p>
+<p>O J L i the ninth day, Yu'dhishthir was in blank despair, and looked on the struggle as hope­ less.</p>
+<p>Bhishma was all - triumphant; none could resist the onslaught of the tiger-Ue^o, who, vying with the purple sunset, crimsoned the blood-stained earth.</p>
+<p>But, on the follow­ ing day, Arjun, urged on by Krishna, drew (htndtva, bow of celestial make, and the never - erring shaft transfixed the illustrious grandsire.</p>
+<p>When Bhishma had fallen, Drona took his place.</p>
+<p>By him the hated Drupada was slain, but the Panchala, Prince, frantic with filial grief, hurled his weapon at the proud pre­ ceptor, who sank lifeless in the .sand. “ Drona slept and gallant Dm pad, for their earthly task was done, Vengeance fired the son of Drona ’gainst the royal</p>
+<p>Drnpad’s son,” and the clash of arms raged with unabated vigour around the noble dead.</p>
+<p>The next Kaurava leader was haughty Kama, a half-brother of the Pandavas.</p>
+<p>His cruel lance pierced Bhima’s valiant son, but the boy found an avenger in his uncle Arjun, who laid</p>
+<p>Kama low.</p>
+<p>the eighteenth day of battle Duryodhan fell, mortaliy wounded by bis cousin Bkima, and Pandu’s sons were left unchallenged victors on the field.' THE ORIGIN OF THE MAHA-BHARATA Old popular songs are afloat in every country long before critic or scholar fix their literary form.</p>
+<p>Has the Maha-BMrat,a sprung from the genius of a single poet, or was it common national property— a careless bunch of flo wers that grew wild in the country ? The question appeals to personal taste rather than learned argument.</p>
+<p>Love of poetry and music is universal.<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">8</a></sup> The whole of Nature, in spite of discordant notes, vibrates in sweet harmony, and strikes a sympathetic chord in the human breast. From time immemorial, the Aryan nations have cultivated sympathy with all created life, and that is why the gift of the seer and poet has been so abundantly bestowed upon the race.</p>
+<p>The forefathers of the Hindus were aglow with a joyous sense of the boundless soul in Nature, and their own soul thrilled in response, and burst out in Yedic song. They felt the divine (deva) element in the twinkling star and foaming torrent, in the moaning winds and whispering leaves.</p>
+<p>And the devas became the strength and defence of their simple fervent hearts.</p>
+<p>And after smi ting and puttin g to confusion the lo udyelling barbarians who knew of no sacrifice to the bright gods, the victorious warriorpoets of Ancient India gave praise and thanks to the Devas, and sang the mighty deeds which the gods, through them, had wrought.1<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">9</a></sup></p>
+<p>ItiMsas or national legends narrating the heroic feats of the Dasyn War must have been current in the Punjab during the Vedic Age, and similar poetry was cultivated at the refined Gauge tic courts where minstrels held an honoured place.</p>
+<p>Royal feast and sacred rite were graced by their presence.</p>
+<p>They knew the ancient ballads by heart, and were familiar with the genealogy of noble families. The rhapsodist preluded and accompanied his recital on the vlna or lute.</p>
+<p>The spell­ bound audience would fondly repeat the .remembered verses until hill and valley were ringing with the beauty of the song. glecraon were picked up by learned pundits, and skilfully woven into a running series of poetic narrative.</p>
+<p>Such a collection of poetry relating to the Bhfirata War appears to be the Maha-Bharata, and it was probably arranged in its present form by various vy&amp;sas or compilers.</p>
+<p>Popular fancy soon ascribed the cluster of national songs to an individual poet Vyasa, just as Bishop Percy’s name is associated with his collection of old English ballads.</p>
+<p>The Mali a - Bharata could hardly have been the outcome of one mind.</p>
+<p>Even external evidence points to a group of poets. If the Paradise Lost and the Nibelung lied were placed by the side of the iEneid and Iliad, their combined length would fall short of the MaM-BMrata.</p>
+<p>It was only natural that, after the Great War, the Kurus or Bh&amp;ratas should have patronised the joyous troubadours who perpetuated the glorious memory of their ancestors represented in the epic as the Pandava brothers.</p>
+<p>Poetry seems to have enjoyed a high reputation among the Kuru clans, for Hindu minstrels and actors are called bkaratas or bhats unto this day.</p>
+<p>History of Indian Literature</p>
+<p>81 O J u</p>
+<p>THE RAMAYANA POEM B ut it was not only the stirring episodes of the MaM-BMrata which the hards recited; the Ramayana has gained even greater popu­ larity among the masses of India.</p>
+<p>1 he name means Raima’s . Adventures, and the author is Valmiki.</p>
+<p>The geographical range of the poem extends as far south as the Dekhan and the isle of Ceylon; hero and heroine are natives of countries which were colonised by the eastward-pressing Hindus long after Kuru and Panehfda Land. these grounds, the romantic Ramayana is generally referred, to a later date than the martial Mahh-Bharata.</p>
+<p>The Ramayana has been the inexhaustible source of the Hindu theatre for more than a thousand years. W e again summarise the contents.</p>
+<p>The Videhas of Tirhut and the Koshalas of Oudh were friendly neighbours.</p>
+<p>Sita, a Videha Princess, married Rama, the eldest Koshala Prince.</p>
+<p>The joys and sorrows of their wedded life are the centre round which the story of the Rhmayana gathers.</p>
+<p>In an unguarded moment, Rama’s father promised one of his Queens to banish the youth for fourteen years, and secure to her own son, Bharata, the royal succession.</p>
+<p>Rama was a dutiful son, and left Koshala Land— “ Farewell then, my country, farewell for the present! In forests of south shall my footsteps now roam,— On Nilgiri Mountains where yogis omniscient Have taken their ashram, their heavenly home.” His brother Lakshman and young Sita shared his exile in Band aka Forest situated between the Vindhya Woods and the River Godavery. Rama, devout by nature and chastened by misfortune, frequently paid visits to the vanaprasthas or forest sages.</p>
+<p>They were old men as a rule, ever ready to help and advise, and led a contemplative life in a quiet ashrama (hermitage) near some village where they could cultivate their flower beds and remain undisturbed prayer and meditation.</p>
+<p>St Agastya was so favourably impressed with R&amp;ma’s earnestness that the sage gave him a magic arrow as a help in danger to come.</p>
+<p>All the elements had con­ tributed to the never-failing weapon.</p>
+<p>The ''^wind had given swiftness of motion, the sun red heat to its point, and ether made, it all-pervasive,</p>
+<p>Soon after Rama’s departure the old King di'ld of grief and shame, and young Bharata succeeded to the Crown.</p>
+<p>Being conscien­ tious and nobler-minded than his scheming mother, the new ruler’s first act was to set out with a cavalcade and recall the rightful King.</p>
+<p>Ohitrakuta, Rama’s forest abode before he crossed the Vindhyas is a lonely mountain peak in Bundelkhund.</p>
+<p>The wild beauty of the spot has long been consecrated into a city of temples and shrines.</p>
+<p>The picturescpie. heights were then swarming with monkeys, as the legend narrates, and covered with a profusion of tropical growth.</p>
+<p>.Now they are adorned with architecture and sculpture representing favourite scenes from the Ramayana.</p>
+<p>llama’s answer to Bharata was that his lamented father’s death did not cancel the given promise.</p>
+<p>He meant to stand by his parent’s word and abide the allotted time of banishment.</p>
+<p>When Bharata reluctantly departed, the saintly Prince gently admon­ ished him not to feel angry with his royal k. M M A</p>
+<p>)ther, but ever treat her with filial respect and tenderness,</p>
+<p>“ True is Rlima, great of soul, Bountiful is be and modest, every sense does he control, Gentle, brave,— all creatures love him; keeping in the righteous way, Numbered with the holy hermits, pure and virtuous as they.”</p>
+<p>The aboriginal tribes of Lanka or Ceylon are the Rakshasas of the poem.</p>
+<p>Their King was Havana, who represents all that is evil and self-indulgent in man, while gentle Hama embodies the spirit of self-sacrifice.</p>
+<p>Havana was a monster in shape, and a brute in senti­ ment.</p>
+<p>He and his friend Marfcha had been ascetics in their youth, and attained to psychic powers.</p>
+<p>They could change their bodies at will and mimic human voices.</p>
+<p>Havana’s sister had met Hama in his solitary wanderings, and become love-smitten with the handsome Prince. When Rama rejected her advances, the honey on her lips turned to poison in her heart, and all her thoughts were bent on revenge.</p>
+<p>She went back to her brother and dwelt on Slfca’s charms so artfully that Havana became in­ flamed with carnal passion, and swore that he would tear the young wife from Rama’s loving arms into his l'oul embraces.</p>
+<p>He ordered aerial car, and drove with Miricha to Dandaka Forest.</p>
+<p>Very poetical is Valmiki’s description of the enchanted car which, like the famous shield of Achilles, was of divine workmanship.</p>
+<p>“ Thereon with wondrous art designed</p>
+<p>Were blue-green birds of varied kind,</p>
+<p>And many a sculptured serpent rolled</p>
+<p>His twisted coil in burnished gold.</p>
+<p>And steeds were there of noblest form,</p>
+<p>With flying feet as fleet as storm.</p>
+<p>And elephants with deftest skill</p>
+<p>Stood sculptured by a silver rill, fi&amp;eh bearing on his trunk a wreath</p>
+<p>Of lilies from the flood beneath.</p>
+<p>There Lakshini, Beauty’s heavenly Queen,</p>
+<p>Wrought by the artist’s skill, was seen</p>
+<p>Beside a flower-clad pool to stand,</p>
+<p>Holding a lotus in her hand.”</p>
+<p>Rama, his brother, and Site were enjoying the cool of the evening when they saw a graceful fawn lightly skipping by.</p>
+<p>Its sun-lit coat shone like liquid gold, and Sita expressed a wish to have the pretty creature.</p>
+<p>Rama, not slow' where his wife’s wishes were con­ cerned, ran after the deer to catch it.</p>
+<p>The cunning Mariclin who had transformed himself into a deer did not allow himself to be caught, but kept close enough to his pursuer to tempt him ever farther away from Sfta.</p>
+<p>At last, Rama felt impatient and sent an arrow after the wily fawn.</p>
+<p>M&amp;rfcha uttered a loud cry in Rama’s voice, and Sita, startled by the well-known sound, hurried Lakshman off to her husbandk^assistance.</p>
+<p>And now she was left alone in ner anguish, and all Nature looked terrified to her alarmed mind.</p>
+<p>A mist, of a sudden, veiled the sun, and the merry birds had stopped their song.</p>
+<p>The flowers began to tremble, and drooped their perfumed heads. A heavy depression lay on Site’s limbs.</p>
+<p>She uplifted her eyes and beheld a holy friar clad like the forest trees in sombre dress of bast and bark as Hindu ascetics used to wear, Her whole frame shook with fear,</p>
+<p>Re vauafor he was under the friar’s cloak— had no time to lose as Rama might be back at any moment.</p>
+<p>With the brute force of a tiger he seized his prey and speedily returned to his palace at Lanka.</p>
+<p>Rama, in his distress, wandered about the woods to find his Sita.</p>
+<p>When he learned that she was imprisoned in the Rakshasa city, lie hastened down to the south coast.</p>
+<p>One of the rude forest tribes whom the poet has caricatured as monkeys would not let; him pass, but Rama forced his way and, by some teave and generous act, even gained the friendship of the uncouth foresters. army of monkeys volunteered march against the ravisher.</p>
+<p>'('he Hindus of the Epic Age do not seem to have known the art of shipbuilding and navigation.</p>
+<p>The R&amp;rnfiyana has no catalogue of ships like the Iliad, but relates how troops of monkeys, after reaching the seashore, flew northward, and brought back huge pieces of rock which they had torn off the Himalayas.</p>
+<p>Crags and trees were dropped in the Ceylonese Channel and the hoary ocean god himself joined them to a commodious bridge.</p>
+<p>The celestial host looked on in astonishment, and raised the anthem on high— “ As long as heaven and earth endure, this bridge shall endure and speak of Rftma’s fame ! ” 5</p>
+<p>And now the army crossed and besieged the city of Lanka.</p>
+<p>The Eakshasa forces poured out of the city gates, one stout detachment after the other, but the brave monkeys held their own.</p>
+<p>Seven days they fought with varying success.</p>
+<p>At last, Havana made a sally and, with raised battle axe, rushed against Rama.</p>
+<p>But before the<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">10</a></sup> deadly blow could fall, Agastya’s magic arrow flashed from .Rama’s bow and killed the demon-king.</p>
+<p>Sita was free, but her trials were not yet ■ ended.</p>
+<p>Rama thought her purity must be sullied by Havana's contact.</p>
+<p>The test of guilt or innocence by ordeal is not unknown in the history of Europe.</p>
+<p>The glow of Walter Scott’s genius revives the disused custom in our fancy when once more we delight in the eternal youth of the Fair Maid of Perth.</p>
+<p>But the usage was not restricted to Old England; it also prevailed in Ancient India.</p>
+<p>Saddened and offended with Rama's misgivings, Sita had a funeral pyre erected, and leaped into the greedy flame ; but Agni, the god of fire, restored the stainless wife unhurt to the overjoyed husband. “ In his tears the contrite R&amp;ma clasped her in a soft embrace, And the fond forgiving Sita in his bosom hid her face.”</p>
+<p>The happy pair, and Lakshman, quitted Ceylon and, after an absence of fourteen years, returned to Ayodhya, the Koshala capital, where Bharata handed the royal &gt;52i^Hgnia to Rama, and paid him all .honours due to a king,1</p>
+<p>Rama is the ideal knight of India. Millions ,,of hero - worshippers feel inspired by the records of his saintliness and chivalry— the very cpialities which make King Arthur the idol of romantic hearts.</p>
+<p>Rama receives divine honours from the Hindus.</p>
+<p>They pray to his spirit, and believe that he dwells with the blessed gods in Heaven.</p>
+<p>“ The knight’s bones are dust,</p>
+<p>His good sword is rust,</p>
+<p>His spirit is with the saints I trust! ”</p>
+<p>VII</p>
+<p>BRAHMANAS AND UPANISHADS A new age had grown up that knew nothing of the old life in the Punjab.</p>
+<p>Many Vedic passages were no longer understood, the<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">11</a></sup> '"'very.lan gu age of the hymns was antiquated. Interpretations became necessary, and were, together with the text, handed down from generation generation.</p>
+<p>The versions, • rapidly increased in number, and varied in different families.</p>
+<p>The Brahmins, intent on the dignity of their time-hallowed institution, brought harmony Into the discrepancies, and thus a large literature sprung up called the Br&amp;hmanas.</p>
+<p>They are books dealing with sacrificial details, and supporting the estab­ lished dogma on the authority of the Vedas. The form of worship was rigidly fixed,</p>
+<p>Great care was taken to preserve the purity of the Vedic text.</p>
+<p>Minute attention was paid to phonetics and accidence.</p>
+<p>The officiating priest, had it in his power to pronounce an elaborate sacrifice null and void if, during prayers, a single accent was put on the wrong syllable.</p>
+<p>Travelling scholars gathered round reputed teachers whose schools became the centres of intellectual life.</p>
+<p>Not only question s of grammar and ritual were discussed, but speculation took a bolder flight and enquired into the relationship between God and the. soul.</p>
+<p>There must have been a stirring activity in the universities and at the royal courts o f ancient Hindustan.</p>
+<p>The King of x ^jgfe^area, and Janaka of Videka, the father of Princess Sita, are frequently mentioned in the literature of the time as prominent leaders of thought.</p>
+<p>Janaka, in his old age, renounced the glories of the throne, and became a vSnaprastha.</p>
+<p>Thus he anticipated another royal sage, even greater than himself—Prince ( lotama, the founder of Buddhism.</p>
+<p>The theological speculation of the age is embedded in the Upanishads, which are really appendices to the Brfihmanas.</p>
+<p>As the New Testament dispenses with the Jewish ritual, yet is part of the same Bible which contains the Mosaic law books, even so are the Upanishads reckoned among the canonical books of the Veda, although they reject the Brahminic rites as useless. Upanishad means a forest gathering— disciples “ sitting near” their teacher engaged in religious converse. The Upanishads are not a coherent system of philosophy like that of Spinoza, or Berkeley, or Kant, but may be more appropriately compared to the Gospel of St John and other scriptural theosophy.1</p>
+<p>They are full<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">12</a></sup></p>
+<p>__ petty and fanciful narrative, loose in thought and, every now and again, sparkling with flashes of philosophic light.</p>
+<p>The Vedie gods are ignored, and the idea of Divine, Immanence takes their place.</p>
+<p>“ He who dwelling on earth is other than the earth, whom the earth knoweth not, whose body is the earth, who is unattached and, therefore, has power over the earth, that is</p>
+<p>God,</p>
+<p>U ddalata!</p>
+<p>that is thy soul.” 1 the age of the Brahmanas, it was customary for Aryan boys to live with a tutor, generally a priest, for a number of years, in order to study the Veda under his direction.</p>
+<p>The relation between teacher and pupil was a sacred bond;</p>
+<p>tuition meant tutelage and adoption in those days.</p>
+<p>The preceptor loved and fostered his nurslinghoy who, in his turn, might become a beaconthe occult phraseology which has gathered, round it, have caught little of the hidden spirit, the soul’s truest * and best.</p>
+<p>Par sounder is the teaching supplied by Master Eckhart (a.d. 1300), and Jacob licehme (1000), two German theosophists ; but what is the pale light of their veiled utterances compared to the vivid realisation and fearless language of the golden IJpanishads ?<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">13</a></sup> "Tight of knowledge, and transmit the science of the age to his own foster-children.'</p>
+<p>Satyakama was the child of a poor servantgirl, and when the guru (teacher) who was to instruct him enquired for his family name, the truthful boy answered: “ I do not know, sir, of what gotra (family) I am.</p>
+<p>I asked mother, and she said : ‘ In my youth when 1 moved about much as a servant I con­ ceived thee.</p>
+<p>I cannot tell of what gotra thou art.’ ”</p>
+<p>“ Surely, you must be of noble birth! ” exclaimed the guru.</p>
+<p>“ Only a noble soul can he so open and frank of speech.</p>
+<p>Stay with me, I will teach you the Veda, for you have not turned aside from the truth.”</p>
+<p>And the young student was told to bring fuel to the sacrificial hearth; this was an<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">14</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">15</a></sup><sup id="fnref:p70-3"><a class="footnote-ref" href="#fn:p70-3">16</a></sup> ^ ^ p n 't n e s s for brahmacharya (religious instruc­ tion).1</p>
+<p>He had to tend his guru’s herds, even as Moses when he was young tended the flock of Jethro, the priest of Midi,to Satyakama was faithful to his duty, and grew in wisdom.</p>
+<p>All creatures loved and trusted him, he was so gentle and tender­ hearted.</p>
+<p>Not even the shy gazelles and timid deer fled when he passed.</p>
+<p>Wild swans, the raja-hansas, with milk-white bodies and purple beaks, fluttered tamely about him in the gloaming.</p>
+<p>At nightfall, after penning the cows, he would muse and meditate by the flitting shadows of a blazing fire, or break the stillness of the lonely hours with sweet Vedic chants.</p>
+<p>And in the splendour of the falling stars he saw so many devas descending the sparkling ladder between sky and earth, and out of the burning logs angelic voices spoke, and revealed unto him the infinite nature</p>
+<p>Brahma.</p>
+<p>When Satyakama returned to the village, the light of heaven shone in his honest face, and the guru said: “ My gentle friend, you shine<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">17</a></sup></p>
+<p>who knows Brahma (God).</p>
+<p>Who has taught you the truth?”</p>
+<p>“ Not man,” was the brief reply.</p>
+<p>And God’s truth which</p>
+<p>Satyakfuna had learned in loving converse with Nature was that the whole earth, the ocean below, and the skies above, sun and fire, the rushing winds and the breath of man, planets and moons, and the voice of the heart, aye, all is divine.1</p>
+<p>Mantras, Brahmarias, and Upanishads com­ plete the Veda, and are the Hindu books of revelation.</p>
+<p>The idea ia that creation is eternal:</p>
+<p>the universe proceeds from God and, after a time, is withdrawn into Him. Between each dissolution and the subsequent renewal of the world, the Veda lies coiled up in the Creator’s mind ; all things shall<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">18</a></sup><sup id="fnref:p72-2"><a class="footnote-ref" href="#fn:p72-2">19</a></sup> pass away, but the Veda is everlasting.</p>
+<p>The sacred words are the eternal type of things, and the infinite display of created forms is but a reflection of Divine Thought become manifest in the Veda.1</p>
+<p>VIII</p>
+<p>SUTRA LITERATURE Thb Brahmanas increased so much in volume that their contents were in danger of being lost.</p>
+<p>We must bear in mind that no handy text-books circulated in that early age, but all learning was imparted by word of month, and had to be committed to memory, line by line, and chapter by chapter.</p>
+<p>Abridgments of the diffuse Brahmanas were much needed, and the want was supplied in the form of sutras or manuals prepared for the use of students.</p>
+<p>The sutras gradually replaced the<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">20</a></sup></p>
+<p><em>Scan pages 44–73 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Short_History_of_Indian_Literature/nid=240865">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p45-1">
+<p>The passages quoted from the Maha-Bhkrata are translated by Mr Romesh B utt; those from</p>
+<p>the Ram ky ana by Mr Ralph Griffith.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Hindustan is the land between the Himalaya and Vindhya Moun tains, while the rest of India, south of the Vindhyas, is known as the Dekhan.</p>
+<p>During morning prayers, the ancient dwellers by the Ganges shores, would turn eastward to the rising sun, so that the south of India was deMim, i.e,, on their right hand ((fester in Latin).&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Listen, dearest son Duryodhan! shun this dark and</p>
+<p>fatal strife, Cast not grief and death’s black shadow on thy</p>
+<p>parent’s closing life ! ” but Duryodhan blazed up angrily&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>Town nor village, mart nor hamlet, help us righteous</p>
+<p>gods in heaven, Spot that needle’s point can cover shall not unto</p>
+<p>them be given ! ”</p>
+<p>Not baffled by the failure of his diplomatic mission, Krishna tried to win Kama, one of&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>Like foemen stood on either side</p>
+<p>Kinsmen and friends by dearest ties allied,</p>
+<p>There fathers, sons, and holy teachers stood,</p>
+<p>Uncles and brothers, near in love and blood.”&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>Kurukshetra = Knrufield,</p>
+<p>The literal sense of kshatriya is kshetra-owner, i.e., landed proprietor, lord of the land.</p>
+<p>A spread eagle wrought in gold adorned the sceptre of Imperial Cyrus, whose name has been interpreted as Kura or “ Lord of Clans.”</p>
+<p>However, the regal title borne by the sovereign •• kuru or overlord of Iran’s ancient clans seems to be related to h jm (lord) and church, (the Lord’s house) rather than to kuru.</p>
+<p>At all events, the royal warrior who now graces the throne of Persia is no longer styled kuru, but shah, which is a clipping of W«feriya.</p>
+<p>The Greek equivalent of kshetra denotes “ possessions” — more particularly fields and flocks.&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>The meaning is that death onfy affects the body, while life itself is eternal.</p>
+<p>The dialogues which Krishna held with Arjun on the battlefield are the subject of the Bhagavad Gita, the holiest song of India.</p>
+<p>24840&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>Final a and n are occasionally omitted in the modern use of Greek and Latin names, Helen taking the place of Helena, Plato of Platon, and so on. have followed the classical precedent with regard to several Sanskrit words. Thus Arjun and Duryodhan stand for Arjvma and Duryodhana, raja, (king) for rajan, karm a (character) for karman.</p>
+<p>Brahma (God) and dtm a (soul) are short for Brahman and fttman; yogi (saint), swdm i (religious teacher), and gndni (philosopher) for yogin, swamin, and gnanin.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>As veda has sprung from the root md (= seer, sage), so dem from div ( — shining, bright).</p>
+<p>Latin “ dies/ short for dives, is the “ bright” side of time, the day­ time, and the luminaries “ shining” in the firmament were named Devas in (Sanskrit.</p>
+<p>But behind the brilliant galaxy of the Asiatic skies and the gay imagery of a profuse nature, the old Aryan thinkers At a later time, the scattered lays of the itinerant felt a divine power—the everlasting source of earthly grandeur and splendour. The rishie of India knew long before Plato that even the fairest landscape and the saint liest life ate but imperfect images of what is true and perfect. They had fully realised what St John realised ages after them, that the radiance of an illumined soul, like the sunshine which dances on the gold tinged ripples of the mountain-girt lake, is at best a broken light reflecting the brighter light of Heaven which shines on the darkness of created life. What wonder, then, that the Aryans called eternal things bright and shining— (leva, in Sanskrit, and d m no in English ? The French word for God—D im —is derived from Latin deus or dins, originally dim s, i.e., the shining one.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>The rocky islets scattered between Ceylon and the Indian continent are still known as M m a’s Bridge among the natives.</p>
+<p>The English call it Adam’s Bridge.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>The district of Ayodhya is now called Oudh. Bharata, whose mother came from the Punjab, ami was perhaps a BMrata Princess, must not be confused with his namesake, the tribal father of the Kuru clans.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>The ancients meant by theosophy, intuitive wisdom which shines in pure and selfless hearts.</p>
+<p>But the modern teachings which are labelled theosophical, though they have appropriated the venerable name and&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>Brihad Aranyaka, i.e., Great Jungle Upanishad III., 7. 3. old Indian rite symbolical of the performer .-. 1&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>The foster-parent had a life-long claim on the affection as well as worldly possessions of his adopted pupils and sometimes future heirs.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>In default of kindred,” says an old Indian law tract, “ the preceptor inherits, and failing him the disciple.”</p>
+<p>Literary foster­ age was well known in Pagan Ireland where the Droids acted as the guardians of national education. Miss Hull, in a charming volume entitled Pagan&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-3">
+<p>ret.and (David Nutt, London, 1904), dwells on the Gaelic custom, pp. 128-131.&#160;<a class="footnote-backref" href="#fnref:p70-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>Bralimac/tarya literary moans a course of brahma or divinity.</p>
+<p>Brahmachslrins are religious students whose delight is the Vedic law.</p>
+<p>Subsequently, the idea of celibacy was associated with the term.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>From the Chhandogya, one of the oldest and finest Upanishads.</p>
+<p>The simple story is composed in homely Sanskrit, and is so thoroughly Aryan in spirit that some passages awaken classical reminiscences in an occidental mind, while others almost read as if they were written in some old English or German dialect. Says the poor malar (mater) to her boy: na aham</p>
+<p>veda</p>
+<p>tdta</p>
+<p>yad</p>
+<p>gotras</p>
+<p>twam</p>
+<p>ati not</p>
+<p>wit (know), sonnie, of what gotra</p>
+<p>thou</p>
+<p>art.&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-2">
+<p>No ” is na in Anglo-Saxon, “ I ” is ih in Old German ; na ih w it sounds like a clipping of ua aham veda.</p>
+<p>Titta, in colloquial Sanskrit, is an endeariug term as dadda is in English.&#160;<a class="footnote-backref" href="#fnref:p72-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>The Vedic Hymns are often spoken of as Vedas or Mantras, but Veda, in the singular, is a more general term, and includes the Brahmanas and ifpanishads.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="notes-on-pronunciation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: NOTES ON PRONUNCIATION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+NOTES ON PRONUNCIATION
+</div>
+</div>
+</a>
+<a href="../lib-ic-241076-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

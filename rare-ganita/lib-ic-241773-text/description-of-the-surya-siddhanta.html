@@ -1,0 +1,867 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-241773-text/description-of-the-surya-siddhanta.html">
+<link rel="prev" href="solar-months.html">
+<link rel="next" href="rules-for-resolving-questions-of-time-c.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. Description of the Surya Siddhanta - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-description-of-the-surya-siddhanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. Description of the Surya Siddhanta
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu Astronomy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aryan-migrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Aryan Migrations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="early-hindu-periods.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Early Hindu periods
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hindu-ecliptic.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Hindu Ecliptic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rishis.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Rishis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="soma-early-hindu-astronomers-and-observations.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Soma Early Hindu Astronomers and Observations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="period-from-brahminical-restoration-to-brahmagupta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Period from Brahminical Restoration to Brahmagupta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="solar-months.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Solar Months
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. Description of the Surya Siddhanta
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="description-of-the-surya-siddhanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. Description of the Surya Siddhanta
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-description-of-the-surya-siddhanta" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 Description of the Surya Siddhanta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-resolving-questions-of-time-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Rules for resolving questions of Time, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="calculation-of-lunar-eclipses.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Calculation of Lunar Eclipses
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-conjunctions-of-the-planets-called-graha-yuti.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. On conjunctions of the Planets called Graha-Yuti
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-astrological-interpretations.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XI. ASTROLOGICAL INTERPRETATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-description-of-the-surya-siddhanta" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 Description of the Surya Siddhanta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-description-of-the-surya-siddhanta">Chapter 8: Description of the Surya Siddhanta<a class="headerlink" href="#chapter-8-description-of-the-surya-siddhanta" title="Permanent link">&para;</a></h1>
+<h2 id="81-description-of-the-surya-siddhanta">8.1 Description of the Surya Siddhanta<a class="headerlink" href="#81-description-of-the-surya-siddhanta" title="Permanent link">&para;</a></h2>
+<p>inclination is variable, the greatest inequality being 8' 47". (G9-70) In like manner, the orbits of the planets were considered to be deflected respectively by their nodes, the inclinations, or mean greatest latitudes, being put as under: —</p>
+<p>The Moon</p>
+<p>270' or 4° 30'</p>
+<p>90' or l c 30'</p>
+<p>Mercury</p>
+<p>120' or 2</p>
+<p>Jupiter</p>
+<p>60' or 1°</p>
+<p>120' or 2°</p>
+<p>Saturn...</p>
+<p>120' of 2 In the subjoined table, the mean sidereal periodic times of the planets have been computed in mean solar days, by dividing the number of Savan days in a Malia-Yuga, or 1,577,917,828, by the number of ’revolutions of each of the celestial bodies given in Table 1.; and they are compared with the corresponding periodic times taken from Ilerseliel's Astronomy, the latter being arranged in the third column of the table. Mean sidereal periods compared with those given in Hersohel’s Astronomy: - •</p>
+<p>From Surya Suldhanta From llcrschcVs Astronomy</p>
+<p>Menu Sidereal</p>
+<p>Mean Sidereal</p>
+<p>Periods in mean</p>
+<p>Periods in mean</p>
+<p>_____ Solar days.____ _</p>
+<p>Solar days.</p>
+<p>365-25875 !</p>
+<p>365-2563612</p>
+<p>27-32167</p>
+<p>27-32166148</p>
+<p>The Moon’s Nodes...</p>
+<p>6794-113</p>
+<p>6793-39108</p>
+<p>The Moon’s Apogee</p>
+<p>3231-2</p>
+<p>3232‘57o343</p>
+<p>Mercury</p>
+<p>87-96(.i7</p>
+<p>,87'96925</p>
+<p>Venus</p>
+<p>224-69792</p>
+<p>224'70l&gt;7869</p>
+<p>Mars<sup id="fnref:p245-1"><a class="footnote-ref" href="#fn:p245-1">1</a></sup> 204 For a similar purpose another table lias also been computed from Table I., showing1 the synodic periods of the planets, as compared with corresponding periods taken from 'Woodhouse’s Astronomy. These have been obtained from the form</p>
+<p>Solar days in a Great Yuga</p>
+<p>Revolutions of Planet—revolutions of Sun Thus, in the case of the moon: —</p>
+<p>1 ,5 7 7 ,9 1 7 ,8 2 8</p>
+<p>5,753,330—4,320,000</p>
+<p>= 29 530586 mean solar days In the same way the other synodic periods in the table have been found.</p>
+<p>Synodic period in</p>
+<p>Mean solar days,</p>
+<p>Woodhouso’s Astronomy.</p>
+<p>Surya Siddhanta.</p>
+<p>29 530586</p>
+<p>29-530588 But, taking into consideration that the effects of refraction weie not known in India, nor even in Europe till the time of Tycho and Kepler (the latter of whom gave the first treatise on refraction) it may be conceded that the Indian horizontal parallax of the moon was a fair approximation. Supposing, then, that an equally close approximation of the diameter of the earth had been obtained, the moon’s distance would have been fairly represented by 51,566 Yojanas, on the supposition that the diameter of the earth was 1,G10 Yojanas; and this would make the circumference of the moon’s orbit 324,000 lojanas. This was the number assumed in all relative calculations.</p>
+<p>As the parallax of the sun could not be obtained bv direct obser­ vations, the Indian astronomers had recourse to, the theory referred to under verse (27) Part II, Chap. I., by which they supposed that all the planets moved in the respective orbits with the same actual linear velocity. By this hypothesis they accounted for the apparent slowness of some of them by their having to travel over orbits of greater diameter, and the circumferences were supposed to vary directly as the periodic times.</p>
+<p>Taking, then, the circumference of the moon’s orbit, or &lt;124,000 Yojanas, and its periodic time, 27,170 days, as constants, they com­ puted the circumferences of the orbits of the sun anti planets, etc., by simple proportion, from a form equivalent to Circumference of)</p>
+<p>324,000</p>
+<p>= — 2-— xP , where P= periodic tune of planet, orbit in ojanas )</p>
+<p>27-176</p>
+<p>In this way, the supposed circumferences of the orbits were found and given, ns under, in Chapter XII. of the Surya Siddhnnta:—</p>
+<p>324,000 Yojanas. Sighrocheha (Apogee) of Mercury</p>
+<p>1,042,000</p>
+<p>Venus...</p>
+<p>2,064,637 Orbits of Sun, Mercury and Venus</p>
+<p>4,331,300</p>
+<p>Mars Orbits of Moon’s Apogee...............</p>
+<p>38,328,484 Yojanas.</p>
+<p>51,375,764</p>
+<p>127,668,255</p>
+<p>Fixed Stars</p>
+<p>259,890,012 The circumference of the Brah- i mandee, the egg 0f Brahma, in which the sun’s rays are i</p>
+<p>18,(12,080,864,000,000 spread</p>
+<p>CHAPTER II. ON I HE METHOD EMPLOYED I1Y THE HINDUS FOR FINDING THE TREE</p>
+<p>PLACE OF A PLANET FROM ITS MEAN PLACE. It was well known to the Hindus that a supposed uniform motion in a circle about the earth did not really represent the true motion of a planet in its orbit, although the hypothesis served sufficiently to determine the mean motions and the mean place of a planet when deduced from observations carried on for lengthened periods.</p>
+<p>They knew that every planet in its course was subject to great irregu­ larities, the motion undergoing continual changes.</p>
+<p>At one time it would be direct towards the East, until the planet reached a stationary point, where it would seem to be at rest; then a retrograde motion would begin, and continue for a time, till another stationary position was reached, and the Eastward motion would be repeated. It was to account for these irregularities that the Epicycle was invented. J&gt;y the Greeks this contrivanee was ascribed to Apollonius. lie &lt; onceived that a planet in its course described, with uniform motion, the circumference of a circle, called the Epicycle, whose centre moved uniformly in the circumference of another circle, called the deferent, the centre of which was the centre of the earth. It was also supposed that, whilst the centre of the Epicycle was moving Eastward in the direction of the signs, the planet itself was moving in a direction contrary to that of the signs.</p>
+<p>By this hypothesis it wras easy to show the various changes in the motions of 'he planets.</p>
+<p>This theory was generally adopted by Western nations, with the addition of other Epicycles, introduced by Ptolemy, as necessary for expressing the apparent motions with accuracy. lho Hindus had two methods for calculating “ the true pluco ” of 208 a planet from its mean place, as determined by the rules of the Surya Siddkanta. One of these methods resembled that of Apollonius, with this difference : that, whilst the planet moved uniformly in its Epicycle, ■whose centre moved in the deferent concentric with the earth, the Epicycle itself was conceived to be variable, the circumference being greatest when the planet was in an apsis (at Apogee or Perigee, the “ true ” and mean places being then coincident), and least when the planet was at a distance of 90° from those points. The other method supposes that, while the mean place of a planet is a point moving uniformly Eastward, round the circumference of a circle whose centre is the earth, the planet also moves uniformly Eastward, in the same time, round the circumference of an equal, but eccentric, circle, whose centre is situated in the line joining the Apogee with the centre of the earth, the distance from it being the eccentricity. These two methods of calculation, whether by assuming the motions as being in an eccentric or in an Epicycle, give exactly the same results; but it will be observed that, whereas the planet on the former hypothesis is conceived to move in the direction of the signs, on the latter hypothesis the apparent motion of the planet in the Epicycle would be in a contrary direction. It is on this seeming inconsistency that Bhascara, in the &gt;Siiomani, makes the following sensible remarks: — *• As the actual motion in both cases is the same, wdiile the appearances are thus diametrically opposed, it must be admitted, therefore, that these expedients are the mere inventions of wise astronomers, to ascertain the amount of equation. It is to the greatest equation of the sun’s centre that Laplace refers when, after stating that the epoclt of the Kali-1 uga was determined by calculation and not by observation, he says:</p>
+<p>But it must be owned that some elements of the Indian astronomy seem to iudioate that they have been determined before this epoch</p>
+<p>Rules for finding the true place oj a Planet.</p>
+<p>209 (3102 B.O.)</p>
+<p>Thus, the equation of the centre of the sun, which they fix at. 2-4173°, could not have been of that magnitude but at the year 4300 before the Christian Era.” Preparatory to calculating the “ true” places of the planets from their mean places, and for general purposes, a table -was constructed of the sines and versed sines of the arcs of a circle. These functions differ so remarkably from those which were in use in the works of Western nations, that they have, as it were, stamped upon them the genuine character of original productions. We are so accustomed to the use of sines of angles, and sines of arcs to radius unity, that we are apt to believe that nothing else could be so simple; and yet a still more simple system was in use among the Hindus at times earlier in their history than that of the compilation of the Surya Siddhanta. The peculiarity connected with these sines is this, that the radius of the circle from which the sines are calculated is really the so-called analytical unit, which, though suggested for use in modern times*, like a strange coin, never, for obvious reasons, obtained much currency.</p>
+<p>As an angular unit it may tliu9 be defined: —</p>
+<p>If, in the circumference of any circle, au arc be taken equal in length to the radius of the same circle, the angle measiu-ed by this arc, or the degrees, minutes and seconds which it contains, will be 57J 17' 44" 48'", etc.</p>
+<p>lhis angle or arc reduced to minutes = 3437-74t&gt;'.</p>
+<p>the nearest whole number being 3438.</p>
+<p>ibis number (3438) th4 Indian astronomers used ns the radius, in calculating their table of sines, and whenever, in the rules given ns solutions to their problems, in Spherical Trigonometry, they Dtakj use of the word “ radius,” this number is understood.<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">2</a></sup> llie table given is not vei'y extensive, being only for arcs, multi­ ples of £ of an arc of 30°, i.e., of 3° 45'.</p>
+<p>lien sines of other arcs were required, they were found by proportional differences to tlic nearest minute in whole numbers (the use ot decimals being unknown), and the approximation would correspond to about four places of decimals of our tables. i’wo rules are given in the Surya Siddhanta for calculating a table of sines.</p>
+<p>Beginning with an assumed first sine, they proceed by progressive equal arcs, computing the succeeding sines, in order, from those previously found. These rules arc: —</p>
+<p>The eighth part of the number of minutes contained in a t-ign {i.e., of 30 or 1800') is the first sine.</p>
+<p>Divide the first sine by itself, substract the quotient from that sine, and add the remainder to that sine; the sum will be tlic second sine.” (16) “ In the same manner, divide successively the sines (found) by the first sine; subtract the (stun of) the quotients from the divi­ sor, and add the remainder to the sine last found, and the sum will be the next sine.</p>
+<p>Thus, you will get twenty-four sines (in the quadrant of a circle whose radius is 3438).” These rules express in words the operations implied in the formula</p>
+<p>Rules for finding the true place of a PI met. Sin 5 A= sin 4 A+sin A siu A+siu 2 A+siu 3 A+ sin 4 A= sin A</p>
+<p>890+225- I3l t 8-iK.&gt;= i 105. and so on for n—5, 6, etc., throughout. I liis formula may have been derived from the ordinary formula</p>
+<p>Sin (A+B)+sin (A —B)=2 sin A cos B, ■which, with</p>
+<p>Sin (A+B)—sin (A—B)—2 cos A sin B, were known to the Hindus, befqre the date of the Siromani, for Bhaskara says they were called Jaya-Bhavana, and that they were prescribed for ascertaining other sines. Or the rule may have been derived from the formula .Sin (u+1) A+sin (rt— 1) A=2 sin n A cos A=sin n A x from which it may be easily' deduced. The sines of the Surya Siddhanta, computed by the rules referred to, are given in the accompanying table, and they are compared with corresponding sines computed from modern tables. The versed sines are computed by simply subtracting the sines of the complementary arcs from the radius 3438. Table °f natural sines and versed sines fron Surya Siddhanta : —<sup id="fnref:p253-1"><a class="footnote-ref" href="#fn:p253-1">3</a></sup> 212 The simple relations between the sine, cosine, and versed sine, served all the purposes of the trigonometry of the Hindu mathe­ maticians, and though by name, as a function, distinct from signs, the tangent did not enter into their calculations; yet the ratio of the sign of an arc to the sine of its complement, or the equivalent of tangent A, was of constant occurrence in their com­ putations. For example, in the relation between the Gnomon and</p>
+<p>Gnomon Sin altitude its shadow, the ratio,</p>
+<p>’ Shadow</p>
+<p>Sin (90-alt.) The Hindu astronomers appear to have been familiar with most of the elementary trigonometrical relations, such as Cos A = /R 2 — sin2 A, versed sine A =R—cos A, sin 30°==^y-</p>
+<p>• , Do V T R 5-R ..</p>
+<p>A/.i"R2- v /3 lP bin 45 = all of which are expressed in words, as also the more general relations between the sine and versed sine of an arc and the sine of half the arc, such as Sine g=^/sin2 A-j-versed 2sine A, and sin ^ =</p>
+<p>R versed sine A and hence as observed by Bhaskara. “ From the sine of any arc thus found, the sine of half the arc may he found (and so on with the half of this last). In like manner from the complement of any arc may he ascertained the sine of half the complement (and from that, again, the sine of half the last arc).</p>
+<p>“ Thus (Bhaskara says) the former astronomers prescribed a mode for determining the other sines (from a given one), but I now proceed to give a mode different from that stated by them.”</p>
+<p>And he gives, in words, rules which are equivalent to the well-known forms: Sin (45 + y ) = and sin (45' - y ) =</p>
+<p>^TR2—fTsiiTA m which A is any arc of a circle. And, again, when A and B are two arcs:</p>
+<p>Sin</p>
+<p>^ = -i-j(sin A—sin B)a4"(cos A — cos B)®]* “ I will now give (ho says) rules for constructing sines without haring recourse to the extraction of roots.” And the first of these is equivalent to</p>
+<p>R* — 2 sin 2A “ In this way several sines may be found.</p>
+<p>But this method, called Pratibhagajyaka-Vidhi, is limited.</p>
+<p>He then proceeds to give rules for finding the sine of every degree fi'om 1° t° 90 • The rule for finding the sines of 36°, and of i 8 » as given in Bliasknra’s own words, are: — “ Deduct the square root of five times the fourth power of rad?his from five times the square of the radius, and divide the remainder by eight ; the square root of the quotient will be the sine of 36. “ Deduct the radius from the square root of the product of the square of radius and five, and divide the remainder by four; the quotient thus found will give the exact sine of 18. The first application in the Siddhanta showing the use of the sines is given in the form of a problem, thus: Having given the longitude of a planet, to find its mean declination. The mean declination of a planet is the same as that of the sue. when both have the same longitude, and the greatest mean declina­ tion is the same as the sun’s greatest declination. The rule given for the solution of the problem is:—Multiply the sine of the longitude by 1397, the sine of the (mean) greatest de­ clination, and divide the product by'the radius, 3438 ; find the are whose sine is equal to the quotient; this arc is the planet’s (mean! declination.</p>
+<p>The rule given is evidently the same as that for finding the de­ clination of the sun, when the longitude is given. T h u s , i n t h e r i g h t - a n g l e d s p h e r ic a l t r i a n g l e ' s r N , i n w h i c h S is</p>
+<p>"Isr the place of the sun, r the equinoctial point, S r N the obliquity, and S N the sun’s declination,, we have r sin S N — sin S y N .Sin r S.</p>
+<p>Hut the sine S ?• X = sin sun’s greatest declination = 1397.</p>
+<p>3,438 sin son’s declination = 1397 sin longitude. Here it may by observed that 1,397 is also given in other places of the Suryo isiddhanta as the sine of the sun’s greatest declination. It is ‘laid to be the sine of 24°, but by an accurate computation 1 Jti7 is the sine of the arc 23° 58' 31".</p>
+<p>ON THE ROLES FOR FINDING THE TRUE PLACE OF A PLANET. The mean place of a planet, and that of its apogee, having been computed by the rules of the first chapter, the difference between them (called the Kendra, or mean anomaly) is taken, and the sine of it is found from the tables; these are used for constructing the various epicycles. To explain the method of construction, let it, be supposed that the circle of A B C I) represents the deferent of a planet, in the</p>
+<p>Rules for finding the true place of a Planet.</p>
+<p>215 plane of the orbit, the radius being 3438, the centre E representing the centre of the earth, and the line A E C the line of Apsides. Also let the small circle at A cutting the line of Apsides in H represent the epicycle of a planet, the point H of the circumference being at the greatest distance from E will be the apogee or higher apsis. If we now conceive that whilst the centre of the epicycle (starting from A and supposed to he moving in the circumference of the deferent in the direction A B C D, i.e., in the order of the signs of the Zodiac) completes one revolution in the deferent; the planet starting from H and moving in the epicycle also completes one revolution in the same time, in a contrary direction to that of the signs. Then, it is assumed as a first approximation, that the direction in which the planet would appear to he seen at any time, when viewed from E, would be the direction of its true place. The conception here formed is that of the ordinary epicycle, of an invariable magnitude. But the Indian epicycle has its circum­ ference continually varying, being greatest when the centre is at A or G, and least when the centre is at B or D. For the formation of the first epicycles of the sun and moon the following rule is given:-— (34) “ There are fourteen degrees (of the concentric) in the peri­ phery of the Manda, or first1 epicycle, of the sun, and thirty-two degrees (in the periphery of the first epicycle) of the moon, when these epicycles are described at the end of an even quadrant (of the. concentric or on the line of the Apsides). But when they described' at the end of an odd quadrant (of the concentric or on the diameter of the concentric perpendicular to the line of Apsides), the degrees in both are diminished by twenty minutes. The meaning of this rule is that the length of the circumference of an epicycle at A or 0 if stretched along A B 0 of the deferent would extend over an arc of 14* or 840' for the epicycle of the sun. and for the moon the length would extend over 32° or 1,920'. But at the points B and D the lengths would be 820' and 1,900' respectively. For an intermediate point M, the Kendra (or mean anomaly) of which was h, the peripheries of the epicycle of the sun would be</p>
+<p>840'—20x4^-^ ', and that of the moon 1,920' — 2 In general, supposing Cv and CB to be the circumferences of the epicycle, for any of the planets at the points A and B, respectively, then, for any intermediate point, M, with anomaly k the circum­ ference of the epicycle would he such a circumference is called the (Sphuta or) rectified periphery. After the method of constructing the rectified periphery of a planet’s epicycle has been described, the following rule is given, lor calculating the first equation of the planet, when the Keudra, or mean anomaly, is known: — (•39) "Multiply the sines of the Bhuja and Koti (of the first and second Kendra of a planet) by the rectified periphery (of the first and second epicycle of the planet); divide the products by the de­ grees in a circle (or 360°) (the quotients are called the first and second Blmja-Phala and Koti-Phala, respectively).</p>
+<p>Find the arc whose sine is equal to the first Bhuja-Phala; the number of minutes contained in this arc is the Manda-Phala (or the first equation of the planet).” To give an interpretation of this rule and the terms employed in it. it will be necessary to have recourse to a figure. Let H, the intersection of the epicycle, with the line of Apsides E A, be the higher Apsis or Apogee. Then a planet is supposed to start from H, in, the epicycle, with a uniform motion, and to describe the circumference of the epicycle, in the same time as its</p>
+<p>Rules for finding the tr ue place of &lt;z Planet.</p>
+<p>217 centre, starting from A, aiul moving uniformly in the concenti .0, completes its revolution in that circle. When the centre has moved over an arc A M of the concentric, in the direction of the signs of the Zodiac, the planet P vs ill lane moved over an arc H P of the epicycle, such that, A M and IT 1 will he similar arcs; therefore, the angle M E A will be equal to the ancle H M P, so that P M will always be parallel to A L. If, now, P E be joined, cutting the concentric in the point V, then the direction in which the planet, would be seen, when viewed from E, the centre of the earth, would be that of the line E ^ , and the apparent place of the planet in the concentric would be V. Con­ sequently, V is called the true place, and M V, the distance between the mean and the true places, is the, arc required in finding the true place, and the object of the several rules for finding the equations of the centre. As a first approximation, the passage quoted from the Surya Siddhanta (Kule 39) takes P n the perpendicular from P upon the line E M, as the sine of the Manda-Phala or first equation; this line is greater than the sine of M Y, when the anomaly is less than 90°, and it is less than sin M V, when the anomaly is between 90° and 270°. In the similar triangles P n M and M N E,</p>
+<p>P M - M E ’ m V n = w r M N’ but the circumferences are as the radii,</p>
+<p>P M _ circumference of epicycle at M</p>
+<p>M E — circumference of concentric ’ and M ?* is the sine of the arc 51 A = sin k.</p>
+<p>21,600' Also from the same similar triangles,</p>
+<p>M P XTT, t t f = m k - “ M ” = - s r e ' N in which N E is the cosine of the arc A M.</p>
+<p>M n = ___J!— x cos k.</p>
+<p>21,600' If now, in the figure, we call M N the Bhuja, and P n the Bhuja- Phala, also N E the Koti, and M n the Koti-Pliala, and we express the ratio in degrees instead of minutes, we shall have in</p>
+<p>21,600 the words of the rule,</p>
+<p>Btmja-Plmlft = " &lt;!ti6,d P" ph,r7 * ~ X Bta.ja, and</p>
+<p>Koti-Pliala = y t i f a l periphery atM y Kot; And the arc of which Bhnja-Pliala is the sine is the Mauda-I liala, or first equation of the centre. This last would be correct, if P E had been the radius. It is partly the object of Rules 40, 41, 42 to make this correction.</p>
+<p>FOR THE GREATEST EQUATIONS OF THE SUN AND MOON. If we substitute for CM in the equation I’ n — —</p>
+<p>- Xsin /,, the rectified peripheries of the sun and moon, respectively, we have for the sun.</p>
+<p>sin k</p>
+<p>840—-OX 3438 the sine first equation of the sun = ----- 21*600</p>
+<p>* Sm C' This will have its greatest value when k = 90 , and sin k = 3438, . S in greatest first equation of the svin=^-j-^-0X 3438=sin2 10 32' Or the greatest equation of the centre —2 10 32. At the beginning of the present century, according to Laplace, the greatest equation of the sun’s eeptre was 1 55 27V, and this diminished at the rate of 16-9" in a century ; the difference between these two values of the greatest equation = 904-3", which, divided by 16-9", gives 5,351 years ns having elapsed up to the beginning of A.D. 1800, since the greatest, equation of the centre bad the value given to it in the Suryn Siddhanta. When the moon’s rectified periphery C is substituted</p>
+<p>1’92° - 201 W the sine of the moon’s first, equation = ------ 2I gQ(yJ-----X sin k, which, when k = 90° and sin k — 3,438. becomes the sine of the moon’s greatest equation — •j'iqq X 3.438 = Bin 5° 2' 47", or the moon’s greatest equation — 5’ 2' 47". At the beginning of this century, according to Laplace, the moon’s greatest equation was 6° 17' 54,5".</p>
+<p>But he adds: “ Ihe constant effect of the evection is to diminish the equation of the centre in the syzigies, and to augment it in the quadratures; at its maximum it amounts to 1° 18' 2 4".” Thus, since the Hindus were not acquainted with the evection, as a term distinct from the equation of the centre, the value which they give to the moon’s equation was not inconsistent with that given by Laphicc. The rules already referred to, as giving a more correct value of the equation, are put in the following order: — (40) “ To find the second equation of,the minor planets—Mars, etc.</p>
+<p>Find the second Koti-Phala (from a planet’s second Kendra). Jt is to be added lo the radius, when the Kendra is less than three, signs or greater than nine signs; but when the Kendra is greater than three signs and less than nine, then the second Koti-Phala is to be subtracted from the radius.</p>
+<p>(41) “ Add the square of the result (just found) to that of the sine of the second Bhuja-Phaln; the square of the sum is the Sighra- Karna, or second hypothenuse.</p>
+<p>“ Find the second Bhuja-Phala of the planet (as mentioned in Sloktt 39); multiply it by the radius, and divide the product, by the second hypotenuse (found above).</p>
+<p>(42) “ Find the arc whose sine is equal to the quotient (just found); the number of minutes contained in the arc is called the Sighra-Phala (or second equation of the planet).”</p>
+<p>Rules for finding the true place of a Planet.</p>
+<p>221 These rules may be explained in the following manner: The figure being the same as that given before, in the first rule (39) 'we have, as in that case</p>
+<p>P n = __ *L_ • Sin k = Bliuja-Phala.</p>
+<p>21 COO In which k may be the first or second Kendra, and according to the position of M, sin k may make M n vary in sign.</p>
+<p>E n may be taken = E M + M n, but in the right-angled triangle P n E ,P E » = P « 2+-E n f or</p>
+<p>Sighra-Karna = P E = V"* P »»* 4"(® M + M n)i j Ag ' , 'll the similar light-angled triangles P n E and V o E</p>
+<p>Vo _ VE or V o = X A lZ l1</p>
+<p>P n " P E ’</p>
+<p>CL sin k<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">4</a></sup> 222 If we express this formula in words with Indian names, we have the ride (40-42)</p>
+<p>Sin Sighra-Phala = ^ diusXBhuja-Phala</p>
+<p>Kara a Where Kama = VJ (Radius + Koti-Phal.a)2-(-Bhuja-Pliala2 j. There is no difficulty in forming tables from either of the two rules contained in (39-42), when the Kendra of M, or mean anomaly, is taken for each of the 24 sines, that are given in the table of sines, or even for every degree of a quadrant. For the sun and the moon, which have each only one system of epicycles, one set of tables is deemed sufficient for each of these bodies, to determine their true places. But this is not] the case with the planets, which have each two distinct systems of epicycles, given in the following form :— (35) “ There are 75, 30, 33, 12 and 49 degrees of the concentric in the peripheries of the first epicycles of Mars, Mercury, Jupiter, Venus and Saturn, respectively, at the end of an even quadrant of the concentric, but at the end of an odd quadrant there are 72, 28, 32, 11, 48 degrees of the concentric. (3G) “ There are 235, 133, 70, 262 and 39 degrees of the concentric in the peripheries of the Sighra, or second epicycles, of Mars, etc., at the end of an even quadrant (of the concentric).</p>
+<p>(37) “ At the end of an odd quadrant (of the concentric) there arc 232, 132, 72, 260, 40 degrees of the concentric in the peripheries of the second epicycles of Mars, etc.” The rectified peripheries of the planets are formed exactly in the same way as that of the sun.</p>
+<p>Taking Mars as an example, its first epicycle, or Man da, would be, for a point M, whose Kendra was k, using the same notation as before, sin k</p>
+<p>\~ cli ~ (Ci —V.j) 3438, which, expressed in minutes,</p>
+<p>= 4 6 0 0 - 1 8 0 -. And for the second epicycle, or Sighra, the rectified periphery would be for a Kendra k,</p>
+<p>C„ = 14100-180- If, now, these values be put successively in the rules (39-42) for the rectified periphery, they will afford the means of calculating two tables for Mars; the one being a table for the first equation ot the Centre, or Manda-Phala, and the other table will give the Sighra- Phala, corresponding to the Indian estimate of the annual parallax of the planet. When these tables have been formed there is still one more rule by which they are to be applied, so as to find the true place ot a planet. It is the following : — (44) “ Find the equation (from the mean place of a planet) apply the half of it to the mean place, and (to the result) apply the half of the first equation (found from that result), from the amount find the first equation again, and apply the whole of it to the mean place of the planet, and (to that rectified mean place) apply the whole of the second equation found from the rectified mean place; thus you will find the true place of the planet.” This method of approximating to the true place of a planet, by successive steps, would appear to resemble our method of approxi­ mating to the length of a small curve, by supposing it to lie between the lengths of its chord and tangent. When the mean place is in advance of the true place the equation is to be subtracted, but when tlxe true place is in advance of the mean place the equation is to bo added, and at the higher and lower apsides the two places will be coincident.</p>
+<p>The rule for the first equation in the feurya feiddliauta would appear to have formed the subject of a discussion umoug the ustrouomers, with reference to the reason why the</p>
+<p>K u rn a, or hypotenuse, should have been omitted. 224 Bhaskara says: “ Some say that the hypotenuse is not used in the first process, because the difference is inconsiderable, but others maintain that since in this process the periphery of the first circle, being multiplied by the hypotenuse and divided by the radius becomes true, and that, if the hypotenuse then be used, the result is the same as it was before, therefore the hypotenuse is not employed. No objection is made why this is not the case in the second process, because the proofs of finding the ecjuation are different here.” He gives only a very brief account of the method of the Epicycle, and he seems to make the circle invariable in magnitude, which would be consistent with the method of the eccentric, to which he appears to have given the preference.</p>
+<p>ON THE METHOD OK THE ECCENTRIC. Let A B C D and H P L be two circles having their radii each equal to 3438', the number of minutes in the radius of the table of<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">5</a></sup></p>
+<p>2 2 5 If E represent the centre of the earth, then the circle A B C D is called the concentric and H P L whose centre is 0 is called the 226 The arc M A is the Kendra or mean anomaly = k, and M N drawn from M perpendicular to H E=sin M A = sin k, N E is the cosine of M A = cos lc. In the similar triangles 1ST P n and P E G,</p>
+<p>- ‘t e being the eccentricity Also P E = V P Gr2 + E G-2 = V [sin2 k -J- (cosk + £ )2}</p>
+<p>V [sin2 k + (cos k ± *) The terms used in the rules to designate the same lines, are not always the same, thus in the formula for the equation of the centre just given : Sin k is the line M N or its equal P Gr of the figure. It is sometimes called “ the sine of the Bhuja of the Kendra,” at other times it is called “ the Bhuja of the Kendra,” and again more briefly “ the Bhuja.” Cos k which is the line N E or its equal Gr 0 is sometimes called “ the Ivoti ” at other times “ the sine of the Koti,” and more at length “ the sine of the Bhuja of the complement of the Kendra.” Again, cos k + £ is the line E Gr, or E N + N Gr. it is called the Sphuta Koti, the line P E is the Kama or hypotenuse, and we have Kama2 = Bhuja2 -j- Sphuta Koti*. The term sine Bhuja which is applied here so frequently, belongs, properly, to an arc of the concentric, or deferent. This term will be easily understood as being the numerical valuer of such quantities as sin (‘JO -|- A), sin (180 + A), etc., the Bhuja being the equivalent arc for the table of sines.</p>
+<p>The sines and cosines designated with such names, are lines in the circle whose radius is 3438. When similar sines and cosines are taken in the circle whose radius is e, which is that- of the Epicycle, variable or invariable, the feine becomes Bhuja Phala and the cosine is Koti Phnlu.</p>
+<p>That the two methods of calculating the equation of the centre, whether by the epicycle or the eccentric, lead to the same result, is thus indicated by Bhaskara.</p>
+<p>Hides for finding the true place of a Planet.</p>
+<p>227 “ If the diagrams (of the eccentric and epicycle) be drawn unitedly, and the place of the planet be marked ofif, in the manner before explained, then the planet will necessarily be in the point of inter­ section of the eccentric by the epicycle.'’ If we draw first the figure for the eccentric and concentric, using the same letters for the several lines as before, then the planet moving in the eccentric, and starting from II the higher apsis, is supposed to have described the arc II P in the direction of the signs, and the line P M drawn parallel to H E, will meet the concentric in the point M, the place of the imaginary mean planet supposed to be moving in that circle, and P M has been shewn to be equal to E 0&gt; the eccentricity. If now at M, as a centre, with a radius equal to the eccentricity, a circle be described, this circle will be the epicycle, in which a planet moves through the arc H P from the higher apsis II, in the same time that its centre will have described the arc A M of the concentric, and the radius being equal to the eccentricity it is equal to H P, or the epicycle and the eccentric intersect in the same point, and all the other lines and angles of the figures, according to one method are identical with those of the other method.</p>
+<p>It. is also obvious that in the eccentric the planet will move on the arc H P of the eccentric, in the direction of the signs of the Zodiac; but in the epicycle, the arc H P of that circle is in a direction opposite to the signs. Eccentricities of the orbits of some of the planets given in the Sidhantas as compared with corresponding values of the eccentricities,<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">6</a></sup> 228 Rule (45), lias reference to the application of the 1st and 2nd equations—whether they are additive or subtractive, and (46) relates to a correction to the places named Bhujantara. Rules from (47) to (51), give methods of finding the true diurnal motions of the Sun, Moon and Planets. Rule (52), explains the Indian theory of the retrogression of the planets, supposed to be caused by loose reins of attraction. Rules (53) to (55), detail the conditions on which the motion of the planets Mars, Mercury, Jupiter, Venus, and Saturn begin to be retrograde, as occurring when their Kendras or Anomalies are respectively 164°, 144°, 130°, 163® and 115°, and that the retrograde motion ceases at 196°, 216°, 230°, 197° and 245°. Rules (56) and (57), give an Indian method of calculating the latitude of a planet, by a species of proportion, supposing the difference between the rectified places of the planet, and its node and the greatest latitude of the planet to be all known. Rule (58), makes a distinction in computing the declination of the Sun, and that of a planet, the former being the true declination of the place of the Sun in the ecliptic, and the latter, called the mean declination of the planet, is computed from the planet's place, referred to the ecliptic, increased or diminished by its latitude north or south. Rule (59), derives the length of a planet’s day and night, by proportion, from its diurnal motion, reduced to an arc of right ascension in time. Rule (60), makes the radius of the diurnal circle of a planet = 3438 — versed sine declination. Rule. (61), determines the ascensional difference of a planet, by a somewhat operose method, by means of the radius of the planet’s diurnal circle, its declination, and the equinoctial shadow (described in the third chapter). Rule (62)— (63), give again a loose method of finding the lengths of a planet’s day and night, by a reference to the ascensional difference found by the preceding rule.</p>
+<p>Rules for finding the true'place of a Planet.</p>
+<p>229 From Rule (64) is found the Nacshatra in which a planet is at a given time, together with the computation of the days and parts of a clay from its entrance into that Nacshatra. Rule (65), to find the Yoga (an astrological period in which the sum of the places of the Sun and Moon, increases by 13'"2O') at a given time, together with the number of elapsed Yogas (counting from the one named Vishkarubha). Rule (66), gives a method of finding the lunar day at a given time. The remainder of the chapter from (67) to (69) relates to certain portions of time, called the 4 invariable and the 7 variable Karanas which are said to answer successively to the half of a lunar day.</p>
+<p>CHAPTER III.</p>
+<p>RULES FOR RESOLVING QUESTIONS OF TIME, ETC. The Hindu astronomer has various simple means of observation, more or less effective in regard to accuracy. His observatory, if we might give it so dignified a name, was homely, but adapted for furnishing him with the data on which his calculations were made. It consisted principally of a levelled horizontal plane, a floor or terrace of chunam, which is a lime made from shells, and which, when dry, is hard and capable of receiving a polish equal to that of marble- At a point of the floor as a centre, a circle is described, and a fine vertical rod of given length is erected at this point, as a stile or Gnomon, and by means of the length and direction of its shadow cast on the plane by the Sun, a variety of astronomical problems are solved. Such problems appear in Chapter III. of the Surya Siddhanta treating of questions relating to time, position of the heavenly bodies and their directions. Rules (1-4) give the method of drawing a meridian line, and the east and west line on a horizontal plane. On the surface of the stone or chunam floor, levelled with water, a circle is described, and at tire centre a vertical Gnomon is placed whose length is (12) digits: in the morning and afternoon, the two points, where the shadows of the Gnomon meet the circumference, arc marked, from these two points as centres, intersecting ares are described; the point of intersection is called the Timi (the fish, named from its form).</p>
+<p>A line is then drawn from the Timi through the centre of the circle, this is called the north and south line, or meridian line, and the line through the centre at right angles to the iN 8 line is the east and west line. Our works on dialling and astronomy give tire same method of drawing a meridian line on a horizontal plane. llule (5) directs a circle to be described on the horizontal plane, with a radius equal to the shadow of the Gnomon, and a square to be described about the circle, the sides touching it at the four cardinal points. If the figure represent the circle, with the circumscribed square, and 0 H the shadow of the Gnomon, a perpendicular 11 B is then drawn to the E W line, in this case before noon, and the sun having a north declination. Then H B is called the Bhuja (or sine) of the shadow and II K, or its equal B 0, is called the Koti. According to the position of the end of the Shadow, the Bhuja i&gt; distinguished as being north or south, and the Koti as being ea&gt;t oi west. The direction of the sun being in the vertical plane of the Gnomon and its shadow, the shadow produced backwards, will be the line of intersection of this vertical plane with the plane of the horizon, and the angle E 0 M, or its measure the arc E M, will be the amplitude of the sun at the given time, and M N will be the measure of its azimuth. Rule (6) merely states that the three circles of the sphere, the prime vertical, the equinoctial, and the six o’clock circle pass through the east and west points of the horizon. (7) This rule directs, that in the circle before described a line is to be drawn parallel to the E W line, at a distance from it equal to the length of the equinoctial shadow; it is then stated, that the distance between the end of the given shadow and the latter line, is equal to the sine of amplitude (reduced to the hypotenuse of the given shadow). In this rule two important points need explanation, first, with regard to the equinoctial shadow, and the line drawn at a distance equal to its length on the plane, parallel to the east and west line. The definition of the equinoctial shadow is given afterwards in rule (12), as the shadow cast upon the meridian line of a given place at noon, when the sun is in an equinox. It is called the Palabha, and it is a primary constant, in problems which involve the latitude of the place; for a ray of light from the equinoctial Hun at noon makes, with a vertical line of any place, an aDgle equal to the latitude. Hence we have— The length of the equinoctial shadow = Gnomon X tan latitude. But since the Hindus made use only of sines and cosines, fpi n i i t si'1 latitude</p>
+<p>The Palabha = Gnomon x -----.</p>
+<p>cos latitude The properties of the line drawn parallel to the E W line in rule (7), may be thus explained. Let N P Z S represent the meridian of any place, N E S W the horizon, E Q W a portion of the celestial equator, and Z the zenith of the place. Conceive a plane t q w parallel to the plane of the equator to pass through the end G of a vertical Gnomon &lt;) G, and to meet the bori/on, the intersection of the two planes will be a straight line r. A W,</p>
+<p>(Suppose now when the sun ia in uithor equinox, all</p>
+<p>233 rays from it, in its daily course passing through the point Or, will lie iu the surface of the plane e q w, and if « G a he any one such ray it will meet the horizontal plane in the line of intersection of the two planes e A tv, and for this position of the sun 0 a will be the shadow cast by 0 G, and, throughout the day of the equinox, the ends of all the shadows will be points of the line e A w, but 0 A, the shadow when the equinoctial sun is iu the meridian is the one which obtains the name of the equinoctial shadow. Secondly. The other point of rule (7) needing explanation, is the proposition that the distance between the end of a given shadow and the line of the equinoctial shadows, is equal to the sine of the amplitude (reduced to the hypotenuse of the given shadow). In the following figure let the circle as before described on the hori­ zontal plane be N E S W, and M 0 H R the intersection on the horizon of a vertical circle through the sun at any time, H O the shadow of the Gnomon, and e tv the line drawn parallel to the E W line, at a distance equal to O A, the equinoctial shadow ; then, if from II the end of the given shadow, the line H L T be drawn perpendicular to the line e w, the proposition states that H T is equal to the si tic oi he amplitude reduced to the hypotenuse. Rule (7) only enunciates this singular property, the proof is given afterwards by successive steps in rales (21-24). Rule (8) deduces the hypotenuse of the right-angled triangle, of which the Gnomon of 12 digits and the shadow form the sides. The shadow being given, the hypotenuse = a/ (144-f-S2). Rule (9) has been referred to before as stating “ that the circle of Asterisms librates (100 times in a Great Y'uga.</p>
+<p>The libration being performed through 27° from a mean point, in a retrograde direction ; then returning to the mean point, proceeding through 54° with a direct motion, thence returning to the mean point with a retrograde motion : thus making 108° for a complete libration. This hypothesis gives the mean annual precession of the equinoxes = .■54", a quantity which is adopted by most of the other Siddhantas. The rule further directs the calculation to be carried backwards proportionally, the quantity of it to be computed by means of the days in a Kalpa or a uga,and the days which have elapsed from the assumed epoch. Rule (10). The amount of the precession is to be applied to the place of a planet and from the result the declination, the shadow of the Gnomon, the ascensional difference, etc., are to be computed.</p>
+<p>Rules for resolving questions of Time, cfcc.</p>
+<p>235 Rule (11) lias reference to the computed true place of the sun, found in the second chapter, as compared with the place found by observation, Rule (12) has been before referred to (Rule 7) as giving the definition of the equinoctial shadow, called the Palabha. In rule (13) the converse problems are proposed; to find from the equinoctial shadow, the latitude and the co-latitude. ■The hypotenuse of the equinoctial shadow being known, then</p>
+<p>Cos l — — ?, and sin l =</p>
+<p>X Palabha. Where R = 3438, the number of minutes in the arc of a circle whose length is equal to the radius of the circle, as mentioned before(p.209), it is the length of an arc of 57° 18', and is used in modern analysis, and styled the analytical unit. The reverse operation gives<sup id="fnref:p277-1"><a class="footnote-ref" href="#fn:p277-1">7</a></sup><sup id="fnref:p277-2"><a class="footnote-ref" href="#fn:p277-2">8</a></sup><sup id="fnref:p277-3"><a class="footnote-ref" href="#fn:p277-3">9</a></sup> Rule (16) deduces the equinoctial shadow, or Palnbha, from a given latitude, and the</p>
+<p>Palabha = V R2—sin3 l By rules (17-18) the sun’s declination and his longitude are to be found, when his meridian zenith distance and the latitude of the place are given. From (15) d = z- l or l—z. Let S be the place of the sun on the ecliptic T at any time, and the arcs T S, S Band B Tof the right angled spherical triangle T S B be the sun’s longitude, declination and right ascension respectively. Then in this triangle we have R sin S 13 = sin r S • sin S T B.</p>
+<p>Sin longitude = sin obliquity But the ancient Hindu Astronomers made the obliquity 24°, the sine of which from their table is 1,397 to radius 3,438 minutes.</p>
+<p>3438 Therefore, sin sun’s longitude = ' - ■.</p>
+<p>X sin sun’s declination or ioy7 Sun’slongitude=Sin—1</p>
+<p>* sinoij, in the first quadrant of his orbit</p>
+<p>^ sin— 1</p>
+<p>X sin d jin the second and third quadrants, and</p>
+<p>= 360n — 8in— '</p>
+<p>X sin d ) in the fourth quadrant</p>
+<p>Rules for resolving questions of Time, &amp;c. Rule (19) corrects the sun’s longitude to his place, as refeired to the 1st point of Mesha or Aswiui, by substracting the elapsed^ precession, from about 570 A.D., when the equinox was at the beginning of that sign or Nacshatra, calculated at a mean annual rate of 54." The corrected place thus found is called the true place of the sun, ^rom which by a process inverse to that described in the second chapter, the mean place is to be found. This is accomplished by a series of steps, first finding an approximate mean place by subtracting or adding the 1st equation, as in the table of equations from or to the true place. A nearer approximation is then found, by adding or subtracting the equation to or from the approximate mean place found before, and so on repeatedly till the exact mean place is found. Rule (20). Supposes the latitude of a place and the sun s declination to be given, to find the zenith distance at noon, thus z = l + d l'rom which Sin z — sin (£ + d) and</p>
+<p>Cos z — V (R2 ~ sill'J Rule (21). Assuming the sun’s zenith distance at noon to be given, to find the shadow of the Gnomon, and the hypotenuse of the triangle, having these lines as sides at noon</p>
+<p>12 sin (l ± d )</p>
+<p>Shadow at noon cos 3</p>
+<p>1211</p>
+<p>_ io J L _</p>
+<p>Hypotenuse at noon sip (T±d) j<sup id="fnref:p279-1"><a class="footnote-ref" href="#fn:p279-1">10</a></sup> .•. sin reduced )</p>
+<p>7 , , L amplitude )</p>
+<p>]2 It eos (t + d h sin d cos (l + d) Rule (23).</p>
+<p>Assuming the equinoctial shadow, and the sine of the reduced amplitude to be given, to find the Bhuja, the rule gives for this purpose the following cases : reduced sine of amplitude -J- Palabha = North Bhuja when d is south ; reduced sin amplitude — Palabha = North Bhuja when d is north. Rule (24) states reduced sin amplitude — Palabha = South Bhuja when d is south, and every day at noon the Bhuja is equal to the Grnomonic shadow at that time. The truth of the property enunciated in rule (7), already referred to, may he proved by modern trigonometrical methods, the radius being assumed unity. Taking the figure before given and described under rule (7), in which M 0 R represents the intersection of the horizon with the vertical circle passing through the sun at any time, and 0 H to be then the shadow of a Gnomon of 12 digits, cast on the plane:</p>
+<p>The amplitude of the sun will then be the angle II 0 L, measured by the arc R W, and</p>
+<p>H O = K O = s m E O D</p>
+<p>II L = s sin sun’s amplitude . .. Again by spherical trigonometry it is easily shown that.: the sine of the sun’s amplitude= — cos (sin s ^ here c£=:the sun’s declination, ~ = his zenith distance and l = the latitude of the place. But from the right angled triangle of which the Gnomon and shadow are represented by 12 digits and S, and the hypotenuse by H.</p>
+<p>sin l</p>
+<p>Palabha riom rule (12) we have •— and from (20), sin z = ^ and —</p>
+<p>= 4 r = cos z sin z %’ substitution of these in equation (2) it becomes</p>
+<p>H sin d</p>
+<p>Palabha om sun s amplitude = ,, • -----, ------ r,—</p>
+<p>COS l or, S ’sin amplitude -f- Palabha = II ^bow, if A represent the amplitude,, when the sun is just rising or setting on the same day sin d sin A = - — 1 cos l % substitution in (3) we haye</p>
+<p>S x sine amp. at given time -f- Palabha = H sin A. Eut in ( 1) S -sin amp. = H L, and Palabha = L T, and their sum</p>
+<p>H T = H sin A. Rule (25) assumes the latitude and sjun’s declination to be given; then, when the Sun is on the prime vertical, the hypotenuse of the £hadow is found from</p>
+<p>12 sin l sin a x equinoctial shadow The figure being supposed to represent a projection of circles of the sphere on the meridian, D s S U the diurnal path of the sun and S his place on the prime vertical 0 Z, and S P his distance from the pole.</p>
+<p>Then in the spherical triangle P Z S, the angle P Z S is a right angle, and by Napier’s rule R cos S P = cos S Z • cos Z P.</p>
+<p>(1) or, R sin d = cos Z • sin l where S P = 90—cZ,. ^ Z — Z and Z P = 90—Z.</p>
+<p>But in the triangle formed by the Gnomon, its shadow and the hypotenuse II, cos Z = 1</p>
+<p>, substituting in (1) and reducing</p>
+<p>/i jf — 1?</p>
+<p>but 12 sin l = Palabha X cos l. - sin cl</p>
+<p>Palabha l«). also H = sS J - ,003 !</p>
+<p>In rule (27), the value of H, is found otherwise, when d is north and less than l, from</p>
+<p>__ ^ being the hypotenuse</p>
+<p>____Palabha X Zt,</p>
+<p>(3) H — rt,{jllce(i siu amplitude at noon at noon.</p>
+<p>But in rule (22) it, is shewn that the reduced amplitude at noon</p>
+<p>— -h sin A, where A is the rising amplitude.</p>
+<p>Rules for resolving questions of Time, &amp;c.</p>
+<p>241 And sin A = —S'° substituting these in (3)</p>
+<p>cos l ’</p>
+<p>Palablia.,</p>
+<p>H = —;— — v cos t, the same as (2).</p>
+<p>sin a lvules (28), (29) and (30) are preparatory to (31) and (32), the object of which is to find the sun’s altitude when in the vertical circle whose azimuth is 4d°. In (28) and (29) the term Karani is assumed</p>
+<p>“ sir|2 A)</p>
+<p>144</p>
+<p>72+Palabhalu (30) the term Phala is assumed</p>
+<p>12 P • sin A</p>
+<p>\~ 72+Palabha 2 In which Palabha is the equinoctial shadow and A is the rising amplitude of the sun. In rules (31) and (32), the lvona-Sanku or sine of the sun’s altitude when his azimuth is 45° = V Karani + Phala ? + Phala.</p>
+<p>io prove the truth of this solution, in the figure, let the circle H ^ P 0 represent the meridian ; II RO the horizon ; and Z fe R a vertical or azimuthal circle passing through the sun 8 ; of which tlm angle S Z H = 4dJ, therefore S Z P a 13d3, P S the arc of a decimal Lou circle = 90—d. and Z P = 90 —i, l being the latitude. Then in the spherical triangle P Z S we have, in circular functions, Cos S X P • sin X S • sin X P = R2 cos S P —R cos Z P • cos X S. . . (1) [The Indian astronomy has two systems of trigonometry, one referring their problems to the trigonometry of the sphere, the othei referring them to t he right-angled triangle, of which the two sides are the Gnomon and its shadow, the third side being the corresponding hypotenuse.] Assuming for these their initials g, s, h, equation (1) has to be transformed so that the sines and cosines may be expressed in terms of g, s, h and R, R being the assumed radius of the sphere. In equation (1)</p>
+<p>Sin Z P = cos l, cos Z P = sin l, P being the equinoctial shadow. Also, cos S Z P = cos 135°, cos S P = sin d</p>
+<p>B=-f-sin A, A being the sun’s rising amplitude. Substituting these values respectively in equation (1), it becomes, when reduced, In which X the zenith distance Z S is required.</p>
+<p>Squaring equation (2), we have g- • sin2 X = qa sin2 A + P 2 cos2 Z —2 g P sin A • cos X.</p>
+<p>Or, since sin2 X = lis — cos2 X sin2 A) =</p>
+<p>+ P 2) cos2 Z —2 g P sin A • cos X.</p>
+<p>W a/ ~ 8?n2 A )</p>
+<p>2 17 • P 8mA</p>
+<p>- 1 = cos2 Z -</p>
+<p>( f , ps</p>
+<p>• cos Z.</p>
+<p>£ !-fP 2</p>
+<p>Rules for resolving questions of Time, &amp;e.</p>
+<p>2 4 3</p>
+<p>144fR2-sin2 A)</p>
+<p>V 2_________- , g being 12</p>
+<p>72 + P 2</p>
+<p>9 P sin A</p>
+<p>12 P sin A</p>
+<p>And Phala— *7^_l_p2</p>
+<p>72 •pP1-' Then Kavani = cos2 Z—2 PhalaXcos Z, a quadratic for cos Z, consequently Karani+Phala2 = (cos Z -Phala)2, and the Kona- Sanku = cos Z, — f KaranipPhala2 P Phala = sin suns altitude, a solution identical with that given in rules from 28 to 32. As a corollary the sine of the zenith distance, or</p>
+<p>Drig-jya = V K2—Kona-Sanku2. Rule (33) then states that at the time the shadow of the Gnomon</p>
+<p>Kona-Sanku sin a and the hypotenuse = 1 2</p>
+<p>Kona-Sanku sin a Rules (34 to 36). Proceed to find the sun’s altitude at any time from noon, wheil tlte hour angle H in degrees, the declination d, and fhe latitude l are given. (34.) Assumes D the ascensional difference to be known, which from l and d can be easily computed. And lip sin D is called the Antya. if is the sine of the arc measuring the hour from sunrise till noon. I hen (Antya-Vers H)-yy -is called (Theda = (IvPsin 1&gt; -4 ers II) Cos cL -tv— and Chheda x cos - = Sanku or sin soil’s altitude =(K±sin If—Vers HI cos d co* 1 This result for finding the sun’s altitude may be verified and explained as follows In the adjoined figure let PI Q Z P N represent the me.ridian, H E S N the horizon, s the place of the sun when rising; S, his place at any time from noon on the small diurnal circle s &gt;S ; H the Then in the spherical triangle P Z S we have, in circular functions, Cos S Z P • sin Z S • sin Z P = R2 cos S P —R cos Z P • cos Z S. . . (1) [The Indian astronomy lias two systems of trigonometry, one referring their problems 40 the trigonometry of the sphere, the other referring them to the right-angled triangle, of which the two sides are the Gnomon and its shadow, the third side being the corresponding hypotenuse.] Assuming for these their initials g, s, li, equation (1) lias to be transformed so that the sines and cosines may be expressed in terms of &lt;7, s, h and R, R being the assumed radius of the sphere. In equation (1)</p>
+<p>Sin Z P = cos l, cos Z P = sin l,</p>
+<p>P TT’ P being the equinoctial shadow.</p>
+<p>Also, cos S Z P = cos 135°, cos S P = sin d</p>
+<p>=-y-sinA, A being the sun’s rising amplitude.</p>
+<p>Substituting these values respectively in equation (1), it becomes, when reduced, In which Z the zenith distance Z S is required.</p>
+<p>Squaring equation (2), we have gl • «in2 Z = or* sin2 A +P 2 cos2 Z - 2 g ¥ sin A • cos Z.</p>
+<p>Or, since sin2 Z = K2 — cos2 Z</p>
+<p>Sip2 A) = ( i i + P 2) cos2 Z - 2 g P sin A • cos Z.</p>
+<p>-ein 2 A^</p>
+<p>2g •P siriA</p>
+<p>5= cos2 Z — fir*+ pa</p>
+<p>' cos Z.</p>
+<p>•l + P 2</p>
+<p>5f2 ( ^ - s i n 2 A )</p>
+<p>144 (R 2 - Sin2 A )</p>
+<p>&gt;, g being 12</p>
+<p>72 + P ^ -</p>
+<p>■9 P 8in A</p>
+<p>12 P sin A</p>
+<p>And Pliala— ff2 ■ tj9 y o i p s Then Karani = cos2 Z —2 PhalaXC0S A a quadratic for cos Z, consequently Karani + Pliala2 = (cos Z —Pliala)2, and the Kona- Sanku = cos Z = V Karani + Phala2 + Pkala= sin sun's altitude, a solution identical with that given in rules from 28 to 32. As a corollary the sine of the zenith distance, or</p>
+<p>Drig-jya ~</p>
+<p>K2 — Kona-Sanku2. Itule (33) then states that at the time the shadow of the Gnomon</p>
+<p>Kona-Sanku sin a and the hypotenuse = 1 2</p>
+<p>Kona-Sanku sin a Rules (34 to 36). Proceed to find the sun’s altitude at any time from noon, wheat the hour angle IT in degrees, the declination d, and tiie latitude l are given. (34.) Assumes I) the ascensional difference to be known, which R°m l and &lt;1 can be easily computed. And It + sin D is called the Antya. it is the sine of the arc measuring the hour from sunrise till noon, then (AntyacVers H)—w~iBcalledtfl»foed»= ( It + sinlJ -AcrsH)</p>
+<p>and Ghheda x c</p>
+<p>^ = Sanku or sin sou's altitude ~ (11 + sin I)—Vers HI 008 d cos 1</p>
+<p>It2 ibis result for finding the sun’s altitude may be verified and explained as follows In the adjoined figure let H Q Z P N represent the meridian, H Is S N the horizon, s the place of the sun when rising; S. his place at any time from noon on the small diurnal circle s S ; Ml fie corresponding degrees in the hour angle S P Z ; Z the sun’s zenith distance S Z ; d the declination the complement of S P, and l the latitude =90°—Z P.</p>
+<p>Hence in the spherical triangle SJZ P,</p>
+<p>Cos H = R3 ,C°-SA + R tan l • tan d<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">11</a></sup> as derived in rules (34), (3G), supposing the sun’s altitude, with his declination and the latitude of the place to be known, any of the terms Antya, ascensional difference, the amplitude at rising, or the hour angle H may be found; such a method is adopted in Ride.' (37), (38) and (39) by reversing the calculation for the purpose of finding H, thusj = Chlieda = (Antya — versed sin H) —g -</p>
+<p>« = R Chbeda = Antya-vers H cos d cos l cos d</p>
+<p>R2 sin a</p>
+<p>Vers II = Antya---------j---- cos d cos l</p>
+<p>R2 sin a</p>
+<p>.*. H == arc whose versed sine is Antya — cos ^ ^oTl</p>
+<p>H is found from the table of versed sines given in Chapter II., in which the radius is 3438, it is expressed in minutes of arc which are. equivalent to pranas of time.</p>
+<p>For the sidereal day contains 21,600 pranas, and 360 degrees consists of the same number of minutes. The calculation is made by successive steps, because there is less liability of error when a formula is taken arithmetically in paits, with distinct names, than as a whole in which the relation of the paits ls not kept distinctly iu view.</p>
+<p>In our methods, complex formula are rendered more easy of solution by being in the first instance adapted to logarithmic com­ putation, when traces of their 'origin are sometimes lost sight of.</p>
+<p>A preparation is then made for calculating the suns declination and his longitude at a given time ; the latitude of the place, /•, too sun’s declination, d, the reduced amplitude A’, or the rising ampli­ tude A, being also given.</p>
+<p>From rule (40) we have—</p>
+<p>Sin d cos l, sin A’, cos l, siu A</p>
+<p>R sin d</p>
+<p>Also—Sm sun s longitude = These are results derived from right angled spherical triangles, easily shown to be true by means of Napier’s rules. Eule (41) supposes that the end of l he shadow of a vertical gnomon moves on the horizontal plane in the circumference of a circle.</p>
+<p>This is an error, which was refuted by Bhascara in the Goladhyhya.</p>
+<p>In fact, the locus of this point is a hyperbola, Eules (42 to 44) would appear to need some preliminary explanation. At any place on the equator the sphere of the heavens, as it appears to a spectator, is termed a right sphere. If a projection of it on the meridian be represented by the figure E I* Q p, in which the horizon is indicated by P p, the equator by E Q, and all the parallel diurnal circles, in which the heavenly bodies l O RS<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">12</a></sup></p>
+<p>R u le s f o r re so lv in g q u e stio n s o f T im e . &lt;bc. sign will come to the horizon when rising, at points 0 R S. great circles of the sphere he supposed to he drawn fiom the ] h through each ot the points 8 n 1°-, meeting the equator L points M, N and Q, then the times taken by the three point&gt; of tl t ecliptic to rise at 0, R and S, will be measured by the arcs oi the equator T M, T N and T Q, which are equivalent to the right ascem ic of the three points, expressed in time; and T M, ^1 auf^ ^ ^ be the times taken successively for the rising of each sign and are called the rising periods of the signs at the equatoi. ascensions in a right sphere.</p>
+<p>Rule (45) has for its object the determination of the right ascensions of the extremities of the first three signs at the ecliptic, it expressed in words, equivalent to the formula</p>
+<p>Cos 24°. sin L</p>
+<p>Sm M ~</p>
+<p>Cos'd</p>
+<p>To apply this rule to the calculation ot the right ascen i corresponding to longitudes of 30°, 60° and 90 of the ends of three signs from the vernal equinox, the first step is to calculate tl declination of each point by rule (40). In Hindu commentin' these are given respectively as</p>
+<p>11° 43', 20° 38' and 24°.</p>
+<p>For these arcs the cosines are then found to radius o4.h’ and 33GG', 3217' and 3141', which, with sines of the corresponding longitudes found from the table of sines, are substituted in the rule, &lt;r the above formula, by means ot which the requiu d right a. on.' of the three ends are found to be</p>
+<p>1670', 3465' and 5400' or</p>
+<p>27° 50', 57° 45' and 90s</p>
+<p>The differences of the three right ascensions, namely,</p>
+<p>1670', 1795', and 1935', in uro are equivalents of the same number of pranas reckoned in sideu.d time.</p>
+<p>The same numbers in a reverse order 1935, 1795 and 1670, are the rising periods of the next three signs, and the periods of the lemnining six signs have the same values in the same order as those of the first six.</p>
+<p>hoi all places on the earth, the right ascensions of the extremities of the signs have the same value as oh the equator; but the rising periods of the signs, for places in north or south latitude, are the times of oblique ascension, in an oblique sphere; that is, in a sphere vliose polar axis makes an angle with the horizon, equal to the latitude of the place. The differences between the lengths of days and nights at places not on the equator, are, owing to the sun’s apparent diural motions in the small circles of an oblique sphere. At all places on the equator the days and nights are equal, although the arcs of 30° of each sign take different times in rising, for places between the equator and the arctic circle it is only when the sun is in either equinox, that the day between sun rise and sun set is equal to the night between sun set and sun rise.</p>
+<p>For other da3Ts, at places in north latitude, when the sun lias a northern declin­ ation, the days are longer than the nights, but when the declination is south, the days are shorter than the nights; and in these cases, the difference in time between sun rise and six hours from noon is called the ascensional difference. This difference in Hindu Astronomy is called Chara-lvala.</p>
+<p>The difference between the period of the rising of a sign in a given latitude and that of the same sign at the equator, is called the Chara-Khanda of that sign for the place. For finding the rising periods of the first three signs at a given place, rule (43) continues by stating that, the ascensional differences of their ends are to be computed for the given place.</p>
+<p>If these be assumed respectively to be D,, Da and I)3, then D,, I)2 - D,, and P 3 — D2 are the Chara-Khandas at the place of the first three signs. These Chara-Khandas are then to be subtracted from the rising</p>
+<p><em>Scan pages 245–292 of the <a href="https://www.indianculture.gov.in/rare-books/title=Hindu_Astronomy/nid=241773">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p245-1">
+<p>680-9973</p>
+<p>0869796458</p>
+<p>Jupiter</p>
+<p>4332-3206</p>
+<p>.1332-5849212</p>
+<p>8n1 urn</p>
+<p>10765-773</p>
+<p>107592198474 Mercury 115-88 115-877 Venus 583-9 583-92 Mars 779-924 779-936 Jupiter 398-89 398-867 The method of computing these periods gives thus a close com­ parison with that employed in our Astronomy. ON THE MOON’S HORIZONTAL PARALLAX, AND THE DISTANCE OF THE MOON FROM THE CENTRE OF THE EARTH. In the Surya Siddhanta we have the moon’s horizontal parallax given in the form 50.59 -------- V 3438 minutes of arc which reduced = 53-681 324000 This as a mean is smaller than it ought to be, for the Horizontal Parallax. At the greatest — 61-533' At the least = 52-88' 8,146,909&#160;<a class="footnote-backref" href="#fnref:p245-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-1">
+<p>By Ur. Hutton, Phil. Tran#., 1783. sin A+sin 2 A +etc.........sin n A sm A where sin A is the first sine. For making n = l and siu A=225' or bin 2 A =sin A+sin A—4 ^-4 = sm A 225 225+225—7 ^ = 4 4 9 , making «=2. sin A+sin 2 A sm A 225+449 449+225----- “ g— =671, making n=3. sin A+sin 2 A+sin 3 A sin A 071 071 +225—— = 890, making ?t=4. Indian Natural Natural Sine {rum I Arc. Siuo English 'fables A creed Sines 11=3138. 11=3138. 11=3438. 225 224-85 113 418 05 071 070-72 889-82 117 1105-01 182 1315-05 2G1 1520-58 254 1JJ9 1710 00 400 1010-05 670 2092*00 710 2*206 "08 2121 2431-01 1007 2-’85 2584-08 1171&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-1">
+<p>15</p>
+<p>272s</p>
+<p>2727-65</p>
+<p>1346</p>
+<p>2859</p>
+<p>2868-65</p>
+<p>1528</p>
+<p>2978</p>
+<p>2077-04</p>
+<p>1719</p>
+<p>3081</p>
+<p>8083-45</p>
+<p>1918</p>
+<p>3176 06</p>
+<p>3177</p>
+<p>2.24</p>
+<p>3256</p>
+<p>3255-75</p>
+<p>2.1.13</p>
+<p>3321</p>
+<p>3320-85</p>
+<p>3372</p>
+<p>3.17 I'M</p>
+<p>3400</p>
+<p>3408-75</p>
+<p>3431</p>
+<p>3430*85</p>
+<p>8438-00&#160;<a class="footnote-backref" href="#fnref:p253-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-1">
+<p>3438</p>
+<p>21600&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>sines, and their centres E and 0 at a distance frcm each other equal to the number of minutes in the greatest equation of the centre of a planet's orbit. eccentric. The line joining 0 E and produced, is the line of apsides. The point II, where it meets the eccentric is the higher apsis, and L the lower. Let it now be conceived that the planet, moving in the eccentric describes the are II P, in the same time that an imaginary planet moving in the concentric with the same mean motion, describes the arc A M, then the arcs A M and II P being equal, the radii, M E and P 0 are parallel, and the lines 51 P and E 0 joining equal and parallel lines are themselves equal and parallel, therefore P M the line joining the true and imaginary planet is always equal and larallel to the eccentricity E 0. Now the line E P which joins the centre of the cartli with the planet, is the direction in which the planet will be seen from E, and 5" the point in which it meets the concentric is called the true place of the planet: the distance M V between the mean and true placed is the equation of the centre,&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>in modern tables, are as under:—</p>
+<p>j E c c e n tric ity in te rm s E c c e n tric ity in p lv ts Qf</p>
+<p>of th e sem i-a x is.—</p>
+<p>j JltnchfVs A*trono&gt;hij. ra d iu s of d o ff re n t. The Earth -OHMI and -019</p>
+<p>-OU;78;l ^ heMoon</p>
+<p>-2066149</p>
+<p>-00686 Mars8 -10416 and -1</p>
+<p>0033 Timber " 04583 and -0444 !</p>
+<p>•01810&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-1">
+<p>xK = sm&#160;<a class="footnote-backref" href="#fnref:p277-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-2">
+<p>R&#160;<a class="footnote-backref" href="#fnref:p277-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-3">
+<p>• R</p>
+<p>^ g 2 ip. 12 a</p>
+<p>- C O S -</p>
+<p>— COB Ido Indian trigonornetrioal functions are circular functions,radius being 3438. Rules (14) and (15). Suppose the shadow at noon to be given at any other time than at the equinox and the suu's declination to be known; to find the latitude it'is obvious that the vertical angle of the right-angled triangle of which the Gnomon and its shadow are the sides, is always the angular zenith distance of the direction of th e h y p o te n u s e , and sin z —</p>
+<p>", w h ere 8 is a n y shadow and 11 th e h y p o te n u se,</p>
+<p>Then, c = sin- 1 RHb. The rule, m o re o ve r, states, that the sum, or difference of the sun's zenith distance at noon, and the declination is the latitude o( the place, or, l = 9±d.&#160;<a class="footnote-backref" href="#fnref:p277-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-1">
+<p>cos e Rule (22). The shadow and the sun’s declination being given, to And his amplitude, and the sine of the amplitude reduced. Sin amplitude</p>
+<p>when h is the equinoctial hypotenuse. The amplitude here is evidently that oi the sun when rising. Sin reduced amplitude =3 sin suns amplitude</p>
+<p>, H being the hypotenuse at noon on the given day&#160;<a class="footnote-backref" href="#fnref:p279-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>cos l cos d Also in the right angled spherical triangle E M S, in which E M = D, the ascensional difference M S = d and the angle, S E M = 90°—l, and by Napier’s rules Therefore from (1) and (2) by addition</p>
+<p>R2 cos Z</p>
+<p>Cos H ± sin D) - cog i cos7i or (cos H i Bin D) wMch is » result, identical with that, derived from Rules (34 to 36), since cos H = R</p>
+<p>vers H. By way of corollary the Drig-jya or sin zenith distance is found sin Z =</p>
+<p>«, a being the altitude. Now by a reverse algebraic operation on the formula</p>
+<p>T, cos d cos l _ •</p>
+<p>(Antya—vers H )---- ^5---- ' — sin a&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>appear to move, will be projected in straight lines at right angles to the borisson.</p>
+<p>The first point of Aries will rise in the East, as at T supposed in the figure, and the position of the ecliptic will then appear as a straight line T, 8, Ir, etc. The diurnal motion of the sphere will be round P p as an axis, the polos P, and p, being then in the horizon, and the first point of each&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="solar-months.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. Solar Months">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. Solar Months
+</div>
+</div>
+</a>
+<a href="rules-for-resolving-questions-of-time-c.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. Rules for resolving questions of Time, &amp;c.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. Rules for resolving questions of Time, &c.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

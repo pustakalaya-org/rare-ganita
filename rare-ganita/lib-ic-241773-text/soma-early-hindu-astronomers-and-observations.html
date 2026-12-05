@@ -1,0 +1,727 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-241773-text/soma-early-hindu-astronomers-and-observations.html">
+<link rel="prev" href="the-rishis.html">
+<link rel="next" href="period-from-brahminical-restoration-to-brahmagupta.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. Soma Early Hindu Astronomers and Observations - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-soma-early-hindu-astronomers-and-observations" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. Soma Early Hindu Astronomers and Observations
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu Astronomy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aryan-migrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Aryan Migrations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="early-hindu-periods.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Early Hindu periods
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hindu-ecliptic.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Hindu Ecliptic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rishis.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Rishis
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. Soma Early Hindu Astronomers and Observations
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="soma-early-hindu-astronomers-and-observations.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. Soma Early Hindu Astronomers and Observations
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-soma-early-hindu-astronomers-and-observations" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Soma Early Hindu Astronomers and Observations
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="period-from-brahminical-restoration-to-brahmagupta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Period from Brahminical Restoration to Brahmagupta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="solar-months.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Solar Months
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="description-of-the-surya-siddhanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Description of the Surya Siddhanta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-resolving-questions-of-time-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Rules for resolving questions of Time, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="calculation-of-lunar-eclipses.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Calculation of Lunar Eclipses
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-conjunctions-of-the-planets-called-graha-yuti.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. On conjunctions of the Planets called Graha-Yuti
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-astrological-interpretations.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XI. ASTROLOGICAL INTERPRETATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-soma-early-hindu-astronomers-and-observations" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Soma Early Hindu Astronomers and Observations
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-soma-early-hindu-astronomers-and-observations">Chapter 5: Soma Early Hindu Astronomers and Observations<a class="headerlink" href="#chapter-5-soma-early-hindu-astronomers-and-observations" title="Permanent link">&para;</a></h1>
+<h2 id="51-soma-early-hindu-astronomers-and-observations">5.1 Soma Early Hindu Astronomers and Observations<a class="headerlink" href="#51-soma-early-hindu-astronomers-and-observations" title="Permanent link">&para;</a></h2>
+<p>According to one hypothesis, Paricshit is placed at 1029 B.C., and by another he would have a probable date of 171T H.C.</p>
+<p>On the other hand, a hypothetical date of Rama, according to Hinau tradition, was even so early as 2029 B.C. From various passages in the "V arhi Sanhita, it has been infeired that Yaraha Mihira (its author) had made observations on the position of the Solstitial Golure in his time,* and that he compared it with the position it occupied in the time of Parasara a per iod when, as stated by that author, the Solstitial points were, the one in the middle of Aslesha, and the other in the beginning of Bhanishtha. Thus, “ a passage cited by Blrattotpala, the commentator of Yaraha, Mihira, corresponds in import to a pasage quoted by Mr. Davis and Sir AY. Jones from the third chapter of the Yarahi San­ hita.” The passage referred to, and translated by Colebroohe, m • “ When the return of the sun took place from the middle of Asleslia, the tropic was then right.</p>
+<p>It now takes place fiom Punarvasu.” From this and other similar passages, it was reckoned by Colcbrcoke, Sir AY. Jones, and Davis, that the time when the Solstitial Coluro occupied such a position corresponded to the A eat H81 B-t ■, and that this was the time when Parasara was lit ing-</p>
+<p>Reckoning, however, the precession or regression of the kolst at a mean annual rate of 50", the period at which the Solstice was<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">1</a></sup><sup id="fnref:p153-2"><a class="footnote-ref" href="#fn:p153-2">2</a></sup> 116 the dates being accounted for by the lower rate of precession assumed by Colebrooke and others in computing the time. The same date (1181 B.C.) would appear to have been adopted by Bentley for the place of the Solstice in the middle of Asleslia, which agrees with certain calculations of his own from other sources. But he does not accept, the opinion that Parasara was then living, giving reasons for supposing that the date when this astronomer, with Yudhisthira and Garga, flourished, and when the war of Bharata.took place, was some GOO years later. A somewhat inferior method of determining astronomical dates than by means of the Colures has sometimes been employed, namely, by computing from rules given by Hindu astronomers recording the heliacal rising and setting of a particular star. Thus, the rising and setting of Agastya or Canopus appear in India to have been important on account of certain ceremonies to be performed w ild that star appears, rising with the sun. The rising and setting of this star is referred to by Aar ah a Mihira. and others. Araruha- AJihira says : “ Agastya is visible at Ujjayni when the sun is i' short of the sign Virgo ” ; but lie afterwards adds, “ the star be­ comes visible when the suu reaches Hasta, and disappears when the sun arrives at Itohini.” His commentator remarks that the author Las here followed earlier writers, and lias quoted Parasara as saying:</p>
+<p>AVhen the sun is in Hasta the star rises, and it sets when the sun is in Itohini.”</p>
+<p>Upon this, Colebrooke remarks that it is probable Parasara’s rule was fannied for the North of India.</p>
+<p>It w'll be seen, however, that if the date when the star rose as indicated ho established, the date of Parasara’s assertion is also established.</p>
+<p>Bentley (as before stated) contended that both Colebrooke and Davis were wrong in placing the date of Parasara, and, consequently, of Yudluethira, at 1181 B.C.; and, from a theory of his own, he calculates the date to have been 575 B.C.</p>
+<p>The passage referred to regarding the heliacal rising of Canopus 6tates that “ the star Agastya (or Canopus) rises Indiana Hy When, the</p>
+<p>Some Early Hindu Astronomers and Observations. sun enters the Lunar Asterism Hasta, and disappears, or sets, heliaeally when the star is in liohini.” From the times of rising and setting of Canopus thus given, Bentley calculates the latitude of the place of observation, which he finds to be nearly that of Delhi, 28’ 38 X., and for his supposed date, 575 B.C., he finds the longitude of Canopus 68’ 47' 10", the latitude 76° 8' 32" S., the right ascension 81° 43' 25", and the declination 52° 58' 53" S. From these data he seeks the longitude of the sun from the Yernal Equinoctial Point at the time, when the star Canopus rose heliaeally at Delhi, in the year 575 B.C., which he finds to be 145 10 5. To compare this with the observation of Parasara, he ascertains, by reference to Cor Lc-onis, in the British Catalogue of 1750, the longitude of the beginning of Hasta from the Yernal Equinoctial Point in the year 575 B.C. to be 145' 4' 12. The difference being only 5' 53", he concludes to be sufficient proof of the accuracy of the observation of Parasara. He further remarks that the place of observation was a few miles to the South of Delhi, called Hastina-pura, the seat of government ’n the time of Yudlristhira, which would make the agreement between the observation and the calculation still more correct. Bentley’s contention that the epoch of Yndhisthira and 1 atasaia tvas 575 B.C. (and not 1181 B.C., as stated by others) would appear to receive some confirmation from certain further statements of ^ uraha Mihira, who, in the A arahi Snuhita (47 1 A.D., see note 1J- 115), lots a chapter expressly on the subject of the supposed motion of the llishis in Mugha. Colebrouke says be (Varaka) begins by announcing his intention of stating their revolutions conformably with the doctrine of tmrga, ^ d proceeds as f o l l o w s “ When King Yudkistliira ruled the earth, the Munis were in Maghn, and the period of the era of that king ig 0520. They remain for a lniudred years in each Asterism, being connected with that particular Naeshatva to which, when it Dses in the East, the line of their rising is directed.” 118</p>
+<p>In this statement of Yaraha, if the date could he relied upon as authentic, there is one item which would settle a much-disputed point, namely, ghe date of the great war between the Solar and Lunar races of the Aryans, or the war between the Pandus and tiie Kurus, for Yudhisthira was the brother of the four Pandus who were the victors in that war, in the battle which is described in the great Indian poem, the Maliabarata.</p>
+<p>The period of Yudhisthira is here stated to be 252(1, meaning from the beginning of the lvaiy Yuga, the epoch of which is 8102 B.C., which would make the date of Yudhisthira and Parasara 5TG B.C. * But there are two circumstances in the above statement by Yaraha which bear a suspicious character, and which may have led Colebrooke to hesitate about receiving it as an authenticated fact. Yaraha states (1) that Yudhisthira was the ruler when the Munis or Bishis were in Magha; lie also says (2) they remain for a hundred years in each Asterism. Now, if Yaraha intended by this that the Munis, which arc fixed stars, were moving through the fixed Asterism Magha, no intelligible meaning could be attached to th statement; but if, as before explained, it was the Solstitial Colure to which he referred, and which may have got the name,of the moveable line of the Munis when it coincided with the fixed lino of the Bishis, in about 1590 B.C. or 1680 B . &lt; t h e Yernal Equinox would<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">3</a></sup></p>
+<p>Some Early Hindu Astronomers and Observations. have gone back through 30° from 3° 20' of the Lunar Asterism Crittica to the. first point of Aswini, and the Solstice in the same time would have retrograded through an equal arc of 30° from the first of Magha to 10° of Punarvasu. The received opinion, however, as before stated, is that Yudliistliira (with (larga and Parasara) lived some time about the 12tli or 13th centuries before the Christian Era, whilst Davis believed the date °f Parasara to he even as early as 1391 B.C. Contemporary with Parasara, the epoch, also, of the Indian Prince Purasurama is supposed to have been established. Purasurama is described as a great encourage]' of astronomy, and is said to have lived about 200 years before Rama. Dr. Buchanan, in his ‘‘ Journey to Malayala” (September, 1800) states that the astronomers there reckoned by cycles of 1,000 years from Purasurama, and that of the then current cycle, 9,0 years Were expired in September, 1800, and that 2,976 must have elapsed from the epoch of Purasurama to the year 1800 A.D.; from which it is concluded that the epoch of that prince is 1176 B.C. The years of this epoch of Purasurama are reckoned as beginning with the sign of Virgo, or, rather, with the month of Aswina. According to Hindu tradition, Purasurama was a Brahmin, who had a great contest with the Ivshetrias, whom lie vanquished, and he also reduced to subjection the Sanchalas, a wild and uarbaious nation said to feed on human flesh. One of the nmuv Grotto temples of Elloru appears, from an illus­ tration by Daniel, to go by liis name, from which it may seem that he was of an earlier date than that when the temples were exca­ vated : but not of a date so old as the grotto temples of Elephanta, Or the still older mixture of large Buddhist sculptures in the grotto temples of Salsette and Karli, immense undertakings which furnish, like the pyramids, convincing proof of the long duration of time required for their construction.</p>
+<p>Whatever conjectures may be biada concerning Purasurama and his time, no one doubts that at In this statement of Yaraha, if the date could be relied upon as authentic, there is one item which would settle a much-disputed point, namely, t|lie date of the great war between the Solar and Initial races of the Aryans, or the war between the Pandus and tiie Kui us, fox Yudhisthira was the brother of the four Pandus who • tie the victois in that war, in the battle which is described in the great Indian poem, the Maliabarata.</p>
+<p>The period of Y udhisthira is here stated to be 2520, meaning from the beginning of tho Kaiv Yuga, the epoch of which is 3102 B.C., which would make the date of udlusthira and Parasara 576 B.C. * But there are two circumstances in the above statement by Yaraha which bear a suspicious character, and which may have led Cblebroolce to hesitate about receiving it as an authenticated fact. Yaraha states (1) that Yudhisthira was the ruler when the Munis * KlV:1,,S "V:° iH il!^</p>
+<p>' ],f' als° «¥» (*) they remain for a hundred years in each Ast,rism.</p>
+<p>Now, if Yaraha intended by this that tin ' U1U',) " lll&lt;il1 a‘e fixt'(l stars&gt; m *re moving through the fixed As ten mu Magha, no intelligible meaning could he attached to th statem ent; but if, as before explained, it was the Solstitial Colure to . * hmh he referred, and which may have got the name of the move­ able line of the Munis when it coincided with the fixed line of the</p>
+<p>Jn ahont 1500 B C «r</p>
+<p>B P., the Vernal Equinox would • In th o AyeonAkhory, II., p. HO, it is stated that the great war .nphcued m a o end of the Dwapar Yuga, 105 years prior to the<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">4</a></sup><sup id="fnref:p158-2"><a class="footnote-ref" href="#fn:p158-2">5</a></sup></p>
+<p>(Some Early Hindu Astronomers and Observations.</p>
+<p>119 have gone back through 30° from 3° 20' of the Lunar Asterisin Crittica to the first point of Aswini, and the Solstice in the same time would have retrograded through an equal arc of 30' from the first of MagLia to 10° of Punarvasu. The received opinion, however, as before stated, is that Yudkisthira (with (iarga and Parasara) lived some time about the 12tli or loth centuries before the Christian Era, whilst Davis believed the date of Parasara to be even as early as 1391 B.C. Contemporary with Parasara, the epoch, also, of the Indian Prince Purasurama is supposed to have been established. Purasurama is described as a great encourager of astronomy, and is said to have lived about 200 years before llama. Dr. Buchanan, in his “ Journey to Malay ala ” (September, 1800) states that the astronomers there reckoned by cycles of 1,000 years from Purasurama, and that of the then current cycle, 97b vents were expired in September, 1800, and that 2,9&lt;0 must have elapsed from the epoch of Purasurama to the year 1800 A.D.; front which it is Concluded that the epoch of that prince is 1170 B.C. The years of this epoch of Purasurama are reckoned as beginumg with the sign of Virgo, or, rather, with the month of Aswilia. According to Hindu tradition, Purasurama was a Brahmin, who had a great contest with the Ivshetrias, whom he vanquished, and lie also reduced to subjection the Sanchalus, a wild and burbaruus nation said to feed on human flesh. One of the many Grotto temples of Elloru appears, from an dlustration by Daniel, to go by his name, from which it may seem that he was of an earlier date than that when the. temples were exca­ vated ; but not of a date so old as the grot to temples of Elephauta. or the slilL older mixture of large Buddhist sculptures in the grotto temples of Solsette and Knrli, immense undertakings which furnish, like the pyramids, convincing proof of the long duration of time required for their construction.</p>
+<p>Whatever conjectures may be made concerning Purasurama and his time, no one doubts that at sonie °aily period of Hindu history, perhaps more definable than in the case of men 'who have been mentioned, the famous Rama, the hero of so many adventures, as related in the Ramayana and other poetical works of the Hindus, had a real existence as a sovereign ruler of Ayodliya ; but the period when he lived is a question, never­ theless, not easily determined. the Hindus place him at some time between the Indian silver and brazen ages.</p>
+<p>Sir W. lories, in a table of his chronology, gives, as the best of two supposed approximate dates, the year 1399 15.C.</p>
+<p>During the time of Ramai, and that of his father, Dasaratha, a wise and pious prince, the study of astronomy received much encouragement, and was cultivated with much attention.</p>
+<p>It has been seen that Sir H . .Jones could derive no authentic information regarding him from Hindu chronological records, and, indeed, it is mprobable that such information could be derived from a source which is mostly of a fictitious character. But if the Lagna or Horoscope of Rama he correctly recorded in the Ramayana, there ran he no dillieulty in fixing the date of his birth.</p>
+<p>11,ntley, from such a source, calculated that Rama was born on the Gth April, 961 B.C.</p>
+<p>This date Can he easily verified by reference to the position which each of the celestial bodies—the sun, the moon, and the five planets — weie stated to have occupied on the ninth lunar day of (’liaitra, the sun being then in Aries, the moon in Cancer, "Venus in Pisces, Jupiter in Cancer, Mars in Capricorn, and Saturn in Libra. Bentley suspects that these positions were obtained as the result of modern calculation, and not by actual observation, for be “ thinks that the signs were not known by these names in the time of Rama.</p>
+<p>But, whether from computation or otherwise, they point out that Rama "an born mi tin date which lie lms given."</p>
+<p>I1 in ther: —</p>
+<p>A ben Rama attained the age of manhood his father, Dasnvatha, in cim wcpu aCO oi certain positions of the planets, approaching to a conjunction, supposed to portend evil, wished to</p>
+<p>12i</p>
+<p>Some Early Hindu Astronomers and Observations. share the government with him, Dasaratha says:</p>
+<p>My star, O Kama, is crowded with portentous planets the sun, the moon s ascending node, and Mars.</p>
+<p>To-day tire moon rose in lunanusu, the astronomers announce her entering- Pusliya to-morrow ; be thou installed in Pushya.</p>
+<p>The sun’s ingress into Pushya being- now come, the Lagna of Kaikata (the sign Cancer, in which llama was born) having begun to ascend above the horizon, the moon forbore to shine; the sun disappeared, while it was day, a cloud of locusts, Mars, Jupiter, and the other planets inauspicious approaching.’ ” The facts pointed out hero (says Bentley) show that there was an eclipse of the sun at or near the beginning of Karkata at the moon s ascending node (Ilahu being present), and that the planets were not far distant from each other. Prom these circumstances, he cal­ culated the time to have been the 2nd duly, 940 B.C., and that then Hama was one and twenty years old. Here, however, Bentley points out that the beginning of Pushya and that of Careata, or Cancer, were supposed to coincide^</p>
+<p>Tins implies that the Summer Solstice was then the first of Pushya, which would make the position of the Pquinoetinl point then only 3' 20' short of the first of Aswini.</p>
+<p>The time for a regression through 3° 20' lias been shown before to be about 240 years, which, taken from the epoch 570 A.D., leaves 330 A.D. ns the time when the first of Careata coincided with the first of Pushya. Bentley makes the date 295 A.D. (upwards of 1,000 years after the time when the recorded deeds arc supposed to have happened), and from it he infers that this was the period when the Knmayunu was writ ten.</p>
+<p>And he says:—“ In giving the age* of tile lulnavana •of Vnlmika, as it is called, T do not mean to say that the facts on which that romance was. founded, in part, did not exist long before. Ou the contrary, my opinion is that they did, and probably weie to he found in histories or oral traditions brought down to the time. 'The author of the 11am ay ana was move a poet tbnu an astronomer, and, being unacquainted with the precession, lie fell into the mistake alluded to, fo'r I do not suppose it was intentional, a.s that could answer no purpose.” There is another circumstance which (Bentley says) must have occurred in the time of Rama, i.e.. the fiction of the “ Churning of the Ocean,” founded upon the various incidents of an eclipse of the sun, which took place, according to his calculation, when the Vernal Equinox was in the middle of the Asterism Bharani, in the year 945 B.C., on the 25tli October. It is a highly-coloured fable (an allegory of an eclipse) in poetical language—a pretended fight between the Suras and the Asuras, the Gods of Light and Darkness, and their offspring. An account of it is given in the Puranas, hut it is more fully described in the great poem of the Hindus, the Mahabliarata (B. 1 chap. 5), a translation of which is given by Wilkins, and trans­ cribed in full by Bentley. In this eclipse Saturn was discovered. He is said to have been “ born in the moon’s shadow, which pointed towards the Lunar Asterism liohini,” The name given by the Hindus to the new planet was Cliaya-Sula (Offspring of tin; Shadow).</p>
+<p>It is further supposed as probable that the Theogony of tlm Hindus was invented at about this period (945 B.C.), and that the heavens were then divided, and shares of it assigned to the several Gods.</p>
+<p>A translation from Hesiod, given by Bentley, describes the war between, the Gods and the Giants, a fiction resembling that con­ cerning the ‘‘Churning of the Ocean” of the Burnnus, the former being supposed by Bentley to be borrowed from the H indu fable at a period hi ana 200 yours later, or about 746 B.O.</p>
+<p>Bent ley, in this connection, enters largely into a comparison of the mythology of the Hindus, the ('huhlotuis, the Egyptians, and the Greeks; but it will bo Heedless in thi*? work m follow him in such a comparison.</p>
+<p>Some Early Hindu Astronomers and Observations.</p>
+<p>123 It is also stated by Bentley that in the same year (945 B.C.), according- to observations then recorded, the Solstitial Colure cut the Lunar Asterisms Aslesha in 3 20' and Sravana in 10. Beckoning from the fact that the Hindu solar months always begin at the moment the sun enters a sign of the Zodiac, and the day on which the eclipse happened being the 23rd of the month Kartica, it is deduced that the first day of the month fell on the sixth day of the moon.</p>
+<p>“ This being the time of the Autumnal Equinox, it was found by observation that the Colures had fallen oaek in respect of the fixed stars 3 20' since the former observations in 1192 B.C It will be observed that, from this retrograde motion of 3° 20' in 247 years, the mean annual rate of precession may readily found. . “ In the same period of 247 years and one month they found that the moon had made 3,303 revolutions, and one sign oxer, that there were also 3,056 lunations or synodic periods, and thy number of days in the whole period was 90,3451-. From these data it is easy to dedime</p>
+<p>B u y s.</p>
+<p>lira . m in s . does.</p>
+<p>The length of the tropical year</p>
+<p>. . = 365</p>
+<p>5 50 sidereal „</p>
+<p>== 305</p>
+<p>9 52</p>
+<p>„ moon’s tropical revolution</p>
+<p>„ lunar month .. Now, there is nothing improbable regarding the observations thus stated by Bentley. They are just the kind of observations the Hindu astronomers were constantly making, to determine the dajs when the sun was in an Equinox or a Solstice—those four days of the year when sacrifices and offerings were to ho made to the Supreme Being—observations which, as expressed by Laplace, re­ sulted in “ file remarkable exactness of the mean motions which .they (the Hindus) have assigned to the suu uud the muon, and necessarily required very ancient obseivations. Bentley, moreover, from a study of the ancient Hindu onleii.huH, and from the circumstance that the period of 247-,b venrs contained a month “ more than 247 years, considered it obvious that this period must begin and end with the same month of the year and that the next succeeding period mould begin with the month following, and thereby change the commencement of the year one month later each period; and, moreover, as there was a complete number of lunations (3,056) in the period, it follows that the mooti s age would be always the same, at the commencement, of each succeeding period.” This would prove that in these early times the solar year was tropical, and estimated from Equinox to Equinox, just as it is in our modern system, only that its beginning would be a month later m each period of 247ttt years.</p>
+<p>In accordance with this statement lie gives the following “ Table of all the changes made in the commencement of the Hindu year from 1102 B.C. down to 538 A.I)., when the ancient method was entirely laid aside, and the present, or sidereal astronomy introduced: — tb 1</p>
+<p>Calendar.</p>
+<p>s a 5 c 1 1102 B.C. Asp irin</p>
+<p>. . lohitru ..</p>
+<p>.. i 0 7 12 Shftfity Adikalpa .. lat Kept.</p>
+<p>943</p>
+<p>K u r tik u</p>
+<p>V ia a k h a ..</p>
+<p>8 12</p>
+<p>Q u h u Sh&amp; eli ..</p>
+<p>. . ln t O c t.</p>
+<p>0 9 8</p>
+<p>A g m h a y a n a j .T y tsllia ..</p>
+<p>9 12</p>
+<p>,* M itra S a p ta m i 2 9 tlt O c t. 4 431</p>
+<p>,, Puunlm</p>
+<p>.. j P. Ash&amp;Uhu , . 8 0 10 135</p>
+<p>27th Nov.</p>
+<p>• j 0 111 12 l*Bh&lt;</p>
+<p>- i 2fith D 0 41 A.I).</p>
+<p>Phulguna</p>
+<p>, , Satuhisha</p>
+<p>. ■ 10 0</p>
+<p>0 12<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">6</a></sup><sup id="fnref:p164-2"><a class="footnote-ref" href="#fn:p164-2">7</a></sup><sup id="fnref:p164-3"><a class="footnote-ref" href="#fn:p164-3">8</a></sup></p>
+<p>Some Early Hindu Astronomers and Observations.</p>
+<p>125 incuts of the Equinoctial and Solstitial Colures, forms the basis of Bentley’s system of astronomical chronology of the Hindus, terminating with the date 22nd March, 538 A.l).</p>
+<p>The Hindus themselves state that the great change m their astronomical system, from a moveable to a fixed oiigin, a point of tlu! Ecliptic, from which their longitudes are now reckoned, was made v hen the Vernal Equinox coincided with the first point of the Lunar Asterism Aswini. The date when this occurred is stated as above, by Bentley, to have been 538 A.D.; by Colebrooke, from the mean of two calculations, 582 A.D.; by the American transla­ tors of the Surya Siddlianta, 570 A.P., which is reckoned from the longitude of £ Piscium.*</p>
+<p>The differences in these several dates arise principally from the<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">9</a></sup></p>
+<p>C H A PTER X. KISE of the BUDDHIST HERESY AMD ITS EFFECT ON HINDU ASTRONOMY.</p>
+<p>[B.G. 945—200.] According to Fergusson, “ the inhabitant! of the Valley of the Ganges, before the Aryans reached India, seem to have been tree and serpent worshippers, a people without any distinct idea of God, but apparently worshipping-their ancestors and, it may be, indulging in human sacrifices.” Undoubtedly, however, when the Aryans spread into tile country, “ 7 ‘ 7 * S“ “’ fr0m o xm the religion of the rahnnns as the dominant faith extent in the periods referred to m the last chapter.</p>
+<p>The evidences afforded by the contents of the le d a , and the Institutes of Menu, which are almost universally regarded as having been compiled prior to 1000 B.C., incontestably prove the then existence of the Brahminical faith as an organised and settled system, although probably much of the antecedent savage worship still remained. Ho reference, however, can be found in the Hindu writings of later date (so far as the writer has been able to ascertain) of any authentic value, to the period which succeeded that (circ. B.C. 945), dealt With in the Ramayana, until the appearance of Buddha. “ IU tllC 5ixtL Cemury H C ’” continues Fergussion, “ Sakya Muni (Buddha) reformed this barbarous fetishism into a religion now known as Buddhism, and raised the oppressed inhabitants „f •Northern India to the first rank in their own country,..................... 'i he castes of the Aryans were abolished.</p>
+<p>All men were equal, apd all could obtain beatitude by the negation of enjoyment and the practice of prescribed ascetic duties.”<sup id="fnref:p166-1"><a class="footnote-ref" href="#fn:p166-1">10</a></sup></p>
+<p>Bike of Buddhist Heresy: its effect on Hindu Astronomy.</p>
+<p>127 China.</p>
+<p>The remains, still existing, of Buddhist temples, and the names to be found in the several districts, appear also to indicate that this religion extended across Central India to the Mahratta country, to Malwa, the Deccan, and to states bordering on the Nerbudda River (a name of some significance in this connection), and further, to Western India, and finally to Ceylon.</p>
+<p>In this pro­ gress, its votaries established themselves at various centres, such as Dhar, Baug, Kllora, Bhilsa, and, in some measure, at Oojein, each of which places has its own fragmentary history, separately from the others, in connection with the rise and establishment of Buddhism in the country. Wo have, however, no authentic history of India previous to the invasion of Alexander in 350 B.C. From the officers and men of science, who accompanied him in his expedition, wc gather some information of much value regarding the condition of the people at this time.</p>
+<p>The account represents them as a great, and powerful nation, the country as divided into a number of kingdoms of groat extent, and population- a description which implies that it. must have taken long periods of time for the growth ami consolidation of the then nation. The Greeks, also, accumulated much information regarding the physical character of the territories which they had entered, with respect to soil, produc­ tions, and climate, though the extent of country over which they had an opportunity of forming an opinion was limited to a portion of the Punjab, and to the borders of the provinces through which they passed, along the banks of the Indus, in the famous voyage down 1,000 miles of that river, which took them nine months to leach the ocean.</p>
+<p>Tr. th" brief lime during which they remained, in the mull try they learned that, the people were divided into four classes, or castes.</p>
+<p>The highest, as a sr.cred body of divines, hold supremacy over the rest.</p>
+<p>It. was their province to study the principles of religion, to 128 conduct its offices, and to cultivate the sciences, in tliq capacity of priests, philosophers, and teachers. The class next in order, the warrior caste, held the position of rulers and magistrates in times of peace, and of commanders and soldiers in war. The third class consisted of the husbandmen and merchants, and the fourth of artisans, labourers, and servants. They noted also the character of the inhabitants, their political and social institutions, their manners and customs, with everything else that came under their own particular observation.</p>
+<p>These were all narrated with minute accuracy, insomuch that, to our countrymen who have been long familiar with similar things, it has appeared wonderful how little, they are changed from what they were twenty-two centuries ago.</p>
+<p>Soon after the death of Alexander, the several kingdoms which had opposed him become united under one ruler, a man of low origin, who had usurped the throne of Maghada, after killing his own sovereign. This monarch, calleJ by the Greeks Sandraeottus, but named in India Chandra Gupta, became king in 343 or 315 B.O. His court was held at- Pataliputra, or Palibothra, a city described as being exceedingly large and populous, whose site is now un­ known, but believed to be that on which Patna is situated.</p>
+<p>Both Chandra Gupta and his son, Bindusara, appear to have been Hindus of the true orthodox faith; but Asoka, the grandson of Chandra Gupta, became a convert to Buddhism, between the par­ tisans of which persuasion and those of the Brahminical faith a long controversy had existed.</p>
+<p>On the death of his father (cire. 266, or 263 B.C.), Asoka became the great patron of. the new faith, and presided over the third Buddhist* Council held in 245 or 242 B.C.</p>
+<p>* Tho founder of this religion, Sakyu-Muni, or Gautama Buddli, was a prince of the Solar dynasty, “ who for n long period subsequent to the advent of the Aryans into India, had held permanent sway in Ayodin—</p>
+<p>Rise of Buddhist Heresy: its effect on Hindu Astronomy.</p>
+<p>129 Professor Max Muller observes: —“ Though Buddhism became recognised as a state religion, through Asoka, in the third century only, there can be little doubt that it had been growing in the minds of the people for several generations, and though there is some doubt as to the exact date of Buddha’s death, his traditional era begins 543 B.C, and we may safely assign the origin of Buddhism to about 500 B.C.” Bentley says, regarding the fifth astronomical period of his Chronology, marked in his table (p. 124) as beginning on the 25th December, 204 B.C., that the “ Hindu year began with the month of Maglia, at the Winter Solstice, and in the first point of the Lunar Asterism Sravana, marked in the calendar with the word Maltari Saptami, denoting that the sun entered Capricorn on the seventh of the moon. Sometimes it is marked Bhaskara Saptami.” Now, since the third Buddhist Council is stated by Max Muller to have been held in 245 or 242 B.C., and by Fergusson at about 2o0 B.C. (at which period Buddhism was the state religion), and from early caves of Beha^, «*Fergusson deduces that t he time of Dasaratha, the grandson of Asoka, must have been about 200 II.C.,<sup id="fnref:p169-1"><a class="footnote-ref" href="#fn:p169-1">11</a></sup> 1 3 0 it follows that Dasaratha must have lived at a period somewhere near the beginning of Bentley’s fifth astronomical period * With regard to the position of Indian literature at this time, Professor Max Muller says, “ that in the third century B.C., the ancient Sanscrit language had dwindled down to a mere "VoJgare, or Pracrit, and the ancient religion of the Veda had developed into Buddhism, and had been superseded by its own offspring, the state religion of Asoka, the grandson of Kandra Gupta.” The subjects of discussion in the controversy between the Orthodox Brahminr and the Buddhists appear to have been principally on the assumed divine authority of the Vedas, the utility of sacrifices and ceremonies for the dead, and on the iniquity of killing animals for food. The Buddhists, moreover, were regarded as heretics by par­<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">12</a></sup><sup id="fnref:p170-2"><a class="footnote-ref" href="#fn:p170-2">13</a></sup><sup id="fnref:p170-3"><a class="footnote-ref" href="#fn:p170-3">14</a></sup><sup id="fnref:p170-4"><a class="footnote-ref" href="#fn:p170-4">15</a></sup></p>
+<p>Rise of Buddhist Heresy: its effect on Hindu Astronomy.</p>
+<p>131 About 204 B.C. (according to Bentley) “ improvements were made in astronomy; new and more accurate tables of the planetary motions and positions were formed, and equations introduced. Besides these improvements, the Hindu history was divided into periods for chronological purposes, which periods, in order that they might never be lost., or, if lost or disputed, might, with the assistance of a few data, be again recovered, were settled and fixed by astronomical computations,” in the following manner: “ The years with which each period was to commence and end, having been previously fixed on, the inventors then, by computa­ tion, determine the month and the moon’s age, on the very day on which Jupiter is found to be in conjunction with the sun in each of the years so fixed on which, being recorded in the calendar and other books, might at any time be referred to for clearing up any doubt, in case of necessity. For two or three centuries before Asoka began his reign, there is an unaccountable dearth of information regarding tho astronomy of that period. Bentley suspected that there had been a great destruc­ tion of manuscripts.</p>
+<p>He states that there is still a tradition that the “ Maharastras, or Maharnttas, destroyed all the ancient works, that the people hid their books in wells, tanks, and other places, but to no purpose, lot Guzerat, 1,000 miles of the last; and a third at Kapur di Giri, 900 miles north of Ionaghur.<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">16</a></sup><sup id="fnref:p171-2"><a class="footnote-ref" href="#fn:p171-2">17</a></sup><sup id="fnref:p171-3"><a class="footnote-ref" href="#fn:p171-3">18</a></sup> hardly any escaped, and those that did then escape were afterwards picked up by degrees, that none were allowed to be in circulation.</p>
+<p>. "Which will (he says) account for the paucity of ancient facts and observations that have reached our times.” In the above period he could find only one observation worth mentioning, in 215 B.C., when it was found that, at the Winter Solstice, or the beginning of the solar month Magha, the sun and moon were in conjunction at sunrise on a Sunday. It may be as Bentlev has remarked, that there was a search made for manuscripts at this period of Hindu astronomy; but certainly it would not be made for the purpose of destroying them, and it is pro­ bably owing to such a search that so many manuscripts have been preserved.* It may be that the search was made at the instance of the learned men of the time, for the purpose of restoring their ancient literature and science.</p>
+<p>Amongst the Jyotishticas, the manuscript relics would be preserved with care, but many of the families would have become extinct, and their writings would have found their way into foreign hands.</p>
+<p>Aiany, also, would have been lost.</p>
+<p>Nevertheless, there can be no doubt that in the ancient writings of that period were found the materials from which w'ere compiled and condensed the relatively correct mean motions of the planets, and the rules of astronomy and mathematics, given in the</p>
+<p>* The number of separate works in Sanscrit, of which manuscripts are still in existence, is estimated by Professor Max Muller to amount to about 10,000, which makeR him exclaim, “ What would Plato and Aristotle have said, if they had been told that at. their time there existed in that India which Alexander had just discovered, if not conquered, an nnoient literature far richer than anything they possessed at that time in Greece ?”</p>
+<p>We can readily conceive that amongst those manuscripts there are dramas and works of fiction innumerable, and treatises on literature and science, but there is little hope of their heiug completely investigated and sifted, and only like nuggets in a mine are the really valuable works likely' to be found accidentally.</p>
+<p>TOO</p>
+<p>Rise, of Buddhist Heresy: Us effect on Hindis Astronomy.</p>
+<p>133 text books preserved in different parts of India, and from winch were computed the various tables already mentioned.</p>
+<p>Some of these were carried into Siam (probably by ancestors of the Buddhist priesthood of that country, where they were finallj driven fiom India), and bear- evidence of their Indian origin, by the corrections required for the difference of longitude of places, in the two coun­ tries. It is not improbable, also, that the Buddhists who found a home in China when their rulers were compelled to retire from Hin dostan, in the persecution instigated by Sancara, and I' daj ana Aeliarva, bv princes of the Vaislmava and Saiva Sects, canied with them tables of a like character.</p>
+<p>Again, there were, no doubt, among the manuscripts sought, many ancient mathematical works which have been cited as authorities in later works, and which must have been in existence at the times when they were cpioted in such later works.</p>
+<p>Thus, in 1150 A.11. we find Bhaskara mentioning the names o£ a number of works on algebra, which he must have had in his possession when he wrote the following lines at the conclusion of his work on the Vija-Ganita, or Algebra, commending his elemen­ tary work: —</p>
+<p>(218) “ As the treatises of Braluneguptu, Svidhara, and Badmanabha are too diffusive, I (Bhaskara) have compressed the sub­ stance of them, in a well-seasoned compendium, for the gratification of learners.”</p>
+<p>(219) “ For the volume contains a thousand lines, including precept and example. Sometimes exemplified, tp explain tin sense and bearing of a rule, sometimes to exemplify its scope and adap i one while to show variety of inferences; another while to manifest the principle. For these, there are no end of instances, and there­ fore a few only are exhibited.”</p>
+<p>In the body of the Vija-Ganita, Bhaskara also cites from Sridara tind from Padmanubha's Algebra, and repeatedly refers to other writers in general terms</p>
+<p>Where his commentators, who must have had the works in their possession, understand him to allude to Aryahliatta, Brakmegupta, and the Scholiasts, Chaturveda, Pritlrudaca Swami, and other writers, Colehroolce says:—“ A long and diligent research in various parts of India has, however, failed of recovering any part of the Padmanabha Vija, or Algebra, of Vadmanabha, and of the algebraic and other works of Aryabhatta.” fliers can, however, be no doubt that, judging from the extracts given, and from references of Bhaskara and other writers, many previous works were existing, and some of them doubtless compiled at the tune (200 B.C.), when, as Bentley says, there u as a great revival and reconstruction of the Hindu astronomy of that date. Colebrooke was more fortunate in regard to Sridhara and Brahmegupta. He pos.-essed Sridkara’s Arithmetic and an incomplete copy (d the text and Scholia of the Brahma Siddhauta, revised and edited by Bralimegupta, which will be more particularly described further on. In the third volume of the “ Asiatic Researches,” Davis, near the end of the last century, referring to the ancient writers named by Colebrooke, remarks that “ almost any trouble and expense woull be compensated by the possession of the three treatises on algebra from which Bhaskara declares ho extracted his Yija-Ganita, and which (in Bengal) are supposed to be entirely lost.” The suggestions that enquiries should be made for the works by Europeans who had access to Oojein have been acted upon, but without success. Thus, the pauci ty of material supplied to the narrator of the events relating to the period under consideration, forbids an exhaustive discussion of the state of astronomy at that date; but much may, nevi rtheless, bo gathered from isolated circumstances. The success of the revolution which made Buddhism the state religion is supposed to have been owing to a great increase in the population, and a wide-spread discontent amongst the lower orders, which found in the new government a relief from the severe dis-</p>
+<p>Rise of Buddhist Heresy: its effect on Hindu Astronomy.</p>
+<p>13o cipline of the Brahminieal and other higher classes.</p>
+<p>Caste was abolished, and the freedom of the subject asserted.</p>
+<p>The overth of the Aryan rule was, therefore, easily accomplished. We can only form conjectures regarding the attitude of the Brahma this conjuncture of their affairs.</p>
+<p>It may he that some of the temporised with the ruling powers, compelled by circumstances conform to the spirit of the times, and appeared as converts to tl e new faith, concealing their opinions to avoid persecution. Others appear to have turned their attention to literary7 pursuits, and cu a those allegories, fables, arrd tales of fiction, which have since been the amusement and formed the mythology of the country for mamcenturies.</p>
+<p>It. does not, however, appear that cruelty 01 persecution ever practised towards their adversaries by the Buddhists, tendency of their religion was to promote the ad ancement of faith by gentle means, and to obtain proselytes by persuasion.</p>
+<p>The Brahmins, therefore, appear to have been allowed to carry on then studies in peace and without molestation.</p>
+<p>Their Sanscrit schools must have been conducted upon nearly the same principles as they arc now, the love of theii ancient hhig 0, descending in families which traced their lineage backward to who have been distinguished for their learning various i of their history; and at. all times there weie amongst the) learned in the four Vedas, and who had attained to the title, of Acharya.</p>
+<p>It is surmised that at some time during the Bbuddist supremacy the various sects of astronomers of that period weie led by liberal rulers to a freer intercourse with each other, that the to em­ tio, which they themselves appear to have practised was encourage, rmong the teachers of different systems of astronomy, who were allowed to discuss their diverse doctrines, or to discourse upon them at the courts of the Buddhist princes. This tended to promote a better understanding of their respective systems, from whu-1 a mutual improvement in methods of calculation and observation was adopted in their teaching and in their test hooks. It was by means of these Sanscrit seminaries (which have existed from time immemorial) that their learning has been transmitted from age to age, either orally or by writing, and condensed to the merest formulae in words, seemingly framed for the memory, as a supplement to the teachers’ lectures, and which would supply the explanations and proofs necessary for fully understanding their import and uses. In the Buddhist period the men of learning, sages among the Brahmins, retired with their disciples and adherents to their quiet rural homes, and there composed, compiled, or revised, many of the works of literature and science.</p>
+<p>These have escaped the ravages of time and the many vicissitudes to which they have been exposed during so many subsequent centuries. From an examination of these works, it would appear that their teaching in astronomy was theoretical, founded upon rules which had been constructed by the Munis of preceding ages, and their calculations were based on astronomical tables that had become obsolete, consequent upon a severance of theory from practice. Through neglect in applying the necessary corrections (Bija) to the mean motions, errors in them, multiplying and increasing year by year, would seem to have caused the whole system of their astronomy to become so confused, that rules relating to conjunctions, opposi­ tions, and other phenomena, though demonstrable and true (when</p>
+<p>* - Siil applied with correct numerical constants), became now completely at variance with the facts of observations, and lienee the calendar became utterly untrustworthy.</p>
+<p>In. the subsequent reconstruction of (heir astronomy, there is evidence of. the great use that w^s made of the Vija-Ganita, the ancient algebra of tin- Hindus, regarding which the testimony in every form tends to show that it had its origin in India; and to the ancient astronomical works w ere often appended separate treatises, .m^-Rlse of Buddhist Heresy: its effect on Hindu Astronomy.</p>
+<p>1 3 7 in the form of chapters on arithmetic, algebra, mensuration, spherics and trigonometry. "Ve are informed by Indian authorities that the earliest known uninspired writer on astronomy was a mathematician named Aryabhatta, who lived near about this Buddhist period.</p>
+<p>He seems to have been of a sect somewhat different from the orthodox Brahminical astronomers of a later time. He was skilled in the application of algebra to questions in astronomy, and is reported to have been acquainted with an analytical method of solving problems, which went by the name of Cuttaca (translated, “ Pulveriser,” from Cutt, ta grind, or Pulverise)—a method resembling one of our own for the solution, in all cases, of indeterminate equations of the first degree.</p>
+<p>This method will be described more fully hereafter in connection with the Brahma Siddhanta. Arvabhatta wrote a number of works on astronomy, which are now known only by quotations from his writings, given by Brahmegupta and other subsequent astronomers, for the purpose of con­ troverting the doctrines maintained in them. It is in general by these citations that Aryabliatta was known as a very eminent astronomer, who was at least anterior to Brahmegupta, and probably flourished in the beginning of the Christian Era. Colebrooke, from various considerations, concluded that he must unquestionably be placed “ earlier than the fifth century of the ftaca, and probably so, by several (by more than two or three) centuries, and, not unlikely, before either Saea or Snmbat eras.*</p>
+<p>“ In other words, lie flourished some ages before the sixth century of the Christian E ra; and perhaps lived before, or at latest soon after, its commencement.” I'lom the quotations of Brahmegupta we learn .that Aiyabhnttu maintained the diurnal rotation exf the earth round its axis.</p>
+<p>Ilie Btarry sphere “ he affirms is stationary, and the earth, making a</p>
+<p>* Sambat era, 66 B.O., Saea era, 78—9 A.D. revolution, produces the daily rising and setting of the stars and planets.” To which Brahmegupta answers: —“ If the earth move a minute in a prana, then whence and in what route does it proceed ? Tf it roll, then why do not lofty objects fall? ” The commentator of Brahmegupta, Prithudaca Swami, replies: — “ Aryabhatta's opinion appears, nevertheless, satisfactory, since planets cannot have two motions at once; and the objection that lofty things would fall is contradicted, for every day the under part of the earth is also the upper, since, wherever the spectator stands on the earth’s surface, even that spot is the uppermost point.”*</p>
+<p>Prom numerous quotations of Bhattopala and other eminent Indian mathematicians, it was also known that “ Aryabhatta accounted for the diurnal rotation of the earth on its axis, by a wind or current of aerial fluid, the extent of which, according to the orbit assigned to it by him, was little more than one hundred miles from the surface of the earth.”</p>
+<p>Also that lie possessed the true theory of the causes of “ lunar and solar eclipses, affirming the moon to be essentially dark and only illumined by the suu; that he noticed the motion of the .Solstitial and Equinoctial Points, but restricted it to a regular oscillation, of which he assigned the limit and the period; that he<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">19</a></sup><sup id="fnref:p178-2"><a class="footnote-ref" href="#fn:p178-2">20</a></sup></p>
+<p>Rise of Buddhist Heresy: its effect on Hindu Astronomy.</p>
+<p>139 sented, as a form varying from the circle and nearly elliptic; that lie recognised a motion of all the nodes and apsides of all the primary planets, as well as of the moon. “ The text'of Aryahliatta specifies the earth’s diameter 1,050 Yojanas, and the earth’s orbit, or circumference of the earth's wind, 3,393 Yojanas. “ The ratio here employed of the circumference to the diameter is 22 to 7, an approximation nearer than that which both Brahma­ gupta and Sridhara employ in their mensuration. “ He treated of algebra, etc., under distinct heads of Cuttaca, a problem for the resolution of indeterminate ones, and Vija, principles of computation, or analysis in general.” Aryabhatta is cited, according to the statement of Colebrooke, by a thousand Hindu writers on astronomy, “ as the author of a system and founder of a sect in this science.” It is stated that about the middle of the eighth century of our era the Arabs first became acquainted with the astronomy of the Hindus.</p>
+<p>A Hindu astrologer and mathematician was drawn to the court of the Ahbassidc Ivhalifs, Almansur and Alnuumin, and, by order of the Khalifs, the Indian mean motions of the planets were made the foundation of the Arabian astronomical tables. At this time the difficulty of obtaining an insight into the Indian sciences was made the subject of'complaint by the Arabic authors of (he Tarikhul lmcama, who assigned as the cause the distance of the countries and the various impediments to intercourse. The three primitive sects into which the Indian astronomers were divided differed from each other, amongst oilier things, in their mode of beginning the astronomical day, and their naans were Audaynca from Udayn rising, Ardhuratriea from Ardharatri Mid­ night, and Madhvandinas from Mudyaudinn Mid-day. The founder of the first of these sects was Aryabhatta, w ho is said to have had more correct notions of the planetary motions than any “i the writers whq lived in later ages. He is mentioned as having made corrections in a system received by bim from earlier sources, and referred to as that of Parasara, from which be took the numbers for the mean motions of the planets. It is probable that the earlier sources here referred to were bis father and other astronomers, who were living during the period of the Buddhist supremacy or after­ wards, when Yicramaditva became the ruler at TJjein. It is probable that about this time (200 B.C.), when the revival of the Hindu astronomy began, the allegory of the death of Durga was invented by the Brahmins for the purpose of keeping in remem­ brance the decadence of their favourite science, and its subsequent revival. The death of Durga is still sometimes represented in private spectacles, wherein large figures are constructed to take part in tableaux illustrating some of the scenes described in the Ramayana and the Mahabbarata, such as Kama’s lament over the death of Luksmi, and others of a like nature.</p>
+<p>Plate XII. is taken from a photograph of figures representing the calamity which overtook Hindu astronomy at this eventful period. ■ Tbe great importance given to time as a mighty worker of events was well understood in its personification as Siva.</p>
+<p>Years were personified as bis wives, one of whom, Kalee, was described as an insatiable monster devastating whole countries, which was in earlier times but a figurative way of expressing that such and such years had been calamitous in famines, pestilence, and wars, which would have depopulated tire world, had not Bralnna personally interfered with Siva and induced him to keep his wife in order.</p>
+<p>Siva, besvikbred, had no other means of stopping her madness than by throwing himself at her feet, and only as she was stepping on his body did she become aware of the disrespect she was showing to her husband; and, from shame, she then ceased from her devastations.</p>
+<p>Durga, an astronomical representation of the year, and also a wife of Siva, was of a higher caste.</p>
+<p>She was the daughter of</p>
+<p>^ ~ty^ t<sup id="fnref:p181-1"><a class="footnote-ref" href="#fn:p181-1">21</a></sup><sup id="fnref:p181-2"><a class="footnote-ref" href="#fn:p181-2">22</a></sup></p>
+<p>of Buddhist Heresy: its effect on Hindu Astronomy. Dakslra (u representation of. the Ecliptic).</p>
+<p>But Siva was regarded by the higher class of gods as a dissolute character, with snakes and other reptiles crawling over him, alluding to liis worshippeis, the Nagas, who wore devoted to his service. One tradition regarding!Siva was that his father-in-law, Daksha, had invited to a great feast all the gods, celestial and terrestrial, the planets, stars, Ilisliis, and Munis, with their worshippers.</p>
+<p>Ihe feast, as a fisnrre, was intended to show the importance attached to astronomy, but without reference to time, which was an insult to Siva.</p>
+<p>This gave great pain to Durga, who, after much entreaty, was permitted to present herself at her father’s house, and to appear in the assembly; but such was her distress at witnessing the con­ tempt shown towards her husband that she died of grief. In other words, the year (which, in the ancient astronomy, had been derived from the Ecliptic, lay means of a long series of observations on the sun, moon and stars, and had become so exact in length that pre­ dictions and calculations having reference to the times of the year could he depended upon to agree with the events), had been lost. Through disregarding the effects produced by time, and neglecting to apply the necessary corrections to their calculations, so many errors had crept into the predictions of the calendar that even too length of the year itself became unknown—or Durga died.</p>
+<p>To revenge her death, Siva, from his own,body, created a numerous army, by means of which all the gods who had assembled at the feast of Dalcslia were destroyed.</p>
+<p>Tlie meaning of this is that a multiplicity of errors arose iu computations reg ard in g the planets, seasons, and months, causing the greatest confusion in periods of religious observances, until at length no regard was paid to astronomical observations, aiul knowledge of the celestial sphere of the Ecliptic, and of the planetary motions wae lost.</p>
+<p>Astronotmy was no longer studied.</p>
+<p>Daksha. with nil the Other Celestial Deities, were slnin.</p>
+<p>At length lhalvma, moved with compassion, caused Siva to relent. A search, was made for the bodies of the dead; a restoration of nearly all the gods to life was effected ; but when it came to the turn of Baksha, his body was found without a head. A goat was, however, found near; its head was cut off, and Daksha was restored to life with the head of a goat. He retired to Benares, where, lit has often been seen since, wandering about with his goat’s head, and looking very sheepish. This part of the legend, no doubt, alludes to the revival of the study of astronomy, and is intended to show that difficulties had arisen between the astronomers of Ojjain and those of Benares regarding the beginning of the Ecliptic. The question was whether it should begin with the Equinox at Aries, or with the Solstice of Capricorn.</p>
+<p>The sect which made use of the Solar Zodiac would adopt the latter, and would have placed the beginning (or origin c f longitudes) on the system of Lunar Asterisms at 3° 20' of the Asterism Uttarashadhn, which was by no means a suitable origin for this lunar system. It seems to have been, therefore, finally decided, at Oojein at least, that the years and the Ecliptic should .both commence at Aswini, which made also this beginning coincide with the first of Media (Aries), then also the Vernal Equinox, although from the legend it might appear that some of the astrono­ mers of Benares still held the beginning of the year to he at Capricorn.</p>
+<p>From this difference of opinion we might almost infer that the system of Lunar Asterisms was that of the Brahmins of At ya-Verta, and that the system which had for its foundation the Solar Zodiac was that used by a sect, of astronomers of the more Northern part_, of India; and it. may have been this difference of their systems which originated the distinction between the solar and lunar races of India.</p>
+<p>Aryablmtta may have been one of the Northern se.»t, for he held wlmt were considered to he unorthodox opinions in astronomy, which were c ite d by Bruhineguj tii, not for the purpose of praising or approving of l-hont, hut. for contesting and controverting them.</p>
+<p>CHAPTER XT. TERIOD FROM THE RESTORATION OF THE POWER OF THE BRAHMINS TO</p>
+<p>BRAHMEGUPTA.</p>
+<p>_Circ. B.C. 540—80 a.d.] Sir J. Malcolm, in liis “ History of Malwa,” describes the early history of this province as involved in darkness ahd fable; but he supposed Oojein to have had more undoubted claim to remote antiquity than any other city in India. lie says:—“ We find in Indian manuscripts Malwa noticed as a separate province 850 years before the Christian Era, when Dhunjee, to whom a divine origin was given, restored the power of the Brahmins, which, it is stated, had been destroyed by the Buddhists, many remains of whose religion are still to he found in this part of India. In the excavation of a mountain near Bang we trace, both in the form of the temples and in that of the figures and symbols which they contain, the peculiar characteristics of the Buddhist worship.” With regard to the date, ascribed to Dhunjee, he remarks that “ the principal Buddha is not so old as eight centuries before Christ,” and that “ his age has been accurately ascertained to be about five and a half centuries before Christ.”</p>
+<p>How, it is remarkable, front their own statements, that a great error was committed by the Hindu writers of the period hero r e ­ ferred to, for they have added together the genealogies of two distinct dynasties of different tribes, ys if they n eve continuous in the same line (the princes of which were, for some time, contemporaneous). "When this error is corrected, the date of Dhunjee is brought down from K.jO B.C. to 1.0!) B.C., and also places the era of Raja Bl"ja (a great prince, celebrated for the encouragement given by him to learning), at a mean date of 53d A.D.', whereas, the Hindu i by the error referred to, have placed him as living in the 10th and 11th centuries of our era. In order to clearly present to the reader the nature of the error referred to, it is necessary only to all e to the four names, Dhunjee (stated by native miters to have existed at a period corresponding •with 350 B.C.); Vicramaditya (50’ B.C., on the same authority); Salivahana (at the era of the Saca, 79 A.D.), and Raja Bhoja (stated as living any time between 900 A.D. and'1100 A.D.). The writer nroposes to show that, although the periods assigned to Vicramaditya and Salivahana are approximately correct, yet, by reason of the confusion between two dynasties, Dhunjee is placed at a period at least seven centuries too early, and Raja Bhoja is assigned to a date from five to seven centuries too late.</p>
+<p>The corrected date agrees with nearly all the conclusions, regard­ ing Raja Bhoja, which Colcbrooke had arrived at on other grounds, although, to reconcile the inconsistencies in the Hindu accounts, he believed there had been many princes of the name of Raja Bhoja. (Essays, Yol. II., T. 53.)</p>
+<p>This error of the Hindu writings will be apparent from the follow­ ing account: —</p>
+<p>In the “ Summary of the History of the Princes of Malwa,” which we find in the. Ayeen Akberi, a series of tables is given of several dynasties of the Kings of Malwa.</p>
+<p>These must have been furnished to Abut Fazel by learned men of his time, when ho was compiling the “ Institutes of Akber,” and he appears himself to have visited Oojeiu. Now, the first of these tables, headed by Dhunjee (described as the chief of a tribe of the Deccan), Comprises the names of five princes, who together are recorded to have reigned 387 years 7 months. The third prince on this list is Salivahana, and his two predecessors are said to have reigned altogether 186 years and 7 months. The era of Salivahana is, undoubtedly, the Saca, which in India is universally reckoned to be 78—9 A.D. The era of Dhunjee, according to this 'eriocl from Brahminical Restoration to Brahmagupta.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0182.jpg" alt="Page 182 of the scan: a picture, a plate or a page with little text." loading="lazy" width="599" height="945">
+<figcaption><strong>Scan page 182.</strong> Page 182 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 153–186 of the <a href="https://www.indianculture.gov.in/rare-books/title=Hindu_Astronomy/nid=241773">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p153-1">
+<p>in the middle of Aslerlia would1 be 1110 B.O., the xlifleunet b. twt &gt;&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-2">
+<p>From a statement of Yaraha, that the solstices in Ids time, as referred to by him, was.one in the first degree of &lt;- area .a, and tin other in the first of Maroara, the period when he (Yaraha) lived was deduced by Sir [Skt.] Jones ami Badly to have been 499 of our era. The astrono­ mers of TTjain place the date of Vetralia at 505 A.D.; and Colebrooke from the position of the OolurM, wilihwpMt to Spica Virginia, computed the date to ho 172 A.D- The greatest difference between these dates being 33 years, vus within the duration of a man’s life. Any of these dates might therefore represent the time when Yaraha lived.&#160;<a class="footnote-backref" href="#fnref:p153-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>I n th e A y o e n A k b o ry , I I ., p. 110 , it is Btated th a t the g re a t w a r h ap p en ed in th e en d o f th e D w a p a r Y u g u,</p>
+<p>105 y e a rs p rio r to the com m encem ent o f th e K a li Y u g n , b e in g 1831 y e a rs a n terio r to the fo rtie th yo u r o f the x&gt;resent r o ig n ” (th a t of A lt her). I ho fo rtieth y e a r o f A lt h e r w as 1595 A . I).</p>
+<p>4831</p>
+<p>1695 A .D . = 3230 B .C . - 105 = 3 13 1, &lt; om m oncom eut o f the K a li Y u g a. J h e eoinm onoem eiit o f the K a li Yuga b e in g recko n ed to b e 3131 B .C. E ra o f Y udh isth ira, acco rd in g to (Jargft, p er V a h ara k liliira , 2526</p>
+<p>Therefore .,</p>
+<p>605 „&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>Knli YUga’ 1,"ing 4831</p>
+<p>anterior to the rtiolh year of the present reign ” (thut of Akber). Ilio fortieth year of Akber was 1505 A.D. ’</p>
+<p>••• -1831 - 1605 A.D. - 323(1 B.C. - 105 = 3131 &lt; omnn'iicoirient of the Kali Yuga. ill. (niinneie ene nt of tin Kali Yuga being re.-koned to be 3131 B.C.&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-2">
+<p>'I'll O l J. lit I ll ] tit li 11 H- Jl ( 1 ( ' (k ] ill [Skt.] ry ♦« , f t _</p>
+<p>-it i</p>
+<p>,,ia u£ to uargn, por Vahara Alilura, 2626</p>
+<p>Therefore</p>
+<p>006&#160;<a class="footnote-backref" href="#fnref:p158-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>23rd Jan. 291</p>
+<p>,, Ohitltm</p>
+<p>.. I U. Bhntlrupudu^l l</p>
+<p>i 12</p>
+<p>‘21st Ffll&gt;</p>
+<p>. . A a w i it L , f 638.</p>
+<p>V ui Maltha&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-2">
+<p>12 j* J u ln iu S u p ta m i</p>
+<p>. . 2 2 n d M u r. The preceding table, founded upon eight successive periods, each of&#160;<a class="footnote-backref" href="#fnref:p164-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-3">
+<p>]7 fa years, derived from corresponding retrograde progressive move-</p>
+<p>Nuiut j oi the fiun. different estimates of the precession which are used m the respective calculations, for a variation of half a second in the procession pro­ duces a difference of t welve years in the calculation over 1,200 years&#160;<a class="footnote-backref" href="#fnref:p164-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>T h e lon gitu d e of i P isciu m in 180(1 w as ab ou t 17° O', it is o f tin lift* m agn itu de, and 110 ' W e st of the b egin n in g of A sw im.&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-1">
+<p>. introduced by Suk.vu M uni, u p p e rs to h e re rpreud tnto the N orth-o,,,, of I„ d i„ , t'e .h m m .. T hibet, B n rm .h , an d to&#160;<a class="footnote-backref" href="#fnref:p166-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-1">
+<p>the modern Oude. About the 10th or 12th century B.C., they were superseded by another race of much loss purely Aryan blood, known ns the Lunar race, who transferred the seat of power to capitals sitnatod in the northern parts of the Doab.</p>
+<p>In consequence of this the lineal descendants of the Solar kings were reduced to a petty principally at the foot oi the Himalayas, where Sakya-Muui was born about 023 B.C. Ho spent many years in meditation and mortification as an Ascetic, to fit himself for the task of alleviating the miserj" ineidont to human existence, by which he had become painfully impressed, and for forty-live years he steadily devoted himself to the task ho had set before himself, wandering from city to city, teaching and preaching and doing everything that gentle means could effect to disseminate the doctrines which ho believed were to regenerate the world and take out the sting of human misery.” The date of his death has been estimated both by General Cunningham and I rofessor Wax Muller to have been 477 B.C., but no certainty is entertained as to the period. tisans of the other faith,&#160;<a class="footnote-backref" href="#fnref:p169-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-1">
+<p>Ferguson, a great authority on the Architecture of India, remarking upon the times here referred to, says:—“ Tho Aryans wrote hooks hut they built no buildings. Their remains are to ho found in the Yodas and the Laws of Menu, and in the influence of their superior power on the lower races; hut they excavated no cavos, and they roared no menu­ ments of stone or brick that were calculated to endure after having served their original and ophomeral purpose.&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-2">
+<p>Our history (Indian Architecture) commences with the Architecture of the Buddhists. Some of their monuments can he dated with certainty as far hook as 250 B.C., and we not only know from history that they are the oldest, hut they boar on their face the proofs of their primogeniture. Though most of thorn are carvod in the hardest granite, every form and every detail is so essentially wooden, that we feel in examining thorn that wo are assisting at the birth of a now style.&#160;<a class="footnote-backref" href="#fnref:p170-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-3">
+<p>The circumstances of the architectural history of India, commencing with Asoka, about 250 B.O., and of nil the monuments for at least 500 years after that time being Buddhist, are two cardinal facts that cannot he too strongly insisted upon or too often repeated by those who wish to oloar away a groat deal whjch has hitherto tended to render the subject unintelligible,&#160;<a class="footnote-backref" href="#fnref:p170-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-4">
+<p>The principal monuments by which Asoka is known to us are his inscriptions.</p>
+<p>Three of tlieso arc engraved on the living rock, one near Cuttack, on the shores on the Bay of Bengal; another near louiighur. in&#160;<a class="footnote-backref" href="#fnref:p170-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>Slightly more architectural than these are, the Bats or pillars, erected to contain edicts conveying the principal doctrines of the .Buddhist religion ns then understood.&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-2">
+<p>One of them is at Delhi, having boon re-erected by Feroze Shah in his palace, as a monument of his victory over the II iildus.&#160;<a class="footnote-backref" href="#fnref:p171-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-3">
+<p>Three more arc standing near the Fiver Gunduclc, in Tirhoot, and one placed recently in the Fort of Allahabad.</p>
+<p>A fragment of another warf.discovered near Delhi, and part of a seventh was used as a roller on the Benares road by a Company’sofficer.” - IWguton't Indian An hit,Aw, Vol. II., p. 448.&#160;<a class="footnote-backref" href="#fnref:p171-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>■&gt;scribed to the Epicycles, by which the motion of a planet is repre-&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-2">
+<p>The theory that the earth moves daily round an axis, and that it has a motion round the Sun as a kind of centre, which is completed in a year, is a doctrine so fur removed from the evidence of our senses and so con­ trary to our daily observations, that before the proofs are understood, if it is received at all, it will he received as a mere opinion of men belter ubio to judgo of such matters, which nmy or not be true. In the times of Copernicus, Kepler, and Galileo, it is not therefore astonishing that a theory which was eo contrary and so entirely opposed to that which had been so universally received, and which liad prevailed in all countries from the beginning of tho world, should have been mot with ridicule, arid with tin- perse, u!ion of its authors and their followers.&#160;<a class="footnote-backref" href="#fnref:p178-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-1">
+<p>[Skt.]</p>
+<p>rJf</p>
+<p>p BS?j c ..'jejtflK —</p>
+<p>[Skt.] £ t t /I [Skt.] v S H&#160;<a class="footnote-backref" href="#fnref:p181-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-2">
+<p>J9P^2</p>
+<p>JpE</p>
+<p>^ I k i s</p>
+<p>I rrfL A - ,-Ji M W i _</p>
+<p>[Skt.] t rff- * r</p>
+<p>D E A T H O P D U K G O.&#160;<a class="footnote-backref" href="#fnref:p181-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-rishis.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. The Rishis">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. The Rishis
+</div>
+</div>
+</a>
+<a href="period-from-brahminical-restoration-to-brahmagupta.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. Period from Brahminical Restoration to Brahmagupta">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. Period from Brahminical Restoration to Brahmagupta
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

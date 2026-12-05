@@ -1,0 +1,564 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-240968-text/bell-s-visible-speech.html">
+<link rel="prev" href="the-relation-of-vowel-and-consonant.html">
+<link rel="next" href="the-sanskrit-accent.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. BELL'S VISIBLE SPEECH - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-bells-visible-speech" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. BELL'S VISIBLE SPEECH
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Oriental and Linguistic Studies Vol.II (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="his.html" class="md-nav__link">
+<span class="md-ellipsis">
+HIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transactions-of-the-american-philological-association.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSACTIONS OF THE AMERICAN PHILOLOGICAL ASSOCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-british-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE BRITISH IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="china-and-the-chinese.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHINA AND THE CHINESE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="china-and-the-west.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHINA AND THE WEST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muller-s-chips-from-a-german-workshop.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MULLER'S CHIPS FROM A GERMAN WORKSHOP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cox-s-aryan-mythology.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. COX'S ARYAN MYTHOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="alford-s-queen-s-english.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ALFORD'S QUEEN'S ENGLISH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-shall-we-spell.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. HOW SHALL WE SPELL?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-elements-of-english-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE ELEMENTS OF ENGLISH PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-relation-of-vowel-and-consonant.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE RELATION OF VOWEL AND CONSONANT
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. BELL'S VISIBLE SPEECH
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="bell-s-visible-speech.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. BELL'S VISIBLE SPEECH
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-bells-visible-speech" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 BELL'S VISIBLE SPEECH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-sanskrit-accent.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE SANSKRIT ACCENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-lunar-zodiac-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ON THE LUNAR ZODIAC OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-bells-visible-speech" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 BELL'S VISIBLE SPEECH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-bells-visible-speech">Chapter 10: BELL'S VISIBLE SPEECH<a class="headerlink" href="#chapter-10-bells-visible-speech" title="Permanent link">&para;</a></h1>
+<h2 id="101-bells-visible-speech">10.1 BELL'S VISIBLE SPEECH<a class="headerlink" href="#101-bells-visible-speech" title="Permanent link">&para;</a></h2>
+<p>m&amp;h a purpose. Mr. Bell details the course and enaM I negotiation in his introductory chapter, confident tBMf-^—^ readers will lament with him the narrowness of a policy which could suffer such an opportunity to pass unimproved.</p>
+<p>Still, w’c are too much used to the sight of inventors aggrieved by the stolid indifference of govern­ ments and communities to the transcendent merits of their pet devices, to be won over to Mr. Bell’s side on his own showing alone.</p>
+<p>But he is strongly backed by supporters of high rank and unimpeachable character. More than cue much-esteemed authority in phonetic sci­ ence, inventors of alphabetic schemes which the new sy s­ tem comes to, rival and supplant, have given it, with praiseworthy candor and liberality, their unqualified in­ dorsement.</p>
+<p>Among these, our countryman, Professor Haldeman, and Mr. Alexander J. Ellis, especially the latter, are conspicuous.</p>
+<p>Hardly any other English writer upon such themes, if any, has won so high a reputation as Mr. Ellis; and when he declai’es that, having in view not only his own investigations, but also those of the principal Continental scholars, whom he names, he yet is obliged to say that he had no knowledge of alpliabetics as a science until he was made acquainted with Mr. Bell’s system, and that he unequivocally abandons his own in its favor, we see that it is at least deserving of the most careful examination. Mr. Bell further rests its merits upon the results of practical experiments undertaken with it, and described in his hook by Mr. Ellis and other dis­ interested persons. They were conducted after the fol­ lowing fashion. A number of gentlemen — philologists, foreigners, men acquainted with strange tongues, or strange dialects of familiar tongues — were assembled at Mr. Bella l &gt;..• ami dictated to him a series of spo imens of languages unknown to him — specimens made in part as idiomatic in character and difficult of reproduc­ tion as possible. These he wrote carefully down in his %V{Hp|apiZ</p>
+<p>His sons, who liad had a few weeks’ training Xv'-3tL3dre use of the system, were now called in, and the records placed before them, and the young men read them off almost immediately, with the most surprising faith­ fulness, appearing to reproduce each articulation, tone, and peculiarity of utterance, precisely as it had been originally given. No other alphabet that was ever de­ vised, so far as we know, could have stood such a test as this : none, in fact, has ever attempted so comprehensive a task.</p>
+<p>For there is nothing uttered by human organs which Mr. Bell does not claim to represent with equal fidelity.</p>
+<p>In the pages of his book we find the written equivalents, along with articulate sounds, of siglis, groans, sobs, coughs, sneezes, hiccoughs, laughs, chuckles, kisses, sneers, hems and haws, etc. ; nay, he even attempts an imitation of the noise of grinding, and of planing and sawing wood.</p>
+<p>At the same time, the means resorted to are simple and easily learned.</p>
+<p>Their peculiarity consists in their being throughout representatives of physical acts. Each sign, or element of a compound sign, indicates a position or act of the organs of utterance, and is founded upon an ingenious and natural symbolism. After a thor­ ough preliminary study, therefore, the system of char­ acters is self-interpreting; and it is sufficiently broad and extensible to be capable of depicting to the eye every­ thing, or nearly everything, which the voice of man can utter to the ear.</p>
+<p>It is a universal alphabet, resting on a true and solid basis ; it renders speech isible.</p>
+<p>If all these claims are well founded, every one can see that Mr. Bell's alphabet ought to be made known as soon and as widely as possible; and whether they are so, is the question we propose to discuss here.</p>
+<p>Of course, in the space at our command, and without the type repiesenting Mr. Bell's characters, we cannot, by any means, treat the subject in all its parts and all its relations ; but perhaps enough can be said to give our readers the means v Cs| of -form ing a tolerably clear and correct opinion rcspgcf-1 j There are obviously three principal points to which our inquiries must be directed : first, is Mr. Bell’s phys­ ical analysis complete and accurate? second, is his system of written characters plain and convenient? and third, supposing both these questions to be answered in the af­ firmative, what is the practical value of the device, its sphere of profitable application? Without attempting to take up the points stated in systematic order, we will endeavor to keep them all distinctly in view.</p>
+<p>Our examination of our author’s alphabet will best begin with the consonants, since they are the vastly easier part to be dealt with of the system of articulate sounds, their mode of production being, for die most part, within reach of our observation, when a little trained and prac­ ticed, of our own organs of utterance.</p>
+<p>The fundamental consonant symbol chosen by Mr. Bell is a curve open on one side — a C.</p>
+<p>This typifies an ob­ struction to the free passage of the breath, effected within the oral cavity by the approximation of the mouth-organs — of tongue and palate, or of lip and lip.</p>
+<p>In the po­ sition of a C, it signifies an approach of the back part of the tongue to the soft palate, such as produces the Ger­ man sound of ch in ach; turned over, with the curve up, a like approach of a point on the forward surface of the tongue (Mr. Bell gives it the technical name of “ front ”) to the neighboring hard palate, producing the German ohsound in ich ; with the curve turned under, the near ap­ plication of the point of the tongue behind the teeth; with the curve to the right, the approach of lip to lip. If the opening of the curve is closed by a straight line drawn across its ends, complete closure of the organs, forming a surd mute, is intimated; in the C-position, a k ; in the Q-position, a t; in the O-position, a p.</p>
+<p>These are made sonant, or converted respectively into g, d, b, %JlB§^dme drawn from the middle of the curve within, to-kjA ^i wjMs its opening; such a line symbolizing here, as else­ where, that position of the vocal cords in which sonant utterance is produced.</p>
+<p>Once more, the same characters are made nasal, signs for ng, n, m, by substituting for the straight closing line a bent one, closing only at one end, to represent the uvula, whose pendency opens the channel from the mouth to the nostrils.</p>
+<p>Here are already sixteen letters of the new alphabet, in part standing for the sounds most common in all languages, of most distinct formation and easiest systematic representation; no ex­ ception can he taken to them in any way:</p>
+<p>But the foun­ dation-sign admits two further modifications, in connec­ tion with which certain weaknesses appear.</p>
+<p>In the first place, by indenting the consonantal curve at its back (like a figure 3), Mr. Bell typifies a close contact of the organs along the middle line of closure, with passage left for the breath at the sides.</p>
+<p>Of sounds so formed, our l is the model, being produced, as every one has noticed, by an application of the tip of the tongue to the roof of the mouth, while the intonated breath finds exit on both sides of the contact; and with our author’s designation of this sound, as well as of the palatal 7, its next of kin, no fault can be found.</p>
+<p>When, however, we are asked to believe that our (‘//-sounds (in thin and then), and our f and v, are of the same quality — sounds of central closure and lateral opening — and therefore to be written with anal­ ogous characters, we at once demur, and begin to suspect that our author is not incapable of being misled into Wrongly apprehending and falsely describing the forma­ tion of spoken letters bv the facility of thus finding for them a reads place in his system.</p>
+<p>We are as sure, ns can wish to be that the quality claimed for these sounds in no wise belongs to them ; nor has it been ascribed to them, so far as we are aware, by tiny previous authority. But Mr. Bell’s signs for th involve, wo think, another € ^ 8 m*b element, which they share with the sibilant sigmy j j attaching, namely, recurved ends to his funda­ mental consonant character, lie intimates a mixture of the main articulation with its opposite ; and sounds of such mixed articulation, according to him, are our s and nh. the former produced mainly by the 11 front ” of the tongue, but with aid from the tip ; the latter, by the tip of th i tongue, with aid from the front.</p>
+<p>Here, certainly, he is incontestably wrong; the essential character of these two sou ads is due to a near approximation of the tongue to two points on the front palate ; their difference, to the diffeient situation of the two points, that for s being far­ ther forward ; it is comparatively a matter of indifference whether they bo produced by the point or the front of the tongue; and when we form them, as we may, with either point or front, the other part has nothing whatever to do with them ; we may envelop the point, for example, or push it away from its ordinary position, by artificial means, without- at all affecting the character of the artic­ ulation.1</p>
+<p>This same character of “ mixture” — namely, of the front and point of the tongue — is attributed by Mr. Bell to the tA-sounds. In fact, his signs for th and s differ only by the curve of the former being “ divided,” or modified to show central closure.</p>
+<p>The real distinction between the two, however, is, that the s is produced just back of the teeth, at a point where a close contact, giv­ ing a t, is possible; while the th is the closest contact which can be formed between the tongue and the toeih themsc *1 vcs.</p>
+<p>If there are any sounds in our spoken alphabet which ought to be distinctly recognized us “ mixed,” they are our usual /an d v, and the th, since these bring into action the teeth, a set of organs which arc not elsewhere directly active.</p>
+<p>Mr. Bell’s syst m, however, provides no sign for i Sou above, p. 258.</p>
+<p>J See above, p. 2o8.</p>
+<p>just seen; and, in liis ordinary designation of j ana e, lie takas no notice of their being otherwise than purely labial.</p>
+<p>There are other points in our author’s scheme of conso­ nants where we deem him wrong in theory and unsuc­ cessful in designation ; but we cannot dwell upon them. We have picked out the most palpable errors — enough to show, as we think, that his alphabet, even upon this side, is open to serious objection ; that it is not, as he claims, the complete and undistorted reflection to the eye of the physical processes of utterance, but does violence to nature, both by introducing symbols for unreal acts, and by omitting to symbolize others having a real exist­ ence and importance.</p>
+<p>We come, then, with an unfavorable presumption against Mr. Bell’s absolute accuracy to the examination of what he has done for the infinitely more difficult the­ ory of the vowels.</p>
+<p>His vowel system has a general anal­ ogy with his consonant system.</p>
+<p>He assumes three fundamental positions of the tongue — one with its back part, one with its front, one with both back and front, brought toward the palate; and three degrees of ap­ proach, “ high,” “ mid,” and “ low,” for each of the three positions, “ front,” “ back,” and “ mixed.”</p>
+<p>Each of these nine configurations he doubles, by applying to it the “ rounding ” action of the lips ; each of these eighteen he doubles again, by claiming that two different sounds are given forth through any 4 configurative aperture,” ac­ cording us the condition of the tube or cavity behind it is “ primary ” or “ wide ” — that is to say, left negative or positively distended.</p>
+<p>Thus he obtains thirty-six vowel positions, for as many vowels, and he claims that practi­ cally they are found sufficient; although, in the shape of certain diacritical modifiers to the three fundamental pos­ tures of the tongue and the three degrees of approach, ho Trhda in reserve the means of increasing them, if to three hundred and twenty-four ! The means by which all this is intimated to the eye is very simple and ingenious.</p>
+<p>The fundamental vowel character is an I, symbolizing (as above noticed) the position of the vocal cords in sonant vibration.</p>
+<p>Subsid­ iary signs attached to this show the action of the tongue and lips.</p>
+<p>A transverse mark across the middle is the unvarying sign of labial modification.</p>
+<p>The marks of lingual approach are fastened on at the top and bottom; at the top for “ high ” approach, at the bottom for “ low,” at both top and bottom for “ m id; ” on the right for “ front ” position, on the left for ‘ back,” on both right and left for “ mixed.”</p>
+<p>All vowel signs are thus long and slender, all consonant one3 broad and round ; and it is intended that the former, in their ordinary lower­ case forms, shall, like our l and j, rise above or fall below the line which the others occupy.</p>
+<p>Notwithstanding the fullness and regularity of this scheme, and its unquestionable advantages as a mode of notation, we cannot but regard it as essentially an artifi­ cial one, not so much growing out of the facts as imposed upon them, ingeniously incorporating many of the obvi­ ous features of physical production, but not involving that minute and absolute knowledge of details to which it makes pretense.</p>
+<p>One weak point, in our opinion, is its distinction of the “ primary ” and “ wide ” conditions of the organs, furnishing two different vowels, behind each “ mnfigurative aperture ; ” we cannot persuade ourselves that this is the true explanation of the differences it is used to account for.</p>
+<p>As examples of vowels related to one another in the manner claimed (the first “ primary,” the se&lt; &gt;nd “ wide”), he gives us up and ask, eel and ill, pool and pull, ell and man, all and on; all of which, however, we regard as produced by positions of the or­ gans differing notably from one another in the ordinary ..y rummer, or by changes of the “ configurative aperture X''~4t§etb</p>
+<p>Another objectionable feature is the treatment of the labial modification as in itself of one and the same degree and value in all vowels, or as governed in respect to closeness by the degree of lingual approximation which it accompanies.</p>
+<p>This “ rounding ” effect, as our author terms it, does not depend, according to him, upon the lips alone, but involves a “ rounding ’ of the buccal cavity also, and even of the lingual and faueal tube below; whence the possibility, already referred to, of producing it without the lips.</p>
+<p>Such a change in the form of the tube is to us quite unintelligible; and we are distinctly conscious, when the lips are released from service in forming an o or oo, of a decided compensating action at the base of the tongue.</p>
+<p>We are not satisfied with the defined relations, internal or external, of the group of vowels of ’* mixed " position (made by action both of front and back of tongue), variations— sometimes, we think, trivial or imaginary — of the “ neutral ” vowel, as it has been commonly styled.</p>
+<p>And we cannot consent to regard the open vowel a (in far) as “ back low wide that is, as involving retraction of the back of the tongue toward the palate, to low degree only, with expanded organs behind the aperture.</p>
+<p>Whatever removal of the tongue from the position of quiescence it implies is reallj iu the direction of openness rather than of closure ; this vowel is only negatively characterized ; it is the natuial utterance of the human throat when most expanded. Without pretending, therefore, to understand otherwise than imperfectly the intricacies of vowel formation, we are yet ■ nifident that Mr, Bell’s labors do not set. upon a fifm basts the general theory of vowels.</p>
+<p>I h e Oi l pyra­ midal arrangement of them, with a fin fur) at the apex, and i and u (in pique and rule) at the sides iff the base, which he conceives himself to have outgrown and super­ seded, contains re truth, and mere valuable foi the of fho historic student of language, than his trilitawr-^ b,••lienif* with its multiplications.</p>
+<p>His system affords no ground for a unitary arrangement of the alphabet, vowels and consonants together, in all their mutual relations as parts of a whole.</p>
+<p>His definitions of vowel and consonant ore, to be sure,, taken by themselves, nearly unexception­ able.</p>
+<p>He says (pp. 12, 13) : “ In forming consonants, th ‘ breath or voice is stopped or squeezed, with an effect of percussion, sibilation, buzzing, or vibration, in some part of the guttural or oral passage; and in forming vowels, the breath or voice flows through similar but more open and ‘ fixed ’ configurations, which merely shape or mould the breath, without impeding its emission’’ — and to a like effect elsewhere; which is nearly equivalent to saying that the vowels are sounds of opener position, in­ volving less interference on the part of the mouth-organs, than the consonants ; that in the one class the element of material, of tone, predominates; in the other the element of form, of articulating action.</p>
+<p>But he leaves us to sup­ pose that all vowels (that is to say, all “ primary ” vow­ els ; though why they should be thought to differ in this respect from “ wide ” ones is not clear to us) are equally akin with consonants; while,in truth, a (in far) is at the farthest possible remove from them, while i and w (in pique and rule) are close upon them, being only infinites­ imally and evanescently distinct from y and w.</p>
+<p>And he equally fails to apprehend and bate clearly the great difference in the approach made by different classes of consonants to a vowel value.</p>
+<p>Hence he is unable to ex­ plain satisfactorily why and when certain consonants in English take on a vowel office (as n and l in token and able'), and gives us snoh an account of the matter as would imply the possibility of turning the word legs into a tri­ syllable b simply dwelling a little upon the initial l and final * (z).</p>
+<p>As a further consequence, the nature and structure of the syllable arc obscure to him, and wlmn lie to the subject of syllabication, he has nothing b£tJ-l—i give us as a fundamental principle than the arbi­ trary dictum that “ the natural action of the organs of speech is always from close to open, or from consonants to rowels.”</p>
+<p>Considering that in all our actual speech we are constantly passing from open to close, as well as in the contrary direction, we may well ask what is meant by</p>
+<p>When we say man and God, is only the first part this. of each utterance natural? Are we guilty of unnatural conduct in pronouncing up, eaid, arms, or, yet worse, strands, in which we shift direction twice, both before and after the vowel ?</p>
+<p>What is “ nature,” then, and what do we go by when we have abandoned her ?</p>
+<p>There are other classes of signs, forming important complementary parts of the general system, to which we have not alluded, and which wo cannot undertake to describe.</p>
+<p>Such are the “ glides ” — vanishing sounds, transition steps between consonant and vowel, which do essential service in representing the niceties of pronunci­ ation, either general or individual; and a long series of “ definers,” sparingly used in describing ordinary speech, but especially necessary in dealing with half-articulate or inarticulate utterances.</p>
+<p>So far, then, as regards the first of our three leading points of inquiry — the completeness and accuracy df the phonetic analysis represented by it — we are not disposed to concede to Mr. Beil’s alphabet the transcendent merit to which it lays claim ; indeed, notwithstanding its acute and penetrating discriminations, we do not see that it has notably advanced the general scientific comprehension of the processes of utterance.</p>
+<p>And inasmuch as up m this mainly depends the “ science of alphabetics,” we cannot but think that. M . Ellb, in pronouncing it the first reali station of that science, overestimates its value, and docs injustice to the other eminent men who have labored in the same department — only he is saved from any comon their part by having included himself irjrl 4 J ^ . ^ e unjust condemnation. Mr. Bell’s deserts lie in the line of the art, rather than the science, of alphabetic no­ tation. To assert this is, of course, to deny to the system that absolute and unique value which it arrogates to itself, and to class it with other schemes of the same character, more or less elaborate and ingenious.</p>
+<p>It does not stand so entirely alone as its author appears to imagine, even as regards its fundamental principle, of indicating in each sign all the physical acts which produce the sound signi­ fied.</p>
+<p>The distinguished physiologist and phonetist, Dr. Briieke of Vienna, has worked out a similar “ Method of Phonetic Transcription” 1 — very different in aspect from Mr. Bell’s, as was naturally to be expected; but essen­ tially unlike it only in adopting a more arbitrary and less directly symbolical set of elementary signs, and in un­ dertaking a less complete depiction of all the phenomena of utterance, articulate and inarticulate.</p>
+<p>In these re­ spects, as well as in general clearness, legibility, and gratefulness to the eye, the Englishman’s system seems to us to have the decided advantage of the German’s. As an instrumentality for rendering possible the exact repro­ duction of spoken speech, we presume that its equal has never been devised; perhaps its superior may never be devised. Mr. Bell’s experience as a professed elocutionist and trainer of the voice has come admirably to his aid in the construction of his alphabet.</p>
+<p>It may seem, at first glance, as if the acknowledged success of the experiments of reproduction tried with this alphabet proved the truth of the physical basis upon which it rests.</p>
+<p>But a moment’s consideration will show that the case is otherwise.</p>
+<p>For practical use it makes no difference whether a certain sign represents an exact<sup id="fnref:p322-1"><a class="footnote-ref" href="#fn:p322-1">1</a></sup> H&gt;W)n/tic analysis of the sound it signifies, or whethqry£ j kds conventionally for that sound.</p>
+<p>Mr. Bell places before our eyes, we will say, a scratch on paper which directs us to approximate the back and front of the tongue together toward the palate to a medium degree, to open the organs behind the configurative aperture, and to apply a rounding effect.</p>
+<p>Now who in the world (in this world, where even the most practiced phenolo­ gists are still disputing over the mode of production of vowel sounds) is going to give him the sound he expects ? Not we, certainly; we will not even undertake to find by means of the description the precise American pro­ nunciation of the vowel of stone, which ho finally gives us as its original.</p>
+<p>Nor, wo presume, would the young men whom he made use of in his experiments as readers have been more successful.</p>
+<p>If, however, he gives us the sound intended to be signified, we can reproduce that, at once or after sufficient practice; and we can so associate it with the sign as to utter it whenever the sign is shown us ; and equally well, whether we do or do not make the attempt to find out for ourselves that the sign has a right to stand for the sound, or even whether, having made die attempt, we conclude that it has or that it has not that right.</p>
+<p>And if we have learned in this way thirty-six vowel sounds with their attributed signs, we may safely set up as accurate pronouncers, word by word and phrase by phrase, of nearly all human languages, so far as the vowel part of them is concerned.</p>
+<p>In point of practical applicability, therefore (the ground of our second leading inquiry), the new alpha­ bet is to a great extent independent of the physical anal­ ysis on which it professes to be founded.</p>
+<p>To a great extent, we say, but not absolutely ; for it is easier to accept for a sound a wholly conventional i gn than one which tries to describe it, and describes it falsely.</p>
+<p>Yet even here there are degrees; while we might consent to .^^^/W tlxout scruple the prescribed character for the i^q ttj&#36; /vowel sound of atone, we could never prevail upon ourselves to write habitually for th a hieroglyph which asse rted that both the front and point of the tongue are concerned in its production, and form a central closure with side emission.</p>
+<p>It is in such points as this that Mr. Bell’s alphabet, with all its merits, seems imperatively to ( all for amendment before it shall be entitled to general acceptance and currency.</p>
+<p>But, even if amended into practical perfection, what is the degree and kind of currency which it can hope to gain ?</p>
+<p>Here we think Mr. Bell commits his most serious error, exaggerating beyond measure the sphere of usefullie s of his invention.</p>
+<p>He has worked over these mat­ ters so long, has studied so thoroughly the mechanism of the voice, lia traced the action and effect of every organ so clearly, that now, when he has hit upon a sign which brings each articulation plainly before liis mind, he thinks that it will do the same almost- as readily for other minds. One of the unfortunate effects of this persuasion of his is to hr seen in the. form into which he has cast his pub­ lished account of his alphabet, rendering it an exceedingly hard work to study, and doubtless driving away many a student who might otherwise have mastered the system, and been interested in its behalf.</p>
+<p>Instead of beginning with definition and illustration together, making each described position of the organs more readily apprehen­ sible by noting the sound it yields, he fills the first, two thirds of his volume with pure description and designa­ tion, and only then begins to introduce the equivalents in our alphabet of the sounds intended.</p>
+<p>Even those who accustomed to phonetic analysis are perplexed by such a course, and compelled to begin the book after the mid­ dle, or else to draw out. tables of corresponding signs in the. old alphabet, and the new, to help them read with intelligence and profit the opening chapters. . .his an a lv si s and alphabet being now complete, every one hereafter is going to be able to rc ad and pronounce everything with exactness.</p>
+<p>Thus he says, for example (p. 116"), after making the adaptation of his system to Eng­ lish speech : “ Chiefly on account of these delicate and unascertained varieties of round, the native.pronunciation of English has been found excessively difficult for for­ eigners to master.</p>
+<p>It will no longer be so.</p>
+<p>For, all we want is to know what the thing to be done is, and how it is to be done, and we can do it.</p>
+<p>This is a little too san­ guine.</p>
+<p>So all the motions required for executing a diffi­ cult feat in skating can be described; but woe to him who attempts to execute it from directions on paper, without due preparatory drill!</p>
+<p>Make a man a skillful skater, and he will do upon the ice what he is told to do, make him a phonologisb, teach him to fei 1 his organs of utterance at work, and to direct them in detail by con­ scious exertions of liis will, and be will read, with suc­ cess, from signs physically descriptive.</p>
+<p>What our author fails to appreciate is, that a system like his is essentially a scientific nomenclature, like a chemical or zoological nomenclature.</p>
+<p>It does not teach the science; in learning it, one does not learn the science; it is worth a great deal to him who knows the science, but little to a. layman ; it may do not a little to clear up the relations of the science, and make its acquisition easier; but, after all, the science is the hard tiling to leai n, and the nomenclature only of secondary account.</p>
+<p>That the now alphabet is going to help all the. classes for whom Mr. Bell destines it we do not venture to hope. That the illiterate man, for example, is to learn to read the sooner for having added to his task that of obsen ing how each sound he utters is produced, seems quite unreasoliable.</p>
+<p>To him the symbolical signs will he useful only as any strictly phonetic orthography is easier than an irr. g- M l f e 6 i i e , like ours.</p>
+<p>To expect that the missionfffjy*-^ ^ ^ trm e d with it, is to master without difficulty, and write down with exactness, the strange dialects with which he comes in contact, is equally unreasonable.</p>
+<p>The task of distinctly apprehending their unaccustomed sounds, of reproducing these correctly, of detecting the motions which originate them, will be as severe as ever ; and ho who has accomplished it will find a far inferior difficulty in signifying them intelligibly.</p>
+<p>To the great mass of readers there is, and can be, no advantage in a mode of writing all whose signs are physically significant; they must learn and use it as conventional only. Our own alphabet, modified to phonetic consistency, would suit their pur­ poses equally well — nay, they even "prefer it unmodi­ fied.</p>
+<p>Prove to a man as triumphantly as you will that laugh is an absurd orthography, and that it is much better to write Idf, yet he goes on to spell laugh as before, and it will not help the matter to give him a new set of signs to write idf with.</p>
+<p>The fate of the various phonetic sys­ tems, probably, foreshadows that of Mr. Bell s.</p>
+<p>There was no good reason for his speaking disparagingly of the labors of men like Lepsius, who, accepting as a portentous fact the immense existing prejudice in favor of famil­ iar signs, have endeavored to work out of these some­ thing approaching system — with the partial aim, moreover, of transliterating strange modes of writing ns well as of speaking.</p>
+<p>Probably he lias been, by thin time, disappointed by the unenthusiastic reception his discovery has met, and the little attention it has attracted. must learn to be content with addressing chiefly those in­ terested in phonetic science, instead of the great public; with seeking the sympathy and criticism of his equals, inst'-ad of imposing Ids system under governmental au­ thority, as something finished and immaculate, upon the community at large.</p>
+<p>Its claim to extraordinary support is not gn ahr than iliat of any other new and improved ^ V S a t i f i c nomenclature; and the condemnation which fts7 ^rcmlior expects to see passed upon the Derby Cabinet, foi* neglect of so grand an opportunity, will, we presume, be indefinitely suspended.</p>
+<p>In its own proper sphere, and especially with a clearer and more apprehensible method of presentation, it may be relied on to do much good, attracting toward and facilitating phonetic studies, and perhaps contributing a chief part to that alphabetic sys­ tem — not a theoretically perfect one, for the conditions of the case admit of none such, but a system more suc­ cessfully compromised, more nicely adjusted to the ascer­ tained needs of the transcription of all languages, than any other — which the future is to bring forth.</p>
+<p>ON THE ACCENT IN SANSKRIT. By accent, as every one knows, we mean a certain prominence given to one of the syllables of a word, dis­ tinguishing this above the other syllables.</p>
+<p>Whatever its origin — whether historical, as representing the emphatic element in that aggregation of monosyllabic radicals of which words were made up, or euphonic, as breaking mo­ no' ony, and giving movement and measure to words — it is an almost or altogether universal characteristic of lan­ guage, and has borne an important part in governing the phonetic history of languages.</p>
+<p>But in different tongues it is of different character and efficiency — and this to a degree and within limits which are still to be investi­ gated.</p>
+<p>The subject is one of not a little intricacy and difficulty, and only the most recent phonetic science is developing the capacity to deal with it in a satisfactory manner.1</p>
+<p>I shall attempt here only a slight and unpre­ tending coni ribution to its discussion, by s&gt; f ting forth and putting within reach of a larger number of inquirers the most important facts relating to the comparatively unfa­ miliar matter of the Sanskrit accent.</p>
+<p>Mow the prominence and distinction which constitutes the accent are given to the accented syllable is not to be<sup id="fnref:p328-1"><a class="footnote-ref" href="#fn:p328-1">2</a></sup></p>
+<p>and briefly defined, because even in the same laxr^ guage it varies considerably under varying circumstances. W e ourselves, though we call our accent a stress of voice,</p>
+<p><em>Scan pages 312–328 of the <a href="https://www.indianculture.gov.in/rare-books/title=Oriental_and_Linguistic_Studies_Vol.II:_The_Eas.../nid=240968">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p322-1">
+<p>To l)o found in ilio Proceeding* o f the Vienna Acad any o f Sciences, yoI. xli. (1863), i&gt;. 223 t/q-&#160;<a class="footnote-backref" href="#fnref:p322-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-1">
+<p>l So**, especial! y Mr. A. J. Ellis’s paper On the Physical Constituents o f Accent and ICmphnsisj in llie Lou‘ion Philological Society’s Transactions for 1878-7*1, pp. 113-104,&#160;<a class="footnote-backref" href="#fnref:p328-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-relation-of-vowel-and-consonant.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. THE RELATION OF VOWEL AND CONSONANT">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. THE RELATION OF VOWEL AND CONSONANT
+</div>
+</div>
+</a>
+<a href="the-sanskrit-accent.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. THE SANSKRIT ACCENT">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. THE SANSKRIT ACCENT
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
