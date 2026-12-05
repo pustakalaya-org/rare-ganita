@@ -1,0 +1,1028 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-journalofasiatic223asia-text/analysis-of-books.html">
+<link rel="prev" href="note-on-the-khyiik-phyu-coal.html">
+<link rel="next" href="miscellaneous.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. Analysis of Books - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-analysis-of-books" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. Analysis of Books
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Journal of the Asiatic Society of Bengal (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-subscribers.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF SUBSCRIBERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="journal-of-the-asiatic-society-november-1833-no-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+JOURNAL OF THE ASIATIC SOCIETY. November , 1833 . No. 23 .
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-colossal-idols-of-bamian.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. On the Colossal Idols of Bamian
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="census-of-the-population-of-the-city-and-district-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Census of the Population of the City and District of Murshedabad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-birds-collected-in-the-jungles.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. List of Birds, collected in the Jungles
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-fossil-bones.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Note on the Fossil Bones
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-on-a-collection-of-objects-of-natural-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Report on a Collection of Objects of Natural History
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-genus-spirarulum.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Note on the Genus Spirarulum
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-kukumb-ka-tel-or-concrete-oil-of-the-wild-mangosteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. On the Kukumb ka Tel, or Concrete Oil of the Wild Mangosteen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-khyiik-phyu-coal.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Note on the Khyiik Phyu Coal
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. Analysis of Books
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="analysis-of-books.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. Analysis of Books
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-analysis-of-books" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 Analysis of Books
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Miscellaneous
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-analysis-of-books" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 Analysis of Books
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-analysis-of-books">Chapter 9: Analysis of Books<a class="headerlink" href="#chapter-9-analysis-of-books" title="Permanent link">&para;</a></h1>
+<h2 id="91-analysis-of-books">9.1 Analysis of Books<a class="headerlink" href="#91-analysis-of-books" title="Permanent link">&para;</a></h2>
+<p>beds of coal as follows</p>
+<p>2. The Oogadong coal (See. PI. XIX.) occurs in what geologists would</p>
+<p>\: it consists of pitch-coal, brown coal, call the newest flcetztrap formation it is found in conjunction with iron pyrites beneath and a slate coal of Syneg Kyong. a stratum of sandstone, to that</p>
+<p>The similar to run from east to extending from vein appears west, the foot of a small hill towards the sea.</p>
+<p>The Phdringu bed continuation apparently the last, lving in the same direction, at the distance of two though sepacoss, from between rated by the sea.</p>
+<p>It crops out layers of a fine greyish</p>
+<p>“ Balungahs,”</p>
+<p>one or broken sandstone, small island, the beds nearly horizontal, dipping towards the are slightly islands Oogadong.</p>
+<p>Lieut. Foley also alludes to the plentiful supply of coral lime along in Ramree and where there is a loose calcareous the coast,</p>
+<p>Island, rock forming low hills in the direction of Moira, probably formed from the degradation of the coral.—There are mud volcanoes in Ramree as in Cheduba*, which spout out abundance of pyrites and kidney iron ore. A crater of</p>
+<p>Oogadong, where scoriaceous kind pointed out at this matter, trap minerals, and basalt shew evidence of more active volcanic agency in times past. Petrified wood occurs also near Nagadong.</p>
+<p>Analysis of Books.</p>
+<p>Batavian Society of Arts and Sciences, Vol. XIII.</p>
+<p>Transactions of the occupied by a subject, we may say, of interest The half of this volume</p>
+<p>Cholera Morbus.</p>
+<p>it may every world;</p>
+<p>Important however individual in the it has now been the subject of so many volumes, treatises, and essays, in itself, singly conveys but little information is new, and that each that the greatest part of any one is a repetition of the others.</p>
+<p>Unfortunately also it cannot be said that medical men advanced our knowledge respecting have the labours all this disease much beyond what formidable it was in the first year of its appearance. It would be difficult to name a subject in Pathology which medical men have ever united to investigate, and on which such a mass of so heartily and so strenuously intellect throughout every quarter of the world has directed its concentrated energy, and yet after sixteen years of unwearied observation, experiment, and research, we are obliged to confess that the cause of Cholera is unknown, its pathology inscrutable, and its treatment totally unsettled. These reasons might be supposed sufficient to induce us to pass over very briefly as however among articles on Cholera the the present publication the all</p>
+<p>Nodular iron the exterior of which has been deprived of its sulphur, pyrites, and converted into red oxide of iron by heat.</p>
+<p>it which have been published, those of the Dutch Physicians opinions respecting it may not be uninterestin the Eastern Archipelago are perhaps the least known, ing to give a brief analysis of them as they appear in these Transactions.</p>
+<p>The first paper is by Dr. M. T. G. Muller, Physician to the Hospital at Wil-</p>
+<p>He sets out with an account of the several appearances of Cholera in the tevrede.</p>
+<p>the Dutch Eastern</p>
+<p>Islands the notice</p>
+<p>Bontius,</p>
+<p>Physician first Settlement of Batavia, who published an account of the diseases of the East Indies</p>
+<p>1629, and among others to him was of Cholera Morbus, which according</p>
+<p>“ Cornelius Van Raven, steward of hospital of the sick, being in violent, that the in the evening, was suddenly seized with the Cholera, and perfect health six terrible agony and convulsions, expired before twelve o’clock at night the violence and disorder surmounting the rapidity of the force of every remedy.” Bontius, Chap. vi.</p>
+<p>news of the the Dutch the appearance of Cholera</p>
+<p>Malacca</p>
+<p>1819, Government of Java all ships coming directed from infected parts to undergo a strict quarantine. In spite of this, the disease broke out at Java in April, 1821, with such violence, that at Batavia, 156 deaths took place in one dav, ana by June it had</p>
+<p>The in December, by which visited every quarter of the violence abated island.</p>
+<p>it is reckoned 110,000 persons fell victims to its time rage.</p>
+<p>be seen, is This, a very account from that in the</p>
+<p>Lancet, the will different Editor of which is determined to maintain the contagious nature of the disease, and shapes according to that the history which he gives in the number for November 1831. He informs that,<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">1</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">2</a></sup></p>
+<p>The patient appears almost quite indifferent to his situation, and the nails are blue. and speaks unwillingly. “Scarcely have these appearances been observed than the scene changes. The half countenance assumes dead patient revives, the a painful expression, the legs are drawn to the belly, the feet and toes crook themselves downwards, hard moveable are felt in the calves and thighs.</p>
+<p>These are the muscles drawn together by knobs</p>
+<p>The arms agonizing cramps.</p>
+<p>also often attacked by cramps, and the patient are exhibits such strength that several persons are necessary to hold him.</p>
+<p>Oppressive</p>
+<p>; the cramps at length cease, but another painful phenomenon sighing takes place makes its appearance ; the patient worn out by internal heat, cries out for cold water, swallows a greedily, which the stomach before quantity scarcely gets comes up followed by severe retchings</p>
+<p>; and in proportion as the again, generally stomach empties itself above, so the bowels empty themselves below in rapid succession of evacuations of a large quantity of thin rice-water liquid, which generally the patient, who now refuses to speak, except to exhaust cry for drink, utter broken complaint of weakness, and groanings extorted by the spasms.” Page 7. The author then proceeds a more minute and detailed account whole of the</p>
+<p>The which he divides into three stages.</p>
+<p>first, consisting of course of the disease, the preliminary symptoms the second, from that till the appearance of vomiting the commencement of the state of torpor and insensibility period the third, till from thence to death.</p>
+<p>In all it will be seen that not the least notice is taken this on which the European Physicians dwell of the state of re-action previous to death it been noticed by any practitioner we believe in this at such length</p>
+<p>; nor indeed has country. Is this state peculiar to the Cholera of cold climates, and does it constitute a difference between the disease as it occurs there and in India ? The reader must always remember that a certain degree of Poetrythere Physic as in every thing else, and that a sick man constitutes in some respects a very picturesque object, particularly when dying of a horrible and incurable disease. Most</p>
+<p>(even the very soberest) are apt to indulge their poetical vein a little in Physicians to make a striking the circumstances of such patients, and picture out describing</p>
+<p>Hence their symptoms.</p>
+<p>in reading accounts of Cholera, of the collection indeed of any other fatal ailment, we must always substract a certain proportion of the terrible, and endeavour to judge of what the description would be, if written in plain prose. Dr. Muller then goes on to an account of the post-mortem appearances, which great minuteness divides them into are detailed with sections, the external the cranium, the abdomen, appearances, the thorax, the heart, the lungs, the the duodenum and jejunum, stomach, the ileum, the mesentery, the colon, the the kidneys, the bladder, the abdominal ganthe gall-bladder, the spleen, liver, that “ they have been frequently examined glia: of these last the aathor observes, exhibiting any unusual except an increase of redness, arising from without thing themselves seemed their blood the ganglions unaltered.” the plethora of vessels, P. 39. He then proceeds to the diagnosis, which we pass over, concluding can that</p>
+<p>The symptoms of Cholera are too formidable to be easily present little difficulty. or frequently mistaken. Then follow the causes of Cholera, in which however he merely confines himself body which renders an individual susceptible the disease, to that disposition of and this in general he considers to be debility, or, to use his own words, “ It thus appears, that a weakened state of the body produces the chief predis-</p>
+<p>By a weakened body, I understand a body in which the vital position to Cholera.</p>
+<p>a weak body is quite powers have descended below their just and necessary degree is, only in comparison with other stronger bodies</p>
+<p>; a smaller a different thing, that of vital power, which may however and complete for the health of be just degree that individual itself.” P. 54*. He observes with respect to Europeans, that the disease does not appear in them on their first arrival in Java, but generally after they have been some time resident, and the climate has begun to affect them.</p>
+<p>then reviews the various opinions is dissatisfied with them all.</p>
+<p>cause of the disease, and respecting the exciting state of the atmosphere. himself offers nothing better than an altered After an investigation of the proximate cause the author sums up thus, “A sudden and great debility of the nervous and vital powers, with increased excitement in the abdominal viscera, are the proximate causes of Cholera.” P. 64. We fear this</p>
+<p>He then goes on little light on the explanation casts hut disease. to the prognosis, through all the minutiae of which, we cannot follow him</p>
+<p>; he seems to lay most stress on the state of the pulse. “ The first and chief symptom on which any hope of recovery can be founded pulse becoming stronger little consequence whether the it be quicker or is of it exhibits more fulness if at the same time</p>
+<p>; nay a slight slower, harder or softer, in the pulse is not upon the whole a bad sign, as it is generally accompavariation nied by a diminution of uneasiness.” P. 71.</p>
+<p>now come to what is most interesting of all, treatment and this the the author comprizes first, the re-excitement and preservation of four indications the nervous and vital powers;</p>
+<p>second, the restoration of the circulation and the third, the diminution of the excitement in the stomach natural state of the blood and bowels fourth, the diminution of the disposition to spasm. The means for all this the author divides into two classes, external and internal.</p>
+<p>class he arranges (whether properly or not), the evacuation of blood by In the first</p>
+<p>; of the first he observes that it is chiefly useful to full-blooded, the lancet orleeches yet become weak.</p>
+<p>Of the few patients cured under fresh- arrived Europeans, not greatest number have been bled.</p>
+<p>Leeches produce the such circumstances, the hut more slowly; same in advanced states of the disease, they remain for effects, skin without becoming hours then discusses the the patient’s fuller.</p>
+<p>those means which, by exciting the skin, diminish the derivantia, that all a good deal stress on shampooing, and lays simple internal irritation.</p>
+<p>; he approves of the application of mustard pastef to the breast then on dry friction</p>
+<p>\: moxa can hardly be used</p>
+<p>; but in two instances, the author made a and extremities moxa of phosphorus, and burnt it on the spine, without any effect.</p>
+<p>He then enters upon the external medicines the well known list of stimulants, alcohol, ether, oleum menth. &amp;c</p>
+<p>\: even phosphorus, he says, was tried to the extent of in 24 hours, to no purpose</p>
+<p>\: opium he have had no visible four grains declares to odd that this should be the doctrine of the old Arabic Physicians, in</p>
+<p>It is a little what they called Aslah-ool Anizijati lahoo, by which they meant, not the best state of health absolutely, but the best of health with state reference to the constitution of a</p>
+<p>See printed Edition of the Kanooncheh, 1&amp;27. given individual.</p>
+<p>-j- This remedy highly, and we believe extolled by Dr. Twining.</p>
+<p>also justly</p>
+<p>Account of Epidemic Cholera, 1833. Practical</p>
+<p>P.7'2.</p>
+<p>that it was much more used formerly effect on the</p>
+<p>\: of calomel, he observes, disease than now, and he ends with a cholera mixtures published the officially in list</p>
+<p>We select one or two of those least used with US. the Batavia Courant.</p>
+<p>Valerian,</p>
+<p>(5) R. Calomel,</p>
+<p>Infus,</p>
+<p>9i— ii.</p>
+<p>Camphor, elect.</p>
+<p>01. Cajapooti gr. viii</p>
+<p>TEtlier Sulph. acet</p>
+<p>Opii pur</p>
+<p>A spoonful every hour.</p>
+<p>Sacch. Alb.<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">3</a></sup><sup id="fnref:p71-2"><a class="footnote-ref" href="#fn:p71-2">4</a></sup></p>
+<p>That they are descendants of the Chinese.</p>
+<p>Or of some of the Tartar tribes.</p>
+<p>Or of a mixture of various Asiatic tribes.</p>
+<p>Or they are aborigines. Which last supposition cuts the knot at once.</p>
+<p>Chinese and Japanese is so strong, in physiogno- The resemblance between the my, religion, and manners, as as to have impressed all travellers with the idea of the latter people being a colony of the former.</p>
+<p>considerations, and The author omits other enters into inquiry respecting be peculiar to</p>
+<p>Chinese, and the position of the eyes, supposed to the the oblique nations consanguineous with them; but as he observes, nothing can be built on this till it be ascertained what are the Asiatic tribes to whom this conformation belongs,</p>
+<p>South America</p>
+<p>The skin and whether any of those of North and partake in in town many approach colours the</p>
+<p>Japanese is of fairness the all are copper red or earthy cloured.</p>
+<p>the country they Europeans, in resemblance of the</p>
+<p>Japanese and Chinese language is into the His next inquiry</p>
+<p>Japanese among them</p>
+<p>The Chinese sav, the first appearance of the and writing. was A. D. 57, at which time, they were barbarians, without writing, government or the same time assert, that Japan was peopled by a colony morals, hut they at</p>
+<p>; if so, why did not this colony Chinese in the year 1195 before Christ carry their writing and manners along with them</p>
+<p>The. author allows that Japanese writing is borrowed from the Chinese, but still contends, that Japan must have been peopled by a nation using a different language from theirs.</p>
+<p>which are originally The Japanese alphabet consists of 47 letters,</p>
+<p>Chinese chasame sound</p>
+<p>; but the</p>
+<p>Japanese language, racters, having the unlike that of the</p>
+<p>Japan must have been peopled hence, says the author, Chinese, is polysyllabic the art of writing was by some Asiatic spread through the northern before tribe parts of Asia.</p>
+<p>and, “ Though,” says he,<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">5</a></sup> with favour the nosegay</p>
+<p>I have gathered with so much care from the islands this archipelago and the neighbouring continents, and to take them under their high and mighty protection.”</p>
+<p>P. 275.</p>
+<p>H. Halewyn IV. The by M.</p>
+<p>next an account of the tribe called the paper</p>
+<p>They seem in a very low state of Dayakkers of Romeo.</p>
+<p>civilization, being totally ignorant of reading and writing, and have a number of very peculiar customs well</p>
+<p>We shall only notice one, which will serve worth noticing, did our space allow of<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">6</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">7</a></sup><sup id="fnref:p73-3"><a class="footnote-ref" href="#fn:p73-3">8</a></sup><sup id="fnref:p73-4"><a class="footnote-ref" href="#fn:p73-4">9</a></sup><sup id="fnref:p73-5"><a class="footnote-ref" href="#fn:p73-5">10</a></sup></p>
+<p>Miscellaneous.</p>
+<p>.—Register of the Temperature of Ghazipur. By the Rev. R. Everest. I am fully aware how imperfect these observations are, hut in this country, where</p>
+<p>I publish them in the hope they may hereafter be of use to so little has been done,</p>
+<p>To obtain the mean of every hour in the in the same pursuit.<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">11</a></sup> Sept</p>
+<p>103</p>
+<p>144.5,140</p>
+<p>126</p>
+<p>1 68.5</p>
+<p>72.5</p>
+<p>140</p>
+<p>140</p>
+<p>138</p>
+<p>132</p>
+<p>122</p>
+<p>106</p>
+<p>93 82</p>
+<p>69.5 80</p>
+<p>94.5</p>
+<p>108</p>
+<p>131</p>
+<p>77-5 25) 72.5</p>
+<p>129</p>
+<p>106 129</p>
+<p>138</p>
+<p>140</p>
+<p>135.5</p>
+<p>119</p>
+<p>70.5 Oct.</p>
+<p><em>Scan pages 67–74 of the <a href="https://archive.org/details/journalofasiatic223asia">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p68-1">
+<p>In 1823, coincident with</p>
+<p>the Burmese war, and the march</p>
+<p>of our troops from sick</p>
+<p>Birman empire districts in British India, the</p>
+<p>became affected.</p>
+<p>Coincident</p>
+<p>again with the general or particular periods of the arrival of individual</p>
+<p>vessels or trading flotillas, we find the malady in Acheen, the capital</p>
+<p>of Sumatra</p>
+<p>; at Banca, Java, and Borneo, in</p>
+<p>at Amboyna, in</p>
+<p>Philippine</p>
+<p>Islands</p>
+<p>Molluccas, and at length in Macao and the</p>
+<p>the Canton on the west coast of China.” Thus insinuatingthat it didnot appearin Java before 1823, and omitting all mention of the quarantine. The author then gives a summary account of the course of the disease—“ A few minutes after being attacked by Cholera, the following appearances are observable. The patient lies without motion, stretched out in one posture</p>
+<p>; the skin</p>
+<p>is blue or dirty brown, and sometimes marked with</p>
+<p>livid or purple spots, as</p>
+<p>is seen</p>
+<p>in frozen</p>
+<p>; some times altogether dry, at others covered with cold sweat. persons</p>
+<p>It is cold,</p>
+<p>and</p>
+<p>contracted, quite different from health, and conveys to the fingers, parhard, ticularly when</p>
+<p>covered with sweat, a peculiar</p>
+<p>sensation. The</p>
+<p>disagreeable</p>
+<p>iurgor</p>
+<p>disappears, so</p>
+<p>that even</p>
+<p>corpulent persons appear to have become vitalis</p>
+<p>lean*. The countenance falls in, and indicates great weakness</p>
+<p>; the forehead is covered with cold sweat ; the eyes lie deep in their sockets, and are surrounded with a dark ring. The</p>
+<p>half shut eyelid allows only a part of the muddy eyeball to be seen, but when-</p>
+<p>is fully opened, the exhausted eye looks out with a melancholy gaze. ever</p>
+<p>The blue lips remain</p>
+<p>half open, and allow</p>
+<p>exit to</p>
+<p>cold</p>
+<p>expiration</p>
+<p>the chest heaves</p>
+<p>the abdomen</p>
+<p>labours</p>
+<p>maintain laboriously,</p>
+<p>the</p>
+<p>is however</p>
+<p>respiration.</p>
+<p>even, and</p>
+<p>neither tumid nor retracted tolerably</p>
+<p>; the extremities are stiff, the skin of the half shut hands wrinkled as</p>
+<p>in persons who work much</p>
+<p>in water, but cold,&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>This striking symptom appears to be unnoticed in our Medical Publications.&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>divide in pulv. vi.</p>
+<p>One to be taken every quarter</p>
+<p>of an hour.</p>
+<p>R. Aq. Menth</p>
+<p>R. Ol. Phosphor, ....&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-2">
+<p>s - (3i</p>
+<p>continet Phosphor</p>
+<p>Acet Morphii</p>
+<p>. gr .ii)</p>
+<p>gr. iv</p>
+<p>Pulv. Gum Arab</p>
+<p>M. as the former.</p>
+<p>Aq. Month</p>
+<p>R. Ol.</p>
+<p>Jatrophe,</p>
+<p>Pulv. Gum Arab.,</p>
+<p>Vini Opii</p>
+<p>Aq. Menth</p>
+<p>f. emulsio</p>
+<p>Jiii</p>
+<p>M. every hour two spoonsful.</p>
+<p>as the former. II. The length of our observations on this first article renders a detailed account of the succeeding on the same subject unnecessary, by H. Schillet, Surgeon Major of</p>
+<p>He inquires into the name of the disease, the Royal Netherland Marine.</p>
+<p>its cause,</p>
+<p>which</p>
+<p>an opponent</p>
+<p>contagion)</p>
+<p>its species,</p>
+<p>its diagnosis,</p>
+<p>its effects,</p>
+<p>largely from the works of our Indian Sur-</p>
+<p>(and its treatment,</p>
+<p>here</p>
+<p>quotes</p>
+<p>Johnson,</p>
+<p>Corbyn,</p>
+<p>Tytler,</p>
+<p>Boyle,</p>
+<p>and</p>
+<p>then</p>
+<p>the post-morgeons, tem</p>
+<p>brain, and</p>
+<p>appearances.</p>
+<p>these</p>
+<p>notices</p>
+<p>the</p>
+<p>state</p>
+<p>the</p>
+<p>chiefly</p>
+<p>organ,</p>
+<p>loaded with</p>
+<p>blood,</p>
+<p>and</p>
+<p>the dura magives a</p>
+<p>plate of</p>
+<p>that</p>
+<p>vessels</p>
+<p>its</p>
+<p>He also</p>
+<p>with</p>
+<p>inflammation.</p>
+<p>gives</p>
+<p>of a</p>
+<p>portion of</p>
+<p>deeply</p>
+<p>stained</p>
+<p>figure ter</p>
+<p>stomach</p>
+<p>and</p>
+<p>jejunum.</p>
+<p>account</p>
+<p>the prophylactics, he takes the</p>
+<p>the</p>
+<p>of bad rice</p>
+<p>in exciting the disease. notice</p>
+<p>the</p>
+<p>dispute</p>
+<p>respecting</p>
+<p>the effects</p>
+<p>is well known, that Dr. Tytler connected the food of</p>
+<p>the Hindoos</p>
+<p>with this</p>
+<p>which disease, and</p>
+<p>on account of the</p>
+<p>bad qualities of</p>
+<p>the last rice crop,</p>
+<p>their daily food, he</p>
+<p>; thereupon his</p>
+<p>well-known</p>
+<p>ascribed this</p>
+<p>epidemic sickness to that</p>
+<p>ascribe the epidemic which work saw</p>
+<p>the light, endeavouring to</p>
+<p>has</p>
+<p>prevailed in</p>
+<p>for many years, to</p>
+<p>the bad qualities</p>
+<p>rice, on different parts of the world,</p>
+<p>of the</p>
+<p>cholera the name of morbus which</p>
+<p>account he</p>
+<p>oryzeus</p>
+<p>gives to the Indian</p>
+<p>; bad food is</p>
+<p>one</p>
+<p>predisposing causes of this</p>
+<p>doubtless</p>
+<p>the</p>
+<p>chief</p>
+<p>disease,</p>
+<p>but cer-</p>
+<p>not the proximate tainly</p>
+<p>cause.” P. 178. III. The next article</p>
+<p>is a dissertation on the origin of the Japanese, by Dr. Vonsiebolo.</p>
+<p>Like</p>
+<p>all other eastern nations,</p>
+<p>these people pretend to a divine origin and</p>
+<p>The race of gods, called Tewsen Setsidai, had employed unfathomable antiquity. themselves, somewhat</p>
+<p>should</p>
+<p>think, for millions of years in</p>
+<p>unsatisfactorily hovering over the land of Nippon</p>
+<p>\: at length the seventh in succession to the celestial throne, by name Tsanage Namik, with his wife, came to the resolution of descending from the clouds on Japan, and there multiplying like men, they produced a race of demigods of limited but very long life, and dignified with polysyllabic names. European</p>
+<p>antiquarians</p>
+<p>have</p>
+<p>given</p>
+<p>various</p>
+<p>interpretations of</p>
+<p>this fable, with which we need not trouble our</p>
+<p>Four different</p>
+<p>readers.</p>
+<p>opinions</p>
+<p>aie</p>
+<p>entertained respecting the origin of the Japanese&#160;<a class="footnote-backref" href="#fnref:p71-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>I cannot The author next proceeds</p>
+<p>to the</p>
+<p>religion, prove that the religion of the old inhabitants of Japan might not have been the same</p>
+<p>that of their Chinese</p>
+<p>contemporaries,</p>
+<p>I can maintain, that with</p>
+<p>yet</p>
+<p>the religion prevailing among</p>
+<p>and Japanese</p>
+<p>the Chinese</p>
+<p>in the present day has not the least resemblance to that of the ancient Japanese.” P. 220.</p>
+<p>prove</p>
+<p>this, the author</p>
+<p>a long investigation of the ancient and modern Chinese and Japanese enters</p>
+<p>into godderies, which we have</p>
+<p>found it difficult</p>
+<p>to understand, and would find</p>
+<p>it more so to make</p>
+<p>; we shall therefore take</p>
+<p>intelligible to our readers</p>
+<p>it for granted that</p>
+<p>and go on to the rest of the argument. he has proved his point, The</p>
+<p>relationship between</p>
+<p>author</p>
+<p>then</p>
+<p>considers</p>
+<p>the</p>
+<p>the</p>
+<p>Japanese</p>
+<p>and</p>
+<p>the</p>
+<p>but we have</p>
+<p>follow him through this research, par-</p>
+<p>not</p>
+<p>leisure Tartar races,</p>
+<p>examining the language and manners of the Japanese</p>
+<p>and the</p>
+<p>after ticularly, neighbouring kingdom of Corea, at great</p>
+<p>length he does</p>
+<p>to come to a</p>
+<p>not appear</p>
+<p>He then asks if the Japanese are a mixed race, composed from positive conclusion.</p>
+<p>; and though the author is not very clear, we consider this the various Asiatic clans opinion to which, upon</p>
+<p>he is most inclined.</p>
+<p>He even</p>
+<p>the whole,</p>
+<p>considers</p>
+<p>that</p>
+<p>between</p>
+<p>tribes and</p>
+<p>strong</p>
+<p>relation</p>
+<p>these</p>
+<p>the</p>
+<p>Peruvians, and there</p>
+<p>gives some instances of verbal resemblances in their respective language, thus supporting the theory of Mr. Ranken on the origin of the Peruvians.</p>
+<p>He concludes, “ I commit these fragments to the hands of the literati, earnestly entreating them to receive refutation of those who are disposed to hold Oriental as a complete civilization in&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>The Dayakkers</p>
+<p>their chiefs, who are low</p>
+<p>are governed by</p>
+<p>estimation.</p>
+<p>entirely dependent on their subjects,</p>
+<p>and are chosen from the eldest of the people.</p>
+<p>the</p>
+<p>against him and put another in his place.” chief acts</p>
+<p>the people</p>
+<p>arbitrarily,</p>
+<p>rebel</p>
+<p>This</p>
+<p>it must be confessed</p>
+<p>is the very acme and beau ideal P. 291.</p>
+<p>of government,</p>
+<p>How wonderful sufficient surely to satisfy the most liberal reformer.</p>
+<p>that so</p>
+<p>a scheme should, in</p>
+<p>march of European perfect</p>
+<p>the</p>
+<p>midst</p>
+<p>the</p>
+<p>intellect,&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>There are,” reserved for such a remote and unnoticed part of the world as this.&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-3">
+<p>many debtors in Dayak proceeds the author,</p>
+<p>; the custom</p>
+<p>is, that if the debt be not discharged in four months,</p>
+<p>it is doubled.”</p>
+<p>This is worse than Calcutta</p>
+<p>P. 291. Sircars and Life Insurances yet. V. The next article by Mr. Vaxder Jaht is an account of the groupe of islands called the Kokos or Keeling Islands, of which a full and authentic account, derived from the Repot ts of Admiral Owen to the Government, was published in the Glean-</p>
+<p>The article terminates with an account of the ings</p>
+<p>of Science,</p>
+<p>for Oct</p>
+<p>1830interview between the author and Mr. Ross, also given in the Gleanings.</p>
+<p>The</p>
+<p>mountains of</p>
+<p>in Java, by</p>
+<p>account</p>
+<p>of the</p>
+<p>Tinger,</p>
+<p>last</p>
+<p>article</p>
+<p>Dornis,</p>
+<p>The</p>
+<p>Resident</p>
+<p>Soorabay.</p>
+<p>author</p>
+<p>examines</p>
+<p>geogra-</p>
+<p>their phical situation, the dwellings of the inhabitants, their religions, their mode of pray-</p>
+<p>ceremonies</p>
+<p>birth, marriage, and</p>
+<p>funerals</p>
+<p>these</p>
+<p>festivals, their er, their</p>
+<p>all</p>
+<p>Brahmins,</p>
+<p>and</p>
+<p>from seem</p>
+<p>borrowed</p>
+<p>from the</p>
+<p>Indian</p>
+<p>are</p>
+<p>the</p>
+<p>quite</p>
+<p>different Muhammedan</p>
+<p>of Brahma,</p>
+<p>Above</p>
+<p>Vishnu,</p>
+<p>and</p>
+<p>Javanese.</p>
+<p>the</p>
+<p>head</p>
+<p>Siva,</p>
+<p>power, whom</p>
+<p>Prabo goro</p>
+<p>supreme</p>
+<p>they acknowledge</p>
+<p>they however,</p>
+<p>One ortwo singular customs may be noticed—“ widows ace highly priz-</p>
+<p>call Inglohor. ed among them, and as soon as a woman has lost her husband she is sought after by</p>
+<p>a young</p>
+<p>husband almost</p>
+<p>bachelors</p>
+<p>miss gets a</p>
+<p>with</p>
+<p>great difficulty.”</p>
+<p>the</p>
+<p>all P. 330.’ One might be tempted to ask how then are widows produced ?</p>
+<p>The case is</p>
+<p>to Winifred Jenkin’s puzzle as to how sheep’s heads could be found in similar&#160;<a class="footnote-backref" href="#fnref:p73-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-4">
+<p>When</p>
+<p>unless there were sheep too.</p>
+<p>the Tingerians wish to exhilarate Scotland</p>
+<p>palm wine, mixed with water, which themselves, they drink</p>
+<p>i. e- fermented</p>
+<p>tocak,</p>
+<p>smoking</p>
+<p>of opium</p>
+<p>and renders them</p>
+<p>immensely frolicksome;</p>
+<p>the</p>
+<p>drinking of</p>
+<p>Ibid. We know not whether the Temperance Societies strong waters is unknown ” would approve this distinction.</p>
+<p>the author is so delighted with the climate and manners of the</p>
+<p>the whole, Tingerians, that he breaks out into a Virgilian rapture, which not to do him injus-</p>
+<p>in the original and tice, we</p>
+<p>as a conclusion</p>
+<p>to our</p>
+<p>both</p>
+<p>translation</p>
+<p>shall</p>
+<p>give analysis. “ Gelkkige bewoners van</p>
+<p>Tinger! hoe weining gevoelt gij mischien zelve liet vo oregt hetwelk gij geniet !”&#160;<a class="footnote-backref" href="#fnref:p73-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-5">
+<p>Happy</p>
+<p>Tinger, how</p>
+<p>little perhaps do they</p>
+<p>the privileges</p>
+<p>inhabitants of</p>
+<p>feel which they enjoy.” individuals engaged is beyond the power of any one without assistance.—R.E. 24, as was done at Leith, in 1831-2 in 1832-3. Mean Sun- Mean past 2 Sun- £ past 2 Mean. Mean. range. range. rise. rise. 1831. iu,i Highest, 110,6 April, ••••". Lowest, 93,5 62,5 Mean 76,9 99,2 88,05 22,3 98,4 85,2 26,4 Highest, 111,6 112,5 May &lt; Lowest, 109,5 97,75 23,5 76,2 107,6 91,5 31,4 Highest, 111,2 87,5 115,5 &lt; Lowest, June, 97,6 89,8 15,6 102,2 80,6 91,7 21,6 Highest, 82,5 103,5 106,5 83,5 &lt; Lowest, July, 85,5 80,6 94,1 87,35 13,5 80,7 94,8 87,75 14,1 Highest, 81,5 100,5 &lt; Lowest, August, 77,5 79,7 Mean 79,7 89,1 84,6 79,2 91,1 85,15 11,9 Highest, 82,5 80,5 September, &lt; Lowest, 80,5 82,5 Mean 78,3 90,1 84,2 11,8 76,9 91,7 84,3 14,8 Highest, October, . . } Lowest, 59,5 85,5 73,5 70,5 89,9 80,1 19,4 78,5 79,2 18,5 Highest, 72,5 88,5 November, &lt; Lowest, 46,5 80,5 Mean 53,2 79,1 66,25 25,9 56,7 84,4 70,5 27,7 Highest, 70,5 December,&#160;<a class="footnote-backref" href="#fnref:p73-5" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>Lowest,</p>
+<p>66,5</p>
+<p>55,4</p>
+<p>67,9</p>
+<p>61,65</p>
+<p>12,5</p>
+<p>50,3</p>
+<p>74,5</p>
+<p>62,4</p>
+<p>24,2</p>
+<p>1832.</p>
+<p>Highest,</p>
+<p>77,5 January,</p>
+<p>&lt; Lowest,</p>
+<p>62,5</p>
+<p>37,5</p>
+<p>45,3</p>
+<p>68,4</p>
+<p>56,85</p>
+<p>23,1</p>
+<p>47,1</p>
+<p>75,5</p>
+<p>61,3</p>
+<p>28,4</p>
+<p>Highest,</p>
+<p>.. &lt; Lowest, February,</p>
+<p>70,5</p>
+<p>50,7</p>
+<p>61,85</p>
+<p>22,3</p>
+<p>r Highest, March,</p>
+<p>. ? Lowest,</p>
+<p>47,5</p>
+<p>55,5</p>
+<p>84,2</p>
+<p>69,8</p>
+<p>28,7 Yearly means</p>
+<p>i u n</p>
+<p>77,36</p>
+<p>A JjU</p>
+<p>I also made a few experiments on Radiation Radiation.</p>
+<p>towards the</p>
+<p>end</p>
+<p>latter</p>
+<p>The Thermometer</p>
+<p>year 1832.</p>
+<p>the</p>
+<p>was covered with</p>
+<p>black</p>
+<p>wool, and laid</p>
+<p>The following are the results the grass.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="note-on-the-khyiik-phyu-coal.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. Note on the Khyiik Phyu Coal">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. Note on the Khyiik Phyu Coal
+</div>
+</div>
+</a>
+<a href="miscellaneous.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. Miscellaneous">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. Miscellaneous
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
