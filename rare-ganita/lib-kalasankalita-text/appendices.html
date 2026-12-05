@@ -1,0 +1,2461 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-kalasankalita-text/appendices.html">
+<link rel="prev" href="fourth-memoir.html">
+<link rel="next" href="appendix-iii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDICES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendices_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Kala Sankalita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kala-sankalita.html" class="md-nav__link">
+<span class="md-ellipsis">
+KALA SANKALITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendices.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendices_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fragments.html" class="md-nav__link">
+<span class="md-ellipsis">
+FRAGMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary-and-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY AND INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomical-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASTRONOMICAL TABLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-chronological-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN CHRONOLOGICAL TABLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendices_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendices">APPENDICES<a class="headerlink" href="#appendices" title="Permanent link">&para;</a></h1>
+<h2 id="appendices_1">APPENDICES<a class="headerlink" href="#appendices_1" title="Permanent link">&para;</a></h2>
+<p>APPENBEQES.</p>
+<p>APPENDIX IL 0n the manner ofcomputing the Ahnrgnnafor the beginning oft/to Solar years, and end of the Luni-salar years, countedfrom the commencement of the Cali yug, by means of the Tables, from which-the Strostidi digona and Soota dinajbr either may easilylbc deduced; Anr. the Rules given in Hindu books for the resolution of the Ahargana, are very operose, - and consequently liable to mistakes'in the computation.</p>
+<p>It will be found, however, that in the Indian process, that Element is unnecessarily wrapped up in mystery ; and that both the Solar" and Luni-solar Aharganas may be obtained'with perfect accuracy, by help of Tables which are neither difficult to use, nor to understand; I shall first consider the Solar Table XLVIII, which-is divided into tWov parts, the first giving</p>
+<p>Table XLVl II,.</p>
+<p>part I. the Ahargana according to the‘Surriah, and the second to the Aria Siddhantas.</p>
+<p>Number "f diurnal According to the former Sastra, the duration of the diurnal revolutions of the Stars-in one year the</p>
+<p>I’I‘Vttilllifill!</p>
+<p>Stars in one year.</p>
+<p>- 366'_15* 31' 31' Q4‘ and 1582237828 ._ 4320000, is the number of Bhumi snvan (natural) days in a Maha- yug: hence the Solar Sydereal year, according to the Surriah Siddhants. is ligggggg . 365‘ 15‘ 31' 81’ 24', and. this quantity is the constant ratio of the first part of</p>
+<p>Solar Sydereal year</p>
+<p>Surr'mh Siddhnuta. the Table. In the same manner the diurnal'revolutions of the Stars in one year according to the Aria Sid. dhnnta is Ligggggge _</p>
+<p>366‘ [5‘ 31' 15’; and 1592237500 -_ 4320000 :' 1577917500“, is the number of Bhumi savan days in a Metro yug; consequently the Solar Sydereal year is li%§§%g§6%2</p>
+<p>Aria. Siddha 865° 15' 31' 15', which is the constant ratio of the second part. Lastly, we have shewn at page 12, 1st Memoir, that because the year which opened the Cali yug began 4‘ 51‘ 8' 45’ from the commencement of an entire week, the Hindus, with a view to reckon from a complete period, added a Cshepa of Q" 8' 51' 15' (complement to 7 days) to the Ahargann, which was the same thing as retrenching it from the Epoch itself. It is therefore always to be remembered, that with respect to the true Epoch of the Cali yug, there will be found that difference in the Tabular results._</p>
+<p>210</p>
+<p>For let the Christian date of the Yugadia, or first day of the Cali yug, be sought; proceeding as shewn at Example 5, page 25, with Table VI, and at the Example in page 30, with Table VIII, Cshepn or Fquatinn we shall find to a complete week.</p>
+<p>‘Initial Root A. A. C. 3101</p>
+<p>Add Cshcpa</p>
+<p>Root sought</p>
+<p>Friday. Date of the Ca"</p>
+<p>And as the Dominical Letter for that year nillbe found to be B, the Yugadia. under consider yuzadiat lSth Febru ation falls on the 18th February of the year before Christ 3101 current, whereas the Hindu ary A. A. C. 31m. By the Tables 16th</p>
+<p>Tabular date, gives only the 16th. February.</p>
+<p>As the Hindu Tables for finding the time of the Sun returning to the beginning of the Solar</p>
+<p>Zodiac, are affected by this Equation, it must be accounted for when calculating the Solar Ah: r gana; observing that, if computing from the Epoch the Cslcha becomes I. Sail/[yam or constant</p>
+<p>Equation to be subtracted from the aggregate sum of days, guddias,</p>
+<p>8:6. reckoned from the assumed Epoch as given in the Table.</p>
+<p>The preceding considerations will suffice for explaining the construction of the first and second parts of Table XLVIII; we shall now give some Examples of their use.</p>
+<p>EXAMPLE I.</p>
+<p>\~Wanted the Solar Ahargana for the beginning of the Solar year 4924 of the Cali yug, or Example 1. lst part of'l‘abte XLVlll.</p>
+<p>4933 complete, answering to A. D. 1822, according to the Snrriah Siddhanta.</p>
+<p>By Table XLVIII, part I, we have for 4000</p>
+<p>1461035</p>
+<p>9CD</p>
+<p>35.18732</p>
+<p>7305</p>
+<p>3! 12</p>
+<p>1095</p>
+<p>1798163</p>
+<p>Subtract: Sodhyam lst Moshe masha Y‘, or modern Vaisz'rchu; and</p>
+<p>712</p>
+<p>'l'amul Chaitram, Ahargana sought</p>
+<p>1798166</p>
+<p>And for the Soota dina 7)l798166“(%688 which counted from Friday, shews that the Sooia dina or with a remainder of initial feria (all: on Thursday.</p>
+<p>Vantcd the Ahargana for the 1st of the Solar month Vrischica masha m; the modern</p>
+<p>Mcirgssiras; and of the Tamul denomination, Carlz'ga.</p>
+<p>Ahargana, 1st Vaisach-a, above found</p>
+<p>_179b'l66</p>
+<p>7 12</p>
+<p>Add collective number of days registered in the last column down to Cartiga</p>
+<p>216</p>
+<p>4S_ 13</p>
+<p>18 39</p>
+<p>Ahargana, lst Margasiras; which divide by 7)1T'JS‘J£3 (30</p>
+<p>25 51 ahd counted as usual from runaindcr</p>
+<p>Friday, gives the Soota dina on Thursday.</p>
+<p>241- There being not the least difference from what precedes in the manner of using the second part.“ of Table XLVTII, and all cases, either according to the Surriah or Aria Siddlmntas, being to be resolved precisely in the same manner, I shall dispense with giving any more Examples for the Solar Ahargana.</p>
+<p>To find the Zuni-solar Ahargana by means of Table XLIX. The construction of both parts of this Table, is as simple as that of the preceding one.</p>
+<p>Its</p>
+<p>For the</p>
+<p>Luni-sulll</p>
+<p>Aharzana, Table whole theory rests on what follows.</p>
+<p>XLIX. According to the Surriah Siddhanta, there are 57753336 periodical revolutions of the Moon in a Maha yu; or 1577917328 natural days.</p>
+<p>liggifgéil,</p>
+<p>Hence the Moon’s periodical mouth is</p>
+<p>First part. or 27d ‘20: 20" 21!! 395,77, &amp;c. (“17“l S" 8' 8" 39',G European time.) From the number ofperiodical revolutions in 1 Malta yug, subtract the number of Solar days in that period, or 57753336 _. 4320000, you have the number of Synodical revolutions in the same time, : 53433336; and or 29d 315 50' 6p 595,78 (‘29d 1% 44‘ 2" 47",6 European time) is the duration of a. mean Lunation, according to the Surriah Siddhanta: a mean Lunar year of 12 months is therefore equal to 354d 225 1" 23? 57!,14 (354‘! 8h 48' 33' 48' European time) which is the constant ratio of the first part of Table XLIX. That of the second part is deduced from the same principles, the only diti'erence being that' the Aria Siddhanta counts only l5779l75200 natural days in a Maha yug.</p>
+<p>Accurding to that authority the Moon'speriodical month is therefore 27‘ 19' 17' 58" 29‘ &amp;c. ; the Synodical 99‘ 31'</p>
+<p>Second part. 50' 5' 40‘,21, and the Lunar year of 12 months 3545 22‘ 1' 8“ 2',6 which is the constant ratio of. the said second part; Considering how very intricate the process is for finding the Ail/“gal: months and</p>
+<p>Ush'uyr: Tidhis by the Saitra rule (’7'), I originally concluded that there could be no simpler means for finding the Luni-solar Ahargana, and when from stress of labour I endeavoured to free mysr-lt" by means of Tables, from of three which it imposes, a typographical those perpetual rules error in Mr. Davis’ paper on the Astronomical computations of the Hindus (1'), making the Lunar Synodical month 29‘ 81' 5()',6 instead of 29‘ 31‘ 50' 6' &amp;c. for a long time defeated my</p>
+<p>But when once I had discovered the erratum, there was no further dilli'culty in endeavours. Constructing my Table, which [ subjected to the following test. Ve have seen in the article of mean infarcnlations, Part Ill, Article I of the second Memoir,</p>
+<p>Epoch: of intrrrn.</p>
+<p>latiuns by the Tables. that the period of recurrence of an Alligah month was ‘23 8m 16d 3: 55' Sec. and I resolved the same by means of the first part of Table XLIX, as folloWs (') Vide Key to the Siddhnnta Chandra Nana, Part ll, Article l.</p>
+<p>Arllllil Researches, vol. II, page 2'32,</p>
+<p>English Edition, which teems with errata of the most fatal kind to thotrue exposition, and acquisition of the first notions of-llinclu Astronomy, from that otherwise, elegant pro duction.</p>
+<p>The mean Solar Sydereal year being</p>
+<p>365</p>
+<p>And the Lunar year of 12 months</p>
+<p>854</p>
+<p>57,14</p>
+<p>The annual difl'erence is</p>
+<p>26,86</p>
+<p>So that (or one month of 30 days the Equation is</p>
+<p>37,93</p>
+<p>And for one day of 60 guddias</p>
+<p>1,273</p>
+<p>U with these quantities we expound the period of intercalation referred to, we shall find</p>
+<p>For 2 years</p>
+<p>53,71</p>
+<p>8 months</p>
+<p>57,94</p>
+<p>,, 16 days</p>
+<p>20,07</p>
+<p>Which subtract from i mean Lunation</p>
+<p>59,78</p>
+<p>Difference</p>
+<p>48,15 and for the time due to this difl’erence say, so 1‘ 48',91 (the Equation for one day), to 3600</p>
+<p>(the number of viguddias in a day of 00 guddias‘; ; so 7',l 5 &amp;c. (the difference to a mean Syno.</p>
+<p>dical month), to 3‘ 55',8 dzc. which, with the above quantities, gives the time due to the inter. The nose by the Hindu rules calation of one meal: Lunar month, 2! 8'11 164 3s 55",8 82c. very nearly the same as was found by the Hindu rule referred to.</p>
+<p>Having premised time much, I shall give the following Precept and Example.</p>
+<p>Paces".</p>
+<p>Find the Solar Ahargana for the proposed year of the Cali yug, which will serve as as Find the Solar Alvar g-ma nt‘the proposed</p>
+<p>Index for finding the Luni-solarone. Linn-solar year for on Index,</p>
+<p>Take onto! the two first columns of Table XLIX, part I, the quantities answering to as many Lunar years of 12 months as there are Solar ones proposed, and add them together : the rest</p>
+<p>(of the operation will serve to find the intercalations.</p>
+<p>Subtract the sum of days, due. so obtained (neglecting the fraction) from the aura of days ofthe Solar Ahargana, and take out of Table XLIX the quantity nearest to the remainder, which write both under the Lunar sum and the remainder of the Solar Ahargana, of which Manner of using the Table.</p>
+<p>take again the ditlerence; follow the same process as before until the last remainder under the</p>
+<p>Solar Ahargaua be less than a mean Lunation, which in that case neglect.</p>
+<p>Cast up all the Lunar periods so obtained, and the sum will be the Luui-solar Ahargana sought.</p>
+<p>N. B.__This process has the advantage that in no case whatever the Luni.solar, can exceed the</p>
+<p>Solar Ahargana, which is not the case in the Sastra rule, and that it shews at once the number of intercnlary months which have been introduced in any proposed interral.</p>
+<p>The Precept applies equally to part 1 and 2 of Table XLIX.</p>
+<p>243</p>
+<p>Exsleu 11. Wanted the Lnni.solar Ahergsnn for the end of the year of the Cali yug 4923, by part 1.</p>
+<p>Role.</p>
+<p>Tahle XLIX, part 1, column 2</p>
+<p>4000</p>
+<p>1417468 Sum of dawn in the Solar</p>
+<p>900</p>
+<p>318930 Aharzsnl found by Table</p>
+<p>7087 XLV'm</p>
+<p>1003</p>
+<p>51,12</p>
+<p>17911160</p>
+<p>1714549</p>
+<p>{0,22</p>
+<p>174-1519</p>
+<p>35436</p>
+<p>53617</p>
+<p>100 (‘2)</p>
+<p>35136</p>
+<p>50 (3)</p>
+<p>17718</p>
+<p>354</p>
+<p>57,14 k3 Lunar months (5)</p>
+<p>59,34</p>
+<p>1815‘1</p>
+<p>17718</p>
+<p>Ahnrgana sought</p>
+<p>1798147</p>
+<p>7,70</p>
+<p>463</p>
+<p>By the 'l'ellinga rule</p>
+<p>17981-17 ass</p>
+<p>5Q,3</p>
+<p>Ditl'ercnco</p>
+<p>109</p>
+<p>But an the day current is wanted, and an I; 49' 55p have already</p>
+<p>1798“!</p>
+<p>espired of it, Neglect remainder 31</p>
+<p>Add</p>
+<p>Ahargsns to he used 7)1798148(256878</p>
+<p>Remainder i. 0. Saturday the Scots dinn; nd as this Element is only used to the nearest day, the difl'erence 01' 36,5 paras, from whateverit proceeds, is of no sort of importance. As 151 Lunar years and 3 months have been interrelated for bringing the Luni-selar to the nearest possible time of the Solar Ahargana, it follows that in 4923 Solar Sydereal years (lccQunt</p>
+<p>For the Strutidl dip“. of the Surriah Siddhants) there have been 1815 Luni-solar months intercallted.</p>
+<p>Lastly, if to the constant number</p>
+<p>714402296627 days</p>
+<p>‘Ve. add Ahargnnn</p>
+<p>1798148</p>
+<p>Ve have the Strostidi digonn for A. C. 4923</p>
+<p>714404094775 as accurately as it it had been computed by the process explained in the 1st Article of the 211 Part of the Key to the Siddhanla Chandra Mano. The rule by the second part of Table XLIX being precisely the same as the preceding one, mutatis it! part of Table</p>
+<p>XLlX. mutandis, no Example is necessary; I shall only state that the Ahargsnn according to the quantities used in the Aria Siddhsnta for the sameyearis l798l46[39 2‘1 28 53,0</p>
+<p>And consequently for the cursent day</p>
+<p>And for the Soota dim</p>
+<p>7)1?9_é147(256878 remainder which counted from Thursday, gives Friday for the Soot: din-1. Here it may be observed that according to the Surriah Siddhanta,</p>
+<p>Diference of Loni. the Ahargnna was</p>
+<p>1798147<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">1</a></sup></p>
+<p>So that although by the Santa dt'na, there seems to be one day of difference for the conjunction, yet there is in fact only 225 25' 26? 14F,7 disagreement between the two accounts, which differ.</p>
+<p>once is of no sort of importance, because in the computation of the Tidhis, the Sun and Moon‘s 0t“ no consequence.</p>
+<p>real positions in Longitude at mean midnight at Lanca, and not the time wrought by the rule».</p>
+<p>are what determine the beginning of the Lunar month, which will find its true place whether we use Friday or Saturday as the day to work for.</p>
+<p>Generally the Southern Astronomers, though working in Solar time, prefer making use of the</p>
+<p>Lunar Ahargann of the Surriah Siddhanta.</p>
+<p>It sometimes, though rarely, happens that on certain years (as will be the case at the end of the 40515t year of the Cali yug, answering to A. D. 1850) on computing the two Aharganas‘by Cue where the Loni. lular is greater than the Sastra rules, the Lani-solar will be found greater than the Solar one ; which would seem the Solar Ahnrguao.</p>
+<p>indicate that the Chandra Mona begins, after the Solar year: but in such an occurrence the n le directs that an intercnlary month he retrenchtd, from both Ahargnnas, and thus the antecedent con All intrrcalury month to be rctrcncb.</p>
+<p>junction determines the beginning ofthe new Astronomical year. This ofcourre disturbs temporarily ed when pin: the Sartre rule.</p>
+<p>the order of the intercalations ; and is the cause why the original series in the Cycle of 19 years undergoes a change in its disposition (‘): but the only consoquencc in the Kalendar is, that as the your on which the case occurs would have been cmbolismic, it becomes a common one, and that the following one from common that it would have been, becomes an intercalary one.</p>
+<p>working the two Ahnrganas by the Tables XLVlIl and XLIX, there can be no fear of I mistake Not to be cared for when using the TI respecting the true commencement of the Chandra Mona arising from the above cause; because blel.</p>
+<p>by the Precept, the Lunar is unavoidably kept below the Solar Ahnrgana.</p>
+<p>t”) Yide page C0.</p>
+<p>END OF APPENDIX I.</p>
+<p>(245)</p>
+<p>APPENDIX II. Describing a particular method for eapounding dates found in old Inscriptions, the only vestiges lOlbject of Appendix of which oonsid of Ike recordedycurs expired since the beginning of the Cali yug, from the birth ofSa/ivnlmnu or of the Clyde of 60 years, and of the Sun’s apparent place in the Hindu Sydereal Zodiac at the time of the commemorated event, and also, for referring the Epoch: of ancient phenomena recorded in European time, to their corresponding Hindu Solar dates. Tm: questions under consideration are to be resolved by means of certain formulze'whiih enable the computer to refer the Sun's mean place in the Indian Sydereal Ecliptic, as deduced refer the Sun's mean place in the from the time assigned to his entering any of its Signs in the Solar Kalendar, to his mean place</p>
+<p>Indian sylercal liclipt'lt‘,tot|is mfltll in the European Tropical Ecliptic, at the same instant of time, by one single operation; thus plot :- at the more in4 stunt in the humpe afibrding means for correcting the Hindu Solar Tables, and also those of the Planets, as far as the nn Tropical Lolip tic, by one single computation oftheir position dt-pends on the Sun’s place and the beginning of the Sydereal Zodiac, operation. the duration of the Solar year being 365‘ 15‘ 31' 15".</p>
+<p>ot this work (pageiv), that my intention was to expound the I have stated in the Preface operations of the system now generally in use in those parts of India, as if it had been followed</p>
+<p>The present Ilindn system of Astroromy during all past ages, and were to continue to be so to the end of time; and in the present tract supposed perma nent, my purpose</p>
+<p>I profess to be one among those who have no faith in remains unaltered, although</p>
+<p>Any person who has looked into books of Hindu Astronomy knows, that in that proposition. remote times the Solar year “as made to begin successively with the months Aswina (now the 6th of the year), Carrion, Margnsiras U), Paushia, Magha, Phalguna, Chaitra, and lastly Vaisicha<sup id="fnref:p291-1"><a class="footnote-ref" href="#fn:p291-1">2</a></sup></p>
+<p>(246)</p>
+<p>the Lunar mansions Chitrn, Vm'sac'ha, Jyésl'lm, Puraa A’sluitl’lui, Suivana, Satabhislm, Ullara</p>
+<p>Li/itidt'apadu, and lastly A’su‘z'nz', which according to present theorits, marks the beginning of the fixed Lunar and Solar Zodiacs.</p>
+<p>At what precise Epochs these changes have been etfected Epoch! of the vari is a question which, for the last fire ous beginnings of the and twenty years, has divided those of our European cotempornries who hate cultivated Ilindu Ilindu</p>
+<p>Solar year the subject of much</p>
+<p>Astronomy; and as the succession of these changes must have depended on the precessional discussion.</p>
+<p>variation, the motion of the Equinoctial points has given rise to discussions which would have been rendered still more animated, if the Native Sustras had been called upon to take a part in Not considered, this paper</p>
+<p>With these changes, and their Epochs, I shall have nothing to do. The labour of a man’s them.</p>
+<p>whole life would probably not suilice to pass It competent decision on such divergent opinions, and no time would remain to apply a final resolution to any useful purpose.</p>
+<p>It suffices to mine to know, that the most averse to the antiquity of the Surriah Siddhanta admit, that its doctrines have been followed by Indian Chronologists from so early :1 period as A. D. 538, to the present times; whilst other no less respectable authorities, without going the length of supposing that. it was revealed in the 17,27900th year of the Trela yug, have thrown that Epoch so far lmck as</p>
+<p>A. A. C. 2041, that is to say, 311 years after the universal deluge.</p>
+<p>But confining ourselrts to The Solar Sytlerenl lyalt-m supposed the most moderate of these computations, it will no doubt be admittt d that a system of Chronology have been introduc ed in A. D. 535.</p>
+<p>which has lasted 1287 years (A. D. 1825), and according to which almost every Kalendarthat has been used in India (1" , whether Solar, Luni-solar, or Planetary, was constructed, was well worthy of investigation; for its application cannot fail to find materials for consideration, little doubt existing in my mind but that the dates of many considerable events recorded in Indian Uncertainty of the historyiie hid from Europeans, or are much mistaken by them, for want of a competent infill! methods hilhrtltl used for erpnnnding ment for unravelling the various Kalendars which have passed through their hands during the ancient llintluuntt's.</p>
+<p>last century.</p>
+<p>As the problem under consideration depends chiefly on relative position of the Hindu the The Ayannnsa, the</p>
+<p>Llemeut principal</p>
+<p>Sydereal and Tropical Ecliptic, the .{ynnansa or Arc of distance between the Vernal Equitlocilal used in this research.</p>
+<p>point, and the lst in the Solar Sign Mesha ‘Y‘, is an Element which, (as it is understood by the</p>
+<p>(') In the country called Malayala, extending along the greatest part of the Coast of Malabar between Mmth lore and Cape Comorin, the Natives reckon time from the birth of PnrasuramaI uhirh they divide into Cycles of the. Sign 01an m, vthich answers to the</p>
+<p>1000 years.</p>
+<p>The years of that Epoch begin on the Sun's entrance into month Aswt’m', the sixth in the present order of the Solar months.</p>
+<p>Dr. Bnthnnnn has calculated that in the molt!h of September A. D, 1800, two complete C3 clcs had expired since the lipoeh, and that the year beginning</p>
+<p>“2’15 the</p>
+<p>I regret that my</p>
+<p>977th of the third. This computation throws, therefore, the birth of Parnsnrnma in A. A. C, 1176.</p>
+<p>ignorance of the existence of that sty lo when I was on the Coast of Malab tr</p>
+<p>, prevented me from enquiring into the is very confined, for in M particulars of the Maluynla Kalendars.</p>
+<p>I believe however, that their circulation</p>
+<p>.JN'orthcrn Province: ot'that Coast the Natives chiefly reckon from the birth of Salivahana.</p>
+<p>(247) modern Hindu Astronomers) must be clearly defined ; therefore, although I have already spoken of it at page 84 and other parts of this collection, I shall give here a detailed account of its Phases, without pretending, however, to decide on the grand question whether the original invention of llindu Astronomy conceived it to libtate in an Arc of 27° of the Ecliptic on each side of Y‘, to revolve in an Epirycle about the same point as a center, or to move round the Platonic Cycle in a period of 24000 years.</p>
+<p>1 3A. C.</p>
+<p>A. A. C. 3lOl</p>
+<p>7200</p>
+<p>2 3 A. C.</p>
+<p>4099</p>
+<p>A. Cal. moo</p>
+<p>A. Cal. 5400</p>
+<p>A.A.C.13019('c'</p>
+<p>cs A. D. 2299</p>
+<p>A. C. 3600</p>
+<p>499 If the Ayanansa be considered to revolve in an Epicycle, let each of the Quadrants TX,</p>
+<p>Phases of the Ayn.</p>
+<p>Imnsu, whether sup</p>
+<p>|m~ctl to move in “II 7‘ 6 , be supposed to be equal to an Arc of 27° of the Deferent: but it it be supposed to librate</p>
+<p>Lpchle, or to from C to (j, and from C to X, let the radius C6, or CK ln'atc on each side be divided into “27 parts, each of ‘Y‘ in the Hitth</p>
+<p>53 dereal Ecliptic. equal to 1’ of the Ecliptic, and to either supposition what follows will apply. Imagine a point Ex in the circumference of the Epicycle, or another on in its diameter, revolv. ing in one supposition from Y“ to x, or in the latter from C to X, at the annual rate of 54” of 1 degree, the Indian CranIiJ’nlugnli, or precessional variation.</p>
+<p>First Pitth or Qua, Then in the Epicircular hypothesis from the year 0 to 1800 of the Cali yug complete, Ex (and draut. err in the libratory) will have moved through an Arc equal to 27° of the Deferent or Ecliptic, con. trary to the order of the Signs: and as in the first and second Quadrants the Ayanansa is negative, the Tropical Longitude of the Vernal Equinoctial point at the beginning of the year, or (as Europeans would consider it) that of the beginning of the Sydereal Zodiac would be 12’ -- 27° \:: ll‘ 3", shewing that the Equinoxes were then in 3' of Min X and of Canya YZQ.</p>
+<p>21! Pariah or Qua From this limit, which it is supposed never to exceed, or from the year 1800 to 3600 of the draut.</p>
+<p>the Aytnansa will have decreased until Ex coincided with T‘ in the lower Cali yug complete, part of the Epicycle (or ex with C) when it became again equal to zero.‘</p>
+<p>(248)</p>
+<p>It is to be observed that during the two first Padnhs, or Quadrants, although Ex in the first,“ The Aynnnnsa posi tive or negative.</p>
+<p>moved contrary to, and in the second according to the Order of the Signs, yet as in both cases it lies The Longitude</p>
+<p>Vest of Y‘, it is negative; therefore the Longitude of the first point of the Syrlere-al Ecliptic, is the Supple mfnt of the Aynnan</p>
+<p>And the Supplement of the Aynnansa to 12 Signs.</p>
+<p>for the same reason, because in the third</p>
+<p>12&#36;. when ilnrgall'vs.</p>
+<p>and fourth, Ex lies East of the some, moving in the direction of, in the 3d, and contrary to, the The Longitude the same is equal</p>
+<p>Signs in the 4th, the Ayanansa becomes positive (i. e. from A. Cm. 8600 until 7200), during which the Aynnnnsn. wht'n the lutteris positive.</p>
+<p>interval the Longitude and the Ayanunst are one and the same thing.</p>
+<p>It need hardly be added that when</p>
+<p>'Y‘ (or ex, C) coincides with</p>
+<p>Padnh after loving passed Third Qunlrnnt the</p>
+<p>(j, which will occur when 5400 years of the Cali yug have expired, then its Ayannnsa and Ayanausu.</p>
+<p>Longitude will be +27°, sheriing that the Equinoctial points will then be in 27' of Vrishrt (j, and Vrischica Wk ; and lastly, that when 7200 years of the Cali yug hare expired, Ex will have Fourth</p>
+<p>Pndah Quadrant.</p>
+<p>regained Y“ in the superior part of the Epicyle (or ex, C), and therefore the Ayanansa, as well as the Tropical Longitude of the first point in the Sydereal Zodiac, will be equal to zero.</p>
+<p>As the Supplement of the Ayanansa to 12 Signs, in the 2d, and the Ayanansa itself, In the 2d and in the the Quittli‘fltlll</p>
+<p>3d Quadrants of the Epicycle, increase in the same manner as the European precessional variation, Aynnnnsa the Hindu and European pre the Arc of distance between the first point of the Sydereal Eoliptic and the Equinox Ex (‘. e, variation cession-1| may compared in the said Padahs, may easily be compared to by one sioa'le ope between A. A. C. 1301 and 2299)</p>
+<p>the Tropical. l’ltiol</p>
+<p>Longitude of the same point, computed by means of the European Tables.</p>
+<p>But as in the lit and 4th Quadrants (i. e. from A. A. C. 3101 to lSOl complete in the first, Intl'e lst and fourth, It requires two.</p>
+<p>and from A. D. 2299 and 4099 in the fourth) the Hindu theory supposes that Ex, or ex returns towards 'Y‘ or C, with contrary Signs; whereas by the European doctrines, thise continue to secede therefrom according to the laws of the precessional variation, until Ex or C have reached their greatest elongation in the great scope which they have to describe, the Equation of the</p>
+<p>Ayanansa to the European Tropical Longitude at either season is of course equal to nearly twice the Cranti-Patagati (the motion of the Equinoctial points) due to the number of years elapsed between A. A. C. 3101 and 130l iu the first Quadrant, or between A. D. 2.299, and 4099 in the fourth ; as shall be shown hereafter.</p>
+<p>From what has been said it follows, that if any document could appear, which should hear at its only distinguishable date, the Sun’s place in the Indian Syderenl licliptic, according to the fictitious system of the Ayanansa, in any year comprised in the said first and fourth Quadrnnts, another Equation would be required to refer the mean Lon-.zitude of Ex (or ex) in the Sydereal</p>
+<p>Zodiac to its true Longitude in the European Tropical licliptic.</p>
+<p>As this work has principally practice for its object, instead of giving an analytical demon The problem under (‘nnsétlt‘rntiun tic.</p>
+<p>stration of the problems under consideration, I shall disclose the theory on which they rest by a monslrntcd the result of several Eb number of Examples, which will presvnt them under every acpect that such questions may assume: Implcs, and it will be found in the present case, as in every other treated of in this collection, that the</p>
+<p>249 most difficult task imposed on the reader as well as the author, does not arise from the application of‘ deep scientific knowledge, but from the difliculty of exposing briefly, and understanding clearly, methods which have little. analogy with those used by European mathematicians. _To find the Tropical Longitude of any pointof the Hindu Sydereal Ecliptic, as computed by the</p>
+<p>The Hindu Tropical</p>
+<p>Longitude any Native Astronomers, presents no sort of difficulty: the problem consists merely in the computation point of the Bcliptic deduced from its po. of the Ayanansa. explained at page 86, and rendered still more easy by Table XXXV, and in sitiun in the Hindu</p>
+<p>Sydcrt-al licltptic, adding the same if positive, or its Supplement to 12 Signs if negative, to the proposed Sydcreal by mcana ut'the Aya unnsa. Longitude in the Ecliptic, if it be occupied by the Sun, or in the Orbit of the Planets if these be</p>
+<p>A: also that of the considered, referring it however, totheir obliquity withthe Ecliptic in the latter case. The sum of</p>
+<p>Planets, the Ayunanra and Mud/zyama Graha (mean place in the Sydereal Zodiac)</p>
+<p>is what the Hindus</p>
+<p>The Hindus count call the Sayona or Tropical Longitude of the Aster when in the proposed point, which they no</p>
+<p>Signs the their</p>
+<p>Tropical</p>
+<p>Ecliptic longer count by the names of the Solar signs Mesha, Vriaha, Midhuntl, &amp;c. but by I, II, 111, &amp;c.</p>
+<p>by their numerals. as EurOpean Astronomers arein the habit of doing. But the present question involves one consideration more, namely, how to deduce at once the</p>
+<p>Reduction ot'n point in the Hindu</p>
+<p>Sytlc. European Tropical mean Longitude ola point given in the Hindu Sydereal Ecliptic, without any</p>
+<p>Europe real to the</p>
+<p>Ecliptic, const other reference to the Indian Tropical Zodiac than the consideration of the Ayanansa at the dcrcd. beginning of the Hindu Solar year when the Sun is in the proposed point of his Orbit. The operation which forms the subject of'this paper depends entirely on an annual Equation of</p>
+<p>Elements. Value of</p>
+<p>A. and 5. 1' 45",6 European time (4' 21°,04 Hindu time: a) amounting in a century to 2" 56' 1",6 Euro. pean time (7‘ 20' 4" Hindu time = S) to be applied i- to the time when, according to the'Hiudu computation, the Sun occupies the proposed point, as shall be shown hereafter. But the Longitude deduced from the time so equated is subject to a small reduction, by drawing the same into</p>
+<p>Reduction the varia</p>
+<p>|1|'&lt;!Ct'!thllt'll</p>
+<p>tion suppost-d to as it answers to a precessional variation greater by 1' 15'" than 54" per annum. (*‘)</p>
+<p>54"1' 15“ to 51'.</p>
+<p>General View of the Proposition. It was found in the course of this research that the European Tr0pical Longitude of the Sun,</p>
+<p>Epoch when S and when in a certain point of the Hjndu Sydercal Ecliptic which corresponds in time to the 14th</p>
+<p>A. C.5621,'lth Pau December of A. D. 2519, Julian Style</p>
+<p>(1') at 18" 53' 14' P. I". under the Meridian of Paris, shin.</p>
+<p>9319,</p>
+<p>14th will be precisely the same as that which would result if computed by the Ayannnsa due to the</p>
+<p>December,</p>
+<p>Julian</p>
+<p>Style; 28111 Dcccm. beginning of the 5621st year of the Call yug; plus the Sun's mean motion for 253’ 7‘ 18’ 54',G bcr,Grr§urian Style. (13‘ 17'_17’ Ilindu time) at Lnnca. But it was also found, as stated in the present page, that the (a) This part of the Equation is subtractive when the Longitude equated by means of 5 and a, which gives prcccssional variation of 54'1'15", always that which Would result of a is greater than by 51',and aica verso; but the multiplication by m is dispensed with by help of Table XXXVI. (1) 28th December, Gregorian Style.</p>
+<p>(250)</p>
+<p>divergence of the European Tropical,'and Hindu Sydercal Solar Tables, from (battalion! of timcincrenses precisely at the rateof 1' 45? per annum ; it follows therefore, that ifthis Equation, which I call a, its multiples or fractions, be applied with contrary Signs in ascending and descend in; years, to the time when the Sun, by the Hindu account, is in the proposed point of the Syde.</p>
+<p>real Ecliptic, his Longitude anitvering to the time so equated, drawn into will be the flow compute the error the same as would result from its being computed with reference to the Ayanansa, the difference of Hindu Solar TalilPl the Ka which lrudaris the proposed lliudu and equated time shewing the error of the Indian Solar Tables.</p>
+<p>construct</p>
+<p>If therefore, the remoteness of an Epoch (A. D. 2519) which is thrown so far off from our times; and the inconveniency of a broken period of 253 days, &amp;c. from the commencement of the Hindu Solar year, were not a strong objection against its being resorted to, the following gene. General formula.</p>
+<p>ral formula would be found to apply to all past and future times.</p>
+<p>T:3i-_(SIIC + ma)ida</p>
+<p>S = the where</p>
+<p>(3 represents the time when the Sun is in the proposed point of the Ecliptic.</p>
+<p>of the same; a : the annual secular Equation 7; 20' 4!! Hindu time; SnC :any multiple</p>
+<p>Equation 4" 241501 Hindu time ; ma : any multiple of the same (*) ; dx :: the correction Its notation.</p>
+<p>adverted to in the note at the foot of the preceding page; and T : the equated time sought, which will indicate the error of the Hindu Solar Tables.</p>
+<p>The broken period of 19 years, 348‘ 18‘ 53’ 14' referred to the Julian year and Meridian of to the time of the commencement of the ch December (the</p>
+<p>Paris (preceding page), or of 253‘ 7‘ 18’ 54',6 referred 31hth day the</p>
+<p>Hindu Solar year 5621, may easily be done away, by referring the above formula to the begin )t'ttr) answering to 7 th Pnushia.</p>
+<p>ning of the century (A. D. 2500), which would then correspond to the 5602‘ year of the Cali yug; .for say</p>
+<p>365‘ (one common year): 4' 24',04 :: 19' 253‘ 18' 17' 17' :: 1' 26' 40', which last term calling A, the new formula for all years ascending from A. C. 5602 (A. D. 2500) will be, Formula for all</p>
+<p>Tzft-l-SuC'l-A-l-maidx yrarsaseendiugfrom .A C. 5632, A. D. 2530.</p>
+<p>and it will be found sufficiently accurate for all practical purposes.</p>
+<p>But these Epochs are too remote from our times, not to be extremely inconvenient in practice;</p>
+<p>In the following tract,</p>
+<p>I have therefore referred the general formula to two different Epochs, viz. to the year of Christ 1700 for ascending, and 1800 for descending Julian years, the interme Other Epoch! pro. ferret-9. the formula.</p>
+<p>diate lliudu Solar years which concur with those of the 18th Christian century, being subject to adopted to the some, twu special formular, reducible as the others to the general one. Tie Julian Kalrn</p>
+<p>In all cases it is to be understood, that the Julian lialeudar alone is to be referred to in the slur alone to be llrfd in the. resolu resolution of problem; depending on the Sun‘s position in the Hindu Sydereal Ecliptic, on account tion of questions.</p>
+<p>will be found equal to OpJQSJ, the equation for one day, and "a</p>
+<p>(') in case of fractions of years</p>
+<p>12",3418 for won. from which the fraction for any number nftlays may easily be deduced.</p>
+<p>(251) o! the ‘25 Bissextlle years of that style in a century (all Secular years being Leap ones) and the invariable regularity of its construction. The application of the method under consideration supposes a knowledge of the use of the European Solar Tables, which implies no great degree of science, for all that is required of the computer is, that he should know how to find the Sun’s mean Longitude for any year, day or instant that may be proposed. (*)</p>
+<p>Notation, Formulm, and Examples.</p>
+<p>general notion of the nature of m The foregoing introduction seeming sufficient to give a instrument which I have used with success for the resolution of some very remote and obscure cases, I shall now proceed to shew how it is to be handled, and conclude by showing its appli. cation. Itis to be regretted that the remoteness of the Epoch to which the general formula refers has formulae, which give an appearance of necessitated the splitting of it, into sevvral special complexity to theproblem, which in reality it has not, and which has increased the notation beyond the usual measure ; but if the reader has the patience of expounding a couple of cases, he will soon find that the process is by no means a delicate one, and that he need not be detained more than a quarter of an hour on any one case that can be proposed. Instead of presenting the formula: collectiVely, Ihave separated them into several propositions, which will render the references easier, and prevrnt confusion.</p>
+<p>Notation. Let firepresent any time according to the Hindu Solar Sydereal Kalendar, where the year consists of 365‘ 15'31' 15’, the Hindu monthly date being previously expounded into its concurring European date according to the Julian Kalendar, (ride Key to the</p>
+<p>. Madhyama Saura mans), but the fractions of days remaining expressed in guddias, viguddias and paras.</p>
+<p>S== The secular Equation 7‘ 20' 4' Hindu time (2‘ 56’ 1',6 European time) mentioned at page 249. nC= Any number of centuries.</p>
+<p>as: The annual Equation 4' 2i',01 Hindu time (1' 45',6 European time) mentioned at the same page. 35—5”: The same Equation for any number of days not exceeding one year. ma: Any number of years not exceeding a century. (*) As all IO"! of Tables are scarce in India, I have compressed Delalnnde‘l four first Tables (Edillon of "64) ill" lwa,oud added at the foot directions for using them;tl1ess will be found in Table Ll 1, part lot and 2d.</p>
+<p>(252)</p>
+<p>A: A constant Equation applicable to all years ascending from the 4802d of the Cali 71:;</p>
+<p>(A. D. 1700) =7' 12' Hindu time (2' 52' European time).</p>
+<p>B=_= A constant Equation applicable to all years descending from the 490?.d year of the</p>
+<p>Caliyug (A. D. 1800) =7. 12' 5'2" Hindu time (2‘ 53' 8',6 European time.</p>
+<p>E== A constant Equation applicable to all Hindu Solar years from the 4801th to the 4899th year of the</p>
+<p>Cali ya; (A. D. 1702 to 1799) answering to the 97 last years of the</p>
+<p>Christian 18th century =1' 36',08 Hindu time (24",2 European time).</p>
+<p>3-: An Equation applicable only to the 4803d year of the Caliyug (A. D. 1701) =2' 47',66</p>
+<p>Hindu time (1’ l7',l European time).</p>
+<p>A: A constant Equation, being one of the terms of the formula which applies the coman tations referred to the 5602d year of the Cali yug (A. D. 2500) =1‘ 26' 40’ Hindu time (34’ 40" European time) as stated at page 250.</p>
+<p>1:: The general multiple m mentioned at page 249.</p>
+<p>dx= A correction which dispenses from using the multiple 1, being the difl‘erence of the</p>
+<p>Ayanansas given in Tables XXXV and XXXVI, to be applied i, a stated in the note at the foot of page 249.</p>
+<p>H== 6 hours (constant).</p>
+<p>L= The difl'erence of Longitude in time between Paris and Lance (constant).</p>
+<p>T= The time lought,</p>
+<p>N. B.__As I! and L are constant quantities, and are applied in the same manner in all cases, they are not considered in the formula, although they are always used in expounding then.</p>
+<p>Pnorosrrrox I. “ if to the time of' the beginning of the 5502‘ year of the Cali yng (A. D. 2500) you add the “ constant quantity 15 26' 40? (84' 40') A; and if for any other Solar Sydereal year ascending said quantity A you add 4? 24p,04 (1’ 4.'&gt;',6l6v European time): “ therefrom, besides the Qpeeial (armnlls for all yum ascend. “ for each year; and 7s 20' 4? (i‘ 56' l',6) S for each century, the Sun's mean Longitude due In; from 5602‘ Cali. A. D. 9500, to any “ to the time so equated drawn into</p>
+<p>{Jr‘s—3715;, will be equal to the Ayanunsa or its Supplement lasi‘uable time. “ for the beginning of the said Solar year." “ And the general formula for all years not exceeding the 5602' of the Cali yng will be</p>
+<p>T : B + (5110 + A + m“) 1 d1 0‘); (1.13:;c 150) (') The term dz is the difl‘erenee of the Ayaeansa given by Tables XXXV and XXXVI converted into time by means of Table L", and diapensee from drawing the Sun's Longitude due to the equated time into 5W. It is additive when the Ayannnsa or its Supplement to 12 Sign: (“hen it is ncgutivc) is greater than that given by Table XXXVI, and subtractive when it is less,</p>
+<p>253 where nC reprelents the number of centuries, and m the number of years between that which is proposed, and the Epoch 5603.</p>
+<p>Tnoron'rrou II. “ If to the commencement of the 4802‘ year ofthe Cali yug (A. D. 1700i you add one day</p>
+<p>Special fora" yearn ascending from “ and the constant quantity 7' 12"(1’ 451,6 European time) A; and if besides the said quan-</p>
+<p>ITOIL tn any assign; tity, you add for any other year ascending therefrom the value of a for every year, and ofS bl: time. v“ for every century as above noted, the Sun’s mean Longitude due to-the time so equated drawn</p>
+<p>5mm will be equal to the Ayanansa, or its Supplement to 12 Signs if it be negative,</p>
+<p>Not exceeding A. O “ into</p>
+<p>1800 complete,</p>
+<p>A. A. 0.130] “ for the beginning, of the said Solar year; “ The formula for all years ascending,r from A. C. 4802 (A. D. 1700) to any Epoch not; “ exceeding A. C. 1800 (A. A. Christ. 1301), will be</p>
+<p>T:B+ldfly+(SiiC1l-A+r:a)-l;dx “ the notation remaining as before. f‘ The formula for A. C. 4802 (A. D. 1709), is therefore merely,</p>
+<p>Tzfg + lib-y +A_dx.</p>
+<p>Pawnsrrzox Hi. “ If to the commencement of the 4902‘ year of</p>
+<p>Cali yng (A. D. 1800) you add 1 day, the</p>
+<p>Special for nllyrap descending from A. “ and from the sum you subtract 7‘ 12' 52‘ t‘l" 53' 8",6 European time) B ; and if besides the said</p>
+<p>0. 490:, A. D. 1800.</p>
+<p>of a for each year, and ofS fort-och 1“ constant quantity you subtract furthermore the value “ century descending, the Sun's mean Longitude due to the time so equattd dmwn into f‘ 5m Will be equal to the Ayanansa for the beginning of the said bolar year. “ The formula for all years descending from A. C. 4902 (A. D. 1800) to any year not “ exceeding A. C. 5-100 (A. D. 2299), will therefore be</p>
+<p>T25 + lllfi!-_(Snc+ B + ma) _._d: and for the 4902' (A. D. 1800) The Hindu Solar years which concur with those of the XVllIth century, may all be equated by means of the first or general formula,</p>
+<p>T:5+SnC+ A+ma-d.r; but the same may be done by means of the following special formulae.</p>
+<p>‘Paorosr'rron</p>
+<p>Special for the year<sup id="fnref:p299-1"><a class="footnote-ref" href="#fn:p299-1">3</a></sup></p>
+<p>est</p>
+<p>“ day and 2' 47',66 (1’ 17',l European time) Y, the result will he the same as in the foregoing</p>
+<p>“ propositions, and the formula for that particular year will ba</p>
+<p>Pnorosi'rron V.</p>
+<p>“ If from the commencement ofthe 4804tb year of the Cali yug (A. D. 1702) you subtract the Special for all years from A. Cal. 4804“,</p>
+<p>“ constant quantity 1' 36',08 (24',‘2. European time) E; and if for the remaining years down 4901, A. D. 1102 to 1799.</p>
+<p>“ to A. C. 4901(A. D. 1799) you subtract furthermore the value of :for each year descending,</p>
+<p>-“ the results will be as before stated, and the formula</p>
+<p>TZB +1daY—(E + mn)--dx.</p>
+<p>OnscRu-rrox.</p>
+<p>It will have been remarked in Proposition III, that the rule answers no higher than the lBOOth The limits in Pro. positionslll and IV year of the Cali yug complete (A. A. C. 1301) ; and in Proposition IV, no lower than the 5400th explained.</p>
+<p>Cal. complete (A. D. 2290), whereas at Proposition I, it is extended up to A. C. 5601</p>
+<p>2500) complete, or the beginning of the 560%; and that no limits were fixed for ascending years, but the restrictions at Propositions lit and 1V proceed, from the supposed Epicirculnr, or Libratory motion of the Equinoctial points, which are only retrogade in the 2d and 3d Qua Cale where the Hin drants of the Ayanansa, and consequently progressive in the two others, so as to return in a du,ia supposed proceed in a con contrary direction towards zero. trary direction from the European, pre</p>
+<p>But although we should use the Ayananla Table for finding the Longitude of the 1st point of cessional variation,</p>
+<p>Mcsha Y“ on the beginning of any Solar year, according to the erroneous notions of the Indiana, yet as the Hindu difference of the true and supposed Longitude is always equal to double the quantity of precessional variation (CrantiJ’ntagati) due to the interval elapsed between the passing of Ex either into the 1st Quadrant, in ascending, or into the 4th in descending years, having established that constant ratio, the formula. will still hold good.</p>
+<p>For let the Ayanansa for the 1599th year of the Cali yug complete (A. A. C. 1100) be by the</p>
+<p>Tables (and according to Hindu theory) 23’ 50' 6‘; say from 1300 to 1599 there are 201 years, for which the motion of the Equinoxes is 201X54' .:</p>
+<p>0' 54'</p>
+<p>The doub‘e of which</p>
+<p>Added to the supposed Ayanansa</p>
+<p>Gives the true Hindu Longitude sought to which the time equated by the formula. will correspond.</p>
+<p>Sec-non I.</p>
+<p>Extnru: 1.</p>
+<p>Let it be required to compute the time at Paris when the Sun‘s mean Longitude is equal to the</p>
+<p>(255) 'Ayanansa on the beginning of the Hindu Solar Sydereal year 4802 of the Cali yug, answering to</p>
+<p>Example; for lliadu concur</p>
+<p>Solnr year! A. D. 1760, a Bissextile year 0. S.</p>
+<p>ring with</p>
+<p>Christian</p>
+<p>Secular years 0. S The formula in the present case is (page 253.)</p>
+<p>B + l “y + A</p>
+<p>(Proposition II)</p>
+<p>D. 1138:) Serum.</p>
+<p>4992, Time of commencement of the Solar year 4802 expounded in the usual manner.</p>
+<p>[3: March</p>
+<p>'28 46 40</p>
+<p>7 12</p>
+<p>29 46 1713‘</p>
+<p>Hindu time</p>
+<p>The same European time</p>
+<p>29 18 42 52</p>
+<p>Subtract, to count from noon, H</p>
+<p>29 12 42</p>
+<p>- 4 54 12</p>
+<p>Longitude in time between Paris and Lance, L</p>
+<p>March</p>
+<p>Equated time uncorrected,</p>
+<p>7 48 40</p>
+<ol>
+<li>when the Sun’s mean Longitude ii equal to the Ayanansa such as given in Table XXXVI, and vnll be found to be 18' l' 19',9 which dravvu into 5m, = 18</li>
+</ol>
+<p>0’ 53',8.</p>
+<p>piiiiitnii‘t‘ the [first point in Mcsha T In order to save the trouble of the latter operation, say</p>
+<p>18' 0' 54'</p>
+<p>Table XXXV,</p>
+<p>Ayananra A. C. 4802</p>
+<p>54',0</p>
+<p>XXXVI,</p>
+<p>19,9</p>
+<p>Difference dz</p>
+<p>25,9 t') and the time which the Sun will take to move through that number of seconds (Table L“) is 10' 31”, which subtracted from March</p>
+<p>Leaves the true equated time T = March</p>
+<p>929 at which time the Sun’a mean Longitude (at Paris) will be found equal to the Ayanansa, as may be computed thus From 1st January to 29th March 89 daya; but a! the Sun’s mean Longitude for 1700 in Table L" is given {or noon lst January (on account of the Biasextilc), take only for 88 days.</p>
+<p>(9’! mean Longitude Table LII, lst January 1700</p>
+<p>For 80 days, part 2d</p>
+<p>7 hours</p>
+<p>14,9</p>
+<p>30 minuth</p>
+<p>13,9</p>
+<p>8 minutes</p>
+<p>1 9,7</p>
+<p>9 seconds</p>
+<p>Sun’a mean Longitude equal to the Ayanansa</p>
+<p>52,9 differing only 1',1 from that given in Table XXXV N. B.--'I‘he same calculated by Delnlande'a Tables gives exactly /8' 0' 54".</p>
+<p>Longitude given by Table XXXVI, (') Generally da i! subtractive when the in greater than that by Table XXXY, and vice vern</p>
+<p>256</p>
+<p>Scuouuu.</p>
+<p>0 from Q rising.</p>
+<p>28 46 40 According to the Hindu Kalen.</p>
+<p>To count from noon, lubtrtlcl dur the Sun is supposed to have</p>
+<p>Hindu time</p>
+<p>28 31 entered the sign Moshe T‘ on the</p>
+<p>European time</p>
+<p>1'1 40 28th March 1700 at 1‘2" 40' p. m. Meridian of Lunca (IQ ); but</p>
+<p>Equnted time</p>
+<p>7 38 according to European computa</p>
+<p>To reduce to Lancl.</p>
+<p>4 51 12 it on the tion, he only entered</p>
+<p>True time</p>
+<p>29 1Q 32 2</p>
+<p>Time as above</p>
+<p>23 12 4O 29111 of the same month at 12‘ 32' 21' also at Lanca;</p>
+<p>i. e. 23‘</p>
+<p>Error in time</p>
+<p>0 23 52 ‘21 which during later:</p>
+<p>that the Hindu time the Sun would more through an Arc of 58’ 51”,4.</p>
+<p>follows therefore, Kalendar advances too much the Sun's position, since it assign: it 12' 0' 0' 0' when it is only 11‘ 29'</p>
+<p>Hence the correction of the Hindu Tables should be lubtractire from the Agananm, 1' 836. or additive to the time.</p>
+<p>Exam“ II. Cali yng 4902, A. D. Letthe some he proposed for the beginning of the 4902d year of the Cali yug, answering to 1800 Seculur, A. D. 1860, being (according to the Julian Knlendar) a Bissextile year. (*) The formula is T' =3 + 1 - B -dx (Proposition III). Ayanansa. _By'l'ableXXXV, 19 30 54</p>
+<p>March</p>
+<p>‘29 2'8 45 do. xxxvr, 1g 31 21</p>
+<p>276</p>
+<p>30 38 45</p>
+<p>Dillerence Answering to 11’ 0" of time :- dx.</p>
+<p>1‘2 52</p>
+<p>FLO—2122</p>
+<p>In Ilindu time</p>
+<p>3o til—To 51 from Q rising.</p>
+<p>In European time</p>
+<p>Subtract, to count from noon, -_ H<sup id="fnref:p302-1"><a class="footnote-ref" href="#fn:p302-1">4</a></sup><sup id="fnref:p302-2"><a class="footnote-ref" href="#fn:p302-2">5</a></sup><sup id="fnref:p302-3"><a class="footnote-ref" href="#fn:p302-3">6</a></sup><sup id="fnref:p302-4"><a class="footnote-ref" href="#fn:p302-4">7</a></sup></p>
+<p>(257) The process for finding the Sun's Longitude by the European Tables, or Table LII of this collection, being the same as in the preceding Example, need not be repeated. It gives 19' 30' 54‘,'£, differing only by 0',2 from the Ayanansa.</p>
+<p>Exam“: III. The same for the commencement of the Solar Sydereal year 3102 of the Cali yug, answering to A. D. 0. The formula is T: B + l + SnC + A + dx (Proposition II), and in this case as the Aya.</p>
+<p>gali fligiilog, AJ)‘</p>
+<p>Sccu Ar. nnnsa is negative, being in its second Padah, the difference of its Supplement to 12 Signs (or Longitude according to European expression) is to be taken for finding dx.</p>
+<p>Ovens-nos;</p>
+<p>1700</p>
+<p>II.v nC = 17</p>
+<p>B = March 14 l 15</p>
+<p>1'+SnC+A== a 44820</p>
+<p>(17) 00</p>
+<p>3 20 mmromermn;</p>
+<p>Table XXXV, 1122 30 54"</p>
+<p>do. XXXVI, 11 22 &#36;043</p>
+<p>SuC</p>
+<p>1600 25 20</p>
+<p>2' 4 41</p>
+<p>7 12</p>
+<p>_ L_ 454 12</p>
+<p>Difference</p>
+<p>SuC+A mum—8—</p>
+<p>2 448 20</p>
+<p>4261' 1‘+SnC+A</p>
+<p>4 4s 20</p>
+<p>T. Equated time, Meridian ofParis, March 16 15 35 34 As the Epoch of this Example is very remote, I shall SubJOlll the computation of the Sun’s Lon.</p>
+<p>,"iuli",</p>
+<p>1 29 gitudo by means of Table LII.</p>
+<p>Lon; H 39 30 5|, From the beginning of the European year to the 16th March, 76 days: but as the proposed year is Bissextile, take for 75 days.</p>
+<p>Table LII, Q’s mean Longitude lst January A. D. O do. part 2, for 70 days</p>
+<p>43,1</p>
+<p>41,6 minute!</p>
+<p>13,9 hours seconds</p>
+<p>Sun’s Longitude by the European Tables ll 22</p>
+<p>55,0 differing from the Supplement ot' the Ayanansa by 1'. (') In thcfirsland second Padah of the Ayanansa, the Sun‘s Longitude on the lst Yaiiacha, isits Supplt‘ml'lst to</p>
+<p>In the third and fourth the Ayauanss and Longitude are the same, 12 Signs.</p>
+<p>258)</p>
+<p>Scuomun.</p>
+<p>theSunissu-</p>
+<p>0 from Q rising B} the "m</p>
+<p>Much</p>
+<p>1 15 posed to have entered the sign Mesh: Y‘ on the 13111 March A.YD.0, At. 18“ 30' p. m.</p>
+<p>,3 4,; 15</p>
+<p>T3- 15“ W It Lanna (1Q ), and the Sun’s Longitude in the Tropical Ecliptic was 11' 22° 30’</p>
+<p>March</p>
+<p>16 15‘ 55, 34' 51" on the 16th of the same month</p>
+<p>4—34 1i at 20‘</p>
+<p>16902946 theEu.</p>
+<p>Lanca</p>
+<p>131830 asoa ‘9 46 anca,</p>
+<p>The difl'erence in ropcan Tables (29 ).</p>
+<p>014</p>
+<p>Errorintime: time is therefore 3‘ 2‘ 0' 14", during which the Sun would move through</p>
+<p>(Table Lil, part 2), and us the llindu Kalcndnr</p>
+<p>3° 2’ 21' supposed the Sun to have 12' Longitude, three days, &amp;c. before he was actually thus much advanced in the Ecliptic, it follows that the error of the lliudu Tables is sublradive of the Longitude and couSequently addilirc to the Ayanrmsa, as well as to the time registered in the Knlendar.</p>
+<p>EXAMPLE IV. The same for the commencement of the 5102‘ year of the Cali yug, answering to A. D. 9.000, a Idmyugmog, A'1)_ 2000 Secular. Bissextile you r.</p>
+<p>The formula is T = F, +</p>
+<p>Illa! —- (SnC + B} -- dx, (Prop. Ill.)</p>
+<p>OPERATION.</p>
+<p>ac = 2</p>
+<p>B = 1‘ 20' 4'</p>
+<p>2000</p>
+<p>March</p>
+<p>1800</p>
+<p>31 22 55 lday</p>
+<p>(2)00</p>
+<p>Ayanansa.</p>
+<p>April</p>
+<p>9.2 55</p>
+<p>._SnC + B Table XXXV,</p>
+<p>22' SU</p>
+<p>__ £21 53 do. XXXVI,</p>
+<p>25,2<sup id="fnref:p304-1"><a class="footnote-ref" href="#fn:p304-1">8</a></sup><sup id="fnref:p304-2"><a class="footnote-ref" href="#fn:p304-2">9</a></sup><sup id="fnref:p304-3"><a class="footnote-ref" href="#fn:p304-3">10</a></sup><sup id="fnref:p304-4"><a class="footnote-ref" href="#fn:p304-4">11</a></sup></p>
+<p>259</p>
+<p>Sec-non II. Examples for Hindu Solar years, corresponding to European Julian years which are Bissextile</p>
+<p>How to equate the commencement without being Secular.</p>
+<p>Hindu Solar years rrvncurring with</p>
+<p>Exnn'u: V.</p>
+<p>Christian Bissextilel Let it be proposed to equate the commencement of the 4782‘ year of the Cali jug, answering not Secular.</p>
+<p>Cali ym: 4732,A. D. (o A. D. 1680.</p>
+<p>1550 Bissextilc. The formula in this case is T = {5 + 1‘ + (SnC + A + ma) - dx.</p>
+<p>(Prop. II.)</p>
+<p>OPERATION. 1700 m = 20</p>
+<p>RC = (0)</p>
+<p>ma = 20 X 4624504 = 18 28' 0p 1680</p>
+<p>A = 7' 12'</p>
+<p>Ayannnsn. (0)20</p>
+<p>6 March</p>
+<p>23 36 15</p>
+<p>0' + [day</p>
+<p>A :7 12</p>
+<p>Tal).XXXV,17°4Q’5-1'</p>
+<p>1s 35+SIIC+A+U13+1 35 12 do.XXXVl, 17 43 ma = l 28</p>
+<p>._ TA 35</p>
+<p>Hindu time 29 37 50 v2 snc+A+ma</p>
+<p>1 35 ‘2</p>
+<p>Answering to 9’ 57’ = dx.</p>
+<p>Eur. time</p>
+<p>5from®rising</p>
+<p>5—9—15</p>
+<p>5 p. m.</p>
+<p>4 5112</p>
+<p>413 53</p>
+<p>9 57</p>
+<p>Time equated, Meridian of Paris, T== March</p>
+<p>3 56 p, m,</p>
+<p>@’5 Longitude lst January 1600, Table LII, part 1, div. ‘2,</p>
+<p>41,53 div. 3, 80 years,</p>
+<p>Part 2, for 88 days, 4'3’ 56' (d. 1, 2, 3 and 4),</p>
+<p>11,2</p>
+<p>Ayannnsa and Lou</p>
+<p>51,73 gimdc 11°42 51". 9'! mean Longitude, differing only from the Ayanansa by 0",73,</p>
+<p>EXAMPLE VI. The lame for the commencement of the 49181h year of the Caii yug, answering to A. D. 1816,</p>
+<p>,A. C. 4918,</p>
+<p>1816 lilacxfile. a Bissextile. Formula T' = ,+1 16 — (SnC+B+mb) .._ dx.</p>
+<p>OPERATION. 1816</p>
+<p>BC = O.</p>
+<p>m = 16.</p>
+<p>ml): 16 X 48 24",0‘1 = 15 10' ‘24? 1800 (0)16</p>
+<p>712 5‘2</p>
+<p>March 29 47</p>
+<p>+1day</p>
+<p>1 10 24</p>
+<p>30 47 SnC+B+mb</p>
+<p>__Snc+B+mb</p>
+<p>82316</p>
+<p>812316</p>
+<p>Aynnnnsn. Table XXXV, 19 45 18</p>
+<p>Equatcd HmdM'me §°_i5__‘1‘_4,4</p>
+<p>XXXVI, 19 45 45 26 do. European time 30 15 28 41 from Q rising.<sup id="fnref:p305-1"><a class="footnote-ref" href="#fn:p305-1">12</a></sup><sup id="fnref:p305-2"><a class="footnote-ref" href="#fn:p305-2">13</a></sup><sup id="fnref:p305-3"><a class="footnote-ref" href="#fn:p305-3">14</a></sup><sup id="fnref:p305-4"><a class="footnote-ref" href="#fn:p305-4">15</a></sup></p>
+<p>(200)</p>
+<p>Q‘s mean Longitude lst January 1800, Table LII,</p>
+<p>9 21 43 47</p>
+<p>Part Ist, do. for 16 years</p>
+<p>7 20,9</p>
+<p>2 27 51 10.t</p>
+<p>Part id for 89 da '5</p>
+<p>4 hours, ‘23 minutes</p>
+<p>21 seconds</p>
+<p>@‘s mean Longitude at equated time</p>
+<p>0 l9 45 difi't ring only 0',1 from the Ayanansa.</p>
+<p>The foregoing six Examples provide for every case of Hindu Solar Sydereal years correspond.</p>
+<p>As for the common year: the rule in; to Christian years which are either Secular or Bissextiles.</p>
+<p>is the same, observing that in ascending years from A. D. 1700, the term in a of the first formula, applies to the number of years counted from the end of the century giving the years which are wanting to complete it; and m b of the second, to the number of years counted from the begin.</p>
+<p>ning of A. D. 1800 to the proposed one.</p>
+<p>I shall give a few Examples of the case of Hindu</p>
+<p>Solar corresponding to common European years, for the purpose of showing how the Sun’s mean</p>
+<p>Longitude according to European Astronomy, is to be computed by means of- Table LII. 6*)</p>
+<p>Secrros: III.</p>
+<p>Examples for Hindu Solar years which correspond with common Christian years before and Exmaplefor a year after Christ.</p>
+<p>ExAurLa VII. before Christ.</p>
+<p>Let it be proposed to equate the commencement of the 3102d year of the Cali yug, answering A. C. SIOI' A. A. C. I.</p>
+<p>to A. A. C. 1 current, a common year. D. C. and common.</p>
+<p>It will be found by Table VIII (page 10 of the Tables), that the Initial Root for that year is</p>
+<p>Friday, at 45' 43' 45" after Sun rise; and by Table V, part 3:], that this Friday falls on the 14th</p>
+<p>March, which gives the value of {3 in the formula '1‘ :B + 1 +</p>
+<p>(511C + A + ma) + d;</p>
+<p>(Prop. II).</p>
+<p>Orcns'rrou. Ayannnusau</p>
+<p>7 SO</p>
+<p>1700 ma : 4‘ 24',01'.</p>
+<p>nC :17. Iii L055. 11 22 so</p>
+<p>Longitude deduced from Aynnansa.</p>
+<p>(17) 01</p>
+<p>Table XXXV 1122 so<sup id="fnref:p306-1"><a class="footnote-ref" href="#fn:p306-1">16</a></sup><sup id="fnref:p306-2"><a class="footnote-ref" href="#fn:p306-2">17</a></sup><sup id="fnref:p306-3"><a class="footnote-ref" href="#fn:p306-3">18</a></sup><sup id="fnref:p306-4"><a class="footnote-ref" href="#fn:p306-4">19</a></sup><sup id="fnref:p306-5"><a class="footnote-ref" href="#fn:p306-5">20</a></sup><sup id="fnref:p306-6"><a class="footnote-ref" href="#fn:p306-6">21</a></sup><sup id="fnref:p306-7"><a class="footnote-ref" href="#fn:p306-7">22</a></sup><sup id="fnref:p306-8"><a class="footnote-ref" href="#fn:p306-8">23</a></sup><sup id="fnref:p306-9"><a class="footnote-ref" href="#fn:p306-9">24</a></sup><sup id="fnref:p306-10"><a class="footnote-ref" href="#fn:p306-10">25</a></sup></p>
+<p>(261)</p>
+<p>in no respect from the preceding; but in order to find the Sun's mean which rule differs Longitude by means of Table Lll, which is the same as that deduced from the Ayanansa, we are to proceed as follows: Part I, (D’s mean Longitude 1st January, div. 1, (5’5 motion for one year ascending, div. 4,</p>
+<p>49,3</p>
+<p>Q’s mean Longitude 31st December A. D. 0,</p>
+<p>16,2 And there being' from that date to March 17th, 70 days, we have by part 2 (out of the respective divisions) for 76‘ 9' 24' 86'</p>
+<p>Q's mean Longitude sought, which differs only from that deduced from the Ayanansa by O',5.</p>
+<p>Exassrna VIII. The same for the commencement of the 4743d year of the Cali yug, corresponding to A. D»</p>
+<p>A. C. 4143,</p>
+<p>164] common, 16“, a common year. Formula T = is +1+(_snc+.s+im) _ dx (Prop. 11.)</p>
+<p>Quantum Ayanansa and Longitude.</p>
+<p>As this case offers nothing new, I shall he contented with</p>
+<p>Ayannnsn and Lou gitude l‘t' 1' 43'.</p>
+<p>stating that nC == O; in = 59; ma =4=19' 33";SnC—l- A+ Tame XXXV~</p>
+<p>7 48 d0. XXXVI, l7 ll 46 ma == 4' 26' 50’; dx .-- 9' 34' ; and B, by the usual processI</p>
+<p>__ ‘23 46 dill't-rence being found to answer to March 23th, 30‘ 56' 15’, the time answering to 9’ Sl'of time. after noon equated to the Meridian of Paris is March 29th, 3" 5' 23’, at which time the Sun’s true Longitude by Dclalaude‘s Tables, or Table Lil, will be found as follows: Table LII, part lst, div. 1,. @‘s mean Longitude 1st January 1600</p>
+<p>S8). 20 div. 3, for 40 years</p>
+<p>22,96 div. 4, for descending years, one year</p>
+<p>40,5</p>
+<p>(D‘s mean Longitude 3lst December 1640</p>
+<p>\~9_‘26_—1.5</p>
+<p>58,—76.</p>
+<p>529,96 Part 2, (by the respective divisions) for 88" 3“ 5' 28'</p>
+<p>Q’s Longitude, differing 0',7 frotn the Ayanansa,</p>
+<p>48,72</p>
+<p>\~ SECTlON lV. On the manner of equating the beginning of Hindu Solar years concurring with those of the lfowto equate the beginning of Solar XVlllth Christian century.</p>
+<p>Concurring yrzirs with those the Ve have already observed (page 253) that the term A of the first formula</p>
+<p>{7' 12’) applies to l5th</p>
+<p>Christian ccu~ tury. Solar years concurring with all Christian years ascending from A. D. 1700; and that B, ofthe second formula (7‘ 12' 52") to those corresponding to all Christian years descending from A. D.</p>
+<p>We are now to consider the resolution of that part of the problem, which equates the 1800. commencement of Sydereal years from the 4802‘ to the 4902‘ of the Cali-yug, cerresponding with:</p>
+<p>262 those of the European XVIIl'th century; the mode of doing which differs only in appearance l’rornv the rest, for every thing still drpends on the Secular Equation S = 7' 20' 4’ and its fractions.</p>
+<p>The formula however, changes, as we have seen at page 254, and this is to be ascribed to the Signs passing from + to __ during that interval, although if we were to begin from that Epoch where</p>
+<p>S, A, and B = 0, such a change would not occur, as shall be seen hereafter.</p>
+<p>N. l§._ It is to be remembered, that A is only equal to 7' 12"; and B to 7'12' 52’at the end of</p>
+<p>The passage from A to B will be explained in what follows the 4801“ and 4901“. of'the Cali yuv.</p>
+<p>If from A, due to A. C. 4801 complete</p>
+<p>“'0 subtract</p>
+<p>21,04</p>
+<p>“’0 have the Equation for 4802 complete</p>
+<p>47,96</p>
+<p>The dill'erence of which to u</p>
+<p>24,04</p>
+<p>36,08</p>
+<p>'ill be which is. the Equation for 4808 complete, answering to A. D. 1702; from which year the Eque tion becomes negative.</p>
+<p>1 shall therefore call the year 4804 current of the Cnli yug, answering Cali yug 4804, D, 1102, Epoch for to A. D. 1703, the Epoch of the years concurring with those of the XVIIIth century, and its the Solar years cun curriug with those</p>
+<p>Equation E I — 1' 369,08; that for the beginning of A. Cal. 4803 (I701) remaining peculiar of the XVllltll century.</p>
+<p>to itself, viz. + 2' 47",96 = Y. (Proposition IV).</p>
+<p>The above considerations will lead us to determine the value of B for the Solar year concurring The</p>
+<p>Equation for 4803 unique.</p>
+<p>with A. D. 1800; for let us find the. Equation for the commencement of the 4901st year of the</p>
+<p>Cali yug, answering to A. D. 1799. The values of E and</p>
+<p>From the proposed year</p>
+<p>1799 Y referred to that of</p>
+<p>Subtract Epoch</p>
+<p>1702 B in the Ed formula.</p>
+<p>’97 years :: m.</p>
+<p>Interval</p>
+<p>Now multiply a (4' 21",04)</p>
+<p>4 21,01 by m</p>
+<p>X 97</p>
+<p>6 51,88</p>
+<p>Add 13(above found)</p>
+<p>1 36,08</p>
+<p>Fx|uationfor 1799</p>
+<p>8 27,96</p>
+<p>To which add again a for one year</p>
+<p>4 21.04</p>
+<p>Equation B, for 1800</p>
+<p>12 52,0</p>
+<p>This being understood, so will the formula</p>
+<p>'1" : l5 + 1 — (E 'l- mu) __ dx. (Proposition V), for all the years of the Hindu account which Formula.</p>
+<p>for</p>
+<p>Solar erir‘ from 4804 concur with those of the XVIIlth 4902.</p>
+<p>century, except the 4303d of the Cali yug (1701), which retains its own Equation + 2' 47',96 : Y.</p>
+<p>SECTION- V.</p>
+<p>Ensure: 1X.</p>
+<p>W'e shall first resolve the-case of the beginning of the 4803:] year of'the Cali yug, answering Cast.- unique. A. C. 4803, to A. I). 1701, which, as already stated, is unique 01' its kind, the Equation being</p>
+<p>T." :13 "l- 1 + Y _ dx. (Proposition IV.)</p>
+<p>(I 262 h qg yanansn an d Long't</p>
+<p>’11 pt Table xxxv, 18</p>
+<p>1 4s</p>
+<p>25 9</p>
+<p>Difference</p>
+<p>2 13,0</p>
+<p>2 14</p>
+<p>3.96 Answering to 10’ 31" : dx.</p>
+<p>O 53 37,2 fromQ rising.</p>
+<p>29 18 53 37,2</p>
+<p>4 54 12</p>
+<p>29 1: 59 25,2</p>
+<p>10 31 Time P. M. equated to Meridian of Paris, T"</p>
+<p>29 13‘ 49 51,2 p. In. And for the (9’s Longitude due to that instant according to the European Tables, we have</p>
+<p>Lt'l'giirg' {Ind 5!"</p>
+<p>lull</p>
+<p>Table LII, part 1, (D‘s mean Longitude lst January 1700</p>
+<p>9 ‘20 57 51</p>
+<p>+ ll 29 45 40,5</p>
+<p>For one year, division 4,</p>
+<p>Q‘s mean Lonuitude Slst December 1699</p>
+<p>9 ‘20 43 31,5</p>
+<p>2 27 18 18,1</p>
+<p>Same Table, part 2, for 88" 13‘ 49' 54'</p>
+<p>0 18</p>
+<p>(D's mean Longitude sought</p>
+<p>1 49,6 differing from the Ayanansa on the beginning of A. Cm. 4803, by l',6, which is the maximum of deviation which has occurred in the course of this research, even for the remotest times, between the results of the formulae, and those‘of' the European Solar Tables.</p>
+<p>Exsmrnn X.</p>
+<p>cme-M "H. "mm" The same for the commencement of the 4801lh year of the Cali yug, concurring with A. D. 1702. Formula '1‘ : (5+1 _ (E+mn) -_ dx (l’rop. V.)</p>
+<p>“gnarl “r mg cc“ llll'y, Here, as the proposed year is that ofthe Epoch (page 262)m and T: :0, and E+ ma:l' 36",08.</p>
+<p>A_ c. 450,, A. D, comma; Ayansnsa and Longitude. lelexxxv.</p>
+<p>March</p>
+<p>‘19 17 42 30»</p>
+<p>+ lduy d0. XXXVI, as _a so 11 42 30 MCMIIHg'AIO'IO'f 10‘ or time =‘dx.</p>
+<p>1 36,08</p>
+<p>Hindutlme, March 30 17</p>
+<p>European time 30<sup id="fnref:p309-1"><a class="footnote-ref" href="#fn:p309-1">26</a></sup><sup id="fnref:p309-2"><a class="footnote-ref" href="#fn:p309-2">27</a></sup><sup id="fnref:p309-3"><a class="footnote-ref" href="#fn:p309-3">28</a></sup><sup id="fnref:p309-4"><a class="footnote-ref" href="#fn:p309-4">29</a></sup><sup id="fnref:p309-5"><a class="footnote-ref" href="#fn:p309-5">30</a></sup></p>
+<p>eat</p>
+<p>And for the European Tropical mean Longitude.</p>
+<p>By Table LII, Q’s mean Longitude lst January 1700,</p>
+<p>For 2 years, do. div. 4,</p>
+<p>6’5 mean Longitude Jist December 1699</p>
+<p>And by part ‘2, for 83 days, ‘20 hours,</p>
+<p>29,9</p>
+<p>(D‘s meanLongitude sought</p>
+<p>41,9 ditl'ering only 0',l from the Ayanansa.</p>
+<p>Emmet: Xi. A. c. tsso, a. n.</p>
+<p>The same for the 4850th year of the Cali yug (A. D. 1748).</p>
+<p>The formula being the same in all such cases, we have m : 46; ma == 46x45 24',04 = Ayanansa and</p>
+<p>36 22v 25p,8; and E+ ma = _- S; 24' 111,88. fltude It!“ 44' 6' a</p>
+<p>Hence incatile year.</p>
+<p>1718</p>
+<p>Ayannnsn and Longitude.</p>
+<p>Table XXXV,</p>
+<p>1702</p>
+<p>March</p>
+<p>13° 44'</p>
+<p>do. XXXVI,</p>
+<p>18 44 32</p>
+<p>40 = m.<sup id="fnref:p310-1"><a class="footnote-ref" href="#fn:p310-1">31</a></sup><sup id="fnref:p310-2"><a class="footnote-ref" href="#fn:p310-2">32</a></sup><sup id="fnref:p310-3"><a class="footnote-ref" href="#fn:p310-3">33</a></sup><sup id="fnref:p310-4"><a class="footnote-ref" href="#fn:p310-4">34</a></sup></p>
+<p>265 “ will be equal to the Ayanausa for that year as computed by the Hindu rule." (Proposition I.)</p>
+<p>Puoor. The beginning of A. C. 5602 as elicited by the rule given at page 8 of this collection, falls on Wednesday at</p>
+<p>20' OP after Sun rise at Lance, and for the monthly date of the initial feria, we have by Tables V and VI, parts 1, Vudnesday, 4th April, Julian style, therefore</p>
+<p>Formula T = [3 + SnC+ A + mu —- dx, where SuC : 0; ma=0.</p>
+<p>&#36;000. 560:2, A. D. Ayanansa and Longitude.</p>
+<p>=A'l443200 Tnbluxxxv,</p>
+<p>O 54</p>
+<p>‘26 40</p>
+<p>125 41 do.XXX'l,</p>
+<p>Hindu time 4 44 46 40</p>
+<p>Difference __ 41 41</p>
+<p>41',6</p>
+<p>Answering to 10' 52' in time = dx.</p>
+<p>4 17 54 40 from Qrising.</p>
+<p>411 54 40p.m.</p>
+<p>--_4 5412</p>
+<p>028</p>
+<p>—-lOb3</p>
+<p>Time equated to Meridian of Paris, T = April</p>
+<p>6 43 35 p. m.</p>
+<p>mum “I 0, o, ‘4, For the Sun s mean Longitude according to the European Tables, we have (the year being a</p>
+<p>Longitude ll'tdAle leap one),</p>
+<p>Table Lll, Q's mean Longitude last January 2000</p>
+<p>9 23 15 38 do. for 500 ycnrl</p>
+<p>3 49 38,3</p>
+<p>Q’s mean Longitude lst January A. D. 2500</p>
+<p>9 27</p>
+<p>5 16,3</p>
+<p>By the same Table, part 2, for 94‘ 6" 43' 35"</p>
+<p>2 55 37,5</p>
+<p>Q’s mean Longitude equal to Ayanunsa.</p>
+<p>0 53,8 vdifl'ering only by 0',‘.! from that produced by the Hindu rule.</p>
+<p>Pnorosrnor B. “ If to the foregoing constant Equation 1: 26' 40? = A, you add the value of S (7: 20' 41') “ for each century ascending from A. C. 5602, and to the sum you add the time of commence. “ ment of the current Tamul year, the Sun’s Longitude due to the time so equated will be equal “ to the Ayanansa.“ (Proposition I).</p>
+<p>Pnoor. Let the' commencement of the</p>
+<p>5102‘ year of the Cali yug, answering to the Julian Secular</p>
+<p>Then by the present Proposition, year 2000, be proposed.</p>
+<p>(266) SuC+A==R where nC according to former from</p>
+<p>5602 notation = 5, and 5 ==</p>
+<p>5t02</p>
+<p>7 '20 subtract remains</p>
+<p>(5)00</p>
+<p>36 4O 20</p>
+<p>To which add proposed Equation A</p>
+<p>‘16 40</p>
+<p>Equation due to A. Cm. 5102 = E a. c. sun, A. n. The beginning of the DlO‘Zd year of the Call yug, as we have seen at page 258, Exnrnple IV, ia 2000.</p>
+<p>March</p>
+<p>&#36;22 55</p>
+<p>Add Equation above found 1‘]:</p>
+<p>Hindu time, April</p>
+<p>24 48 from Q rising.</p>
+<p>European time</p>
+<p>March 31 18 2; 48 p. m. For the term dx, see Example UL,</p>
+<p>4 5t 12</p>
+<p>I! equal to __ 3t',6, an. where it</p>
+<p>31 13 3O 36 awering to 12’ 15'of time.</p>
+<p>1‘2 15</p>
+<p>T' : March Tl 13 l8 91 p. m and this result being precisely the same as that found at Example IV, needs no Ayananaa nml Lon further verifi gitude 22‘ 30' 54'. cation. It will readily be perceived that the Equation E Is the complement of SnC-H3<sup id="fnref:p312-1"><a class="footnote-ref" href="#fn:p312-1">35</a></sup></p>
+<p>(267)</p>
+<p>EXAMPLE XII.</p>
+<p>c. mes n: Let the 480 lth year of the Cali yug (A. D. 1702) be proposed.</p>
+<p>1702.</p>
+<p>2500 m = 98.</p>
+<p>SnC == 7" 20“ 4’X7 = 51K 20' ‘12P, and ma =</p>
+<p>Then nC =- 7.</p>
+<p>1702</p>
+<p>93X4' 24',04, = 78 11' 15l',9.</p>
+<p>(7)98</p>
+<p>SnC =</p>
+<p>Therefore run =</p>
+<p>15,9</p>
+<p>SuC—l-A—I—ma =</p>
+<p>23,9 which is the same Equation as that which was used at Example Kl, page “26 l, and therefore the' rest of the operation need not be performed. Lastly, we are to determine the precise time when S and a will become :0, on which occasion‘ we shallobserve, that as this Epoch probably falls on a broken period of the year to which it refers,</p>
+<p>Transformation of a ' the term a, which is the variation for one whole year, will exceed that which may be due to the for broken periods a X D ' commencement of the Solar year in the course ofwhich it vanishes; a must therefore be transformed</p>
+<p>0! years iatn where D represents any number of'odd days expired of the year. into</p>
+<p>365,</p>
+<p>Paorosrrrou C.‘ The precise time when S and a‘ are equal to 0, falls on the 15th Docember A. D. 2519, Julian '</p>
+<p>Resolution the style, (29th Gregorian atyle), at 18‘ 53’ 14' p. m. under the Meridian of Paris, or 253d 185 17'</p>
+<p>Epoch when 5 and 17F alter the commencement of the Hindu Solar year 5621 of the Cali yug, at Laura. As the value of In a on the beginning of the Solar year 5602 (A. D. 2500) was found to be 15 26" 4GP, the time when it will be equal to zero is determined by this eapression m1— = 19 years, lg 26v 40p 2536 18: 17' 17p, and as we have now only a fraction of a on the beginning of the Hindu year, the a X D formula will become T = B +</p>
+<p>-- dz, where D :1: 253 days in the</p>
+<p>365 present case, to</p>
+<p>Iprtial formuld a X '0</p>
+<p>Where expound which we have by Tables VII and I, positive. Initial root for the year C. 5602</p>
+<p>And for the fraction 253d18g 17' UP, the which accounts for 19 years. Supplementary Table LlI, part ‘2, ahews that there are 246 days expired at</p>
+<p>Margasirat.</p>
+<p>Q53 the end of Margasiras: taking therefore the collectire root for the said time</p>
+<p>Table Lll</p>
+<p>- 246‘ out of Table III, we have</p>
+<p>71b</p>
+<p>Paushi; Initial root of the month Pauslu'a To which add root for 7d 18: 17' 179 Boot at the given instant</p>
+<p>Monday.</p>
+<p>(268) which fail being expounded by means of the Dominical Letter E, Julian style, (leles V and Vi) will be found to fall on the 1.5th December A. D. 25l9. Here it is to be observed that we have added to the commencement of the Hindu Solar yelrs, the two following fmctions of roots, iz,</p>
+<p>Sum, Hindu time</p>
+<p>336 do. European time</p>
+<p>{47—43 47311) during which time the Sun‘s mean motion amounts to 36’ 21',7, (i) which are to be taken into the account when we compute the Sun‘s place by means of the Ayanansa 3 which by Table XXXV =</p>
+<p>0 18</p>
+<p>XXXVI ==</p>
+<p>0 18 42 answering to 7' 4' of time = dx.</p>
+<p>Difference</p>
+<p>We have 355d : 4v 24p,04 :: 253"1 (by Prop.) : 3' 3?. Lsfor</p>
+<p>'OPERA‘HON.</p>
+<p>(g = December 15 a X0 (2534)</p>
+<p>T55</p>
+<p>’Eqnatcd Hindu time do. European time</p>
+<p>30"Qrising.<sup id="fnref:p314-1"><a class="footnote-ref" href="#fn:p314-1">36</a></sup><sup id="fnref:p314-2"><a class="footnote-ref" href="#fn:p314-2">37</a></sup><sup id="fnref:p314-3"><a class="footnote-ref" href="#fn:p314-3">38</a></sup><sup id="fnref:p314-4"><a class="footnote-ref" href="#fn:p314-4">39</a></sup><sup id="fnref:p314-5"><a class="footnote-ref" href="#fn:p314-5">40</a></sup><sup id="fnref:p314-6"><a class="footnote-ref" href="#fn:p314-6">41</a></sup><sup id="fnref:p314-7"><a class="footnote-ref" href="#fn:p314-7">42</a></sup><sup id="fnref:p314-8"><a class="footnote-ref" href="#fn:p314-8">43</a></sup><sup id="fnref:p314-9"><a class="footnote-ref" href="#fn:p314-9">44</a></sup><sup id="fnref:p314-10"><a class="footnote-ref" href="#fn:p314-10">45</a></sup><sup id="fnref:p314-11"><a class="footnote-ref" href="#fn:p314-11">46</a></sup><sup id="fnref:p314-12"><a class="footnote-ref" href="#fn:p314-12">47</a></sup><sup id="fnref:p314-13"><a class="footnote-ref" href="#fn:p314-13">48</a></sup><sup id="fnref:p314-14"><a class="footnote-ref" href="#fn:p314-14">49</a></sup></p>
+<p>269 fgfi'l‘lg'e'lé'izn: "‘ There remains now only to shew, that S and a will change Signs from the 14th December 2519 Juli-m style, which will be proved by the following results. Let the beginning of the 56221] year of the Cali yug pk. D. “259.0 a Bisscrttlc) be equated.</p>
+<p>2523</p>
+<p>5622 The formula will be '1‘: g _</p>
+<p>- dx, where D represents the number of days that:</p>
+<p>5P¢Cl311f"""')"la is M where remained from the 14th December 2519 to the end of the Hindu Solar year 5621, for which</p>
+<p>\: 4 21,04 observing that this expression in the last Example was</p>
+<p>If you aubtructthe same from a</p>
+<p>(253d):</p>
+<p>aXu (llSKl)</p>
+<p>\: 1 21,04</p>
+<p>1 0" I'M“ its value for the present case Ayanansa, lst Vaiszicha, Cali yug</p>
+<p>569?.</p>
+<p>Table XXXV, o 18 54 do. XXXVI,</p>
+<p>1 019 so dx therefore remains as before : 17’ 4".</p>
+<p>Difference 4‘2, gitudc is. 0' 15’ 54".</p>
+<p>OPERATION.</p>
+<p>Initial root, preceding Example.</p>
+<p>lst Vaist'tcha, A. C. 5621</p>
+<p>(6) 38 13 45</p>
+<p>Add for one year, Table I,</p>
+<p>(1) 15 31 15</p>
+<p>Initial root, lst Vaislicha, A. C. 5622</p>
+<p>T0) 53 45</p>
+<p>Sunday.</p>
+<p>usual manner with the Dominica! Letters DC, shewa that the initial which eXpounded in the feria Sunday, falls on the 4th of April ‘2520 Julian style. Therefore</p>
+<p>B:April</p>
+<p>4 5345</p>
+<p>-_ I 21</p>
+<p>4 53 43 39</p>
+<p>Hindu time</p>
+<p>European time</p>
+<p>4 21 29 27,6 @rising.</p>
+<p>4 15 29 27,6 p. m.</p>
+<p>4 54 12</p>
+<p>4 10 35 15,6</p>
+<p>Equated time, Meridian of Paris, T= April</p>
+<p>4 10 18 11,6 p. [11. And for the Sun's mean Longitude at the equated time by the European Tables.</p>
+<p>@‘s mean Longitude lst January A. D. 2520 o 27 14 27,4</p>
+<p>(9'! motion for 94 days (on account of Bisseatile) or 4th April by Dolalande’s Tables,</p>
+<p>2 39</p>
+<p>10 hours</p>
+<p>24 38,5</p>
+<p>18 minute!</p>
+<p>44,4</p>
+<p>11 seconds</p>
+<p>Sun's mean Longitude 0-11 the beginning of A. C. 5622 I which differs only by 0",3 from the Ayananaa due to that instant.</p>
+<p>Thus we have proved by the result of many operations, the correctness of the formula</p>
+<p>= 3 : (TnC + m a)'~l_;dx, given at page 250.</p>
+<p>analytical demonstration of the same would no doubt have been more scientific; but it was observed by a learner] Gentleman, to whose judgment this paper was submitted, that as the Kala Sanka/ills was principally intended for the instruction and use of persons little versed the higher branches of the Mathematics,</p>
+<p>Examples were the best mode of demonstration</p>
+<p>; and to his opinion we have submitted our own.</p>
+<p>There remains now to shew the application of our formula: to the resolution of questions, which depend on the Sun’s position in the Hindu S) dereal Ecliptic, at a given instant of time, which to resolve by other means would involve the computer into long and delicate calculations.</p>
+<p>Fins-r Cass. (*‘)</p>
+<p>On an old Inscription much defaced by time, there remains no other vestiges of the date of the Vestiges of the date otnnold Inscription event which it was designed to commemorate, but that of the current year 3644 of the Cali yug, expounded.</p>
+<p>with the name of the year of'aniter’s cycle corresponding thereto,</p>
+<p>Caluyucla (the Lid), viz.</p>
+<p>both answering to the 465th year Saca, or from the birth of Salivahana, and the name of the</p>
+<p>Prince N, who reigned at that time; and lastly, the Sun’s apparent Longitude in the Hindu C. 3644 under government the</p>
+<p>Sydereul Ecliptic on the day of the event, which is stated to have then been in 4° 29' 47" of the apparent Sun‘s Syria-real Lungiludc</p>
+<p>Solar Sign Vrischica m._Q.</p>
+<p>“'hat was the Hindu Solar Sydereal date answering to that "L 4' 29' 41'.</p>
+<p>position of the Sun, and also the concurrent European date 3</p>
+<p>As the Sun’s Longitude recorded on all public monuments is generally his apparent one, the first operation consists in deducing the mean from the apparent .deereal Longitude proposed, being that to which the formula: ansn'er; and this is to be elfected by means of several 0! the Tables container] in this collection, and by the following process.</p>
+<p>The Christian year is expounded in the usual manner, 3644 -- 3102 :1 542 Julian Kalendar, and as the Riga l‘lcliptic, our Longitude is to be</p>
+<p>Vrischica 111 is the Slit/of the Solar Sydereal expressed 7‘ 4‘ 29' 47".</p>
+<p>In order to deduce approximatively the Sun‘s mean from his apparent Longitude, we shall first To deduce the Sun's n-r'm</p>
+<p>I'rom zip use the latter as if it were his mean place for finding the correspondinc Anomalistic Equation, which pnrent Longitude.</p>
+<p>will be done by means of Tables XXII or XXI V, and XXV“, part 9d.</p>
+<p>As the latter Table supposes the Sun’s Apogee in ‘2‘ 17' 17’ 20”, which will be its place at the end 0! the 4910th year of the Cali yng, and as we want it for the 3643‘, we. are to correct the</p>
+<p>Apogee for 1‘297 years, for which (its motion beng 1’ in 5l7 years), say 517’ : 60' :: 1297’ : 2'</p>
+<p>30’ the Equation sought : which being additive in the lst and 3d Quadrants, and subtractive in the 2d and 4th Quadrants of Anomaly (agreeably to the construction of'l‘able XXV“), is in llle<sup id="fnref:p316-1"><a class="footnote-ref" href="#fn:p316-1">50</a></sup></p>
+<p>(271) Now the Sign Vrischica 111 answers to the Solar month Margasiras (Tamul</p>
+<p>Cartiga), on the first day of which the Sun's distance from his Perigee is“ (Table XXV", part 2)</p>
+<p>Subtract correction</p>
+<p>TITIIJ—</p>
+<p>Distance from do.</p>
+<p>lst Margnsiras But as by the Inscription the Sun was advanced 4' 29' 47’I in the Sign Vrischica m, and because</p>
+<p>The</p>
+<p>Argument the Sun‘s Anomaly, he is advancing towards his Perigee, that Arc is to be subtracted from the above</p>
+<p>Sun‘s distance from Pcrigee, culled Manda Kendra which is the Argument of his Equation ; therefore, with</p>
+<p>1‘ 12' 45' 3' referring to either Tables XXII or XXIV, we find the same to be</p>
+<p>1' 29' 20"; and because in Table XXVII, the Negative Sign (_)</p>
+<p>is affixed to the month Murgau'ra: when the apparent Longitude is sought, it is to be added in the contrlry case.</p>
+<p>lIence</p>
+<p>Sun‘s mt'an Syrlrrral</p>
+<p>Lotgitudc 711. 5" 59'</p>
+<p>Proposed apparent Longitude</p>
+<p>Ituvi l‘hala</p>
+<p>@‘s approximate mean place With which in such matters, one might very well be contented: but if more accuracy were required, as this mean Longitude would give an apparent one</p>
+<p>2' 34' too great; on a second trial, which need not be exhibited, the exact mean Longitude sought would be found to be 7‘ 5' In order to simplify what remains to be shown in this Example, I shall suppose that the mean</p>
+<p>Sun's mean Sydertal assumed</p>
+<p>Longitude Longitude deduced from the apparent one was in round numbers 7‘ 6', which is of no conse</p>
+<p>Ti. 6“. quencc, since the ditl‘erence in the Sun's motion falls considerably below an entire day, If we compute the Ayanansa due to the commencement of the 36-l4th year of the Cali jug,</p>
+<p>Ayananra +38' 42' either by the rule exhibited at page 84, or by Table XXXV, it will be found</p>
+<p>Hindu mean</p>
+<p>Sun's</p>
+<p>Longitud.</p>
+<p>Tl‘flpical</p>
+<p>6’5 Madhyama Graha, as above</p>
+<p>7s. 6' 33’ 42".</p>
+<p>Marlhyama Ravi Suyana</p>
+<p>38 42 or mean Hindu Tropical Longitude, deduced from Proposition, the error of which we are to calculate before we can determine the European date of the recorded event.</p>
+<p>For the time of commencement of the 3644th year of the Cali yug.</p>
+<p>The beginningot'lhc</p>
+<p>Solar year</p>
+<p>Iiinrin expounded intri its</p>
+<p>By Table VII, Epoch A. D. 500 ciirrespl-rzdingliuru.</p>
+<p>Table I, for 40 years pcau date.</p>
+<p>13—32</p>
+<p>Initial root sought</p>
+<p>Soota. dina H'cclnesday.</p>
+<p>272</p>
+<p>For expounding this feria, if we proceed as indicated at page 23 and the following, and by help of Tables V and Vi, we shall find that the Dominical Letter for A. D. 51211 E, and by the limits llllh March A.</p>
+<p>given in Table V, part lst, that the Wednesday under consideration falls on the 19th March: with 542.</p>
+<p>this we have the necessary data for correcting the Sun’s Hindu Longitude.</p>
+<p>Oeeua'non. Bapnundinglhetime</p>
+<p>1700 of beginning of the m = 58.</p>
+<p>ma = 48 15'</p>
+<p>nC :11.</p>
+<p>SnC =11! 20; 40v 441'. year for finding the</p>
+<p>51‘2 error of the Hindu</p>
+<p>A = 7" 121', and SnC-l-A-l-ma == 1d 255 3' lOP.</p>
+<p>Fljéti Longitude.</p>
+<p>Formula T = B+1‘+(SnC+A+ma) _- dx (Prop. 11.)</p>
+<p>Ayanansa and Longit'ude.</p>
+<p>@:March 19</p>
+<p>13 32 30</p>
+<p>'1 aay+snc+s+mt =</p>
+<p>Table xxxv, 33 42</p>
+<p>225</p>
+<p>310 do. XXXVI, as 42,8</p>
+<p>'21 3&amp;35 4o in Hindu time</p>
+<p>Dill'erence __ answering to 20' of time = dx.</p>
+<p>16 from Q rising in European time</p>
+<p>15 26</p>
+<p>9 25—17; p. m.</p>
+<p>4 32</p>
+<p>Equatad time, Meridian of Paris, T: March Q1</p>
+<p>4 31 44 p. m.</p>
+<p>“'hen the Sun's mean Longitude by the European Tables will be found as follows</p>
+<p>@‘s mean Longitude 31st December 541</p>
+<p>9 ll 36 26,2</p>
+<p>Q’s motion for 80 days, by Table LII, or Delalande’s,</p>
+<p>21st March</p>
+<p>2 18 51</p>
+<p>4 hours</p>
+<p>9 51,4</p>
+<p>31minutes</p>
+<p>1 16,4</p>
+<p>44 seconds differing only from the Ayanansa above found by 0‘,2.</p>
+<p>6': mean Longitude sought</p>
+<p>0 38</p>
+<p>Now by the Hindu Kalendar, the Sun</p>
+<p>March</p>
+<p>19 13 32 30fon</p>
+<p>1 G rm 3 is supposed to have entered ‘Y‘ on the 18th<sup id="fnref:p318-1"><a class="footnote-ref" href="#fn:p318-1">51</a></sup><sup id="fnref:p318-2"><a class="footnote-ref" href="#fn:p318-2">52</a></sup><sup id="fnref:p318-3"><a class="footnote-ref" href="#fn:p318-3">53</a></sup><sup id="fnref:p318-4"><a class="footnote-ref" href="#fn:p318-4">54</a></sup><sup id="fnref:p318-5"><a class="footnote-ref" href="#fn:p318-5">55</a></sup><sup id="fnref:p318-6"><a class="footnote-ref" href="#fn:p318-6">56</a></sup><sup id="fnref:p318-7"><a class="footnote-ref" href="#fn:p318-7">57</a></sup><sup id="fnref:p318-8"><a class="footnote-ref" href="#fn:p318-8">58</a></sup><sup id="fnref:p318-9"><a class="footnote-ref" href="#fn:p318-9">59</a></sup><sup id="fnref:p318-10"><a class="footnote-ref" href="#fn:p318-10">60</a></sup><sup id="fnref:p318-11"><a class="footnote-ref" href="#fn:p318-11">61</a></sup><sup id="fnref:p318-12"><a class="footnote-ref" href="#fn:p318-12">62</a></sup></p>
+<p>273 the Hindu Tables make his Tropical Longitude too great, as well as the Ayanansa, at the begin; Ding of the your.</p>
+<p>Corrected Tropical From this it results that if from the llmdu Tropical Longitude</p>
+<p>Lr-ngitude 1i. 4‘ 15‘ found at page 271</p>
+<p>6 38 49,0</p>
+<p>We subtract the error</p>
+<p>2 ‘22 57,5</p>
+<p>We here the corrected Longitude</p>
+<p>1:3 44,5</p>
+<p>Espound by the Tables the time due thereto, viz. 3lst</p>
+<p>December 511</p>
+<p>9 ll 36 26,2</p>
+<p>9 21 45</p>
+<p>5,7 October 23d.</p>
+<p>54 12,6</p>
+<p>29. hours.</p>
+<p>4 15 44,5 we have for the true date the 23d October 22' 0' 0'. N, B.._Ve would have obtained the same result ifafter having expounded the Hindu Tropical</p>
+<p>True European date Longitude by the Tables, which would have given October</p>
+<p>0' 56'</p>
+<p>gdtliiiiirlr'hétilfsgtitm</p>
+<p>We had subtracted therefrom the error in time</p>
+<p>TN" um“</p>
+<p>For there remains the same time as before found, October 23 Now this time referred to the Meridian of Laura, and to that of Sun rising, expressed in Hindu guddias, &amp;c. is</p>
+<p>October 23 22"</p>
+<p>0‘ p. as. Paris.</p>
+<p>4 54</p>
+<p>European time</p>
+<p>8 54</p>
+<p>1‘2 fromQrising;</p>
+<p>True date expressed in Indian guddias, &amp;c. October 24 22 15</p>
+<p>30 at Lanca</p>
+<p>For the Hindu Solar monthly date. Lastly, as the lst Vaisz'scha A. Cali. 3644, fellon the 19th March 542 (page 272) we have from to, "I, mm,“ Sam, mommy an"</p>
+<p>219 days. that date to the 24th October But by the subsidiary Table LII, part 2, from the lst Vaisz'scha to the last day in Clrtic. there are</p>
+<p>4th Margaslras cus</p>
+<p>There remains in the following month svhich are the number ofdays expired in Mrirgasiras.</p>
+<p>The current llindu Solar date is therefore Mirgasiras 4th, at Q2‘ 15' 30’ after Sunrise at Lanca. t") restore lost</p>
+<p>If it so happens that the numeral of the year of the Cali yug 3614, be also obliterated, so that Epoch.</p>
+<p>there only remains the name of Jupiter‘s year, Culnyucla the 52d of tile Cycle of 60 years, we The name ofthe year Jupiter's Cycle are to enquire how the Epoch may be restored, and for this we are to attend to the following being given, how to expound the nume considerations. ral the corn-5 pnnding one of the</p>
+<p>The first point to be ascertained is in what part of India the inscription was found; for if in Cali yug.</p>
+<p>Bengal, the Chacra year will have been computed by the rule of the Surriah Siddhanta, modified In Bengal they fol low the Sastra by the Tiltn; and if in the Peninsula, by that of the Tellingas.</p>
+<p>In the present case we shall count ; in the Penin sula, that the suppose that the inscription was found in Bengal. Tellingas.</p>
+<p>“’e are now to observe that as there is a year of the same'name in every Cycle of 60 years| The reign the Prince “hose name the problem cannot be resolved unless some new data be furnished; but we may find a sutiicient recorded on any documentufl'nrds da one in the name of the Prince or ruler who governed at the time of the recorded event, which is ta fur the same when known in history, always inserted in the inscription, grant, perwana, kc. that is to be expounded; provided such I.</p>
+<p>Prince or chief be known to Indian history.</p>
+<p>The time of his Lirth, of his ascending the throne, and of his death, or the end of his reign, are the limits to be most depended upon.</p>
+<p>In default of these, the Epoch of some memorable event which may have occurred during his reign, or that of Or that of any of his known coteinpo.</p>
+<p>any of his known cotemporaries, or even the time about which he flourished, may be considered ntriea.</p>
+<p>as data, more or less to be depended upon, according to their degree of precision. When the duration</p>
+<p>For although it be notimpossible that the same individual should have possessed authority during of any reign exceeds 60)tars,the question sixty years of his life (in which case the question would be subject to two answers), yet as the is subject to two an an en.</p>
+<p>contrary case is the most probable, there can be, in most cases, no very great fear of error when supposing tiny common reign to have lasted less than that number of years.</p>
+<p>obtained; which if it be correct should give the Hindu Tropical mean Longitude deduced from the apparent one found on the Inscription, viz, 'ls. 6° 38' 42', (page 271).</p>
+<p>l + SnC + A + ma —dx. (Prop. II.)</p>
+<p>Formula T=5</p>
+<p>F. B.—A.s the value of the terms has been computed at page 251, the same quantities are to be used,</p>
+<p>October 24</p>
+<p>‘2'! IS 39</p>
+<p>225 am</p>
+<p>1dny+snc+A+ man</p>
+<p>For Sun‘s Longitude.</p>
+<p>is 49</p>
+<p>‘36 4?</p>
+<p>Slst December 54] - 9 ll 36 26,2</p>
+<p>October ‘ZGth</p>
+<p>9 24 42 30,7</p>
+<p>26 IS 55 28</p>
+<p>1942.8<sup id="fnref:p320-1"><a class="footnote-ref" href="#fn:p320-1">63</a></sup><sup id="fnref:p320-2"><a class="footnote-ref" href="#fn:p320-2">64</a></sup><sup id="fnref:p320-3"><a class="footnote-ref" href="#fn:p320-3">65</a></sup><sup id="fnref:p320-4"><a class="footnote-ref" href="#fn:p320-4">66</a></sup></p>
+<p>275</p>
+<p>Exutru Let it be supposed that N, the Prince whose name appears on the face of the inscription,</p>
+<p>Example according in tllr‘ account of the known in history; and that he reigned in Bengal between the years of the Cali yng 3601 and</p>
+<p>Siatl‘nb. 3651 : the first step to be taken is, to expound the year of the Chacra which corresponds to the first of these two Epochs ; and this will be efl'ected by means of the rule given in the Postscript to the third Memoir, and Table XVI". By the said 'l‘able it appears, that the last espunged year of the Chacra. before the year 3601 of the Cali yug, fell in the 358lst year of the same; answering to A. D. 480 but 3601 current, or 3600 complete, answers to A. D. 499 difference therefore we shall have 28 to add at the end of the rule. (*)</p>
+<p>To proceed, emscoom</p>
+<p>3600</p>
+<p>160 ems-sumo</p>
+<p>9 You, therefore Yuva, the 9th of the Chacra, answers to the 36015t year of the Cali yug current; but from Yura 9th to Calayucta the 52d, there are 43 years; hence 3601 + 43 : 3644, the same year as that originally found on the inscription.</p>
+<p>Exusrn II. Let us suppose that s persona was granted by Sevajoe, the chief and founder of the Marrahta</p>
+<p>Example according to the Tellinga ac power, which was dated, among other designations no longer legible, Vicari, the 33d year of the</p>
+<p>Count. Chacra. As Serajee reigned in the Peninsula of india, the proposed Chacra year was no doubt computed according to the Tellinga account; and to expound it we are to refer to the appropriate rule, disclosed in the third Memoir, and adrerted to at page 148 of this work; the process of which is still more simple than the former. Now as we know that Sevnjec died in the 4782d year of the Cali yug (4781 complete), answer. ing to A. D, 1680, find the Chacra year corresponding thereto.</p>
+<p>oomsmo</p>
+<p>581<sup id="fnref:p321-1"><a class="footnote-ref" href="#fn:p321-1">67</a></sup></p>
+<p>(276)</p>
+<p>But</p>
+<p>Vicari is the 33d of the Chacra, and as the Epoch which We have expounded is that of it is manifest that the year sought is that which preceded Rumlru, the 54th;</p>
+<p>Serajee's death, hence 5 t —- 33 : ‘11 years to be subtracted from 4782: we have therefore A. Cal. 4701, answer ing to A. D. 16.59, for the Epoch which corresponds to the proposed Vicurs', and which needs no further demonstration.</p>
+<p>The Epoch being thus recovered, the Ayanansa maybe computed, and the process for expound in; any particular date of the same, (as shown in the first part of this article) will apply. The</p>
+<p>Ayn nnnsa.</p>
+<p>it sometimes happens (though not in inscriptions, perwanas,</p>
+<p>Lastly, nor grants;</p>
+<p>but in urzerring for d;.t.s lust l'e‘Cut‘Ql'lllg</p>
+<p>Astronomical documents) that the Ayanansa remains among the Elements which have been pre. lipoch.</p>
+<p>This case admits of a ready and unerrin;</p>
+<p>served, although the numeral of the year has been lost.</p>
+<p>solution, by means of Table KXXV, which in all cases will restore the Epoch, as must be well known to the reader.</p>
+<p>Sscoxn Case. The date of an an</p>
+<p>The most ancient Eclipse which has been transmitted to us by the Babylonians, occurred on cient Solar Eclipse "pounded into “in the 19th March A. A. Christum 720; at 6" 45’ p. m. Meridian of Paris.—-Wanted the concurring du Sula: time,</p>
+<p>Hindu Epoch of the same Eclipse under the Meridian 01' Lance; together with the error of the</p>
+<p>Hindu Solar Tables at that time.</p>
+<p>Cannon.</p>
+<p>The year 720 before Christ isa Bissextile one; therefore for finding its Dominical Letters, A. A. C. 720.6h 45' m. Meridian of we are to use the first part of Table VI. Paris.</p>
+<p>And because the proposed year ascends before the birth of Christ, for finding the corn.</p>
+<p>mcncement of the corresponding Solar Sydereal year, we are to use the third part of Table V.</p>
+<p>The notation of the year of the Cali yug will be 3102 — 720-: 2382 ; and as it preceded 1. Cali yns 2382 current, the institution of the eras Vicramaditya, and Salivahana, it cannot be upressed in the same.</p>
+<p>By Table V, part 3, as the 2302d and 240% years of the Cali yug began on the 7th</p>
+<p>March, there can be no doubt but that the proposed year commenced very near to the same date in its own month of March.</p>
+<p>Question.</p>
+<p>For the commencement of the 238% year of the Cali yug, answering to A. A. C. 720. For the time of be gimmz; of the Hindu Solar year.</p>
+<p>By Table Vlll, part ‘ld, initial Root, A. 700 B. C.</p>
+<p>For 20 years, by Table l, subtract</p>
+<p>Initial Root of A. Cali ya; @332</p>
+<p>Soota dina, Vednesday.</p>
+<p>To expound this feria into its European date, we find by Table V, part 3, that the Secular</p>
+<p>Christian year before Christ 700, began on a Thursday ,- and by Table VI, part 1st (the year being</p>
+<p>(277) a Bissextile one) that 4 days are to be subtracted from the said Thursday in order to obtain the feria on which that year began, which falls therefore on a. Sunday: hence the Dominical Letters sought are AG Now, as the date fallsin March, with G as the Dominica] Letter, refer to the Kalendar about the</p>
+<p>7th March A. A. C. 7th of that'month, and you will find that Wednesday (the Santa dina) falls on the 7th of March.</p>
+<p>7‘20. But the proposed date is the 19th, therefore adding 12 days to the 1st Vaisiicha, we have the 13th of that month current (the 12th complete) for the date of the Eclipse, and to have its precise time at Lanca according to Hindu reckoning, say,</p>
+<p>Time from noon at Paris</p>
+<p>0 p. in;</p>
+<p>To count the time from Sun rising, add</p>
+<p>And to refer to the Meridian 01' Lance.</p>
+<p>Time of Eclipse counted from Sun rise, European hours, &amp;c.&gt; l_7</p>
+<p>The same converted into Hindu guddias, viguddias, Sac;</p>
+<p>12" after a rising. 1Nswnn.--The Hindu Solar date of the Eclipse which occurred on Monday the 19th March</p>
+<p>Hindu</p>
+<p>Solar time A. A. C. 720, at 6‘ 48’ p. m. at Paris, would have been expected at Lancl. on Monday the 13th of Eclipse at Lane-'1. Vaiszicha ot' the 23821! year of the Caii yug, at 41' 15' 30" after Sun rise. Let us now consider what would be the error in the Sun's mean Longitude at that time, accord,</p>
+<p>For tire“ error ofthe ing to the Hindu Tables.</p>
+<p>Hindu Sulnr Tobin.</p>
+<p>We have soon that the month Vaishcha and year 2382 of the Cali yug began on Wednes; day, at 46‘ 15' 0‘, after Sun rise at Laue-a, when the Sun’s Sydercai Longitude was supposed to be : 0. Now if we compute the Ayanansa for the beginning of the said year, it will he found</p>
+<p>Ayannnsa -— )8' I”?</p>
+<p>6" mean</p>
+<p>Tropical</p>
+<p>Imagitude let</p>
+<p>The Sun’s Tropical Longitude therefore was point in the Syde.</p>
+<p>real Zodiac “5. ll'</p>
+<p>42' 54" Hindu ac count.</p>
+<p>@‘s mean Tropical Longitude, lst Vairhcha 2382 which day as we have seen, fell on the 7th March A. A. C. 720.</p>
+<p>.The Hindu Solar date of the Eclipse being the 13th Vaisz'ichu. (12th complete), the Sun's</p>
+<p>Time wanting mean motion must be added to the above Longitude for that number of days.</p>
+<p>complete the</p>
+<p>12th</p>
+<p>Sydcrcal day.</p>
+<p>But the Sydereal month began at</p>
+<p>20 surm- 6 use“</p>
+<p>And the time of Eclipse was</p>
+<p>Difference which were wanting of the 12th Sydercal day complete, when the Eclipse was to occur;'and</p>
+<p>Tropical Sun’s Lon during that time the Sun's mean motion was 1' 57',8 which quantity is therefore to be subtracted.</p>
+<p>gitude at the time of</p>
+<p>Eclipse 3C1 onlng to Hence, the Hindu Kaiendal'</p>
+<p>Us. 23' 30’ 37'.</p>
+<p>278</p>
+<p>G’s mean Longitude, lat Vlisa'xcha</p>
+<p>His motion for 12 dly:</p>
+<p>Dcduct the same for the incomplete day</p>
+<p>Ravi Suyana, or Sun's Tropical Longitude "needing to the Knlendar, but which is inconsistent with the existence of the Eclipse.</p>
+<p>In order to find the error of the Hindu Tables, let the time for which it was predicted III. according to the Solar Knlendar, be equated by means of the formula given at page 253, Propo sition IL</p>
+<p>T:B+1+SnC+A +ma+dx.</p>
+<p>Orson-10s.</p>
+<p>Marv 28' 1'.</p>
+<p>snc : 2* 50* 1' so'.</p>
+<p>“0:24. A. A. C.</p>
+<p>720</p>
+<p>In 20.</p>
+<p>A I 7' 12'. Epoch</p>
+<p>1700</p>
+<p>(24) 20</p>
+<p>SI‘C</p>
+<p>Ayanansa. Table XXXV, 18° 17‘<sup id="fnref:p324-1"><a class="footnote-ref" href="#fn:p324-1">68</a></sup><sup id="fnref:p324-2"><a class="footnote-ref" href="#fn:p324-2">69</a></sup><sup id="fnref:p324-3"><a class="footnote-ref" href="#fn:p324-3">70</a></sup><sup id="fnref:p324-4"><a class="footnote-ref" href="#fn:p324-4">71</a></sup><sup id="fnref:p324-5"><a class="footnote-ref" href="#fn:p324-5">72</a></sup><sup id="fnref:p324-6"><a class="footnote-ref" href="#fn:p324-6">73</a></sup><sup id="fnref:p324-7"><a class="footnote-ref" href="#fn:p324-7">74</a></sup><sup id="fnref:p324-8"><a class="footnote-ref" href="#fn:p324-8">75</a></sup><sup id="fnref:p324-9"><a class="footnote-ref" href="#fn:p324-9">76</a></sup></p>
+<p>(279)</p>
+<p>'9‘; mean Longitude, lst January A. A. C. 720</p>
+<p>25,0</p>
+<p>(D‘s mean motion for 82 days, Table Lll; or 23d March</p>
+<p>Do. for 6 hours, 1’ 23' do. part 2,</p>
+<p>50,5</p>
+<p>Q’s mean Longitude sought</p>
+<p>38,6 which differs only from that t'ound by means of the Ayanuuil, Article II, by 1“,6.</p>
+<p>mm" on“ mm“</p>
+<p>Now since the -Hiudu Kalen-</p>
+<p>501'" gable! in time</p>
+<p>15 30 [mm 9 "5105-</p>
+<p>“pm, 3.54,3b-,4_</p>
+<p>Lance, March it:</p>
+<p>3d. 23 dar supposed that the Sun I Troprca</p>
+<p>. l3‘ 23", in Longitudeou Monday, March the 19th,</p>
+<p>‘29 15 30 p. m.</p>
+<p>Ilindu time at 11' 42’ 12' p. m. at Lancl.(1¢_l ), was</p>
+<p>1 33 P- m</p>
+<p>Paris Mard' 23 11‘ 23' 30' 38" whereas it onl reached</p>
+<p>4 54 12</p>
+<p>Difference of Ltiugitude that position on the ot' the same</p>
+<p>23:1</p>
+<p>'LHHCI. 23 10</p>
+<p>19 11 ‘8 1'2 -month at 10" 55' 35' (23 ), it followe</p>
+<p>Error in time</p>
+<p>3" 23" 13' 923” that the. ‘Kaleudar won</p>
+<p>3‘ 23"13' 23"</p>
+<p>3° 54' 38',4 in degrees slow, (3' 58‘ 3' 27' Hindu time), during which time the Sun would mom through 3' 54' 38",4, which the quantity by which the shows Hindu Tropical</p>
+<p>Longitude of the Sun (or the Supplement of the Arc of Ayanansi to 12‘ at the beginning ofthe year) was too great,- and consequently the Ayunansa too little.</p>
+<p>Hence from the Longitude found at Article Ii, page 278</p>
+<p>11 23 30 3S</p>
+<p>'subtract error of Hindu Tables</p>
+<p>13 54 33,4</p>
+<p>G'smn-"M mean</p>
+<p>Q‘s correct mean Tropical Longitude</p>
+<p>11 19 35</p>
+<p>'lropicnl inn'giludc</p>
+<p>At the time of Eclipse</p>
+<p>5 19 35 50.13</p>
+<p>5‘.19“3"59</p>
+<p>To Verify which 1' 1"Compute the Sun’s apparent Longitude answering to that above found,</p>
+<p>Q’s mean Longitude</p>
+<p>59,6</p>
+<p>Equation of the center</p>
+<p>57,6</p>
+<p>Nutrition</p>
+<p>11‘s Equation, lst part do. 2d part -. 2,1</p>
+<p>9’: Equation</p>
+<p>Subtract Nutution and 2d part fl’s Equation sum</p>
+<p>Q’s apparent Longitude at time of Eclipse</p>
+<p>59,5 yfhe same computed by Dominique Cassiui</p>
+<p>Longitude lagaftg:</p>
+<p>‘Difibrcnce time of Eclipse.</p>
+<p>(280)</p>
+<p>No apologyI conceive, need be ofl‘ered for this difference of 8'4in the Sun's apparent Longitude!</p>
+<p>at the time of the Eclipse, considering that of the processes through which they have been res.</p>
+<p>pectirely elicited, and the remoteness of the Epoch. "ow to express the</p>
+<p>To find the Sun’s position in the Hindu Sydereal Ecliptic, and his distance from the Equinoc. Sun‘s Sydcrcal Lontial point at the time of the Lclrpse consistently with the Hindu Solar Tables. 'tudc according to lindu account.</p>
+<p>brnce according to the Indian computation by means of the Aysnanss, the Sun's mean</p>
+<p>Longitude on the 13th Vaisz'tchn, at 11‘ 4‘1' 12' p. in. (Art. IV), was supposed to he</p>
+<p>11 23 so 31</p>
+<p>(Art. II)</p>
+<p>His distance to the Vernal Equinox was</p>
+<p>6 29 2.1</p>
+<p>Madhyamr; Sun's Graha ll' 47'</p>
+<p>Ill”,</p>
+<p>And as the Ayanansa for the beginning of that year was (Art. II)</p>
+<p>18 17 Ravi Saynna 6° 29' 23' uncorrected.</p>
+<p>Ilis supposed place in the Syderesl Ecliptic should have been : ll 47 44 which will be better understood by referring to the Type.</p>
+<p>Equinox.</p>
+<p>6' 29' 23'</p>
+<p>Matlhynma Gralia.</p>
+<p>' Ravi Sayana.</p>
+<p>18' 17' 4'</p>
+<p>Ayanansl.</p>
+<p>Cosccusron.</p>
+<p>VII. It follows from this research, that if the Sun's mean Longitude had been rightly expressed in the Hindu Tables (even if no other cause had interfered, such as that of the time occurring during the night) the Eclipse could not have occurred at the predicted time; because that one should hare been possible on the 13th of Vaisa'scha, the Sun’s Longitude should have been 11' 19'</p>
+<p>36' on that day at 44' 15' 30' after Sun rise at Lanca, as we have seen at Article V.</p>
+<p>But the feria or weekly day on which the European Catalogue states the Eclipse to have occurred, cannot be changed in consequence of any hypothesis in the error of the Hindu Kalendar, and since</p>
+<p>Monday the l9th March, is that indicated by the former, Monday the 13th Vaisicha (Tamul</p>
+<p>Chaitram) has been well expounded; from which the Hindu Egd‘fgztigr Edit:- it follows, that the error lies in</p>
+<p>Solar Tables, and not in the Kslendsr.</p>
+<p>If therefore the Sun’s Sydereol Longitude be proposed, and the Hindu Solar time be known, and</p>
+<p>Christian corresponding Epoch to be deduced therefrom (which can only be if the done by referring the Sun’s place in the Sydereal to the European Tropical Ecliptic) the proposed</p>
+<p>Sydereal Longitude must first be corrected.</p>
+<p>(25.1)</p>
+<p>One where the Sun’s apparent Longitude is found recorded on an Inscription; For instance, let it be supposed that the Sun’s apparent Longitude in the Sydereal Ecliptic 13‘ 30’ 41' was found recorded on an inscription, with the year 2382 of the Caliyug, which</p>
+<p>The converse of the preceding</p>
+<p>PI'UPOQ uuun. reduced to his mean place would be 11' 47' 41' (Article VI), if we compute the Ayanansa for the it will be _ 18‘ 17' 4' (Article III§, and if we equate the time of beginning of the said year, beginning of that year, we shall find the error of the Hindu Tables to be 3' 54’ 38',4 (Article IV), therefore</p>
+<p>From the Sun‘s mean Longitude</p>
+<p>11 47 41</p>
+<p>3 54 38</p>
+<p>Subtract error</p>
+<p>Corrected Madhyama Graha</p>
+<p>7 53</p>
+<p>Vhich subtract from Ayanansa l8 l7</p>
+<p>Ravi Sayena or distance to Equinox</p>
+<p>10 24</p>
+<p>12‘ 0</p>
+<p>Sun’s Tropical mean Longitude corrected fill 19 35 59 Aud ifwe convert the same into time by reversing the process for using the Tables, it will be</p>
+<p>Sun’s mean Longitude lst January A; A. C. 720</p>
+<p>2 26 25</p>
+<p>70 days</p>
+<p>8 59 43,1</p>
+<p>7 53</p>
+<p>8 do.</p>
+<p>0 hours</p>
+<p>14 47,1}</p>
+<p>40 minutes</p>
+<p>1-38,6-1</p>
+<p>19,4</p>
+<p>'I'ime expounded 19th March at 6‘ 48' p. m.</p>
+<p>It 1) 36 which is the same as war originally proposed, within a trifling fraction of time, the latter Longitude being 1' greater.</p>
+<p>POSTSCRIP'I‘. I intended to have confined this paper to the preceding pages: but having communicated to a learned friend the following computations of the error of the Hindu Solar Tables, as derived from the Solar Kalendar at the end of each Quadrant of the Ayanansa, when taken in its fictitious form (such as it now obtains among Native Astronomers), he was of opinion that these should not be withheld, because if any modern Jyaulish Saslru'should ever be qualified to read this work, he would find therein a clear proof of the absurdity of the system to which they are all so generally attached. (*)</p>
+<p>calculations of the place of the first point in the Hindu Sydereal I shall therefore give the Ecliptic, in the Tropical one at the end of each Padah of the Ayanansa, using the formulae, an account of which was given in the body of this Appendix; and deduce the error of the place assigned to the Sun when in the said points by the Hindu Solar Sydereal Kalendar, in the manner that was adopted in the preceding Examples.</p>
+<p>(') See the Diagram at the top of page 247.</p>
+<p>(282)</p>
+<p>CA5! 1. To find the Tropical Longitude of the first point in the Hindu Sydereal Ecliptic at the end of the first Podah of the Ayanansa, which fallout the expiration of the 1800th year of the Cali yug, answering to A. A. C. 1301. The formula. for this case will be day</p>
+<p>T : 5+ 1+ (SnC+ A+m a) +dx (Prop. Ii.)</p>
+<p>1301 where nC : 30.</p>
+<p>S : 7‘ 20' 4'.</p>
+<p>1700 ma :: 4' 24',0-i.</p>
+<p>(30)01</p>
+<p>SnC+A+ma : 3‘ 40' 13' 36'.</p>
+<p>'Tropical Longitude of T;</p>
+<p>Aynnanll. Table XXXV, do. XXXVI,</p>
+<p>27,5 answering to 15’ 12" of time :.dx. And if we expound the time of commencement of the 1801“ year of the Culi yug by the rules which were given in the'liey to the Madhyama Saura mana, it will be found to fall on March the 3d, at 28' 38' 45“ after Sun rise, under the Meridian of Lane: :15.</p>
+<p>Oren-non.</p>
+<p>from Q rise.</p>
+<p>(3 =March 3 28 38 45</p>
+<p>19+SnC-l-A—l-ma:</p>
+<p>4 40</p>
+<p>1-8 36</p>
+<p>Sum in Hindu guddial, &amp;c.</p>
+<p>8 5": 21</p>
+<p>-do. in European hours, &amp;c.</p>
+<p>.5; 56,4</p>
+<p>7 21 32 56,4</p>
+<p>4 54 12</p>
+<p>7 16 38 44,4</p>
+<p>+ 15 12</p>
+<p>Time equated, Meridian of Paris, T = March 7 16 53 56,4</p>
+<p>For the Sun’s mean Longitude by the European Tables, at the equated instant of time; By Table LII, Q's mean Longitude 3lst December A. A. C.~-1302 -</p>
+<p>27 15 12,2 (D's mean motion for 66 days, or March 7th do. for 16 hours</p>
+<p>39 25,5</p>
+<p>50 minutes</p>
+<p>50 seconds</p>
+<p>6’5 mean Longitude at Equath time</p>
+<p>2 59 59,.</p>
+<p>European Ayannnsa</p>
+<p>0 27 diiTering only 0",l from the Hindu Ayananst.</p>
+<p>(288)</p>
+<p>For the error of the Hindu Solar Tables. By the Hindu Knlcndlr the Sun apposed to ha" emercd the 8'3“</p>
+<p>March 3 28 38 45 from® rising on the 3d March A. A. C. 1301, at 5"</p>
+<p>Remlind" in Hindu</p>
+<p>3__13 38 45 p. ll.</p>
+<p>guddias, &amp;c. 27’ 30” p. m. ()9 ), at Lance; and the do. in European hours</p>
+<p>3 5‘ 27' 30’ Sun’s Longitude on the 7th of the some month was</p>
+<p>11‘ 2' 50' 59",9 at 21" 48’</p>
+<p>Paris, Numb: 12 8' p. In. also at Lnnca.</p>
+<p>The error of</p>
+<p>E 48 the Hindu Tables was therefore 4' 36'</p>
+<p>Lanna,</p>
+<p>8 p. m. 49",6 in plus, which is to be subtracted</p>
+<p>27 30</p>
+<p>Errorin time</p>
+<p>4 16 920 38 from the Sun's mean Hindu Longitude do. in depots in order to have the true one at the time referred to.</p>
+<p>CASE -2. The same for'the commencement of‘ the 3601st your of'the Cali yug, answering to A. D. 499, gxgdlozinthe second when the Aynnausa completed its second Padah.</p>
+<p>The formula being the same as in the pre CQding case.</p>
+<p>1700 ma = 4' 24',04.</p>
+<p>nC = 12.</p>
+<p>SnC+A+ma = 1" 28‘ 12' 24’.</p>
+<p>499</p>
+<p>(moi</p>
+<p>Aynnnnsa-and Longitude by both Table: = 0; therefore dx = 0. And expounding the time of commencement of the IlinduSolnr year as usual, we have</p>
+<p>(3: March 19</p>
+<p>8 45 lday+SnC+A+mn ==</p>
+<p>2 ‘28 12 “24</p>
+<p>Sum, Hindu time</p>
+<p>21 34 21</p>
+<p>31 13 44 21:,6</p>
+<p>744 28</p>
+<p>45412</p>
+<p>Equated time at Paris, T = March</p>
+<p>2 50 I5</p>
+<p>For the Sun’s mean Longitude by the European Tables.</p>
+<p>Table LII, Q’s mean Longitude Elst December A. D. 498</p>
+<p>9 11</p>
+<p>1 54,9</p>
+<p>Q’s motion for 80 days or 21st March</p>
+<p>2 18 51</p>
+<p>4 55,7 do. for</p>
+<p>2 hours</p>
+<p>50 minutes</p>
+<p>10 seconds</p>
+<p>(5’5 mean Longitude at Equated time :2 differing only 0',8 from the Hindu Ayanansa._</p>
+<p>(281)</p>
+<p>For the error of the Hindu Solar Tablel. By the Hindu Kalendar the Sun in</p>
+<p>8 45 from Q rising. supposed to have entered the Sign 'Y‘ on</p>
+<p>March 19 the 18th March A. D. 499, at 20‘ 27'</p>
+<p>845</p>
+<p>18 5| 30' p. In. at Lanca (lrf ), and the Sun's</p>
+<p>March 18 20' w 30' p.111. Tropical Longitude was 0' 0' 0’</p>
+<p>Oll on</p>
+<p>March 21</p>
+<p>2 50 15 the let March at '7'I 44’ 97' p. In. also</p>
+<p>4 54 12 at bnca, by the</p>
+<p>European Tables.</p>
+<p>7 44 27 p. u.</p>
+<p>18 20 27 so The error of the Hindu Tables was</p>
+<p>Error in Hindu time</p>
+<p>2‘ 1 Ih 16’ 57' therefore 2' 26' 4',8 in plus, a: in the</p>
+<p>2' 26’ 4",8 do. in degrees foregoing use, and is therefore sub. tractire of his Hindu Longitude It the time referred to.</p>
+<p>CA5! 3. The same for the Commencement of the Hindu Solar year 5401 of the Cali yug, answering to End of the third Quadrant. A. D. 2‘299, when the Ayanansa will complete its third Quadrant. In this case the formula become!</p>
+<p>T: g-l-l-(SnC + 3+ ma)—-dx.</p>
+<p>mo. — 99X 1' 24P,04 : 78 15' 40!.</p>
+<p>no == 4.</p>
+<p>2199</p>
+<p>1n =99.</p>
+<p>1800</p>
+<p>SnC-l-B-l-mn n 43: 48' 48?.</p>
+<p>B =- 7: 12' 52:.</p>
+<p>(4)99 Ayenansa and Longitude. Table XXXV, do. XXXVI, 27</p>
+<p>0 37,5</p>
+<p>Difference</p>
+<p>37,5 nnswering to 15' 15' = dx. And expounding the commencement of the Solar year as usual, we shall find</p>
+<p>I; = April 3</p>
+<p>43 as 45</p>
+<p>1 day</p>
+<p>43 38 45</p>
+<p>- 4s 4s 4s</p>
+<p>__SnC+B+mn =.</p>
+<p>Remainder, Hindu Time</p>
+<p>59 49 57 do. in European hours</p>
+<p>23 55 58,0</p>
+<p>3175559</p>
+<p>--45412</p>
+<p>313</p>
+<p>147</p>
+<p>_-l5l5</p>
+<p>Equtted time at Pari|,'1‘ =- April 8</p>
+<p>12 46 82</p>
+<p>(285)</p>
+<p>For the Sun’s Longitude in the Tropical Ecliptic by the European Tables. By Table LII, Q’s mean Longitude Slst December A. D. 29.98 -</p>
+<p>9 21 48 36,2 Q‘s mean motion for 93 days, or 3d April</p>
+<p>2 31 39 54,7</p>
+<p>29 34,2 do. for _1‘2 hours</p>
+<p>46 minutes</p>
+<p>1 53,4</p>
+<p>3‘2 seconds</p>
+<p>Q’s mean Longitude at Equated time</p>
+<p>6 59 59,8 differing only 0',2 from the Hindu Ayanansa.</p>
+<p>For the error of the Hindu Tables. By the Hindu Kalendar the Sun, it is</p>
+<p>4f) 38 45 from (3 rise.</p>
+<p>April 8 supposed will enter Masha. T on the as 38 45 3d April, A. D. 2299, at 11" 27' 30'</p>
+<p>11' 27' 30' p. m. p. in. at. Lance; and the Sun’s Longi</p>
+<p>Paris, Apr“ tude on the same day at 17 40 44'</p>
+<p>12 40 32 p. In. was 26' 59’ 59',8 also at Lanca.</p>
+<p>4_54 12</p>
+<p>Lauca The error of the Hindu Tables will therefore be 15' 19',7 in plus, and as</p>
+<p>Error in time</p>
+<p>6 13 14 do. in degrees</p>
+<p>15’ 19',7 in the preceding case, isto be subtracted‘ from the Sun’s</p>
+<p>- mean Hindu Longitude at the time referred to.</p>
+<p>CASI 4. The same for the commencement of the year 1 of the Cali yug, answering to A. A. Cv 3l01,</p>
+<p>Beginning of thelst and end of the 4th and for that of A. Cal. 7201, answering to A. D. 4099, at both of which Epochs the Ayanansa.</p>
+<p>Quadrant. is supposed by the Hindu Astronomers, to be in the beginning of its first Quadrant. These two cases are to be resolved by means of the formula exhibited at Propositions II and years ascending from A. A. C. III respectively (page 253), the first being applicable to all 1301 in the first Quadrant, and the second to those descending from A. D. 2299 to 4099 in the fourth Quadrant of the Ayanansl. E)</p>
+<p>As both these Epochs are very remote, the reader may not be displeased to find here a last Example of the manner of expounding the beginnings of A. Cal. 1 and 7201.</p>
+<p>F1 its-r Erocn.</p>
+<p>lst Epoch, A.(‘ul.l For the value of [3 in A. C. 11</p>
+<p>A. A. C. 5101.</p>
+<p>By Table VI", A. A. C. 3000</p>
+<p>Table l, for 100 years, subtract for 1 year, subtract</p>
+<p>Initial Root,.A. C. I, sought</p>
+<p>222)</p>
+<p>Soota dine, Tuesday:</p>
+<p>(') Vide Diagram.</p>
+<p>(286) to expound which into its European date, we find by the Supplement to Table V, that the Domi. nicnl Letter for A. A. C. 3100,is AG, therefore that for 8101 is B; and by the Table-itself, that the 102d year of the Cali yug, nmwering to 3000 years, begin! on the 16th February._ But the com. mencement of the Hindu Solar years anticipate only 9 days in 1000 ascending years (ride Tables), therefore referring to any perpetual Kalendnr with the Dominical Letter B, about the 16th of Febru ery, we find Tuesday the Soota dina, to fall on the 15th .February.</p>
+<p>Hence the Villllt! of [5 in the formula is, February 15th, 51' 8' 45’. (*) Exponnding now the formula T: {3 + ldny + (SnC + A + I1 :1) + dx, as usual, we have</p>
+<p>SnC + A + ma:5‘ 52'14' 48!.</p>
+<p>nC: 48.</p>
+<p>m a: 4‘ 2i’,04.</p>
+<p>8101</p>
+<p>1700</p>
+<p>A:7'12’.<sup id="fnref:p332-1"><a class="footnote-ref" href="#fn:p332-1">77</a></sup><sup id="fnref:p332-2"><a class="footnote-ref" href="#fn:p332-2">78</a></sup><sup id="fnref:p332-3"><a class="footnote-ref" href="#fn:p332-3">79</a></sup><sup id="fnref:p332-4"><a class="footnote-ref" href="#fn:p332-4">80</a></sup><sup id="fnref:p332-5"><a class="footnote-ref" href="#fn:p332-5">81</a></sup><sup id="fnref:p332-6"><a class="footnote-ref" href="#fn:p332-6">82</a></sup><sup id="fnref:p332-7"><a class="footnote-ref" href="#fn:p332-7">83</a></sup><sup id="fnref:p332-8"><a class="footnote-ref" href="#fn:p332-8">84</a></sup><sup id="fnref:p332-9"><a class="footnote-ref" href="#fn:p332-9">85</a></sup><sup id="fnref:p332-10"><a class="footnote-ref" href="#fn:p332-10">86</a></sup><sup id="fnref:p332-11"><a class="footnote-ref" href="#fn:p332-11">87</a></sup><sup id="fnref:p332-12"><a class="footnote-ref" href="#fn:p332-12">88</a></sup><sup id="fnref:p332-13"><a class="footnote-ref" href="#fn:p332-13">89</a></sup><sup id="fnref:p332-14"><a class="footnote-ref" href="#fn:p332-14">90</a></sup><sup id="fnref:p332-15"><a class="footnote-ref" href="#fn:p332-15">91</a></sup><sup id="fnref:p332-16"><a class="footnote-ref" href="#fn:p332-16">92</a></sup></p>
+<p>‘287 is 27', shew: that whereas the Tabular Ayanansa goes on increasing (and half of which its Supplement decreasing) from A. A. C. 1301 to 3101, the Epicircularone has a contrary progress; so that whatever view ancient Astronomers may have taken of that Element at the time referred to, it is certain that their modern successors would equate it into + 272-527“ =- O. In order to deduce the error in the Sun’s mean position which would result from such a theory, we are not therefore to confine oursclres to a comparison of “ what the Sun’s Longitude is sup. “ posed to be and really is at the given instant at Lance,” as we have done hitherto; but we are also to account for 54‘ of Ayauansa, rejected by the absurd of Libration, which system answer to 51° 18' 52'</p>
+<p>2‘2” of time.</p>
+<p>For the error of the Tablel. NOW by the preceding operation it appears that by the Hindu Kalendar,</p>
+<p>February 15 51</p>
+<p>8 45 from @rise. the Sun entered Mesh:</p>
+<p>on the 15th</p>
+<p>Hindu time</p>
+<p>15 36</p>
+<p>8 45 February at 14" 27’ 30' p. m. at Lunca</p>
+<p>February—1? {Ir—5% p. m. (1Q ), in A. A. C. 3101;</p>
+<p>and that the Sun’s Tro ical Lonuitule accord'nr to</p>
+<p>February 22</p>
+<p>6 57 33 p. m. the European Table: was 10‘0' on the</p>
+<p>4 54 11</p>
+<p>L ruary at</p>
+<p>15 I4 ‘27 30 also</p>
+<p>February 22</p>
+<p>.24 15 p_ m. at Lane: (2? i, the first part ofthe error</p>
+<p>Error in time</p>
+<p>6 21 of the Hindu Tables is therefore 6' 47'</p>
+<p>do. in degrees</p>
+<p>6° 47’—34',6</p>
+<p>1'24 34',6, and the second 1' 24°, amounting</p>
+<p>Totnlerror==2</p>
+<p>34,6 in all to 2' 0' 47' &#36;1”,6 inplus, as before, by which the [Iindu Astronomers of ancient times,</p>
+<p>(or rather some more recent speculator deceived at the time of observation by the efl'ects of the Solar Equation and the nutation of the Earth's Axis, which he could not otherwise explain) would have mistaken the Sun‘s position_ relatively to the Equinoxel, at the commencement of the Cali yug; a supposition wholly untenable.</p>
+<p>Sncoxo Erocn. The same resolution for the beginning of the 72015t year of the Cali yug, answering to A. D.</p>
+<p>ilmi-"an-h, A,</p>
+<p>. D. 4099. 4099.</p>
+<p>The formula in this case is T : 5+1»_(SnC+B-i-ma) ._ dx. Proceeding as usqu for the mine offiby mPans of Tables I and VII, we<sup id="fnref:p333-1"><a class="footnote-ref" href="#fn:p333-1">93</a></sup></p>
+<p>(288) The series in Table V, part 1, extends only to A. D. 3000 ; but that which we want, as it refers to the Julian Kalendar, may easily be deduced from that Table, by extending it to the given year; a process which hardly requires two minutes of time. In this manner the Dominica! Letters for A. D. 4100 will be found to be CB, and that for the preceding year, now wanted, D. For expounding the Soota dine, Sunday, into its European date, we find (arguing as we did in that in 2000 years descending, the beginning of the Hindu Solar year the preceding article)</p>
+<p>But in A. D. 2000 it begun on the retards 17 days in the European corresponding Julian year. 31st March; adding therefore 17 days thereto for the year concurring with A. D. 4000, and then adding again a. day (nearly) for each century, we are sure to find the beginning of the 72015tot' the Cali yug (A. D. 4099) about the 18th April.</p>
+<p>to the Kulendar with the Dominical Letter D, we find that Sunday, the Referring therefore Scot: di'na, will fall on the 19th April'A. D. 4090. The value of 5 will accordingly he, April 19th, 21‘ 8' 45'.</p>
+<ol>
+<li>To expound the formula we have, therefore, m=99.</li>
+</ol>
+<p>nC=22.</p>
+<p>m a=l 99X1' 219,04==7l 15' 40?. 4099 1800</p>
+<p>B = 75 12V 52!.</p>
+<p>SnC+B+1n a = 2d 55: 50' OF.<sup id="fnref:p334-1"><a class="footnote-ref" href="#fn:p334-1">94</a></sup><sup id="fnref:p334-2"><a class="footnote-ref" href="#fn:p334-2">95</a></sup><sup id="fnref:p334-3"><a class="footnote-ref" href="#fn:p334-3">96</a></sup><sup id="fnref:p334-4"><a class="footnote-ref" href="#fn:p334-4">97</a></sup><sup id="fnref:p334-5"><a class="footnote-ref" href="#fn:p334-5">98</a></sup><sup id="fnref:p334-6"><a class="footnote-ref" href="#fn:p334-6">99</a></sup><sup id="fnref:p334-7"><a class="footnote-ref" href="#fn:p334-7">100</a></sup><sup id="fnref:p334-8"><a class="footnote-ref" href="#fn:p334-8">101</a></sup><sup id="fnref:p334-9"><a class="footnote-ref" href="#fn:p334-9">102</a></sup><sup id="fnref:p334-10"><a class="footnote-ref" href="#fn:p334-10">103</a></sup><sup id="fnref:p334-11"><a class="footnote-ref" href="#fn:p334-11">104</a></sup><sup id="fnref:p334-12"><a class="footnote-ref" href="#fn:p334-12">105</a></sup><sup id="fnref:p334-13"><a class="footnote-ref" href="#fn:p334-13">106</a></sup><sup id="fnref:p334-14"><a class="footnote-ref" href="#fn:p334-14">107</a></sup><sup id="fnref:p334-15"><a class="footnote-ref" href="#fn:p334-15">108</a></sup><sup id="fnref:p334-16"><a class="footnote-ref" href="#fn:p334-16">109</a></sup><sup id="fnref:p334-17"><a class="footnote-ref" href="#fn:p334-17">110</a></sup><sup id="fnref:p334-18"><a class="footnote-ref" href="#fn:p334-18">111</a></sup><sup id="fnref:p334-19"><a class="footnote-ref" href="#fn:p334-19">112</a></sup></p>
+<p>(289)</p>
+<p>For the error of the Hindu Tables.</p>
+<p>April</p>
+<p>8 45 from G) rising By the Ilmdu Kalendar the Sun supposed to enter Mesha 'Y‘ on the 19th</p>
+<p>Apr“ April at 2" 27' 30" p.m. A. D. 4099, at</p>
+<p>16 2‘3 42 58 p. m.</p>
+<p>April Lance, and the bun’s 'l ropical Longi.</p>
+<p>4 54 12</p>
+<p>April 77—‘3 37 10 tude was found 1‘ 24° according to the</p>
+<p>‘27 30 European Tables on the 17th April gt l 22 50 ‘20</p>
+<p>Errorin time 3h 37’ 10” p. m. also at Lanca.</p>
+<p>1' 53' Q4”,9 in degrees</p>
+<p>'Error of Ayanansn 1‘ 24</p>
+<p>Total error</p>
+<p>25 55</p>
+<p>94,9 Now as the Aynnansn goes on increasing in the Tables with a contrary Sign from that which it had at the preceding Epoch, whereas according to the Libratory doctrine it decreases from A. D. 2209 descending until in A. D. 4099, when it becomes equal to zero, making the Ayanansu 54‘ equal to + 27' -- 27' = 0, itfollows that the error of the Tables deduced from this operation amounts to 1' 55’ 24‘,9 in its first part in minus, and consequently is to be added to the mean llindn Longitude; and in the second to 1' 21' also in minus, therefore the whole error is 1' 25° 55’ 24",9, which was to be determined.</p>
+<p>END OF APPENDIX ll. APPENDIX IIL wammvm—</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0283.jpg" alt="Page 283 of the scan: a picture, a plate or a page with little text." loading="lazy" width="890" height="1154">
+<figcaption><strong>Scan page 283.</strong> Page 283 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0284.jpg" alt="Page 284 of the scan: a picture, a plate or a page with little text." loading="lazy" width="890" height="1153">
+<figcaption><strong>Scan page 284.</strong> Page 284 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0336.jpg" alt="Page 336 of the scan: a picture, a plate or a page with little text." loading="lazy" width="883" height="1156">
+<figcaption><strong>Scan page 336.</strong> Page 336 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 283–336 of the <a href="https://archive.org/details/KalaSankalita">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p289-1">
+<p>49 55</p>
+<p>solar Aharganas by</p>
+<p>the ‘nrriuh and Ari. And by the Aria Siddhsnts</p>
+<p>1798146 39 2‘1 28 53,0</p>
+<p>223—51427.</p>
+<p>Siddhaatls.</p>
+<p>Difl‘erencek&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-1">
+<p>Not so in reality. (l); the line of the Rios/111s or [Skt.] at the corresponding times the first points of (*) The more of which was changed into that of Agrahayan on that occasion. (t) In the present paper l shall use the Bengal denomination</p>
+<p>of the Solar months in preference to that of the Tamnl, being more generally known; though, from the Bengal names being the same as those of the Lunar months, the latter be less convenient, because less distinct. (t) The line ofthe lii'shns, m called in Tclliogann, and Rishis in Bengal,</p>
+<p>is n great circle pa=sing through the Pole ot' the l-Tcliptic, cutting a certain Star in the Constellation of the Great Bear, culled Mal-a Ricsha, supposed by some to be B, by others to he 7 or 8 Ursa Majoris, and meeting the Hindu Yoga Star Vaitlltrili, believml to be the same as z Pircium, nltliongh no great circle passing through the Pole of the Ecliptic could be made to inter sat with any precision, any three of these points.&#160;<a class="footnote-backref" href="#fnref:p291-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-1">
+<p>If to the commencement of the 4803‘year of the Cali yug (A. D. 1701) you add one</p>
+<p>"4"}; exilsly'lilm'ui</p>
+<p>any,</p>
+<p>C) In Di&gt;scxliic years n: = 0.&#160;<a class="footnote-backref" href="#fnref:p299-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-1">
+<p>Aynnansn. and Lnn gitlpdc of ’f‘ 19" 30'&#160;<a class="footnote-backref" href="#fnref:p302-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-2">
+<p>so 51 p. m.</p>
+<p>Longitude in time between Paris and Lanca - L&#160;<a class="footnote-backref" href="#fnref:p302-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-3">
+<p>54 12&#160;<a class="footnote-backref" href="#fnref:p302-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-4">
+<p>42 3!)</p>
+<p>Equnted time, Meridian of Paris, T: 30</p>
+<p>l 31 39 p. m. (') Not to repeat usclcasly the same word:,</p>
+<p>the time of commencement of the Hindu Solar Sydercal year, tcprcaeutcd by B, will be auppoucd known.</p>
+<p>(Vida lat Memoir.)&#160;<a class="footnote-backref" href="#fnref:p302-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-1">
+<p>yHindu time,April</p>
+<p>31,9</p>
+<p>Ditl'erenm The time due to which is 1‘2’ 15' = dz.</p>
+<p>hurnpmn “me</p>
+<p>o ‘4 48</p>
+<p>March&#160;<a class="footnote-backref" href="#fnref:p304-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-2">
+<p>18 .24 48&#160;<a class="footnote-backref" href="#fnref:p304-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-3">
+<p>54 12</p>
+<p>31133036</p>
+<p>SnC+B=21 as</p>
+<p>"1215</p>
+<p>Equated time at Paris, T = March&#160;<a class="footnote-backref" href="#fnref:p304-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-4">
+<p>18 21 and whether we resolve the Sun‘s mean Longitude by Delalande‘l Tables, or by Table Lll', Ammmn and {Nb we shall find it to be 22’ 30' 51',8, differing from the Ayanansu (which it also the Longitude of Emma 22 30 94 ' the 1st point in Moshu) by 0",8. The error of the llalcudar may be deduced in the same manner as before. __ Q7 26 wlnch answers to 11 8&#160;<a class="footnote-backref" href="#fnref:p304-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-1">
+<p>28 41 P. m. of time .__.dx.&#160;<a class="footnote-backref" href="#fnref:p305-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-2">
+<p>54&#160;<a class="footnote-backref" href="#fnref:p305-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-3">
+<p>34 ‘20</p>
+<p>Ayannma and Lou</p>
+<p>gitude l9' 45’ la". Equated time, Meridian of Paris, '1‘ : March&#160;<a class="footnote-backref" href="#fnref:p305-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-4">
+<p>“23 21 p. m. X 17 do. XXXVI, 11 22 29 4o 35 SnC Q“ 4 41&#160;<a class="footnote-backref" href="#fnref:p305-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-1">
+<p>12</p>
+<p>DitIcrcnce [Skt.]</p>
+<p>Answering to 4’ 12" in time : dx.&#160;<a class="footnote-backref" href="#fnref:p306-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-2">
+<p>52 1H SnC- A&#160;<a class="footnote-backref" href="#fnref:p306-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-3">
+<p>1 day</p>
+<p>[3 March&#160;<a class="footnote-backref" href="#fnref:p306-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-4">
+<p>45 43 45</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p306-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-5">
+<p>5‘2 44</p>
+<p>Hindu time&#160;<a class="footnote-backref" href="#fnref:p306-5" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-6">
+<p>so so [Skt.]</p>
+<p>from Q rising</p>
+<p>European time</p>
+<p>1714 14 36&#160;<a class="footnote-backref" href="#fnref:p306-6" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-7">
+<p>st 12&#160;<a class="footnote-backref" href="#fnref:p306-7" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-8">
+<p>20 24&#160;<a class="footnote-backref" href="#fnref:p306-8" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-9">
+<p>12</p>
+<p>Equated time, Meridian of Paris, _T = March&#160;<a class="footnote-backref" href="#fnref:p306-9" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-10">
+<p>24 36 (‘) The author hogs here to remind the reader, that he is not vs riting for the. purpose of instructing Astronomers, but merely to give to those who are not, the means of using his Tables and Formulae,&#160;<a class="footnote-backref" href="#fnref:p306-10" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-1">
+<p>4' 20"</p>
+<p>Aynnansn and Log.&#160;<a class="footnote-backref" href="#fnref:p309-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-2">
+<p>20 p. m.</p>
+<p>gitude IS'B’ 42'.&#160;<a class="footnote-backref" href="#fnref:p309-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-3">
+<p>54&#160;<a class="footnote-backref" href="#fnref:p309-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-4">
+<p>20 10 10</p>
+<p>1010 quteditime, Meridian.ot"Paris,"1"</p>
+<p>o p. m.&#160;<a class="footnote-backref" href="#fnref:p309-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-5">
+<p>20 and the time answering to 26’ is 10' 35' = dx. Equated Hindu time do. European time Equath time, Meridian of Paris, '1' = March 29 and the 6’s mean Longitude for that time by Table LIl, will be found 18" 44’ 6',8. The eleven preceding Examples provide for every possible case that can be proposed for any time past or to come; but there remains to shew the derivation of the various formula: hitherto used, from the general one given at page 250, and this will be done by means of three Propositions, which lilt‘ll‘ object being to trace the time when are only introduced here for the sake of demonstration, the terms S and a of the formula become equal to zero. SECTION VI. Pnorosrrron A. The Fquation for&#160;<a class="footnote-backref" href="#fnref:p309-5" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-1">
+<p>If to the time of the beginning of the 560M year of the Cali yug, answering to A. D. 2500, the beginning of A.&#160;<a class="footnote-backref" href="#fnref:p310-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-2">
+<p>26v (Nit)!&#160;<a class="footnote-backref" href="#fnref:p310-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-3">
+<p>you add 1‘ 526' 40" (34’ 40' European time): A, and reduce the same to noon under</p>
+<p>the 40p [Skt.] A. 2500 the&#160;<a class="footnote-backref" href="#fnref:p310-3" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-4">
+<p>Meridian of Paris, the Sun’s Longitude due to that instant, as given by the European Tables, Epoch referred to.&#160;<a class="footnote-backref" href="#fnref:p310-4" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p312-1">
+<p>Toacompletc day I! always referrible to +8nc+A or [Skt.] of the So that when in Example IV we added 1 day and subtracted 21' 53', we did precisely the same former tormulie. thing as in the present operation, when we added at once the said difl'erence. And in the same manner, if the 8102‘ year of the Cali yug were proposed,</p>
+<p>5602</p>
+<p>nC would be equal to</p>
+<p>(252)00</p>
+<p>and SnC - S</p>
+<p>SnC =</p>
+<p>To which add A =</p>
+<p>Equation E which is precisely the same as was found at Example III, page 257,: 1'+SnC-l-A, and therefore General for all years ascending from A . C. requires no further illustration. 5601, A. D. 2500. Thus it was that we found the formula</p>
+<p>T — [3+S'nC-I—A—l-maidx given at page 250, of the expounding of which I shall give another Example.&#160;<a class="footnote-backref" href="#fnref:p312-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-1">
+<p>p.111,</p>
+<p>Equated time, Meridian of Paris, '1‘ ==</p>
+<p>18. 53 For the Sun’s mean Tropical Longitude.</p>
+<p>Bythe European and Hindu Solar Tables.</p>
+<p>Aymanu.</p>
+<p>Table LII. lit Vailichn A.C. 562],&#160;<a class="footnote-backref" href="#fnref:p314-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-2">
+<p>18 .0</p>
+<p>Sun’smennLongitude 31st Doc.2519, 9 26 29 38,-? .00 dlyS, Table L“,&#160;<a class="footnote-backref" href="#fnref:p314-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-3">
+<p>46</p>
+<p>348' or 14th December 2519&#160;<a class="footnote-backref" href="#fnref:p314-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-4">
+<p>18,0&#160;<a class="footnote-backref" href="#fnref:p314-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-5">
+<p>13</p>
+<p>lShours&#160;<a class="footnote-backref" href="#fnref:p314-5" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-6">
+<p>21,2&#160;<a class="footnote-backref" href="#fnref:p314-6" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-7">
+<p>19 16 56,5&#160;<a class="footnote-backref" href="#fnref:p314-7" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-8">
+<p>57 25,0&#160;<a class="footnote-backref" href="#fnref:p314-8" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-9">
+<p>minute!&#160;<a class="footnote-backref" href="#fnref:p314-9" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-10">
+<p>10,6 do. for 14‘ 45' 47' (I).&#160;<a class="footnote-backref" href="#fnref:p314-10" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-11">
+<p>21,7&#160;<a class="footnote-backref" href="#fnref:p314-11" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-12">
+<p>seconds</p>
+<p>Sun’s mean place&#160;<a class="footnote-backref" href="#fnref:p314-12" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-13">
+<p>10 16 29,2&#160;<a class="footnote-backref" href="#fnref:p314-13" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-14">
+<p>10 16 29,1— The ditl'erence of which results‘is insensible.&#160;<a class="footnote-backref" href="#fnref:p314-14" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p316-1">
+<p>prrsent ease to be subtracted.</p>
+<p>(f) The date of the Inscription is assumed,&#160;<a class="footnote-backref" href="#fnref:p316-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-1">
+<p>March A. D. 542, at 28 25 p. 111.02),</p>
+<p>Hindu time&#160;<a class="footnote-backref" href="#fnref:p318-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-2">
+<p>5s 32 30 but according to the European Tables,&#160;<a class="footnote-backref" href="#fnref:p318-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-3">
+<p>whiz—5773' p_ m_ that Longitude was only due on the 2151:</p>
+<p>March&#160;<a class="footnote-backref" href="#fnref:p318-3" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-4">
+<p>31 44 p. m. of the same month at 9“ 25156” p. m. also&#160;<a class="footnote-backref" href="#fnref:p318-4" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-5">
+<p>54 12 mm of the Hindu Longitude time at Lanca (2? ), the error of the Hindu&#160;<a class="footnote-backref" href="#fnref:p318-5" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-6">
+<p>25 56 P. In.&#160;<a class="footnote-backref" href="#fnref:p318-6" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-7">
+<p>56" in all degrees? 22' 51",5. Tables is therefore 2‘ 10" 0’ 56"; during&#160;<a class="footnote-backref" href="#fnref:p318-7" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-8">
+<p>23 25</p>
+<p>Efforin um" which time the Sun would move through&#160;<a class="footnote-backref" href="#fnref:p318-8" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-9">
+<p>10&#160;<a class="footnote-backref" href="#fnref:p318-9" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-10">
+<p>55&#160;<a class="footnote-backref" href="#fnref:p318-10" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-11">
+<p>22' 57",5 of his Orbit, by which Arc</p>
+<p>do. in degrees.&#160;<a class="footnote-backref" href="#fnref:p318-11" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-12">
+<p>22' 57',5 (') Although I have endeavoured to render this Example as clear as possible, yet as from the novelty of the process, a proof may be required that the result is exact, I shall expound by the usual formula the date now&#160;<a class="footnote-backref" href="#fnref:p318-12" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-1">
+<p>12 55 ‘28</p>
+<p>Longitude sought&#160;<a class="footnote-backref" href="#fnref:p320-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-2">
+<p>38 42,0</p>
+<p>-— 4 54 12&#160;<a class="footnote-backref" href="#fnref:p320-2" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-3">
+<p>l8&#160;<a class="footnote-backref" href="#fnref:p320-3" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-4">
+<p>0 5‘ which is the same as nbo‘re.&#160;<a class="footnote-backref" href="#fnref:p320-4" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p321-1">
+<p>Raudra, the current year by the Tellinga</p>
+<p>account. Q) Vide Postscript lo the 3d Memoir, page 2l3i&#160;<a class="footnote-backref" href="#fnref:p321-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-1">
+<p>SnC + A + m a: do. XXXVI, 18&#160;<a class="footnote-backref" href="#fnref:p324-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-2">
+<p>30&#160;<a class="footnote-backref" href="#fnref:p324-2" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-3">
+<p>answering to l0’ 30' of time = dx. Difference&#160;<a class="footnote-backref" href="#fnref:p324-3" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-4">
+<p>20' Soc:&#160;<a class="footnote-backref" href="#fnref:p324-4" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-5">
+<p>so&#160;<a class="footnote-backref" href="#fnref:p324-5" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-6">
+<p>24,04 X 20 Hence</p>
+<p>(5:: March 10 44 Is 30</p>
+<p>14=&gt;-+SnC+A+ma&#160;<a class="footnote-backref" href="#fnref:p324-6" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-7">
+<p>57 so 40</p>
+<p>Equated Hindu time</p>
+<p>913 41</p>
+<p>5‘2 19&#160;<a class="footnote-backref" href="#fnref:p324-7" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-8">
+<p>16‘44' 50" from Q rising</p>
+<p>do. European time&#160;<a class="footnote-backref" href="#fnref:p324-8" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-9">
+<p>10 44 56</p>
+<p>[1.111.</p>
+<p>-_ 45412</p>
+<p>55044</p>
+<p>+1039 Equlted time, Meridian of Paris, T = March ‘23</p>
+<p>t 23 Vhen the Sun’s mean Longitude by Dellllnde's Tables, or Table LII, will he found to be as follows&#160;<a class="footnote-backref" href="#fnref:p324-9" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-1">
+<p>= February 15 51&#160;<a class="footnote-backref" href="#fnref:p332-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-2">
+<p>45 from E) rise. (43) Cl&#160;<a class="footnote-backref" href="#fnref:p332-2" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-3">
+<p>“3' [Skt.]— SnC + A + ma</p>
+<p>Ayanansa.&#160;<a class="footnote-backref" href="#fnref:p332-3" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-4">
+<p>52 14 48 Tune xxxv, [Skt.] 24' o' d0. XXXVI,</p>
+<p>Hindu time&#160;<a class="footnote-backref" href="#fnref:p332-4" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-5">
+<p>43 ‘23 33</p>
+<p>European time - 22 17" 21' 2532 answering to 30’ ‘20" of time = dx.</p>
+<p>2211 21&#160;<a class="footnote-backref" href="#fnref:p332-5" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-6">
+<p>e4 0</p>
+<p>25,2 p.m.&#160;<a class="footnote-backref" href="#fnref:p332-6" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-7">
+<p>54</p>
+<p>Longitude lO&#160;<a class="footnote-backref" href="#fnref:p332-7" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-8">
+<p>97</p>
+<p>+3020</p>
+<p>'Equated time, Meridian of Paris, T :: February&#160;<a class="footnote-backref" href="#fnref:p332-8" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-9">
+<p>57 33</p>
+<p>For the Sun’s mean Longitude according to the European Tables.</p>
+<p>Table L", @’s mean Longitude 3lst December A. A. C. 3102</p>
+<p>S 13 23 30,6</p>
+<p>Q’s mean motion for 53 days, or 22d February&#160;<a class="footnote-backref" href="#fnref:p332-9" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-10">
+<p>22 14 21,5&#160;<a class="footnote-backref" href="#fnref:p332-10" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-11">
+<p>47,1&#160;<a class="footnote-backref" href="#fnref:p332-11" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-12">
+<p>hours&#160;<a class="footnote-backref" href="#fnref:p332-12" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-13">
+<p>minutes&#160;<a class="footnote-backref" href="#fnref:p332-13" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-14">
+<p>20,4&#160;<a class="footnote-backref" href="#fnref:p332-14" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-15">
+<p>seconds</p>
+<p>6’: mean Longitude atEqunted time</p>
+<p>European Ayannnsa.&#160;<a class="footnote-backref" href="#fnref:p332-15" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-16">
+<p>23 59 50,1 dill'erin; only from the Hindu Ayananm by 0",9.</p>
+<p>III. Now this Supplement of the Sun’s Longitude amounting to ‘1' 23' 59’ 59',l, or say 1' 24', one (u) The can 31,535 'ulgarly supposed to begin on a Friday,</p>
+<p>but it is to h:- remcmhered that, in order to make its commencement full with the beginning of the week, an it was the. reckoned, a Cahepa of 2d, 8g. 51', 15p. wal</p>
+<p>(Vide Key to the Madhynma Santa Mona, page l0.) added to the Almrguna.&#160;<a class="footnote-backref" href="#fnref:p332-16" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-1">
+<p>45 shall find the initial root for A. C. 7201, answaring to A. D. 4099, to be</p>
+<p>(0) ‘21</p>
+<p>and the Soota dina.</p>
+<p>Sunday. ,' to expound which the Dominicnl Letter may be found as follows: Ayanansa and Longitude. B = April Table XXXV,&#160;<a class="footnote-backref" href="#fnref:p333-1" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-1">
+<p>21&#160;<a class="footnote-backref" href="#fnref:p334-1" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-2">
+<p>45&#160;<a class="footnote-backref" href="#fnref:p334-2" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-3">
+<p>lday do. XXXVI,&#160;<a class="footnote-backref" href="#fnref:p334-3" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-4">
+<p>24&#160;<a class="footnote-backref" href="#fnref:p334-4" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-5">
+<p>14&#160;<a class="footnote-backref" href="#fnref:p334-5" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-6">
+<p>21&#160;<a class="footnote-backref" href="#fnref:p334-6" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-7">
+<p>45</p>
+<p>Difl‘erenre&#160;<a class="footnote-backref" href="#fnref:p334-7" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-8">
+<p>14</p>
+<p>. - 2 55 50 answering as before to 30’- 20' of time =dx&gt;</p>
+<p>-—SnC+B+ma</p>
+<p>Remainder, Hindu time</p>
+<p>European time&#160;<a class="footnote-backref" href="#fnref:p334-8" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-9">
+<p>10&#160;<a class="footnote-backref" href="#fnref:p334-9" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-10">
+<p>2.5</p>
+<p>7—3—0</p>
+<p>730</p>
+<p>_ 45412</p>
+<p>16231318</p>
+<p>._30 20</p>
+<p>Equated time, Meridian of Paris, T 1:: April&#160;<a class="footnote-backref" href="#fnref:p334-10" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-11">
+<p>58</p>
+<p>For the Sun‘s mean Longitude by the European Tables at the Equated time.</p>
+<p>By Table L11, Sun‘s mean Longitude 31st December 4098, - 10&#160;<a class="footnote-backref" href="#fnref:p334-11" title="Jump back to footnote 104 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-12">
+<p>35 17,9</p>
+<p>Sun’s mean motion for 106 days, or thh April&#160;<a class="footnote-backref" href="#fnref:p334-12" title="Jump back to footnote 105 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-13">
+<p>14 28 43,0&#160;<a class="footnote-backref" href="#fnref:p334-13" title="Jump back to footnote 106 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-14">
+<p>hours&#160;<a class="footnote-backref" href="#fnref:p334-14" title="Jump back to footnote 107 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-15">
+<p>12,6&#160;<a class="footnote-backref" href="#fnref:p334-15" title="Jump back to footnote 108 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-16">
+<p>minutes&#160;<a class="footnote-backref" href="#fnref:p334-16" title="Jump back to footnote 109 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-17">
+<p>43,5&#160;<a class="footnote-backref" href="#fnref:p334-17" title="Jump back to footnote 110 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-18">
+<p>seconds</p>
+<p>Sun’s mean Longitude at Equated time&#160;<a class="footnote-backref" href="#fnref:p334-18" title="Jump back to footnote 111 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-19">
+<p>23 59 59,4 differing only by 0',6 from the Hindu Ayanansa.&#160;<a class="footnote-backref" href="#fnref:p334-19" title="Jump back to footnote 112 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="fourth-memoir.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. FOURTH MEMOIR">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. FOURTH MEMOIR
+</div>
+</div>
+</a>
+<a href="appendix-iii.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDIX III">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDIX III
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

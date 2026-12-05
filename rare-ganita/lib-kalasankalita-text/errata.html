@@ -1,0 +1,503 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-kalasankalita-text/errata.html">
+<link rel="prev" href="glossary-and-index.html">
+<link rel="next" href="astronomical-tables.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ERRATA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#errata_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Kala Sankalita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kala-sankalita.html" class="md-nav__link">
+<span class="md-ellipsis">
+KALA SANKALITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fragments.html" class="md-nav__link">
+<span class="md-ellipsis">
+FRAGMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary-and-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY AND INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ERRATA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="errata.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#errata_1" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="astronomical-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASTRONOMICAL TABLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-chronological-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN CHRONOLOGICAL TABLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#errata_1" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="errata">ERRATA<a class="headerlink" href="#errata" title="Permanent link">&para;</a></h1>
+<h2 id="errata_1">ERRATA<a class="headerlink" href="#errata_1" title="Permanent link">&para;</a></h2>
+<p>ER R11TJ. Pi: gc. Line, 8 from the bottom, between “ friendship” and “ and", place; 2 from the top, for “ combate”, read “ combat." 4 from the bottom, for “ formula", read “ formula.” 4 from the top, {or “ Jyantieh", read “ Jyautish"_same correction 3d line from bottom iii 6 from the bottom, (or " Chronologist”, rend “ Chronologer.” vii ‘2 from the bottom, for “ Cycles”, read “ Cycle.” 14 from the bottom, for “ Chronologist", read “ Chronologer.” xii</p>
+<p>TABLE or CONTENT ‘. at the top, for “ 'l‘charum, and lsharum”, read “ Charum, and Padacharum." xix 4 from the top.-The Table referred to in this article was inserted by mistake among. the Astronomical 'l‘nblvs.</p>
+<p>It should have been joined to the Appendix to the 2d Memoir, to which it especially refers; and the Table which is printed at page 104 of the text (giving the Lagna, Chara cumdl, and Ullagna of Madraa) should have been the XLVlth of the Astronomical Tables. 7 from the top._._'l‘he Table XLVll is likewise printed out of its place.</p>
+<p>It should have been the XXlXth; being the IVth of the Vakyam process.</p>
+<p>FIRST M EM Olll. 15 from the top, for “1825”, read “ 1821.” 15 from the top, for “ at the end of the Tables", read “ in Appendix IV, p. 307'. in the Rule, 2d line, between “ Ayanansa for” and “ Solar”, insert “ the” l of the Note, for “ Note”, read “ Appendix l[, p. 245.” 6 from the bottom, for “ Cycle”, read “ Style.” in the account of Table Vll, 4th line, for “ Chronologist”, read “ Chronologer." 13 from the bottom, for “ could", read “ would". in the heading line, for “ given”, read “ constant." in the right hand column of the Rule, for “ Table I 50:", read 507.” in the ltule lst line, for “ Root”, read “Epoch.” in the Rule at the bottom, lst line, for “ current", read “ concurrent." the Rule at the bottom ot'page 3S, and beginning of 39, should have been all in the same page. )5 from the bottom for “ Chronologist", read “ Chronologer.” last paragraph but one, 3d line, for “ at the Dominical Letter”, read “ with the Domi. nical Letter." in the Answer, ‘Zd line, for “ of Paris teas”, read “ of Paris is.” l of the Note, for “ Note”, read “ Appendix II, page 245.” in the Rule, lst line, for “ l825”, rend “ 1821." 3d paragraph, ‘ld line at the end, for “ at", read “with.” do. 8th line from the bottom, for “ at the Dominical Letter”, read “ with the Dominical Letter.” 3d paragraph, 2d line, the same correction as the preceding; and at 5th line, for“ Knlendar at", read “ by.” It from the top, the same correction as in the article before last. in the first Example, to “ Example" add “ I." in the Table at the bottom, 5th month, for “ Tinha Masa", rend “ Sinha Masa.” in the article for the odd years of the Cycle, 2d paragraph, 51h line, for “the difference is established”, read “ was established." in the article for “ Rules for finding the beginnings of Solar years"</p>
+<p>2d paragraph, 3d line, for “ 29 Guddias", read “ 29 Vignddias.”</p>
+<p>SECOND MEMOI R.<sup id="fnref:p449-1"><a class="footnote-ref" href="#fn:p449-1">1</a></sup></p>
+<p>\:nana.‘ Page. Line. in the Table at the bottom, 3d column from the right, for Type “ 51", read “ Q" 7 from the top, for “ Sanyama", read “ Sangama." 2d paragraph last line, for “ Civil ime, road “ Civil time.”</p>
+<p>for “ lsharum", read “ Padacharum.” in article 2, 2d paragraph, 53 12 from the bottom, for “ in the 3d Memoir", read “ in the Appendix, 2d Memoir, page 169." in article 2, paragraph ‘2, 8d line, for “ Thyagum", read “ Thyajum." 11 from the top, for “ Keta”, rend “ Ketu.”</p>
+<p>left, for “ Hindu eXpression", in the Table at the bottom, heading 1st column on the read “ European expression.” in the last line, for “ Proposition", read “ Proportion." 11 from the bottom, for “ Memoirs”, rend “ Memoir.” in the Note, lst line, for the Type “ 111", read “ IQ.” in article 7, and in the heading of the same, for “ and the Amavasya", read “ and the ends of the Amnvasya." 8th operation, for “from which subtract”, read “ which subtract from." last line of the Note, for “ Table XXXI", read “ Table XXX.” 10 from the top, from the quantity</p>
+<p>\: 3,l4l36, Sac. strike out the last coma. in article B, 2d line, strike out :: repeated unnecessarily. last Note at the bottom of the page, for “ Booja”, read “ Bhuja." 6 from the top, for “ 4923”, read “ 4924.” in a line opposite to the 4th marginal note, for “ Chaitram", read “ Chaitra", the former being a Solar, the latter a Lunar month. in article C, 4th line after the Sun and Moon, add “ relative", and read “ relative revolu. 115 tions.” 7 and 8 from the bottom, for “ Patchum” read “ Pacsha." in the Table, 2d column, for Type “ 52,”, read “ Q." 119 in the Note, betvveen the columns of figures, for “ ntcrcalations", read “ Intercalationl." 120 10 from the bottom, for “ Mitiek”, read “ ltiek.” 146 in article 2, 8th line, for “ these”, read “those.” 153 last line and word of the 1st para, for “ 4923", read “ 4924.” 154 Section IV, article B, 5th line, for “ Table XLVl”, read “ page 104.” 150</p>
+<p>APPENDIX 10 THE SECOND MEMOIR. in the heading, 4th line, for “ Josoln Barcarjosey”, read “Joscla Basrnrjnwv." 171 in the 2d column of the Rule, at the division, for divisor “ 13”, l't'i1t1 " l7."' 175 9 from the top, in the text, for “ 59v 15!)”, read “ 56' l5P.” in the margin opposite the 6 last lines, for the T) pe “ Q”, read “ 52,." 193</p>
+<p>THIRD MEMOllL 2 from the top, for “ precedes", read “ precede.” 197 in the Rule, last line, for “ leilsl”, read “ Mimi." 203 in the 4th paragraph, 2d line, for “and 5' 31" 48' for the year 4957, vrhen added 207 together’ , read “ -_ 5’ 34" 48' for the year 4957, when reduced." 21 from the top, for “ Anauda", rend “ Auauda." 2l2 3 from the top, for “ commt-ncts", read “ commence.” 2l3 in the 5th paragraph, 5th line, for “ 365d 15: 31' 3lp,21", read 3654 15: 31v 319 24‘." 13 from the bottom, after “ the Cali yug”, add “ be proposed.” 215</p>
+<p>F0 UlLTH M EMOIR. in the Note. at the bottom, for “ page 32”, read “ page 232." 220 5 from the bottom, from “ to which multiply”, strike out “ to" 231</p>
+<p>POSTSCRIPT. 231 lst line, between “ Astronomy" and “pronounced”, 4th paragraph, between also “ pronounced” anti “ by", insert comas. 235 4 from the top, for “their public institutions”, read “ its public institutions." 8 from the top, after“ Change” place a coma.</p>
+<p>lulu“.</p>
+<p>APPENDIX I. in the 3d paragraph, 2d line, to "' 1582237828_4320000" add “ 1: 1577917828.” 289 in Example II, immediately after the Rule, for “ from whatever it proceeds”, read “ from 243 whatever cause it proceeds.”</p>
+<p>APPENDIX II. 13 from the top, for “ Chronologist”, read “ Chronologer” 246 in the Note, 3d line, for the Type “ n1", read “ 1m.” 3 from the top, for “ invention" read “ inventor.” 5 from the top, from “ contrary to, the Signs”, strike out the come. 11 from the top, for the Type “ rm," read “ m." in the Note, 2d and 3d line, place brackets before (which; and after, 54‘ 1' 15".) 5 from the bottom, for “ first”, read “ second.” 253 3 from the bottom, for“ formulae”, read “ formula.” in the Note, for “ Bissextile", read “ Secular." last line of the Note, to “ which is the same as above”, add “ ride page 273.” 274 in the last Rule at the bottom of the page, for “ 44: 15v 209", read “ 445 15' 30?.” 277 in case 4, 2d paragraph, lst line, for “ formula”, read “ formulze." 285 last line but one of the Rule, in“Error of the Ayanansa”.</p>
+<p>This quantity is badly 289 disposed</p>
+<p>I5 should be advanced to the left, and 24' should lie under 1'.</p>
+<p>APPENDIX III. 2 from the bottom, for “ Chronologist”, read “ Chronologer.” 294 18 from the top, for " revolutions”, read “ account.” 297 4 from the bottom, for “ Chronologist”, read “ Chronologer." 298 7 from the top, for “ Marehervam", read “ Marchesvam.” 299 in article 24, 4th line, for “ Chronologists", read “ Chronologers.”</p>
+<p>APPENDIX IV. 5 from the top, for “ lsharum, or Tshnrum”, read “ Charum, or Padacharum.” 308 14 from the top, at the end, for “ before A”, read “ behind A.” 309 2 frmn the top, for "~ 17250000”, read “ 1728000” striking out a zero. 3l l in the Note, 3d line, before “ Lion and Man”, insert “ half a."</p>
+<p>FRAGM EN'I‘ I. 8 from the bottom, for “ it proceeds 3'} to 3}”, read “ from 3';' to 3',{.” 3‘25 2d parazrnph, lst line, from “ AP)", strike out the brackets about ‘2, and read “ A'.” 316 3 from the top, for “it is constructed”, read“ it was constructed." 329</p>
+<p>FRAGM ENT IV. 9 from the top, after hi, strike out the dot ' 336 in Article I, 2d and 3d line, to “ 4925 of the Cali yug, and 1747 from the birth of</p>
+<p>Salivuhnua”, add “ complete." 1 after the lat Rule, from “ uflcr Sun set ‘17: 8v 24p after Sun set”, strike out the three 346 first Words.</p>
+<p>GLOSMIRY. 5 from the bottom, lst word, strike out of. 351 in article .4yantlnm, 4th line from the top, between thebrackets, for (ride Cranti-pata.gati. 356 ilelllfi), rend (vide Cranti.pata-gati, and llishis.) in the article Brahma Acharia, insert a colon between these words, and the following</p>
+<p>“ Brahma Gupta." in article Churn, from “- the 7th,” strike out (ll 360 last line of all, from “ Nlidday Shadow”, strike out “ I'lliafday.”</p>
+<p>for “ N. If. all the opt-rations", read “ and all the operations." in ttrticle Lance, last line, 368 2 from the top. for “ Baladityacn", read “ Baladityacalu.” 370 4 from the top, for the Type “ IQ”, read “ in." 37l in the article “ PramChacra”, lst line, for “ corrected", read “ Counted." 376</p>
+<p>ERRATA Page . Line. in the article Tyajya, 2d line from the bottom, for “ may be supported", read “ mAy be 388 supputed.” in the 2d column of the Index, 2d line, to “Sen”, add Chron.Table, page viii, Table I.</p>
+<p>ASTRONOMICAL TABLES. in the Rule for the Sittandij, on the right, the 2d quantity was wrongly taken out of Table</p>
+<p>It should have been extracted from the Table at the bottom of page 53, where Ill. the proper root is (‘2)ll 26: 44' 18p._The Rule ought therefore to stand thus</p>
+<p>Collective Root for the month Auvuni</p>
+<p>Sunday Sydereal, Monday Civil Time</p>
+<p>L&gt;S£jl§ : 56! (It's), the second member of the</p>
+<p>Equation is to be in the expression considered as aremainder, because 4 X 1‘2 + S, does not admit of division by 60 years, which the general Hindu formula involves. ‘2. below the Tables, for “origin Chaitram”, rend “ origin of Chaitram." 7 below the same, for “complement initial Root", read "‘ of the initial Root." in the heading of the Table, ‘Zd line, for “ and for finding”, read “ for finding.” Table XLYI is wrongly inserted among the Astronomical Tables it belongs to the</p>
+<p>The Table which Appendix of the ‘2d Memoir.</p>
+<p>is given at page 10} should have been inserted in its stead. Table XLVll is likewise wrongly inserted under that number:</p>
+<p>it should have been the XXlXth of this collection. in Table XLVIlI, 5th column, from the left, for “ Tinha", read “ Sinha.”</p>
+<p>CllRONOLOGICA L TA BL ES; 5 of the heading, for “ including eight difl'erentStyles”, rend “ including twelve ditl'erent iii Styles." 14 from the bottom,t'or “ improvements", read “ improvement.” 6 of the Example at the bottom, for “ an Asterisk”, read “ a B.” 4 from the top, same correction as above. N. B.--The remaining Errata have been corrected with the hand.</p>
+<p>For the Errata in the spelling of Terms, see Glossary.</p>
+<p><em>Scan pages 449–452 of the <a href="https://archive.org/details/KalaSankalita">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p449-1">
+<p>Mitiek‘", in the Table at the bottom, column of Lunar months,</p>
+<p>last line of all, for read “ Itiek."_&#160;<a class="footnote-backref" href="#fnref:p449-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="glossary-and-index.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: GLOSSARY AND INDEX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+GLOSSARY AND INDEX
+</div>
+</div>
+</a>
+<a href="astronomical-tables.html" class="md-footer__link md-footer__link--next" aria-label="Next: ASTRONOMICAL TABLES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+ASTRONOMICAL TABLES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

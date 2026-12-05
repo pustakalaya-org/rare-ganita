@@ -1,0 +1,862 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-kalasankalita-text/appendix-iii.html">
+<link rel="prev" href="appendices.html">
+<link rel="next" href="appendix-iv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX III - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-iii_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Kala Sankalita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kala-sankalita.html" class="md-nav__link">
+<span class="md-ellipsis">
+KALA SANKALITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-iii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-iii_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fragments.html" class="md-nav__link">
+<span class="md-ellipsis">
+FRAGMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary-and-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY AND INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomical-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASTRONOMICAL TABLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-chronological-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN CHRONOLOGICAL TABLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-iii_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-iii">APPENDIX III<a class="headerlink" href="#appendix-iii" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-iii_1">APPENDIX III<a class="headerlink" href="#appendix-iii_1" title="Permanent link">&para;</a></h2>
+<p>TRACT 0N CHRONOLOGY, With directions for referring dates recorded in any of the three principal HINDU STYLES, to corresponding ones of any</p>
+<p>(eras registered in the annexed CHRONOLOGICJL</p>
+<p>TABLE : with an account of the ancient and modern Jewish years.</p>
+<p>APPENDIX</p>
+<p>III. ,A Sketch of some of the principal Em: and Periods of ancient times, referred to in Chronology ,- with directionsfizrfinding the corresponding years in each of them, to any year proposed according to the Hindu styles of the</p>
+<p>Cali yug, Vicramaditya, .and Salivahana. In publishing this short tract, which merely consists of extracts from books on Chronology, I am far from imagining that I present any thing new to the attention of the learned reader: but the experience of thirty years in India has taught me, that let works on such topics be ever so common in Europe, they are seldom, and in many cases, no where to be found when wanted in this part of the world. If any thing could excuse an Indian author for having failed in point of accurate reference, or presented under the garb of novelty, a. piece of information which may perhaps be found in every library in England, it would certainly be the penury otbooks on the sciences here complained of. Indeed it has come to my personal knowledge in another path of research (independently of the origin of the third Memoir of this collection), that the greatest Geometer that came to India since the days of Mr. Robins, (*) was frequently reduced, in order not to interrupt a work which will transmit his name to posterity, to analyze Problems, and construct Tables, which had been resolved and constructed more than a century before his time. To return to our subject, I thought that my task would remain incomplete if, after having explored the principal Hindu doctrines which relate to time, I were not to furnish some means for referring them to accounts probably equally ancient, and certainly much better known to the</p>
+<p>I trust, therefore, that the present endeavour to collect in a small compass generality of readers. a few of the loading features of ancient Chronology, will not be deemed (at least by my Indian readers) a useless increase of this volume.</p>
+<p>Exrmtc'rs, &#36;1.</p>
+<p>words Em and Epoch generally mean the same thing in The</p>
+<p>Chronology.</p>
+<p>Sometime: however, Epoch is specially used to designate the particular time of an event, without reference to any .‘Era : we find it also employed in the sense of the beginning of an Era. (it) The late Lieut. Colonel William Lambton, Superintendent of the Grand Trigonometrical Survey of India, -to whom the author was, during several years, an assistant.</p>
+<p>It is also related of the lnte Mr. Andrew Scott, that whilst in the Northern Circars, and wanting a Table of LO‘M’ilhuu, he found no shorter way to procure one, than<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">1</a></sup></p>
+<p>In order to reduce the various accounts of time which hare been used by mankind to a common scale, a period of years was invented which, commencing before all known Epochs, involves them</p>
+<p>Such is the Julian period, invented by Joseph Julius Scaliger about the middle of the XVlth all.</p>
+<p>century. The Julian period.</p>
+<p>Of the Julian period-This period is a series of 7980 years, arising from the multiplication of the Cycles of the Sun, Moon and lndiction ; or of the numbers ‘23, 19, 15;</p>
+<p>its Epoch commenc.</p>
+<p>ing on the lst day of January of the 706th year before the Creation. The Julian period therefore, is not yet completed.</p>
+<p>As every year of that period has its particular Solar, Lunar, and lndiction Cycles; and al-no two years in it can have all these three Cycles the same, any year that can be proposed is accu ntcly distinguished from all the rest.</p>
+<p>Ve shall postpone the application of this and following observations to Our purposes, until after in account of the most useful .‘Eras has been laid before the reader.</p>
+<p>2. The Solar Cycle.-A period of 28 years, beginning with l and ending with 28. Solar Cycle.</p>
+<p>3. The Mclont'c or Lunar Cyclc._A period of 19 years.</p>
+<p>It only holds true for 310176 years, Metonic</p>
+<p>Lunar Cyrltt.</p>
+<p>because on every 19th year the Moon returns near an hour and ahalf sooner, which error in 3101’;</p>
+<p>years, amounts to an entire day.</p>
+<p>4. Cycle of lndiclion.-A period of 15 years revolving like others, and commencing thy lndiction.</p>
+<p>anticipation) Syears before A. D. 0 complete;</p>
+<p>1 current of the Dyonisian account: 50 that if 3 be added to any proposed year of Christ, and the sum be divided by 15, the remainder</p>
+<p>(neglecting the quotient) marks</p>
+<p>The first lndiction vss settltd and the year of Indiction.</p>
+<p>agreed upon in A. D. 313.</p>
+<p>5. The Mundane fEra, or Epoch of the Creation of the World—The best authors of Port Mundane dire.</p>
+<p>Royal, in whose number was the celebrated</p>
+<p>Pascal, and Le Mailre de Saci, place that evrnt</p>
+<p>The Jews however, made it 243 years</p>
+<p>4001 years before the vulgar or Dyonisian flira.</p>
+<p>later, or A. A. C. 3761, which is still the Epoch of their Mundane zEra. t“)</p>
+<p>6. The Ualiyug of the Indians._A period of 432000 years, of which 3l01 had exPired on Cali yug.</p>
+<p>the 14th March A. I). 1 current.</p>
+<p>It is taken to have begun on Friday, the 18th February.</p>
+<p>7. Rim of Nabonassaar, first King of the Chaldeans or Babylonians.-Its Epoch is taken to Era of Nabonasranr.</p>
+<p>fall on Wednesday, 26th February A. A. C. 747.</p>
+<p>Its year was of 365 days, without any inter.</p>
+<p>calation on the 4th.</p>
+<p>8. Olyxnpiuds._r period of 4 yelrs, the first of which began</p>
+<p>(it is supposed)</p>
+<p>with the Olympinds.</p>
+<p>nearest New Moon to the Summer Solstice A. A. C. 776, being the 393801 year of the Julian period, and 94 years before the foundation of Home.</p>
+<p>The best Chronologists have computed that, the lst year of the 195th Olympiad coincided with the lst year of Incarnation, consequuttly</p>
+<p>(‘) Vide Note at the cod of this Appendix.</p>
+<p>295</p>
+<p>5th year of-Christ answers to the 1st of the 196th Olympiad.</p>
+<p>The Olympiadic years the began with the Summer Solstice, or rather on the 1st July, first months of any so that the six year of Incarnation answer to one year of the Olympiad, and the six last to another.-The last of these periods was the 404th ;'and corresponded to A. D. 440. 9. Indian Vicramadi!_ya.—An Indian Prince who is supposed to have ascended the throne</p>
+<p>Indian Era of VI.</p>
+<p>cramadilya. 57 years before Christ.</p>
+<p>In the northern parts of India, instead of numbering their Luanolar years from the beginning of the Cali yug, the Natives count them from the accession of Vicra</p>
+<p>This denomination however, makes no ditt'ercnce in the construction of the Luni.solar maditya. ‘year. 10. Cezarian of Anlz'och.--An Epoch established‘by the inhabitants of that town, in com.</p>
+<p>Crzarian of Anti och.</p>
+<p>The Syrians made it begin in the memoration of Cezar's victory at Pharsulin, A. A. C. 47. month of August, or on the 9th Sextilis of that year (as it was then called), in which the Greeks diiTt-rt-d : the latter fixing it on their mouth Gorpilrus of the prcculing year 705 of Home, or A. A. C. 48, being the Epoch most generally used.~</p>
+<p>Iberian or Spanish-This .Era, which is grounded on the Julian Kalendar, owes its rise</p>
+<p>Iberian or Spanish. to the conquest of Spain, which was achieved by Augustus in the year 715 of Rome, but its fictitious Epoch dates from the 39th year before Christ, beginning with the 1st January of the</p>
+<p>This [Era was long used in Spain, Africa, and the Southern Provinces of France, nsuing year. and was finally abolished in A. D. 1415. 12. Indian period (iruhtqmrirrilhi, of 90 Solar years, used in the Southern Provinces of the</p>
+<p>Indian</p>
+<p>Grahapru-t.</p>
+<p>vrithi, Peninsula of India.__It is stated to be constructed of the sum of the products in days of 15 revolutions of Mars, '22 of Mercury, 11 of Jupiter, 5 of Venus, 29 of Saturn, and 1 of the Sun.</p>
+<p>Its years vary by a few hours. Its Epoch is A. A. C. 2i. 13. Of Constantinople—In that period the first year of Incarnation falls in 5509, and answers</p>
+<p>Era of Constanti nuple. to the last year of the 1951b Olympiad—This account Sllilsisit‘d as long as the Greek Empire,</p>
+<p>The years and the Russians preserved it until the reign of Peter of this [Era are the great. either Civil or Ecclesiastical, the first begins with the 1st September 3 the second sometimes on the 21st March, and at others on the first April. 14. Of Alexandria.-_'l‘he first year of the Incarnation answers to the 5503d of that period,</p>
+<p>Of Alexandria. It was followed by several of the General Councils, and used in some of the most ancient com.</p>
+<p>Like the preceding account, it is supposed to refer to the Creation of the World, but putations. assigning a different Eporh to that event from other accounts. The Mundane Airs, culled that of the Greeks, is the some as that of Alexandria. 15. Ecclesiastical of Anliaclt.-The 1st year of the Incantation was taken to correspond to</p>
+<p>Ecclesiastical 0f</p>
+<p>Antioch. the 5491M of that period; retarding the Epoch of the Creation by ID years more than the Alcxandrian account.</p>
+<p>(296) 16. The Indian Vrihaspati Chacra, or Cycle of 60 of Jupiter’s years.__This Cycle is constructed Indian Vrllsaspati Chen-a. on the hypothesis that I. revolution of the Planet Jupiter, is equal to 12 of its own years, and consequently 5 revolutions to 60 Vrihaspali years._These kind of years (if they ever were) are no longer used as an immediate measure of time; but as each of these bears a. specific name, they serve for giving a particular designation to every Solar and Luni-solar year during its scope of 60 years, after which the series begins anew in the same order.</p>
+<p>In the Northern Provinces of India, when Astronomers compute the succession of these years, they refer still to the revolution! of the Planet; in consequence of which, one year is expunged every 86th Solar yum-But the Telling: Astronomers make no difference between the Vrilmspali, and Solar years, and conse quently expunge nothing; so that their years correspond to a different point of the Cycle, or Chscra, and bear a different name. The year current of the Chacra on the first year of the Christian 1E", was Sud/zarana, the 44th ofthe 53d Cycle (vide Postscript to the third Memoir.) 17. Of the Selcucitlls, of which there are two._Thesc periods are also called of the Syra 0f the Seleucidz. lh'acellom'nm, because they originated with the successors of Alexander the great. The first Era of the Selcucidac takes its rise from the death of Alexander, i. e. A. A. C. 323. The first. It was little used. The second has its Epoch 12 years later, and therefore dates</p>
+<p>31] before Christ.</p>
+<p>It answer; The second. to the year of Home 442, and its years are Julian.</p>
+<p>This JErn has been much in use among the</p>
+<p>The Jews, after their sub. nations of the Levant, and is still followed by the Catholics of Syria.</p>
+<p>it the name of Tarik.Dilcarnaim (the Era of jettion to the Kings of Syria, adopted it, giving their commercial transactions. Bargains), because they used it in l in use among the Arabs.</p>
+<p>Alfragan made its year begin on the The [Era of the Seleucidzr, is stil lst September, but Alba/egni on the lst October. 18. Indian [Era of Sulz'vahana.—-The name of a Prince supposed to be born 78 years after Indian )Era of 8:.</p>
+<p>of which some account article 9._This is given at livahonn, Christ, and a descendant of Vicramaditya, s by a shorter account than from the Cali yug; in the same JEra serves to number the Solar year manner as the .Era Vicramaditya is used for the</p>
+<p>The Solar years expressed</p>
+<p>Lani-solar years. Its years called from the birth of Salieahana are called Saca. Sam. 10. Of Dioclesian or the Martyrs-This jEra owes its rise to the elevation of that Emperor lira ofthe Martyrs, to the throne on account of his persecution of the Christians.</p>
+<p>It is called of the Martyrs,</p>
+<p>The Era of Dioclesiau is still begins on the 29th of August. Epoch is A. D. ‘284, and its year used by the Copths and Ethiopians. ‘20. Of the IIejira..-An rilra followed by the Mshommedsns all over the world its years are er the mgr". Lunar, and of 354 and 355 days, as they are common or internalaries. It hit" Cycle of 30 years,</p>
+<p>(297) Cleve not whichirealways of 355 days.</p>
+<p>Its Epoch is the 16th July 622, but according to most Arabian Astronomers the 151h of the same month. 21. The two Persian Hiram—1? That of Yczlewt'rtl I", King of Persia.</p>
+<p>2‘} That of Males/c</p>
+<p>The two Persian. Share DgelulatLdr-en, Sultaun of Korasslmn.</p>
+<p>T" Y‘al'fl'dlc The Yextlegirdtc._-The Epoch of this zErn refers to the accession of that Prince, which</p>
+<p>The years of this took place on the 16th June A. D. 63%; ten years after that of the Ilcjira. JEra were vague and of 365 days, and the months of 30; but at the end of the month Abcn Was customary to add 5 days; which intercalutions the Astronomers only introduced at the end of the year.</p>
+<p>This style was followed in Persia until it was reformed, and superseded by, The Dgelrtlean._Malcck Shaw Dgclal-ul-dccn reformed the Yczdegirtlic lialendar in the year</p>
+<p>The Dgclslean.</p>
+<p>Having assembled a council of right Astronomers for that purpose, they deter. of Christ 1079. mined that the Vernal Etiuinox should be fixed on the 14th of March.</p>
+<p>They maintained the 5 intercalary days or Epugomenes which the Yczdegirdic had borrowed from the Egyptian year, but during 6 or 7 periods of four years (*) they found it necessary to introduce a sixth Epogomen, as an incidental Equation, after which periods the intercalstion of the 5th day would only take place erery five years. The Persian Tropical year consists of 365’ 4"1 49’ 15' O7 43", which period brings back the Equinoxes and the Solstices on the some day s of the year, better than the Gregorian revolutions. The Dgelalean, or</p>
+<p>Mutatean it is sometimes called) is still style use in Persia.</p>
+<p>it may be useful to Although it be not noticed in the Table of Epochs inserted in this article, find here the names ofthe Persian months and days.</p>
+<p>The Months.</p>
+<p>,Mrndia, or ghierded, or</p>
+<p>Adanrne'h,</p>
+<p>Aphrudin.meh,</p>
+<p>Mortlnd-meh,</p>
+<p>Di-meh,</p>
+<p>Behennnt-h, gAl‘tlillthlli, or</p>
+<p>Shirbirrir-meh,</p>
+<p>Mohammeh,</p>
+<p>Ardisasht.meh,</p>
+<p>Atliri-r. or</p>
+<p>Carili-meh,</p>
+<p>Allen-Inch, iAssirt-rmneh.</p>
+<p>'l‘hir.meh, The 5 Epagomenes in the common, and the 6, in the redundant years, are called Musteraca. The Persians do not divide the month into weeks, like other nations, but they give to each day a specific name.</p>
+<p>Name: of the days. llormozd,</p>
+<p>Erd,</p>
+<p>Tir, Behman, l);hioush,</p>
+<p>Ashtarl,</p>
+<p>Qti</p>
+<p>Osman, Ardabshesht,</p>
+<p>Diliameher,</p>
+<p>Meher, 4' Sharivar, liamiud,</p>
+<p>Marasfend, l'lsplwndarmod,</p>
+<p>Sournuslr,</p>
+<p>IS‘ Resh, or Roulll,</p>
+<p>Aniran. Kllfirlifld,</p>
+<p>Mus/cram, or Epagomeneh Mordarl,</p>
+<p>19; Fevardin,<sup id="fnref:p343-1"><a class="footnote-ref" href="#fn:p343-1">2</a></sup></p>
+<p>(298) 22. )Era of Parasurama.._An account Ira of Pannruna.</p>
+<p>of time used in that part of the Peninsula of India. called llfalayala by the natives ; extending from Mangalore, through the Provinces of Malabar, Cotiote, and Travancore, to Cape Comorin.</p>
+<p>It derives its name from a Prince who is supposed to have lived in the year 1176 before Christ, and who was a great encoura ger of Astronomy, Dr. Buchanan states that the inhabitants of Malayala reckon time in Cycles of 1000 year. from that Epoch ; and that their year begins when the Sun enters the Sign Canya I93 (Virgo); answering to the Hindu Solar month Aswina t'l‘auiul Paratasi); and furthermore, that in September A. D. 1800 there Were two Cycles and 976 years expired of that fEl'fl, the year commencing, being the 977th of the 3d Cycle. As the Christian year 1800 answers to the 4902i] of the Cali yug, and 1723 from the birth of represent the same year, the new year Salivahaua current; and as by which these accounts, began on Thursday the</p>
+<p>10th of April (see General Table I), it follows that the Sun will have entered Canya. mg on Sunday the l/ilth of September ensuing. (Page 14, and Table Ill). The concurrence is therefore as follows The commencement of the 9774i: year of the 3d Cycle of Parasurama, answers to the lat Aswina (Tamul Paratasi) of the 4902i! year of the Cali yug or 1723 Saca; and to the</p>
+<p>14th September A. D. 1800. From what has been stated it also results, that the number of years of the 171m of Parasu. rama expired on the birth of Christ, are</p>
+<p>1170, and that the ll77th began on the lst of Aswinz A. Cm.‘3102, answering to the l17th,of August A. D. 1, Julian style. (Tables V, 2d part, and And lastly, that the Epoch fell on the 7th August of the year 3537 of the Julian period, answering to the 199.5th of the Cali yug. 23. The ancient Jewish firm—Although the two Era! of the Jews, and the Lnni-selar Era of the ancient Jun.</p>
+<p>without men year of the Ancients (as given by Monlucla in his History of the Mathematics, lioning the name of the nation which used it) are not included in the Table here annexed, yet Is there are many Jewish tribes under the Bombay Presidency, who may be supposed to reckon time according to either, and as both are very little known to Europeans in this part of India, I conceive that some mention of these styles is not foreign to the object of this paper, Of the ancient .Era</p>
+<p>I have not been able to collect any very distinct account;</p>
+<p>I understand thatit is never referred to by Chronologists, but for times before Christ; what follows will therefore be sutlicient for the present purpose. That jErtl was composed of Lunar years, the. Creation, which the ancient, reckoned from as well as modern, Jews place 3761 years before the birth of Christ.</p>
+<p>The year was of 12</p>
+<p>(290) Lunar months, but originally fitted to the Solar one, by adding 11 and sometimes 12 days at th end of the year ; but when it assumed a more regular shape, it became emholismic, and subject to a thh Lunar month.</p>
+<p>The series of these intercalations, however, I find expressed no where; but is probably the some as that of the modern Jews.</p>
+<p>intercalury years, the month Adar was repeated, being of 29 days in common, called defective; and of 30 in embolismic, called redundant. Again in the defective, Citlcu was only 0! ‘29 days, and in the redundant dlarshcrvam, was of 30. The names of the ancient months were the some as the modern ones, the only difference being it with Adar; whereas the that the old Jewish style begins the year with</p>
+<p>Nisan, and ends modern begins</p>
+<p>The ancient Jews made much use of the it with T/tirri, and ends it with Elul. [Era of Nztbonassaar, of which some account has been already given ; and their Loni-solar year is ptill the Ecclesiastical one in presout times; at least as far as regards the season when it begins and ends. Adistinction to he made between the</p>
+<p>Indian, and Jewish years of both styles is, that the _embolismic months of the former mny fall on any of the five. long Solar months of the year, whereas those of the latter invariably fall on the month of Adar. 24. ()f the Mundane .Era of the chcr, also called the nwo'crn.-—This [Era is likewise com.</p>
+<p>Mundane Era ofthe</p>
+<p>Jews, also called posed of Lunar years of 12 and 13 months, the interculntions falling on the 3d, 6th, 8th, llth, the modern. 14th, 17th and 19th of the Metonian Cycle.</p>
+<p>The modern Jews pretend that its institution data from high antiquity, but most Chronologists alhrm that it was unknown before the Xthh century, although some say that it is to be traced up to the</p>
+<p>Xlth.</p>
+<p>In this account of time, the whole expired duration of the flira is divided into Cycles of 19 years, and of these 198 had elapsed on the birth ofChrist; the last of which ended in the autumn of the first Christian year. The Lunar months of the M nndane Era, which bear the some names as those of the ancient one, are alternately of 30 and 29 days: they are reckoned like those of the Hejira, to begin on the first appearance of the Moon after the conjunction. “'e have already observed that the modern year begins with the month Tlu'sri, instead of that:</p>
+<p>In cmbolisrnic years the month Adm' is likewise reputed, but the of Nit-an, i. e. 6 months later. name of the second Adar is changed into that of V: Adar, and in the order of the Kalendnr, is the 7th of the year; so that Nisan becomes the 8th, Jiar, or Islar, the 9th, and so forth to Elul, whith (in the supposed casv) is the 13th. The Civil year of the Jews begins with the new Moon of September, and the Ecclesiastical year the</p>
+<p>(‘ivil</p>
+<p>Jews. with that of March; the former following the new, the latter the old Kalendar. Independently ofthe modern year being distinguished between common and emholismic, each</p>
+<p>Bn'h rommmv and emboliin ir years, is also subdivided into three sorts, viz. the deficient, the mean, and the of these distinctions distinguished into drtiritnt, tncnn,ani redundant, or sup-Iruhundunt.</p>
+<p>redundant.</p>
+<p>(300)</p>
+<p>In order to understand how the Jews determine practically these difl'ercnt species of years, it Discarded is necessary to know that they have certain discarded days, on which it is not permitted lawful dis" 0" the Jews.</p>
+<p>celebrate the great festivals of the year, such as Enter-day, the Tubernrtclel, and Pentecost, or</p>
+<p>“'lrit-sunday; for when these happen to fall in the common course of time, on any of the unlawful</p>
+<p>These contingenciesare ruled by day s, they are respectively transferred to the next lawful one.</p>
+<p>the following two precepts, expressed in a few Latin words.</p>
+<p>Nunquam Nisan in Badu.</p>
+<p>Nunquam Thisri in Adu.</p>
+<p>Badu expressing the numbers,</p>
+<p>2, 4 and 6, and Ada ], 4 and 6, the prohibited feria: or</p>
+<p>Icekly days.</p>
+<p>Should therefore the new Moon of Nislm fall on the 2d, 4th or 6th fcria, its observance is forbidden on those days, lost Easter-day, which is always kept on the 15th of that Moon, should fall on an unlawful day ; those on which the Ecclesiastical year is permitted to begin, being called The Kebiu or lawful (lays.</p>
+<p>KeLz'cs.</p>
+<p>From the same conception of unlawful days, the rule directs that there should be no obserrance of the new Moon of Thisri, which marks the beginning of the Civil year (called Rash As/uma) Rash Ashana, the lame of the begin when it falls on the lst, 4th or 6th feria of the Week; for in such a case the festival of the ning of the Jewish year</p>
+<p>Tabernacle: cannot be celebrated as usual, and as Whit-sundny, or Pentecost, is the 50th day after Easter, and 'must consequently fall on the feria next to that of Easter, the holy day alluded to is not to be kept on either the 3d, 5th or 7th day of the “‘Ct'k. How to find</p>
+<p>Vhen the lawful day or Kebz'e on which the year is to begin, has been determined, the Jew!</p>
+<p>which ii is deficient, mean find whether it be a common, or In intercalary year, and at the same time (whichever of these it or redundant year.</p>
+<p>may prove) whether it be a deficient, mean, or rcdundantone, of its sort, in the following manner.</p>
+<p>Pucccr'r</p>
+<p>“ Subtract the Kebie of the proposed year from that of the following one, and if the latter be Precept for a com Ion year.</p>
+<p>“ less than, or equal to the former, add 7 days thereto: and if the remainder be 3, 4 or 5, the</p>
+<p>“ current year isa common one.</p>
+<p>Furthermore, it is deficient, mean, or redundant, as these</p>
+<p>“ numbers are increasing from 3 to 5.</p>
+<p>PBtCBPT 2.</p>
+<p>“ But if the remainder be 5, 6 or 7, then the proposed year is embolismic. Precept for an em.</p>
+<p>blcrcowr, it il bulinmic year.</p>
+<p>“ deficient, mean, or superabundant, as these numbers are increasing from 5 to 7."</p>
+<p>N. l3.__The three sorts of years of each kind, consist of the following number of dayl.</p>
+<p>Of the common,-the deficient is 353‘; the mean 351‘; the redundant 855 days.</p>
+<p>Of the embolisrr.ic,-_the deficient is 383‘; the mean 381'; the redundant 385 days. Duration of each.</p>
+<p>EXAMPLE 1.</p>
+<p>Let the Karlie of any proposed year be 3, and that of the following one 7; if We subtract the Examples.</p>
+<p>(301) former from the latter, the remainder will be 4 : which, according to the preceding rule, shows that the given year is a common one; and of that sorl, a mean year.</p>
+<p>Examples.</p>
+<p>Exits:an 2. But if the Kebie of the proposed year be 5, and that of the ensuing one also 5 ; then .6+7:12; and 12 _- 5 : 7, which shows that the current year is embolismic, and also a redundant year.</p>
+<p>Q. E. I. Table exhibiting the names of the Jezrish months, and the duration of each sort of years and months, uhclher deficient, mean, or redundant.</p>
+<p>Common Jewish years.</p>
+<p>Embolismic years.</p>
+<p>Years.</p>
+<p>Years.</p>
+<p>Names of</p>
+<p>Names of</p>
+<p>Corresponding</p>
+<p>Jewish</p>
+<p>Jewish months.</p>
+<p>Julian months.</p>
+<p>months.</p>
+<p>Days</p>
+<p>Days. Dayl.</p>
+<p>Days</p>
+<p>Days. Days 1 Nisan, or Abib</p>
+<p>March</p>
+<p>April</p>
+<p>I‘Nlfiiln</p>
+<p>May ‘2 Jiar, lslar, or Zius</p>
+<p>April</p>
+<p>“2 Jiar</p>
+<p>30 IMny</p>
+<p>June 3 Sit-ban, or Sicvan</p>
+<p>3 Sieban 4 Thamuz.</p>
+<p>June</p>
+<p>July</p>
+<p>4 'lhamuz</p>
+<p>July</p>
+<p>August 5 Al)</p>
+<p>5 Al)</p>
+<p>August</p>
+<p>Septem. 0 Pilot o‘hlul 7 Thisri, or Ehanim</p>
+<p>September October</p>
+<p>7 lhisri 8 Marshesvam, or Bul</p>
+<p>October</p>
+<p>Novem.</p>
+<p>S Marshcsvam</p>
+<p>929</p>
+<p>November Docem. 9 (Iislcu, or Cnslcu</p>
+<p>9 Cisleu 10 Thebcth</p>
+<p>December January l0 Thebeth</p>
+<p>219</p>
+<p>January</p>
+<p>February ll,Saabath ll Shebeth, or Saabath</p>
+<p>110</p>
+<p>February March 12 Adar l‘l Adar</p>
+<p>__ March</p>
+<p>[3 Ye Adar</p>
+<p>I so</p>
+<p>Sums of days</p>
+<p>353</p>
+<p>351</p>
+<p>355</p>
+<p>(hitch)</p>
+<p>Sums of days</p>
+<p>383</p>
+<p>1584 llih'fi 25. Lani-solar year of the Ancients._.llonlucla, from whose History of the Mathematics year of</p>
+<p>[.nni‘solrir the Ancients. the present article was extracted, has omitted to state in what country; and what people made use of this year, which he calls merely “ Of the Ancients".</p>
+<p>His account of it is as follows: That year is grounded on :1 Cycle of19 years, like that of .Ucton.</p>
+<p>Its mean duration is 354‘ s“ 43' 38' 11',oss, &amp;c.</p>
+<p>The Cycle was divided into 12 complete, and 7 incomplete years, which last they intercalated, so that their embolismic months fell on the 3d, (ith, 8th, 11th, 14th, 17th, and 19th of the Cycle, being the same in order as that of the Jews, and invariably followed through the ensuing Cycles, both differing from the method of the Indians, according to which the Epochs of intercalations are variable. Again, as the Ancients found that 99 Lunar months (of 29‘ 12‘ 43’ 38' 10",99, Ste.) contained 2923 days and 12 hours, which in 00 years gave an excess over the Sun’s mean motion of 3 days; and 30 in 160 years, they omitted at the end of that period, one of the intercalary months.</p>
+<p>The Loni-solar yzar of the Indians has in appearance a similar omission; but it must not be supposed to have the least analogy with the expunged month of the Ancients,</p>
+<p>113 Because the Crlnlya of the</p>
+<p>(302) Indians is not confined to 160 years, but may recur after 141 and 19 years;</p>
+<p>2': Because, whereas the Ancients really retrenched one month, the Indians omitted nothing; the supposed Equation bearing entirely on the artificialduration of the year, the names and succession of their months. 26. The Chaldean Saros, or- Sossos.—Of this JEra</p>
+<p>I shall only observe that although some The Chaldenn Saros or Sussos. Gentlemen have fancied that it might have some affinity with the Cycle of Jupiter of 60 years, yet</p>
+<p>Halley considered it to be the period of 2% Lunar we hardly know more of it than its name. months, used' at the time of, and even befbre Hypparchus, for computing the return of Solar</p>
+<p>But Delalande affirms, that it was a mistake which originated with Suidas, and is now Eclipses. entirely abandoned.</p>
+<p>CHRONOLOGICAL TABLE.</p>
+<p>Jpplicalion of the Chronological Table.</p>
+<p>BY means of this Table “Y Ye“ Pro</p>
+<p>Reform of the Kalendar in England '1752 the and bith Epoch: Epoch: Christ, referred subsequent events Chronological Cancurrcncc</p>
+<p>Qch March 1752.</p>
+<p>posed according to either of the Indian</p>
+<p>Christ.</p>
+<p>After</p>
+<p>Gregorian reformation of the hit-15.52 lendur 4th October 1582.</p>
+<p>accounts, may be referred to the coneswhim of Dioclesian or of the Mar-</p>
+<p>286 pending one of any other IEra therein tyrs, year begins ‘2ch August.</p>
+<p>Indian Aim of Salivahana, begins registered.</p>
+<p>with the Hindu Solar year.</p>
+<p>For let the proposed year he expressed</p>
+<p>Indiction.</p>
+<p>lipoch of the Indian Cycle of 90 years or according to the style of the fliras Cali</p>
+<p>Grahaparivrithi, begins with the Hindu yug, Vicramadilyo, or Salivahana; the</p>
+<p>Solar year.</p>
+<p>same my be reduced to Christian account its Fa" begins “'lth</p>
+<p>°r spunk")</p>
+<p>lb‘Tla"</p>
+<p>the Julian year.</p>
+<p>Cezariau of Antioch, year begins in Auby adding 3‘01 t° the fir“, 57 to the 59 gust.</p>
+<p>cond, and by subtracting '78 from the third.</p>
+<p>Indian .Era of Vicramadityu, begins with the Hindu Loni-solar year.</p>
+<p>Having thus found the Christian year</p>
+<p>2d of {he Seleucida:</p>
+<p>ear begins 1st Sop.</p>
+<p>tomb", but lccoréiig to 6m Arabs ls,</p>
+<p>312 answering to that proposed in any of the</p>
+<p>OCIOEW'</p>
+<p>if you three principal Indian accounts,</p>
+<p>Era of Nahonnssaar, begun 26th Feb.</p>
+<p>740</p>
+<p>Building of Rome or Roman Aha want the concurring one of any other era,</p>
+<p>Olympiadss year bvflinl 15¢ Julyl 776 the Epoch of which ascends to any period before Christ, you have the following Pre.</p>
+<p>lldéifistg’ggfil- tgéajzfaizdéefiisgm 7th 1176</p>
+<p>Indian Era of the Cali yug, begins Friday 3101 cept,</p>
+<p>18th February 1612, Julian period.</p>
+<p>Pumas-r</p>
+<p>&#36;3; gayalrffrilwl. a“ ordin</p>
+<p>I‘o-the year of Christ, found as above For Epoch: before Christ.</p>
+<p>“ directed,atld that given in the Table for</p>
+<p>EPoch 0’ Cream" according to 4007</p>
+<p>Hutton.</p>
+<p>é; :Jumm porimL</p>
+<p>“ the flora referred to, and the sum Will give the year sought."</p>
+<p>'Icclesiastital Of AntIOCIl.</p>
+<p>Aim of Alexandria'</p>
+<p>'5502</p>
+<p>For Epochs which fall after Christ</p>
+<p>115m of Constantinople, beginstjr'vil lst September, Ecclesiastical2lst 5508</p>
+<p>PRECEPT 2_</p>
+<p>March. For Epochs after - ‘Year of Christ complete, according</p>
+<p>1'! If the [Em "1 Wthh the year IS CIII'Ifl‘</p>
+<p>Dyonisius l'ixiguus.</p>
+<p>sought begins before Christ.</p>
+<p>(303) " To the proposed Indian year, add its proper Epoch, the sum gives the Christian year ; and</p>
+<p>When</p>
+<p>Epoch the before</p>
+<p>Christ falls “ to the latter add the Epoch of the Elm sought, the sum gives the corresponding year (in that and the year sought after, Him) to the proposed Indian year.”</p>
+<p>If the Hire, the year of which is sought, as well as the proposed one, begins after Christ.</p>
+<p>When both fall after</p>
+<p>Christ. “ To the proposed Indian year, add its proper Epoch, and from the sum, subtract that of the “ :‘Era sought, the remainder gives the year in the same, which answers to the proposed one.”</p>
+<p>Exssrrna I. Let the year 4923 of the Cali yug; complete, be pr-oposed.--Vanted the year of the Julian</p>
+<p>Examples. period corresponding thereto?</p>
+<p>By Precept we have</p>
+<p>Year of</p>
+<p>49°23 the</p>
+<p>Cali yug into that of the</p>
+<p>.-.. 3101</p>
+<p>Julian period.</p>
+<p>18'22</p>
+<p>+ 4713</p>
+<p>Your of the Julian period sought</p>
+<p>6535</p>
+<p>Exsmrna II. Let the year Vicramaditya. 1879 be proposed: then 1879 -- 57 + 4713 : 6535, the same as . in the first Example; whence we conclude that the year of the Julian period 6535 answers the end of the 4923d year ofthe Cali yug, and the 1879th of Vicramaditya.</p>
+<p>EXAMPLE III.</p>
+<p>Then by Precept, Let the some he proposed for the year 1744 from the birth of Salivnhana.</p>
+<p>Year of Salivahana 1744+78+4713 : 6535 of the Julian period.</p>
+<p>into the some. But it' instead of the corresponding year of the Julian period, we required that of the Era of the Martyrs, the Epoch of which is 286 years after the year of Incarnation 0; we shall have by Precept l744+78 _ 286 : 1536, the corresponding year of the [Era sought. The converse of these rules is so evident, that it requires no Examples ; all that need be added is, that on the above principles, the years of the Cali yug 4923, of Vicramaditya</p>
+<p>1879, and Saca 1744, will be found to answer to years of different films, as follows:</p>
+<p>To that of Constantinople</p>
+<p>7330 of Alexandria</p>
+<p>732&#36;</p>
+<p>The Hindu your re</p>
+<p>Ecclesiastical of Antioch</p>
+<p>7314 ferred rlifl‘crent</p>
+<p>Lpochs.</p>
+<p>6535 of the Julian period</p>
+<p>5826 of the Vorld</p>
+<p>2568 of Nabonassnar</p>
+<p>1860 of the Iberian of the Martyrs</p>
+<p>153@ There remains to consider the Indian [Eras which are subject to Cycles, such as the</p>
+<p>[time subject to Gy Grnkapariurilhz' of 90 years, and Vrihaspati of 60 years.</p>
+<p>L‘lk‘s'. As the former are merely Solar years, as well as the latter, when computed according to the the process for finding the mere abstract concurring years is the same as that Tellinga account, above explained. But if we consider these when expressed by a specific name, or by cycles and years,</p>
+<p>Thus if we want merely the year of the Grahaparirrithi which the case no longer applies.</p>
+<p>(301)</p>
+<p>expired in A. D. 1822, we need only add 24 thereto, and it will be 1846, so that referring to The</p>
+<p>Grahaparlvrh or Cycle of 90 thi,</p>
+<p>Examplesl and II, the year of the Julian period corresponding thereto will be 6535, as lzefore. years.</p>
+<p>were</p>
+<p>But if the number of cycles and years expired be given, which would be found by</p>
+<p>\: 20 cycles, 46 years complete, or 21' 47’ current, that e'fipxession must be decomposed before referring it to any year of another JEra.</p>
+<p>In the same manner the years of the Vrihaspati Chacra, by the Tclh'nga account, are always The Vrihaspati Cycle of 60 years.</p>
+<p>presented either by names or numerals; and the Chacra year corresponding to A. D. 1822, would be elicited by 60)492.'t(82° 3' expired; and the remaining three years counted from Pramalhi, (the Acrnrding the Tell i ngal.</p>
+<p>13th ofthe Chacra) as zero, would give Chilrabhanu the 16th of the Cycle, for the name of the current year; so that by a circuitous road, that of the Cali yug to which it corresponds might be discovered, and the rest would follow.</p>
+<p>The same thing may also be said of the year ofthe Chacra, when referred to the mean heliocentric Acrnrdirg the Siddhautas.</p>
+<p>motion of Jupiter, which seems still more irreducible, than the Tellinga, when proposed only by its name, and number of cycles expired,</p>
+<p>The year of Jupiter which answers to any year of theCali yug, according to the account of the</p>
+<p>Surriah Siddhanta, may always be found, by a very simple process, the particulars of which were given in a Postscript to the third Memoir of this collection, and which for the same year 4923, will elicit Vr'jaJ/a the 27th of the cycle.</p>
+<p>is known within 60 years, and the specific name of the current Vrihaspati</p>
+<p>Vhen the Epoch year is given, then the concurring year of the Caliyug may be discovered by means that were indicated in the second Appendix.</p>
+<p>NOTE.</p>
+<p>I have not been able to discover upon what authority Dr.</p>
+<p>ilutton places the Epoch of the</p>
+<p>Creation of the world in A. A. C.</p>
+<p>4007, as he does in the Chronological Table which he has published in his Mathematical Dictionary, poll, page 434.</p>
+<p>For independently of the Port</p>
+<p>Royal writers, who have fixed it in A. A. C. 4601,</p>
+<p>I find the following passage in Yoiron’s continuation of Bailly’s Astronomy.</p>
+<p>“ La Place determine deux Epoques Astronomiques trcs remarquables; la premiere par la coincidence du grand Axe .de l-‘orbe terrestre avec la ligne des l‘iquinoxes; la seconde par sa.</p>
+<p>“ position pcrpendiculaire sur .cette -ligne_il frt-it remouter la premiere a PM 4004 avant Jesus a ‘ Christ, {cm ou la pluspart dc: Chronologislcsfiaccn! la Urculiuu du- mondc ; la seconde 11 Pan</p>
+<p>‘ 1250 de l’Ere Chretlenne,”</p>
+<p>Page 197.</p>
+<p>Notwithstanding these testimonies, Dr. Hutton’s authority is too respectable to be laid aside, without knowing upon what ground he has decided the question; and on that account I have preserved his Epoch in the Table inserted at page 302.</p>
+<p>END OF APPENDIX lII.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0338.jpg" alt="Page 338 of the scan: a picture, a plate or a page with little text." loading="lazy" width="883" height="1153">
+<figcaption><strong>Scan page 338.</strong> Page 338 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 337–350 of the <a href="https://archive.org/details/KalaSankalita">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p339-1">
+<p>construct it himself.&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p343-1">
+<p>Ahnoud, Dibadur,</p>
+<p>Beheram,</p>
+<p>21! Ram, [Skt.] Azur,</p>
+<p>‘2. Ashnoud,</p>
+<p>Bod, Abe-n,</p>
+<p>hisizhcndarmer, lll Khour,</p>
+<p>l)ibudin,</p>
+<p>Vahest, l2. Mah,</p>
+<p>Din,</p>
+<p>lleshounesh. (') I can find in no book which of the two numbers was used,&#160;<a class="footnote-backref" href="#fnref:p343-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendices.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDICES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDICES
+</div>
+</div>
+</a>
+<a href="appendix-iv.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDIX IV">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDIX IV
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

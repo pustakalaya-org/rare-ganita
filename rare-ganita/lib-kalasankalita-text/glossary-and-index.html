@@ -1,0 +1,1356 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-kalasankalita-text/glossary-and-index.html">
+<link rel="prev" href="fragments.html">
+<link rel="next" href="errata.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>GLOSSARY AND INDEX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#glossary-and-index_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+GLOSSARY AND INDEX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Kala Sankalita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kala-sankalita.html" class="md-nav__link">
+<span class="md-ellipsis">
+KALA SANKALITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fragments.html" class="md-nav__link">
+<span class="md-ellipsis">
+FRAGMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+GLOSSARY AND INDEX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="glossary-and-index.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+GLOSSARY AND INDEX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#glossary-and-index_1" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY AND INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomical-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASTRONOMICAL TABLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-chronological-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN CHRONOLOGICAL TABLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#glossary-and-index_1" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY AND INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="glossary-and-index">GLOSSARY AND INDEX<a class="headerlink" href="#glossary-and-index" title="Permanent link">&para;</a></h1>
+<h2 id="glossary-and-index_1">GLOSSARY AND INDEX<a class="headerlink" href="#glossary-and-index_1" title="Permanent link">&para;</a></h2>
+<p>GLOSSARY AND INDEX</p>
+<p>OF THE TERMS</p>
+<p>HINDU ASTRONOMY</p>
+<p>USED IN THE KALA SANKALITA.</p>
+<p>TVriltcn in the year 1825. P" When looking in the Glossary for the explanation of a term used in the Text, or in any other book of Ilindu Astronomy, it may so happen that the orthography ha: been altered in such a manner in theformer that it is not to be jbund exactly where it otherwise should be.</p>
+<p>In such a case the reader will remember that according to</p>
+<p>Sir William Jones’ system, the letter C is generally sounded hard .- but should this consideration prove insuflicient, he must then look for a word, the sound of which comes nearest to that of the term which he is seeking.</p>
+<p>A GLOSSARY AND INDEX Of the terms'qf Hindu Astronomy used in the Kala Sankalita, and in some other books treating of Hindu Astronomy; Tun accompanying Glossary is the indirect, though necessary result of the investigation</p>
+<p>As it was not compiled by design, and as the terms which constitutes the subject of this work. which appear in its columns were gathered from various books, consulted only with reference to the task which the Author had undertaken, this Appendix can boast of no real importance</p>
+<p>But if it be considered asa Key to the Text, and as an exposition of the as a Collection. variations in its orthography which were occasioned by the introduction of Sir William Jones’ system (now generally followed in Madras), it may prove of great assistance to the reader, not only for perusing these Memoirs, but any other book‘of' Hindu Astronomy. If it be considered that six and thirty years have hardly elapsed since we possessed any sound knowledge of the principles of that science ;__that</p>
+<p>' dining this said space of time, it was only cultivated'by fl've‘or six Gentlemen,'most of whom were ignorant of the Sam-art! language, and who were widely dispersed over the immense territory subject to the British power in India, in every part of which a variety of idioms are spoken, no one will wonder to find so‘much dissi. milarity in the manner of spelling terms which apply to none of the civil concerns of life, and several of which, many of the Natives of India- never heard pronounced in the course of their</p>
+<p>Nor can it be a matter of surprise if in many instances there remains still doubts in the lives. minds of the learned of all countries, on the legitimate signification of certain technical terms, expounded by us, in this distant part of the world, when they see in Bengal the learned Colonel Dow write Obatar Bob (the name of the fourth Véda) what the Pundits of Madras spell dthara véda. (*) The Author has incautiously ventured to affirm in a note introduc‘ed'at the foot of page 70 of the Text, that he has followed the orthography of Sir Villiarn Jones, Mr. Davis, and Mr. Scott'; but he was not then suliiciently aware that these Gentlemen are far from having followed the same system; nay, that each of them did not in all cases write the same word alike.</p>
+<p>There is certainly a very sensible difference between the sounds elicited by the orthography of the term of Area Baghabala and Arcabuhu phala ,' and yet both bear the same signification according to the above authorities. As for thosa terms which the Author learnt immediately from his native instructors, and which form a considerable part of this collection, he feels bound to declare that he is totally ignorant of the Sunscrit language, and that those technical words which he was the first to expound, were</p>
+<p>(') Vidc Dow’s Hindustan, vol. I, dissertation page nix.</p>
+<p>(352) conveyed to his ear, by interpreters either Telugu or Tamil, whose pronunciation of foreigll idioms is known to be very defective.</p>
+<p>The exact meaning of a word so presented to him, he could not expound according to the common process of clymolog</p>
+<p>,- he could therefore only discover it, either from the nature of the operation in the course of which it was employed, or by its affinity to other words in some of the living oriental languages: but it was not until the whole of this work was actually printed, that he succeededin procuring competentjudges, and obtained</p>
+<p>He trusts therefore, that the frequent variations, adequate means for correcting his orthography. and seeming inconsistencies which will be noticed in the Text and Glossary, will not be ascribed to neglect. Vith respect to the principularticle, namely, thesignification of tlte terms, the Author declares that he has not introduced a single exposition which did not come righthome to his comprehension, either as to sense or application; andthat he has borrowed none but from authentic and approred authorities. In some few cases the Author and the Pundits whom be consulted, could not come to an understanding either as to the existence, or signification of a particular term; generally be relin. quished the dubious expression when it was of little importance : but when he had cause to be satisfied that his sense of it was well established, he thought it his duty to persist, and insert it in his catalogue ; but then'the contested term is indicated by an asterisk. In the arrangement of the articles it was found sometimes indispensable to follow the objection. able orthography in the leading column, because a. difl'erent course would have perplexed too much the references; particularly in the use ofthe letter ;C, :which (according to the system of Sir William Jones) supersedes in all cusesthe,_sometimes,.more appropriate K.</p>
+<p>For who would look for an explanation of the term Kendra in the right column, if (notwithstanding all warnings) it were announced to the eye by the word Cendra ?-But the true spelling has always been observ ed in theGloss, although it be not at all unlikely that the strong orthography, more readily than the right one, would read the term under consideration, to the recollection of 21 Telugu, .0; Tamil Sartri.</p>
+<p>(353)</p>
+<p>A GLOSSARY AND INDEX, 8m. (N. B._The Arabic figures refer to the pages of the Text, Ind the Roman to those of the Preface and Chrono.</p>
+<p>logical Tables, being distinguished by Pr. and Chr. Table prefixed to each._Thc Letter C is to be pro nounced hard in all cases.) ABHIJIT, (fiQQeT)_The extraordinary Nacshatra, or Lunar mansion.</p>
+<p>Vhen Astronomers, or Astrologers, have occasion for this, they insert it between the fllst and 22d Nacshatras, in which case they take 3' ‘20' from Ullara A'shalfha, and 1‘ 40’ from S‘ravrm’a; thus making it consist of 5'.</p>
+<p>is chiefly used for Astrological purposes. Vide p. 309._Ablu_'jil, as a Yoga (or leading Star of n Lunar mansion) is the same as a Lyra. Vide p. 73, 74. A’CAS’A, (6'31 §)_A name for the Sky, or Firmnment. ACSHA, (@@)_Terrestrial Latitude._Acsha.ansa, and Acsha Bhagas. Degrees of.—Acsha Carna; ll'ypo.</p>
+<p>thenuse; but in its Astronomical sense, means what Europeans call the Argument of the Lati tude, as well as Patana Céndra. Vide from p. 94 to 96, and Tab. XXXllI, p. 44 of the Tables. ADlGAH, (®Q§)_(so wrongly spelt in the Text, but properly) Athi, or Alhe'ca.—Vhen this word is pre fixed to the name or numeral of a Loni-solar year, it implies that it is embolismz'c, or of 13</p>
+<p>Thus Atlu'ca Sammdsara means an intercnlated year. Vide p. 7l._-When to</p>
+<p>Lunar months.</p>
+<p>the name of a month, it indicates an interculary one.</p>
+<p>Hence Alhica musa means an intercalated month. Vide p. 71, 72._And lastly, to the name of a Lunar day or Til/1i, that repeated it is</p>
+<p>.on two consecutive days in the Kalendar. Vide p. 725 also p. 65,</p>
+<p>142, and Table</p>
+<p>67, 68,</p>
+<p>XXIX. KDITYA, (Q5 &amp;6§)_-An epithet given to the Sun ; meaning the Allractar.-_Such a designation given by the</p>
+<p>Indians to that great luminary, may give rise to conjectures and speculations in the mind of the natural Philosopher. AGASTYA, (®X§5)_The Star Canopus. AGNI SAVARNI, (Eflfigfivéark-One of the 14 Patriarchs who preside successively over the 14 Man ccantaras of the Calpa. Vide p. 311. AGRA, (®®)_Amplitude.</p>
+<p>Agra Bhagm ; degrees of. Vide p. 91, 101.-Jgraj_ya, sine of' the Amplitude.</p>
+<p>Vide p. 102. AGRAHA’YANI, (Ejé‘é‘sd’xga)_(written Agrahayan- in the Text)_A new name given to the Solar month</p>
+<p>Margés’irus, when the latter was made to commence the yeah-This t'vent'is supposed by some t; 3M to have occurred 698 years before Christ; when, according to the same authorities, the Jyanaurn was accounted to be 6‘ 40'. Vide p. 5, 245, and article Ayanansa. AHA’RGANA, (Q9 'é'ch—m)_The number of days from agiven Epoch, to the time for whicha computation is made. Vide Pr. p. vii ; Text, 8, 9, 53, 171, 239, 241, 336, and Table FILL—N. B. The term</p>
+<p>Aliérgana, is not used to express the number of days expired since the epoch of the creation.</p>
+<p>(See Strostidi Digona). AHAS, (E fiyvs.)_'l'he length of the artificial day. Vide p. 313, 318. ALIPALA, (EB-éoyll‘he 1.60th part of a Casta’calé. Vide p. 6. AMA’VA'SYA, (@fiyfiSkThe conjunction of the Sun and Moon, also called Arcémlu.Sangama (l‘l'it ten in the Text Arca-Indu)_-Ama, and Darsa Tithi, are other names given to the Lunar day, on which the conjunction occurs; which i... the Kalendar is alnays reckoned the SOth of the</p>
+<p>Lunar month. Vide p. 68, 70, l37.-Amécés_ya Tilhi, the lunar day of the Moon’s Change~</p>
+<p>Vide p. 78, 108. AMRiTA, (Qéga 6)_~The water of immortality, obtained by the churning of the ocean, and the occasion of the war between the S’uras, and Ar’urés, in which the gods took a part.</p>
+<p>This indicates the</p>
+<p>Modern European commentators conjec occurrence of the first Solar Eclipse on Indian record.</p>
+<p>ture that it fell on the 25th October in the year 945 before Christ. ANALA, (®§@)—The name of the 50th year of Jupz'ler’r cycle of 60 years. Vide I Chr. Table. A’NANDA, (Ej§oé)~The name of the 48th year of the same cycle. Vide do. ANANTA, (&#36;550 E5)-Infinily; Eternity; Time;_nlso, the King of the Serpents. ANANTA S‘AYANA, (@§Q§{&lt;fi)§)_'l‘ravancore. Vide Table XXXIXI, p. 41 of the Tables. ANGA’RACA, (Efo '7‘." 6§)_One of the names of the Planet Mara. A'NCIRA, (Boa 6)__The 6th year of the cycle of 60 years. Vide [ Chr. Table. ANGULA‘, (@0 m€)—A digit, or 1-12th part. of any dimension; subdivided into 60 I'J/lilgtlltli‘. Vide p.</p>
+<p>9‘2, 94.---Libil angula, digits obscured in an Eclipse. Vide p. 3-12. AN’SA, (@o§)_Degrees {Vide Ii/rrlga).</p>
+<p>Also the numerator of a fraction. AiVURA’Dii'A, (&#36;571616)_The 17th Lunar mansion. Vide p. 71. ANTARA, (@055 6)-.(written Andra in the Text)_An intermediate space, a difference in computations.</p>
+<p>Anlara viculas, surplus seconds. Vide p. Hi and Table XLVII, p. 63 of the Tables. ANTEIKA, (@0556)__-Last.__l’ruthuma, Madhya, ANTERA.</p>
+<p>First, mean, Last. Vide p. 103 referring to the Chara cumda. A'RAMBHA, (Q3605)_ncgtnning. ARCA, (Q‘, §F)_One of the names of the Sun. ABCABA’HU PHALA-SANSCARA, (ESQ’E-Wfs'u 49&amp;°m&amp;6)_1n some Mss. Arcabhagabala (and</p>
+<p>(if 355 written in the Text, Area bahoola and Arcabaglmbala)-The are which at Planet describes during that part of the equation of time, which arises from the inequality of the Sun‘s motion in his orbit: being,r an equation to which all the Planets are subject, but the motion of which it differently nfi‘ects. Vide p. 87, 88, 184, 185, 190, and Table XXVII, part 2, p. 35 of the</p>
+<p>Tables. ARC'ENDU SANGAMA, Q'Eroég‘éoKfin_-The instant of true conjunction of the Sun and Moor.</p>
+<p>Vide p. 70. AR'DHA, (Q-Eér-"L-The ham—Dina ardha; half the day: Ralri arda; half the night. Vide p. 106. AR’DRA, (6 éF)-_The 6th Lunar mansion. Vide p. 74. ARPESI,</p>
+<p>(Qflrgjbr'g)_The 7th month of the Solar year, Tamil denomination, answering to the Hindu month</p>
+<p>Carliga during which the Sun is in the Sign Tula 2. Vide p. 5, and Table III, p. 3 of the Tables. AtRYA BHATTA, (BESqui-A celebrated Hindu Astronomer who flourished in the 4423d year of the Cali yug, answering to A. D. 1322.</p>
+<p>Helet't several Mathematical tracts, some particularly relating to the properties of the Circle. ARYALSIDDHANTA, ('d</p>
+<p>%g'103'°)_. treatise of Astronomy, composed by A’rya bhatla, of which</p>
+<p>There is some variation in the copies of this work preserved there is a spurious one.</p>
+<p>in Bengal and in the Carnatic, the former making the Solar year 3650 15(1 SI? 17¢ 6', the latter 365d 1.3;</p>
+<p>31v 15P; and the Lunar Synodical month, theiformer 2290 31g 50' 6? 75,81, Sac. and the latter</p>
+<p>294 315 50' 5}; 409,21, &amp;c.-N. B. The copy used in this work is that of the Ca rnatic. Vide v.</p>
+<p>p. 7, 06, 118, 199, ‘203, 239, and Tables XLYHI and XLIX, p. 63 and 64 of the Tables. ARUNA, (992i) E'B)_The dawn, or Aurora, mythologically the (,‘hariotecr of the Sun. A‘SlIA'D’llA, (fiépQSy-Purva the 20th, and Ullara the 21st Lunar mansions. Vide p. 7-1.;Tlie 4th Lunar_ month. Vide p. 69. A'SHA‘D’IIA, (figbék'l‘he 3d Solar month, Hindu denomination, when the Sun is in the Sign lilid'huna H, answering to the Tamil month Audi. Vide p. 5, and Table III, p. 3 of the Tables. AS’I.E’SIIA, (63 {SJ—The 9th Lunar mansion. Vide p. 74. ASTA, on ASHTA, (@é)_Eight.-Aala’ die.</p>
+<p>The 8 points of the compass, including the cardinal ones.--.</p>
+<p>' N. B. This word is wrongly interpreted at page 99., where the Asia Dikas are stated to be the</p>
+<p>4 intermediate divisions of the~compass. ASTAMI, on ASllTAMl, (38m)-The 8th Lunar day of the Pacsha or demi.lunar month. Vida p. 70. AS'URA" DHRUVA, (gim5§bé)_The South Pole. ASURAS, tme)-Its inhabitants, opposed to the sums, those of the North P-le. A'S’WlNA,</p>
+<p>§)—-The 6th Solar Ilindu month, when the Sun is in the Sign Uanya IZQ, answering to the</p>
+<p>Tamil month I’aralusi. Vidc p. 5, and Table III, p. 3 of the Tables.</p>
+<p>336 AS'WINI, (Q5135 Q) ..The first Lunar mansion. Vide p. 74. ATHARAVANA’ on ATHARA VEDA, (Q9§ K‘s fay-The fourth of the inspired Vedas.</p>
+<p>This book com.</p>
+<p>prehends the whole science of Theology, Metaphysics and Philosophy. LTCHU, (@fiQ)_A term used by Father Beschi after the Southern Astronomers, to signify an Epoch. ATIGAND’A, t&#36;8K06)-The Yoga Star of the 6th Lunar mansion, perhaps the 133d of Taurus, but very uncertain. Vide p. 74. AVANTI', (&#36;608)_Supposed to he the ancient name of Ujani or Oogein. Vide p. 9. AVATA'RA, (@3631 K )—Descents ot' the Deity in various shapes, and under various names, of which Rama, and Cris/ma are the most remarkable. Vide p. 311. AUDI, (Qjfi)-The 4th Solar month, Tamil denomination, answering to the Hindu Srtivand, when the Sun is in'the Sign Cored/u £5. Vide p. 5, and Table Iii, p. 3 of the Tables. A'UNI, (6Q -Thc 3d Solar month, Tamil denomination, answering to the Hindu A'shar, when the Sun is in the Sign Mid'hunu II. Vide p. 5, and Table UL. AVA’MA’IIA, (ff) 165*)“ ‘éY‘)-A term used in the Kalendar for expressing an expunged or Lunar</p>
+<p>Tillu', day. Ville p. 72, 319. AVANI, (Qj‘éi'g)_The 5th Solar month, Tamil denomination, answering to the Hindu Bluidra, when the Sun</p>
+<p>_ is in the Sign Sinha Q. Vide p. 5, and Table “I. AYANA’, (@@§)-_A name applied to the Equinoctial, and Solstitial points._.-’iléslm Ayami ; Tula Ayami;</p>
+<p>1 the_Vernal and Autumnal Equinoxes.-Utlara, and Dacsliin'u Aynnd;</p>
+<p>and the Northern</p>
+<p>Southern Solstices.-_A_yami Bllagas, (side Ayanans’a)-4_yrmli Céla; the time from an Equine!</p>
+<p>_ to the ensuing one. Vide p. 4, 76, 77, 308. AYANA'NS’A, (@(fijwofFThe are between the Vernal Equinoctial point, and the beginning of the</p>
+<p>Solar Sydereal (or fixed), Zodiac (or the first point in the Solar Sign Mésha 1‘), being one of the l most important elements of Hindu Astronomy, as it refers the Sydereal, to the Tropical Zodiac.</p>
+<p>'Yide also Pr. p. 1, Text p. 19, 76, 84, 183, 246, 247, and</p>
+<p>. (Vide Orrin/i.Pala-Gati.Rishis-).</p>
+<p>'Tuhles XXXV and XXXVI, p. 46 and 47 of the Tables. AW'USIIMAT,;(6;§»§5)_TM,Yoga Star of the 3d Lunar mansion, Alcyonc. Vide p. 74. BAD‘ABA’NALA, (33655":59)_A name sometimes applied to the South Pole. BAHUDANYA, (a)éwgww5)_The 12th year of Jupiter's cycle. Vide Chr. Table I. BTULADITYACALU, (Pwmégeeu)_(spvlt in the Text Bulla dutty callu)—A Telugu Astronomer Wh'</p>
+<p>wrote in the 45581h year of the‘Cali yng. Vidc p. 9.</p>
+<p>357 BALARAMA, (35 9315163)__The 8th Incarnation of Vishnu as a Cshc'lriya, the anniversary of which noticed in the Kalendar. Vide p. 311. BA LAVA, (TUES-The second Carana. Vide p. 75. BAVA, (253411“:</p>
+<p>first Carrmu. Vide p. 75,—Also the name of the 8th year of the cycle of Jupiter.</p>
+<p>Vide i Chr. Table. BHAGAH, (WK g)_An are equal to the 1-360th part: of the circumference of a Circle ; or one degree. Vide p. 77._Blmga.1lnubanda, or rlpaedcha; an infinite series. Vide p. 93. BHAGAN'A, (’i'fK 8’3)._The circumference of a Circle.__Independently ot' Astronomical purposes, the Indians frequently divide the circumference of the Circle into 12 Ras'z's or Signs, subdivided sexagcsi mally into Bhagur, Culris,</p>
+<p>’icala's, &amp;c. i. e. degrees, minutes, seconds, &amp;c.; ride p. 85.__Bkagan‘a means also a revolution. BIIA'DRAPADA, (Pkg-5,) Zfié)_l’urva the 25th, and Ullarc the 26th Lunar mansions ; wide page '74.-_The same word, or merely liluidru, is the name of the 5th Solar Hindu month, answering to the Tamil</p>
+<p>Armani, when the Sun is in the Sign Sin/m Q. Vida p. 5 and Table III, also p. 232. BHAGAVATA, (PKéé)—An historical book, reckoned authentic. BIIANU, (713153)_A nlme or epithet ot‘ the Surn—Bbanu lluspultr'u Chandra mane, or properly Borhuspalya mann. Vide Mano, also p. 143. BiIARA'N‘l, (Q’683)_The second Lunar mansion. Vide p. 74. BllA’SCAltA, A'CllA’RYA. (2,?" ézr'U'iT‘ZSS)_—An Indian Astronomer who wrote a commentary on the</p>
+<p>He is stated in Hindu books, to have flourished in the -12.3‘_’d year of the Cali</p>
+<p>Arya Siddhanta.</p>
+<p>yug (A. D. 1150); but it is known that he was posterior to A's-ya blurtlri who wrote his treatise in A. i). 1322. BllAL‘CilYA, (5”fi5)-_One of the 14 Patriarchs who are supposed to preside successively over the 14</p>
+<p>Mrlnzcunluras of the Cu/pa. Vide p. 311. BllAUMA, (51&#36;)-_One of the names of the Planet Marc. liliRiG U,</p>
+<p>(713’6!Q)_A name of the Planet Venus. llll L", (?;]“°)~SCCIDS to imply the middle place—Bird chacm, when applied to the Celestial Sphere, means the</p>
+<p>Equinoctial line—Bl“; carmi, the Radius of the Equator._B/n.i paridlu', the same as Blui chucra. lillUDRA, or VUSTI, (qf é)-_The 7th ordinary Carana. Vide p. 75. BllUJA, (fiaj)_ls an astronomical argument, peculiar to</p>
+<p>Hindu astronomy; it is to be considered</p>
+<p>If the arc exceeds 3 Signs-subtract from 6 Signs.</p>
+<p>If it exceeds GSigns._ follows:</p>
+<p>' If it exceeds QSigns_subtract from 1% Signs ; ride p. 85, 86, subtract 6 Signs therefrom.</p>
+<p>114.--Blug'njyu; the sine of the Bhuja. Hiltf’hll, (pm—sm)_'l‘he Terrestrial Globe, supposed to be in the center of the universe—Bimini sticzma;</p>
+<p>ass proper, natural to the Earth—Bimini stivana dina; a natural day. Vide p. 5, 78, 7!, 101, 106,</p>
+<ol>
+<li>BI'JA, ((535)_(sometimes Written Bccjah in the Text)._tn equation or correction. Vide p. 38, Si, 199. BORNA COTI, (anrg-ség)—-The third imaginary city, supposed to lie under the Equator at 90° from</li>
+</ol>
+<p>Lanca. Vide p. 9. BRAHMA, (®S)_The first person of the Hindu triad, and the Creator of the world: no direct worship is addressed to Brahma; and no temples are dedicated to him.</p>
+<p>BRAHM A. GUPTA, ( BRAIIMA A’CIIA’RYA</p>
+<p>@256“ 6£)—Supposed by some to be one and the same</p>
+<p>Astronomer, and the inventor of the system disclosed in the Stirya Siddhénla-by others to be two distinct commentators of that Sastra. BRAIIMA SA’VARNI, (8)'§_16W§&#36;gF-).-One of the 14 Patriarchs who are supposed to preside succes.</p>
+<p>sively over the 14 Manwanlaras of the Calpa. Vide p. 311. BRAHMA SIDDHA'NTA,</p>
+<p>6)—The second of the authentic Saslras. BRAHMA’NDA’, ( @‘é‘iogQ-The mundane egg, created by Brahma-also the visible sky, which is supposed to be the shell of this egg. BRA’HMYA, (@fiSl-{written Brahman in the Text)--The Yoga Star of the 25th Lunar mansion, a: l’cgasi. Vide p. 74. BRISYA, (@asé), 3m)_called Vishu in the Carnatic._The 15th</p>
+<p>Vide I year of the cycle of Jupiter.</p>
+<p>Chr. Table. BRITASTA'N, (aségF)_Mcntiont-d inthe Braltmdml‘a Parana, as the place of religious duty, is supposed by some, to be the Island of Great Britain.</p>
+<p>It is also called Szcila (1:1)), or the Vhite Island___</p>
+<p>The British Islands are (it</p>
+<p>Suvarnd dzcip, or the Golden Island, is conjectured to be Ireland.</p>
+<p>is pretended) sometimes called Chandra dwip ; and likewise Trt'calas’u, or the Island with three</p>
+<p>Peaks, viz. Rajélaczill't, Ayuczita’, and Suvurnd ctila‘. BUDIIA, (m§)_0ne of the names of Mercury—also a godhead, the founder of a religious sect, which is</p>
+<p>The epoch of the institution of Bud/m’s followed in different parts of India, and in all China.</p>
+<p>religion is referred to the year 540 before Christ.</p>
+<p>According to llindu Mythologers, he was the son of Sémn (the Moon) and the head of a dynasty, called on that account, the Lunar line of lie flourished in the beginning of the Train yug.</p>
+<p>Modern commentators place his</p>
+<p>Princes.</p>
+<p>birth in the year 1424 before Christ._Budlta-vara; Wednesday. Vidc p. G. CACSHA, (§t§‘3.)_The orbit of a Planet, or the circle which ancient Astronomers called the Defercnl; for the</p>
+<p>Cacsha carries Epicycles, (Paritllu's) like the Defcrent.</p>
+<p>This term is alluded to at p. 84 and 83 of the Text, and ‘217, Ild Appendix.</p>
+<p>(359) CAL’A', (Q’F)'-An arc of one minute of a degree:</p>
+<p>also the Phases of the Moon, of which the llindus count</p>
+<p>16._Maha Cali; the conjunction or opposition of the Sun and Moon;</p>
+<p>vide p. 77._Lngnl.</p>
+<p>Cali. Vide p. 102. CA'LA'NILAM, (Tmaoo)_0ne of the elements of the vacyam (spelt Vukiam in the Text) process;</p>
+<p>and containing 3031 days. CA'LAYUCTI, (Tsfidiwi )_The 52d year of the cycle of Jupiter. Seel Chr. Table. CALI, or CALCI, (K8, §®6__)_The 10th Incarnation of Vishnu in the shape of a Home with a human head;</p>
+<p>Vide p..311.-_lts anniversary noticed in the Kalendar. CALI-YUG, (L‘meh-The fourth of the periods contained in a Mahixyug.</p>
+<p>The iron age—consisting of</p>
+<p>432000 Solar Sydereal years.</p>
+<p>Its epoch, that of its beginning, ascends to 3102 years</p>
+<p>Vide Crita yug, also p. .7, 8,77, 222, 228, 293,302, Table Ll, before the Christian zEra.</p>
+<p>p. 68, and I and II Chr. Tables. CALPA, (§ QB )__literally Form.-_The grand period of general conjunction.</p>
+<p>It consists of 4320000000 Solar</p>
+<p>Sydereal years; being the sum of 14 Manwantaras, with a Sand/ti, or twilight of 1728000 Solar years; vide Manwantara ; also p. 77.--Culpa dina, the day on which the Calpa began, or its anniversary, which is noticed in the Kalendar. Vide p. 319. CANYA, (§§8)-The Hindu Solar Sign Virgo r93. Vide p. b, and Table Ill. CARCA'TACA’, (§"&#36;'°F¢Q§)_(spelt in the Text Carcalu)__'l‘he Solar Sign Cancer 23.</p>
+<p>Vide same pages as above. CARANA, (Q’ ZfE’Jl__(spelt in the Text Curna)-An astrological element importing the time during which the</p>
+<p>Moon’s motion from the Sun amounts to 6°: there being ‘2. Caranus in one Til/1i._The Moon's synodical revolution is divided into 11 Coronas, 7 of which are arr/dint}: and moveable, called</p>
+<p>Chara; and 4 extraordinary and fixed, called Sl/zirrafithe time when the successirc Caramt:</p>
+<p>end,js inserted in the Ephemerides. Vide p. 73, 75, 79, 307. CARNA, (§£*Jr)_The hypothenuse of a. right angled Triangle-Chain carna~(spelt Chila came in the</p>
+<p>Text) the true distance of- a Planet from the Earth, in contradistinction of its mean distance, represented by the Radius of the Deferent.</p>
+<p>Vhen this term is so understood, the Sudh’ls' cati, and Bhujujya, form the other two sides of a right angled Triangle ; vide Blui carna, also p. 96,</p>
+<p>98.__Carna mlirgdm; a straight, or perpendicular line: also a. ray of the Sun. CA'RTIC.Y, or CARTlGA, (T 8r§)—The 7th Hindu Solar month, when the Sun is in the Sign Tula-fi, answering to the Tamil Arpcsi.--In the Southern parts of the Peninsula the Tamil month which is called Carliga, is the 8th of the Solar year: care must therefore be taken not to confound these two Cdrticays.</p>
+<p>In the Text the Southern name is invariably given to the 8th Tamil Solar month—Lastly, Cdrticay is also the 8th Lunar month of the Luui.solar year.</p>
+<p>Vide p. 5, 69,.</p>
+<p>and Table III.</p>
+<p>(3’39) CA'SI, ("P's</p>
+<p>Benares, a city which according to Hindu Geography lies in 97° 35’ of Latitude N. and 4' 37'</p>
+<p>E. of Lanca. Vide Table XXXIII. CASTA‘CALA’, (T‘é§Q—a}__. division of time equal to the 1-3600th part of a Vicalu'. Vide p. 5, 77. ICAULA VA, (31 e) é)--The 3d ordinary Curmm. Vidc p. 75. CIIACRA, (i5 gay-A Wheel; a-Circle ; 1 Cycle of years; a weapon of a circular form often placed in the hands</p>
+<p>01' the gods.-- Itdsi charm, the Zodiac._Vtu'aliaspati chucra, the cycle of 60 years-_Nuc slur/rt: chacra, the sphere of the fixed Stars.-l’rac chacra, an epicycle on which the degrees of precessional rariation are counted. Vide p. 5, &#36;4, 85, 1.17, ‘200, ‘275. CHADAM, (iiéok-An element ofSpherical Trigonometry used for hruling the Sun‘s altitude at a given instant.</p>
+<p>Vide p. 99. CHATUSIII’A'DA,0R Cl'IADESPAI}A,(ISE§Q;;}:;)&amp;)--The 9th Corona, being the ‘Zd extraordinary. Vide p. 75. CHANDRA, (ISO é‘,-'I‘he most common name of the Moon.-_I;"s Mad/lyuma Gruha, wide p. SS; Do. Splints</p>
+<p>D0. 88;</p>
+<p>; Do. Splmta Do. 89; for&gt;)‘s P'hala, 1‘23, and Tab.</p>
+<p>9’5 .Wud/ryrtma Gilli, SD, 131</p>
+<p>XXIII, XXV, XXVI;</p>
+<p>D‘s Muna, vidc p. 5, 57, 214, and II Chr. Table—Cltundra pan.</p>
+<p>changa, the Lani-solar Kalendar. Yide p. 307, 318w 39.2. CHA’RA CANDA, on CUMDA, (T6 @153 as 0|- {5 54) o '5“ )_(the firstC tobe pronouncedasin charity)</p>
+<p>_Ascensional ditl‘erence._z'. B. When the words Pralhuma, Madly/a, and Anton: are prefixed to this term, it means the ascensional difference for I, II or III Signs of the Tropical Ecliptic;</p>
+<p>Vide p. 103.--Charadala; an element required for computing the two Vishuras, and the I’m/112', side p. 84._Chara_jyu, the Sine of the ascensional difference; wide p. 99._,C’Jzuru, the 25th year of Jupiter': cycle. Vide I Chr. Table. .CHARA, (1:56)__.The 7th and ordinary Carauas when named collectively,(speltC/mnxr in the Test). Vide p, 75, CBA’RUM, (&#36;160)--Vide Pdtlacheirum. CHALA CARNA, (fie) §flr)_(‘fritten Chila came: in the Text)_.Vide Cams._This term means the true distance of a Planet from the Earth, in contradistinction to its mean distance,lor the Radius of the</p>
+<p>Cacsha, or Deferent. Vide p. 186, 180, and the Tables from XLI to XLY. CIIATURDASI, (125696,?- '&#36;)_-The 14th day ofthe LunarPacsha. Yide p. 70. CII'ATURTIIA P’IIALA, (zSEfiJ&lt;§p-)_The second</p>
+<p>Planet, answering inequality or equation of a to the annual Parallax of a‘snperiorjrlanet and the elongation of an inferior one. CII'IIA’YA', (Tofu-1)_(written Chya in the Text,-aad spelt in a variety of ways in European book-s which treat of Hindu astronomy; sometimes Cltéya)—Shadow.-Jlnder this term we have a variety of elements which are multiplied by mistake</p>
+<p>Europeans in consequence of varying their manner oi'writing oriental words.-Vislruz~u ch‘lm’yn', the Shadow ot'a Gnomonywhen the Sun is in the Equinoctial points.~L;'tlad/iymna ch‘lm’ya', the midday Shadow ofthe someat-any other time of the year.-Sama mandala ch‘hu'ya', the midday Shadow ofthe same when the Sun is East or West</p>
+<p>36l of the Gnnmon ; vide p. 84, 91, 94, 186, 189._Ch‘lmya sula; one of the names of Saturn, meaning Born from Darkness. CHITRA, CHAlTRA, AND CH.‘I'1‘RAM,(fllé , EépThe lst month of the Tamil Solar year, (always spelt</p>
+<p>Chaitrum by F. Beschi, and in the Text) answering to the Hindu Vnisac’hu, when lheSun is l“ the</p>
+<p>Sign Meshn 'Y‘.__But this name is that ofthe last month of the Hindu Solar year used every where</p>
+<p>(excepting in the land of Tamil,) when the Sun is in the Sign Min X, answering to the Tamil</p>
+<p>Pungoni: a circumstance which must be carefully attended to ;'.vide p. 5, and Table TIL—Lastly,</p>
+<p>Chum-a is the name ofthe 1st month of'rhe Luni-sulm‘ year which begins on the new Moon preceding the Sun’s entranCe in the Sign Mesha p. 69._N. B.</p>
+<p>This variety of</p>
+<p>; vide significations ofthe same term or rather of terms so nearly resembling each other, requires the greatest attention, when adverting to dates, and reading books written in (liderc-nt countries. Clll'l‘RAB'HANU, fl} ,3; t(’,&#36;‘l’§.§)_The 16th year ofthe cycle of Jupiter. Vide I Chr. Table. CHOUTI, (5°33)_The 4th day of the Lunar Pacsha or demi-lunar month. Vide p. 20. CI'LACA, (§@§)_tthe C to be pronounced harm—The 42d year of the cycle of Jupiter. Vide I Chr. Table. CIMASTUG UNA, on Rll‘lMUSTOG UNA,</p>
+<p>0)_(the C to be pronounced hardy—The 11th and extraordinary Carana. Vide p. 75, 318. COT’I, (gay-The complement of an arc to»90° :. also one of the sides of a right angled triangle._Suddu coli; the mum—Catrina, the cosine of an angle in such a triangle. CRADI 0n CRODHI, (a @)_The 38th year of Jupiter’s cycle. Vide Chr. Table I. CRAMAJYA, (6) &#36;3 gig—Tho sine of a Planet‘s declination._-Paranmprimawramnjyu, the sine of its great.</p>
+<p>est declination, (written Paramapa in the Text). Vide p. 92. CRA’NTAM, (©060)-(in the Text Cranium)._An astrological element, explained at p. 308. Vide also p. 76 and Kalendnr. CRA'N'I‘I, (goal—literally, Ascending, surmounting ;_astronomically, declination; vide p.</p>
+<p>Ecliptic; vidc p. 91, 97._Crénli cucshu, 0r</p>
+<p>Cninli bhagas, the declination of a point of the vide p. 105.— mandala, the Ecliptic; vide p. 9l.—Crdn!i jya, the sine of the declination;</p>
+<p>Urdnti palu, literally the Nodes‘of the Ecliptic, or the Equinoctial points.-_C1'énli Peta-Gaff, literally the motion of the Nodes of the Ecliptic, but more precisely what Europeans call pro cessional variation. Vide p. 86, 247, and refers to the whole of Appendix H. CRISHNA, (§b‘;’%)_0ne ot' the Avaléras, or descents of Vishnu}; supposed to have lived at the time when</p>
+<p>Yurlhisht'hira flourished, but whosa epoch, according to Mr. Bentley, descends to A. D. 600.</p>
+<p>As Vishnu} isa personification of time, so is his identical incarnate being.--Al a hero, Cris/r.</p>
+<p>na’s feats are recorded in the Dldha'bhdram, a celebrated poem describing a fictitious war—The anniversary of this incarnation is noticed in the Kalendar. Vide' p. 311. CRISHNA PACSHA,</p>
+<p>&#36;6Q§L)—The latter, or dark half of the Lunar month, also called Balzqu pacslia.</p>
+<p>Vide p. 68, 31 t, 32.0.</p>
+<p>(362) cam YUG, (eésmn Vide S‘lya yug. ClllTlCA, (Rb _Z2§‘|-—The 3d Lunar mansion. Vide p. 74. CRO’DHANA, ( fi)§§)-The 59th year of Jupiler’; cycle. Vide Chr. Table l. 'CgllAlA, (63.65))-To wane, to musle, to decline. CSHAYA, (GCLQSJFDerived from Cshai._Cshu_r/atithi, an expunged Lunar day.-_Csha_ya masa. Do. Lunnr month.-Cshn_ya samvnlsara,a Lnni.solar year with two intercalary and one e1punged months.__</p>
+<p>Cshaya Varahaspa/i mana, a year expunged out of Jupiter’s cycle of 60 years. Vide p. 64, as, 71, 72, 7s, 79, 137, 142, 206, 209, 301,111“: Ild Chr. Table. CSIIE’PA, (é). &#36;)_-A constant number to be added in certain computations to fit a particular epoch;</p>
+<p>in con trndistinction of Sbrlhya which is to be subtracted.</p>
+<p>Vide Pr. p. xi, 'l'ext p. 54, 203, 239. CSHE'Sll NA, (éx‘éflFThe part of the Moon’s disc obscured in an Eclipse. Vide p. 343.</p>
+<p>g X {‘55 )_Geometry._C.rhclra Dena. A treatise of. CSHE'TRA G'ANlTA,( CSlllTl’JA, (CACSIIA),_-(6gta 35, §g§x)_The horizon.--Cslu'lfj_ya, the sine of an arc referred to the horizun, used for finding the ascensional difference. Vide p. 91, 98, 105. CSllYA, (@®)_-Thc 60th year of Jupiter’s cycle. Vide Chr. Table I. CUJA, “bay—One of' the names of the Planet Mars. CUMB'HA, (Q'QQQY) _'l'he Hindu Solar Sign Aquarius :1. Vide p. 5 and Table III. CUME’RU, (fiféflifl-The Southern hemisphere, or Pole-n fabulous region where Yama presides over the</p>
+<p>A'suré: and Daifyas. (Vide Sumcru). CU'RMA, (5315;?)41‘“ 2d Incarnation of Vialim? in the shape of a Tortoise. Vide p. 811. DACSHA SAVARNI, (6&amp;‘1I3‘§Y8r)—One of the l4tPatrinrcbs who preside successively over the H lilan.</p>
+<p>a‘anlara: of the Calpa. Vide p. 3“. DACSHIN‘A, (55&#36;). 9'9)_The South point of the compass. DAITYA'S, (@§s}_-Vide Asura's. DANDA, (GHATICA),—-(&lt;‘,SOC§)—-The 1.60th port of a day, so called in the mode of dividing time called</p>
+<p>Marla.</p>
+<p>Vide p. 5, 7-7. DARSA'NA, (25 §F§)-Intuition._Ananla darsnna, infinite knowledge. DE'S‘A, (YSQPX)_A country or region._-Niracsha dés'a, the Equatorial parts of the Earth. DESAMI, (é‘XQI)_The 10th Lunar day of the Pacshu. Vide p. 70. DESANTARA, (£3106 6)_The dist-'ince of any two meridians orthe surface of the Earth ; or what Euro peans call Longilude.--Also the difl'erenCe of Longitude, or allowance made for a Planet’s proper motion, between the time of its being upon the first meridian, and its coming to that of a given</p>
+<p>But this is not to be understood in the same sense as what Europeans call the longitude place.</p>
+<p>(363)</p>
+<p>of 11 Planet. Vide Snyano, also p. 95, 107, 109, 130,131, 134, 135, 388, and Tables XXXIII,</p>
+<p>XXXIV and XLVII. DE'VARAM, (ééfio)—An element of the Vacyam process containing 248 natural days. Vide p. 15.", 132,</p>
+<p>133, 335, and Table XXVI. DE'VATA’S, (Ygaéwg)_Benign spirits governed by Indra, properly the inhabitants of the North Pole; for the Dévaldr are said to have day, when the Daityés have the night, and vice versa. Vide Surét. DE'VI, (agin-A term used in the Kalendar to signify day time.</p>
+<p>Thus Tytijyé Devi (wrongly spelt Thyajum in the Text) means that the Tyajya occurred at day time.</p>
+<p>Viele p. 75, and Appendix 1V, DHANA, (&lt;5 §)_The sign of affirmation, or addition, of the same import with + or pins. DIIA NISH'TA, (ég‘éas)-The 23d Lunar mansion. Vide p. 74. DHANUH, DllANUS, on CHA'PA’M, (5:5,)8,a,&#36;5.&gt;§)_1m arc of a circle. DIIANUR. MARGAM, (&#36;505JWKF'O)—A 611""? line DIIANUS, (&#36;m§)_'rhe Solar Sign Sugillarius l . Vide p. 5, and Table III. DllA'TA, (wax-(“dc GhatPca-dandas, and p. 5.)_Dha'1ta, the 10th year of the cycle of Jupiter. Vide</p>
+<p>Chr. Table I. DHANWANTAltI, (éqs 065)——The celestial Physician, who was produced by the churning of the ocean.._.</p>
+<p>Time.</p>
+<p>3)_'1‘he Yoga Star of the 8th Lunar mansion, 5 Cancri. Vide p. 74. DllR‘ll'p], DURUVA, (§b&#36;)_Generally the Pole of agreat circle of the Sphere—Particularly the Celestial Poles.- Ullarl</p>
+<p>Dhruva, the North Pole; also the Polar Slur._-Dacshin’a Dhruva, the South Pole.__This term is also used to signify a constant arc, referring to the distance of a Planet from the beginning of the</p>
+<p>Sydereal Zodiac._-Dlsruva means more commonly an epoch to which a computation is referred.</p>
+<p>Lastly, it is the name of the Yoga Star of the 12th Nacskatra, supposed to be the same as B</p>
+<p>Leonis. Vide p. 74, as, 123, 133, 144, 15-2, 182, 220. DlC, (fig-(droneg spelt in the Text Dikas)_'l’he four cardinal points of the compass.-Arlrirlic; the 8 in the Text at p. 92, to mean principal points including the cardinal ones ; and wrongly stated intermediate points.-The Add dic are called the eight corners of the world, oven only the 4 each of which a divinity is supposed to preside. Vide p. 92, DINA, m§)_A day, considered in a great variety of ways and durations, of which the following are the</p>
+<p>1': A Sa'ouna, or Liluimi sa'vana dine.</p>
+<p>A natural day, being the time between two principal.</p>
+<p>2': A Saura dina; of these there are two kinds; and the similarity of the 1mm</p>
+<p>Sun risings.</p>
+<p>tends to confuse much the beginners in the study of Hindu Astronomy.</p>
+<p>First; the ab‘olutz sense of Saura, being Sydereul, the Saura dim:</p>
+<p>is the time between the same point of the</p>
+<p>Ecliptic rising twice; or, more precisely, the time between the Equinoctial points rising twice.</p>
+<p>Second, the other Saura (Una, is the time which the Sun takes to describe one degree of the</p>
+<p>It follows therefore, that strictly speaking, neither of these kind of days are equal</p>
+<p>Ecliptic.</p>
+<p>throughout the year; yet the former, (which is also called Na'cshalra diuu) are supposed to be</p>
+<p>Such is also the case with the latter, but this only so in the first steps of several operations.</p>
+<p>happens when calculating the mean elements of the Planets by the Vacyum process.</p>
+<p>Dim:</p>
+<p>dina, is equal to a Sydereal revolution of the Sun.</p>
+<p>Pilrya dina, to a Synorlical revolution of the Moon.</p>
+<p>Brahma dina, is equal to a Calpa, or 4320000000 years, his nights being equal to his day.__Yugu dina, is another word for Ahnrgana, meaning the number of days expired from the commencement of a Yug.__Lastly, Yugo rlz'na means the anniversary day of that on which a Yug began, which is always noticed in the Kalendar._N. B. This term is to be found in every part of the work, and therefore needs not be particularly referred to. Vide, however, p. 5 and 77. DIN.A’RDIIA, (Q'a'fl§s_)~_hlalf the time of the Sun being above the horizon. Vide p. 92, 106, 318. DUADESI, on DWADESI, (K's—ZS £5 '2}_The lith day of the Pacsha, or demi.lunar month. Vide p. 70. DUNDUBHI, ((5:06&gt;§))_1Wm 56th year of Jupiter’s cycle. Vide Chr. Table I. \~DURGA, (@Kp—FA personification of the Solar year. DWA’PARAYUG, (2515 if) KmX)-_(wrongly spelt in the Text Dcvapar yugl._The third of the periods</p>
+<p>The brasen age of the contained in a Mahri yug.</p>
+<p>is of 864000 Saura years.</p>
+<p>Its duration</p>
+<p>Hindus. Vide p. 7, 77. DWIJYA', (Q‘s 855)-—Tlre Sine ; but more properly the Chord of an Arc ; vide Jiva.--Also the Sine of' the Sun’s declination when his Longitude is II Signs. Vide p. 101. DWIJYA’ MA'RGAM, (as yawxroymn horizontal line. DWIJYA' PINDA', (B5 F5&amp;Oé)—'l'he Sine of 3' 45‘ ; vide Pinda, also the whole of Article 8 of Part</p>
+<p>I of the Key to the Siddhanta Chandra mana ; and Table XXX, p. 39 of the Tables. DWI'PA, (5.5 &amp;)_-An extensive region or continent. GANDA‘, (K055)—The Yoga Star of the 10th Lunar mansion, Regulus. Vide p. 74. GA'NE'SA’, (K Ea-Ky-One of the names of the god of wisdom. GANI'I‘A sienna, (mfia-a-vé)__1stmnomy. A tl't'tltist: of. GARGA,H(K KF“)--An ancient Astronomer; the Guru, or instructor of Yudhz'sht'hira, one of the Princes of the</p>
+<p>Lunar line.-J1‘hat Garga was cotemporary nith erdlrisht’hira is contested by some modern com mentators, who assign the year 548 before Christ for the time when he flourished. a GAR [I DA, (Kli)&lt;;())_-The Bird of Vishnir. An epithet of the Sun: but not admitted by the Madras Pundits. GATI, (K Kay-Generally, motion._-Specially, the diurnal motion of a Planet in its orbit; vide p. 88, 89, 107, also Tables XX, XXI for the Sun and Moon, and the first part of Tables XLI, XLII, XLlII,</p>
+<p>XLI'V, XLV for the daily motion of Mars, Mercury, Jupiter, Venus, and Salitrrz._.‘lludhya</p>
+<p>Gali; rntan motion.-_.S‘plintu Cali,- true or apparent motion. (i A UN‘A CIIA'NDRA MA'SA, (TYNE—‘0</p>
+<p>K‘)-'I‘he Lunar month when it begins at the full Moon, called secondary. CIIATI'CA, (fiéf§)_An Indian hour, 24 minutes European time, (vide Danda).</p>
+<p>( 6 (rd-The Planets._A moveable point in the heavens. CHAIM,</p>
+<p>The Planets have each a great number many of whichare to this day unknown to Europeans.</p>
+<p>The following, of names, or epithets;</p>
+<p>however, are knovrn to every Indian, because they serve to give a name to the seven days of the</p>
+<p>Ghu'ndra, or Soma ; the Moon.</p>
+<p>week : 1Q</p>
+<p>Ravi, or Surya; the Sun. 2?</p>
+<p>3‘} Mangala, or qua; Mars.</p>
+<p>4'} Bud/ta ; Mercury. 59</p>
+<p>Guru, or Vr‘iltarpuli; Jupiter. 6‘} Sucre, or Bhrt'gu ;_</p>
+<p>Stini, Saturn. Vide p. 6._Besides these, the Hindu Astronomers Pconsider Rti/iu,</p>
+<p>Yenus. ,7?</p>
+<p>the Moon’s ascending, and Célu her descending Nodes, as obscure Planets, vvhich occasion the</p>
+<p>Eclipses of the Sun and Moon. Vide p. 308._-The Tables from XLI to XLV give the mean motion, Anomalistic equation and Annual equation of the five Planets known to the Hindus.—</p>
+<p>Gruhu, when the terms Madhya and Sphula are prefixed to it, signifies the mean, and apparent place of the Planet in the Hindu Sydercal, or fixed Zodiac. Vide p. 83, 87, 280.-Graha lég.</p>
+<p>have;</p>
+<p>a. treatise on Astronomy, written about the 4657th year of the Cali yug (A. D. 1555.) GRAIIANA’, (qt) 3’518'9)_General term for an Eclipse ; vide p. 343._-(Grahana tinooria Imdhi, a term used by common Kalendnr makers for half the duration of an Eclipse, but the word Tinaora'a is not recognized by the regular Snstries). Yide p. 3.15. GRAIIA I’ARIVIHTIII, (@ivvéfiéb jag-An account of time used by the inhabitants vof the Southern</p>
+<p>It consists of a cycle of 90 Solar Sydereal years of 365d</p>
+<p>Provinces of the_ Peninsula of India.</p>
+<p>15; 31" '30P Indian, or</p>
+<p>13de 6'1 12'</p>
+<p>30" I'luropetm</p>
+<p>Vide p. 51, 295, 302,</p>
+<p>303, and time.</p>
+<p>Table II, [2.2 of the Tables. GRI’SIIM A, (@éi)_The 2d Season of the year, comprehending the months Jyest'hrl, and A'shéd’lza, when the</p>
+<p>I Sun is in_the Signs Vrisha 6, and Midhuna _Il; answering to the Tamil months Viassei and</p>
+<p>Anni. (*) GL'DIYA, QIIATI'CA, ({pfigd’x, it.) (5,311 )--(sprlt in all this work Guddz'a)__G/ialz'co, the Sanserit, and</p>
+<p>Gltdi_l/U, the Telugu, names of a space of time equal to 1-60th part of the natural day, or ‘24 minutes of European time: the same as a drmda.</p>
+<p>It is divided sexagcsimally into cigzulr'yas, paras,</p>
+<p>The Gutliya referring to time, must be distinguished from an arc of the same name, auras, &amp;c.</p>
+<p>which divides a Lunar mansion, or Nacahalra,</p>
+<p>(13° 20')</p>
+<p>into 60 parts, subdivided likewise oexagesiniztlly as the measure of time into :Jigutliya, &amp;c. Vide p. 6,77.<sup id="fnref:p411-1"><a class="footnote-ref" href="#fn:p411-1">1</a></sup></p>
+<p>(366) GURU", (“3&amp;1 )-One of the names of Jupiter; also a spiritual guide, preceptor, teacher, fem-Guru vdra,</p>
+<p>Thursday. Vide p. 6, and Table XLIII. "A’RAM, (/59 KOFThe denominator of a fraction. HA'RSHA'NA, (“S'IQF'E'D-The Yoga Star of the 14th Lunar mansion, Spica Virginia. Vide p. 19, 74. HASTA, (fiel(;)_-The 13th Lunar mansion. Vide p. 74. HEMALAMVA, on. I! E’VILAM Bf, ("5.51 35031))_The 3lst year of the cycle of Jupiter.</p>
+<p>Vide Chr.</p>
+<p>Table I. BE'MANTA, (45‘530 6)_The 5th Season of the year, comprehending the months of Margasiras and Paushya, when the Sun is in the Signs Vrischice. m and Dhanus</p>
+<p>1‘ , answering to the Tamil months Cartiga and Margali.</p>
+<p>A measure of time HO'RA, (’gg-m 6)-The 1-24th part of the natural day, answering to an European hour.</p>
+<p>probably introduced in India by the Europeans. ICSIIWA’CU, (Q .3118 Liv—The first king in the Solar line, who reigned at the commencement of the Tretu</p>
+<p>He was the son of the 7th Menu, or Patriarch, the offspring of the Sim.</p>
+<p>yug.</p>
+<p>His posterity was called in consequence, the dynasty of the Solar Princes, in the same manner as Budha was reputed the head of the Lunar line.</p>
+<p>Modern commentators bring the time of his accession down to the year 1320 before Christ. Vide p. 31 l. INDRA (MAHA'), (Q0 é)-The god of thunder ; a personification of the sky-The chief of the Dc'vaial, or Sziras (vide Dévalm) ,'—also, the Yoga Star of the QGth Nacshalra, 7 Pegasi. Vide p. 74. INDU, (Qoégy-A name of the Moon.</p>
+<p>That name is commonly given to her when that of Arcs is applied to the Sun ; or in a compound form. (Vide Arc'endu Sangama). IS'WARA, (@{SKFThe llth year of the cycle of Jupiter.</p>
+<p>Vide Chr. Table I.--Also, an epithet of</p>
+<p>Siva. (Vide Sim). ITIEK, (Q-e’eé'é)-Two syllables added by certain Southern Astronomers, to the name of a Lunar month when it is an intercalary one.</p>
+<p>Thus Phalgunalliek indicates that the said Lunar month is to</p>
+<p>This term is a compound of Hi, this is; ck, one; signifying that the month so be repeated.</p>
+<p>named is that which is truly inlercalaled, the month Phulguna which precedes it, being the ija or proper one.</p>
+<p>In the Carnatic, however, the same month would be called Athica Ckitra, and the following Nljah Chitra, the first being that which is intercalated; so that according to either denomination the intercalated month is the same. JAISHq-HA, (ég'ékahe second month of the Hindu Solar year, when the Sun is in the Sign Vrirha (5, answming to the Tamil month Viarset'. Vide p. 5, and Table III.</p>
+<p>(367) JAMBU DWI'PA, (3302»</p>
+<p>{it-One of the seven grand divisions of the Earth, including Asia ; so named from the tree called Jambri abounding in it._Modern commentators, however, pretend that it refers only to certain parts of the interior of Asia.—The Eden of the Hindus. JAMNA PATRICA', (aiéé-gWFWhat Astrologers call the Nativity.--The aspect of the Planets in the heavens, at any proposed instant of time. * JANU, (Pm)_l,iterally means the Knee.</p>
+<p>It is therefore difficult to understand why in some places it is used as an epithet of the Sun. 1‘ JANU SEPTAMI, (Pmfi’é 33)_-In some books is a term used toindicete the beginning of the year;</p>
+<p>but it is unknown as such to the Pundits of the Carnatic. '* JARA-‘SAND’HA, (35véqu)—The name of a celebrated king who</p>
+<p>' reigned in Maghada, the head of a dynasty which followed that of the Solar andLunar lines. JI'VA‘, (é&#36;)-(sometimesvvritten Jya or Jaya in European books on Hindu Astronomy.)-—The Chord of an</p>
+<p>Arc ; but frequently written for Ardhag'yn, “ half the String of the Bow”, which comes to the same as our definition of “ half the Chord of double the Arc." Vide p. 92, and Table XXX, with demonstrations from p. 39 to 4‘2 of the Tables. JY.' PINDA’S, (W5fig§)_The Sines ot' the 24 Finder (3' 45' each) into which the Quadrant is divided.</p>
+<p>Yide as above.</p>
+<p>A treatise on. JYA'TACA, ( 8‘“ 6§)_Astrology.-_Af Horoscope-JyélacaSdslru. JYEST'llA, (253)41» 18th Lunar mansion. Vide p. 74. JYO'TISII SA’STRA, (fpsaw%_§y)_.ny treatise on Astronomy-Jyétz'sh Sastn', a title assumed by the Indian Astronomers; (always-wrongly spelt ia the Text Jyaulz'sh Sastras). Vide Pr. p. iii, and Text p. 28l. JYO’TISIITAV'A, (fa‘gé)_.5 treatise on Astrology. Vide p. 197, £202, and Tables XIV and XIX. KA'LA, on CA‘LA, (wen-{always written Kala in the Text)._-Time in its natural acceptation.</p>
+<p>This term, as it sounds to the ear, is applied to a great variety of mathematical and astronomical subjectsJ several of which may be collected out of the expositions contained in this Glossary. KATAPAY-A'DI, (§éaii&lt;fij'vm)_8ptcial Arithmetic; of the same import as Algebra. * KAUSTUBHA, (T@&#36;)-An epithet of Vishmi.</p>
+<p>A sparkling gem, worn by that deity; elicited by the it is in some places taken as an emblem of the Sun; but the Pundits of churning of the ocean the Carnatic do not admit of that allegory. KE’NDRA, (.go é)-and (needing to Sir Wm. Jones' orthography) Ce'ndra._Answ-ers to what Europeans call the argument of an equation._-Palana ce'ndra, the argument of the latitude-Dwiliya ca'n dra, the supplement to a whole circle of what Europeans call mean anomaly; being the distance of the higher Apsis, from 0. Planet in any point of its orbit.—Sz'ghra cénclra, the commutation;</p>
+<p>368 being the distance of the Sun from a superior Planet} or the distance of an inferior Planet from the Sun._-Mamla cé/ulm, the argument of anomaly.</p>
+<p>Vide p. 87, 88 and other places. KE'TU, on CE’TU,‘ (fifOL—The Moon's descending Node.</p>
+<p>Vide Grail", also p. 77, 308, 3l0. KRITA, on Cltl'l‘A YUG, (§Oi§gfipK)_'l‘lre same as Snlyu yug ; the golden age of the Hindus; which consists of 1728000 Solar Sydereal years; being the. first of the four periods contained in :1 Malta wyug. Vide p. 7, 77._1’. B. Some Astronomers and Commentators, rererse.,the numerital order of these yugr, and would therefore call this the fourth. *JJACSHMI', (962g )_‘Thc name of the goddess of w'eultlr._Tliis word applies to a multitude of oljects;</p>
+<p>too numerous to be repeated.</p>
+<p>In some parts of-Northern lndin Lacs/xvii is a personification of</p>
+<p>"the Lnni.so|ar year;</p>
+<p>in. the same manner its-Darya is that-of the Solar one: but this allegory-is l‘ljfl'lit'd by the. Pundits of the Carnatic, .who likewise deny what some pretend, that she lends occasionally her name to the Moon, and even to Jupiter. LAGNA, (Q) Kg)_The Arc of the</p>
+<p>Equator which passes the -Meridian in the same time with each Sign of the</p>
+<p>Ecliptic; and as Lance is supposed to lie under the Equator, its Logan, is called Marl/Lye lagmz.</p>
+<p>-_Lagna bhuja, means the Ascensionaldiflerence. Vide p. 92, 101, 109, 104, and Table XXX“. LAMBA, (moan-Tho Codatitudc, or the Arc between the Pole and Zenith of a given pluce.QLambrglylz;</p>
+<p>its,</p>
+<p>Sine, or the Cosine of the Latitude. ~V-ide p.-SH. LANCA'_ (e) O 'F)_One ofthefour imaginary cities which are supposetLto lie ,under thejli‘quntoreat 90° distance</p>
+<p>Lance; 39</p>
+<p>Romnca ,- and 4?</p>
+<p>Siddbppuri. At page from each other; viz. 1': ,Yavacbl’i;</p>
+<p>9 of the Text, Ilarnacoli was stated to be the 3d; but the Pundits have rejected that spelling..</p>
+<p>Lanca is considered by all manner of‘Indian Astronpmerstjo lie under the first Meridian: to which all computations should be referred ; though several (and particularly the Telugus) refer</p>
+<p>Towards the Nqirth, and under the same Meridian as Laura, the Sastra to that of Ramészzara.</p>
+<p>states that there are two other cities. and a great,mountai_n,vvi_z. {Irauli qupposed to be the same as Ujani, or Oogcz'n), Rohitaca, the mountain, and Sunni/lilo sat-ab, which in former, or rather</p>
+<p>The Meridian of Lanca lies in fabulous times, were the seats of Colleges and Observatories.</p>
+<p>75' 53' 15” (5h 3' 33') East of Greenwich; and 73' 33' (4h 5;]! 12") East of Paris. ,Yide p. 9. .4</p>
+<p>N. B. all the operations contained in this work which always refer to that Meridian. LATTA, (QTj)-An element of astrology, ~Videip. 76, 309, and. Appendix iv.” o LIBITA, (0§)__(Mandala Yogarda),_-The side of a’Spherical Triangle, with the argument of the Latitude of a Planet, and its Latitude for the other two—N. B. The Tamil Astronomers resolve this Tr iangle as one of plane Trigonometry, and use it for finding the Cshlslma, or quantity of the digits obscured in an Eclipse.-Li0itangulu ,- digits referred to the same. Vide p. 312, 313.</p>
+<p>369 LI’LA’VATI' cax'rra, (émséx985&gt;_a general term for the science of the mathematics, of which a is said that the best known treatises are those of A'rya bhalla, and Bhéscara ; which may be correct for this part of India, where few original books on the sciences are to be found. LIPTA Axn VILIPTA,</p>
+<p>(cg—é), bQ'éfi—Measnre of time (ride Vicala) equal to one minute and one second. LO'CAS, (uh-£§)-_Fourteen Spheres, imagined to be allotted for the residence of different species of animated</p>
+<p>The seven superior Locas are, 1? The Blur-loco, or surface of the Earth.</p>
+<p>Bhuva.</p>
+<p>beings.</p>
+<p>Topa; and 79 Salya locum—The inferior Locas are,</p>
+<p>Sivarga. 4‘}</p>
+<p>Malta.</p>
+<p>Jan/:- 69</p>
+<p>3'} Sulala. 4Q</p>
+<p>‘alétala. 59 Mahalala.</p>
+<p>6‘} Rasalalu; and 79</p>
+<p>Alala. 2‘:</p>
+<p>Vilala.</p>
+<p>P441610 local. NACARA, (509‘ 6)_The Hindu Solar Sign Capricornu: Vf. Vide p. 5, and Table III. MADIIYA, on MADHYAMA, (&#36;0§5, 5335563—Signifies mean, in contradistinctioa to Sphula, for true or apparent.._1Uad/!_ljama graha, or gulf, mean place or motion of at Planet; vide p. l, 83, 86.—</p>
+<p>Mad/iya ch'luiyli, the midday shadow of the Gnomon on any day of the year, excepting those of the Equinoxes. Vide p. 97. MA'G H, on MA’GIIA‘, (6.31 Kp)_Magh, the 10th Hindu Solar month, when the Sun is in_the Sign Macm‘a v9, answering to the Tamil month Tye,- vide p. 5 and Table III.-Magkd, the 10th Lunar mansion. Vide p. 74. MAIIA', on MAI] E’, (1130 {KO-Great—Maha yug, a great period of conjunction or opposition.—Mahé</p>
+<p>Indra; the great Indra, &amp;c. MAIIA'BHA’RATA, (5331?;W66)_An historical poem of great celebrity; in the first book of which is given an account of the war between the S'uras, and As’uras, in which the gods intervened.</p>
+<p>This poem is interesting to Astronomy, because it records the first Eclipse of the Sun mentioned</p>
+<p>.in any of the Saslras.</p>
+<p>Modern European commentators suppose that it was written in the year</p>
+<p>786 of the Christian Em, and that the date of the Eclipse which it records is the 25th October in the year 945 before Christ, and therefore anterior to that transmitted to us from the Chaldeam', which was observed on the. 19th March A. A. Christum 720. MAHA YUG, (afimX)-A grand period of general conjunction, containing 4820000 Solar Sydereal years, and comprehending the four lesser yugs.</p>
+<p>Vide Cali, chapura, Trcta and Surya yugs ; also p. 7, 77. MALAYALA, (53¢) ~§,)-"’Q')-The name given to the lands which extend from Mongaiare to Cape Comoriu, following the Coast of Malabar. Vide p. 130, 298; of Chr. Tables, p. vi and Table I. MALLI CA'RJANADU, (&#36;§1Twrm&amp;l)_(wrongly spelt in the Text Malia Carjanada) _A Telugu</p>
+<p>(370)</p>
+<p>Astronomer, who is supposed to have flourished in the 4279th year of the Cali yug (1100 Saca)</p>
+<p>who like Brilti dilyaca referred his computations to the Meridian of Ramisu'ara. Vide p. 9. MA'XA, ({Jr§)-_Generally a Mcasur‘e._ln Astronomy a mode of reckoning the duration of the year, whether as Saura, Chandra, Savana, Ndcshalra,</p>
+<p>’ar'ulruspaliya, Bra/rmya, Dayoya, Pitny/r, or I’rl'ljapulr'ya._'l‘he principal mode of reckoning the year as now practised by the llindus is, either Solar, or Loni-solar._The Solar is the time which the Sun takes to perform a complete revolution round the heavens, beginning from a Star and returning to the same. The Solar llindu year is therefore Sydereal; but it is taken to be ofrarious durations, according to the systems and authorities which are followed.-_-The l.uni-solar year in most general use, or the common Chandra marm, consists of l‘.’ or 13 Lunar months. It commences with the new Moon at, or next before the time when the Sun enters the first Sign of the Solar Syderenl Ecliptic. Its months are called Muc'lrya or primary.__The Bul'lruspulya wrongly spelt in the Text Banu Ilusputliah) Cha'ndra menu, is which begins at the wane of, or the full Moon nest preceding another sort of Luanolar year,</p>
+<p>Its months are called Gatma, or secondary;</p>
+<p>the Sun’s entrance into the Sydereal Ecliptic.</p>
+<p>ride p. l, 57, 63, 77, and of Chr. Tables p. is and Tables I and IL-The Vr‘i/taspuli warm, or</p>
+<p>Jupiter‘s year, is properly the time during which the Planet describes one Sign of its orbit.</p>
+<p>However, in the Peninsula of India, it is taken to be equal to the Solar year, and in present times serves only to give a specific name in a cycle of 60 years, to each Solar and Luci-solar year.</p>
+<p>Vide Third Memoir, p. l97, and Chr. Table I ; also SamvatSarn. MANDA, (&#36;JO§)-Vhat Europeans call Anomaly.—Mumlup’lrala, the Anomalistic equation of any Planet.</p>
+<p>--A name of Saturn; ride p.87, 89, for the Sun and Moon, Tables XXlI, XXIV, and XXI",</p>
+<p>XXV; for the Planets, lId part of Tables from XLI to XLV. MAND‘ALA, (aoée‘)_A Circumference, a great Circle.__Na'di mund'ala (spelt Nari in the Text)__Tho</p>
+<p>Equator.—Crrinli mand’ala, the Ecliptic. Vide p. 5, 91, 312. MANDOCHA; (S; Qfi‘tlibQ—Thc Apses of a Planet‘s orbit._'1'unga mandochn, the higher Apsis. Vide p.</p>
+<p>11, 70, 83, 84, 154. MANGAL‘A, (16.30X0')_A name of the Planet zlfars.-Mangal’a vara; Tuesday. Vide p. 6, and of the</p>
+<p>Tables the XLlst. MANHAT’HA, (&#36;E5§)_The 29th year of the cycle of Jupiter. Vide Chr. Table l. MANUS, on MENU, (&#36;321))_Fourteen l’atrinrchs who are supposed to preside successively over the same number of Munzrunlurrrs of which the Calpa is composed, and whose anniversaries are noticed in the Kalendar. Vide p. 311. MANWANTARA, (6; &#36;8 066)_A period of 308448000 Solar Sydereal years; of which there are A? in a‘</p>
+<p>Calpa, with a Sand/:ya, or twilight, equal to the Salga yug. Vide p. 77. llIA'RCANDA', (53w Kkoé)_An Astronomer who has left several useful Tables, of a. modern date. Vida</p>
+<p>Pr. p. it, Text p. 87, Tables XXlV &amp; XXV.</p>
+<p>371 MARGA Ll', (“‘{J—vxp- €)-_The 9th Tamil Solar month, answering to the Hindu Paushya, when the Sun is in the Sign D/tan-us I . Vide p. 5, and Table III. MARGASIRAS, (go-- Kp- rifle—()y—The 8th Hindu Solar month, answering to the Tamil Carligu; when the</p>
+<p>Sun is in the Sign Vriscliica twp—This month is also sometimes called Agralmyan, a name which was given to it when it was made to begin the Solar year.</p>
+<p>Vide p. 5, ‘245, and Table Ill. MA'SA, (fig-v‘é)-(wron,1ly spelt Masha. in the Text)-A month, whether Solar or Lunar, and consequentlyot'</p>
+<p>various durations.-The first month of the Solar year is called in the Surge]: St'lldltanta, .llésl'ta mtisa, because the Sun is then in the Sign Méslm Y‘, answering to the Hindu month</p>
+<p>Vur'su'r/m, and Tamil Chilra (always spelt Chailrum in the T1 xt)._lt is also the first month of the com-&gt; mon Luni.sol:tr year, called Chm'lra (whether it opens with the new or full Moon), and therefore, refers to two sorts of Luni.solar years._The Nacs/zalra Chandra mum is the time which the</p>
+<p>Moon takes to more through a. Sydcreal revolution.-_The common Lunar Kalendar month, Do.</p>
+<p>through a Synodical revolution.-_Deea more, 80 Sydereal )'cars._Bruhm4 mam, 30 of his days.</p>
+<p>Vide Mtzlm; also p. 5, u, 53, 69, 77, and Table III; MATSYA DE’VA, (53%8-é§)—0ne of the incarnations of l't'slmti as a Fish. Vide p. 311; MASI, (afiy1 lAny-The llth Tamil Solar month; answering to the Hindu Phalgtma, when the Sun is in the</p>
+<p>Sign Cumblt'a rz. Vide p. 5, and Table III. DIP/RU, (Téflin-Seems to mean strictly the Terrestrial Orb'; or yolk of the mundane egg. M li’jllA,</p>
+<p>{SJ—The first Sign of the Solar Sydereal</p>
+<p>Zodiac, the Hindu Aries; ride p. 5, 8.: Table III.—</p>
+<p>Mésha Ayami; the Vernal Equinoctial point (ride Ayami). MlD'llUNA, (32¢)§)_The 3d Sign of the Hindu Ecliptic II, the Hindu Gemini. Vide p. 5, and Table III. MIIHRA, (mbtfymn epithet of the Sun. Ml'NA, (17'95)_The 12th Sign of the [‘Icliptic )6, the Hindu Pisces. Vide p. 5, &amp; Table I". MRTGASI'RAS, 0R MRIGASI'RSHA,</p>
+<p>)_The 5th Lunar mansion.</p>
+<p>Vide p. 74. MUC'HYA, (&#36;30.35in name given to the Lunar months of the common Chu'ndru'mana; meaning primaryr</p>
+<p>Vide p. 148. MU'LA, (May-The 19th Lunar mansion. Vide p. 74.“ MUNI, (653&#36; )-_Supernatural Beings to whom Suryah (the Sun) rerealed the science of Astronomy. MU'RTA, ( flfvér).-literally, the twinkling of an eye,—-figuratively, a mode of reckoning small portions of time._'l‘he Nacrhatra days (all of which are supposed to be equal throughout the year)</p>
+<p>contains 60 dandas —1- GO vii-tilde</p>
+<p>The</p>
+<p>-j- 6 pru'nricélds caslticdlris, or respirations.</p>
+<p>therefore, to a second of Hindu time —:- 60 alipulas -1- 3500 nimeshas, &amp;e.__ latter answering,</p>
+<p>N. B. The sexagesimal order is interrupted after the victims, which are only subdivided into 6 przimictila': for the purpose of procuring a numerical division of time equal to the number of minutes of a degree contained in the circumference of a Circle, being 21600. Vide p. 6, 9‘2, 10 t.</p>
+<p>372 NACSIIATRA, (5&amp;1®)-Properly a Star: Hence the Sydereal year, month, or day, are called Nucshalm sumcalsura, mam, 0r dinu.-But term means also a Constellation, and more that still particularly, any one of the ‘17 mansions ofthe Moon; we shall especially consider the latter</p>
+<p>A Lunar mansion contains an arc of 13' 20' of the circumference of the at article liicsha.</p>
+<p>.Zodiac (‘27)(13' 101-360), therefore a Solar Sign contains ‘2} Nacshatras (-191155291. Nan.)</p>
+<p>There are a fixed and a moveublc Lunar,</p>
+<p>Solar Zodiacs:</p>
+<p>there are as well therefore alsot/ixcd and moecuble Signs, and Nucshalras, the motion of the latter being equal to the progress of the Ayammsa (54' per tmnnm,</p>
+<p>Surya): Siddkanla).</p>
+<p>This distinction occasions, the same ambiguity, when Indian authors speak of these Signs and Nacshalras, as there is nith us when we say that “ Aries has got into Taurus”.</p>
+<p>But they present this juxta position of</p>
+<p>They would say that the the fixed and moveable Signs, in a manner quite different from ours.</p>
+<p>advance of the Stars from West to East, being owing to the Cranti.Pata-Gati (the Hindu pre it is the moveable Sign Aries which has receded from the Constellation, or cessional variation), fixed Sign of the same name, with nhich it formerly coincided; and consequently, that the</p>
+<p>.Zodiscal Sign Aries has fallen back into the fixed Sign Pisces, which comes precisely to the some</p>
+<p>.But more scientifically, they would say that the Rishis have got into some point of the thing.</p>
+<p>moveable Aries,- (vide Rislzis, Ayanansn, Cranli-Pala.Gali.)__It needs hardly be added, that what is said here of the Solar Signs applies equally to the. Nac:halras.-For the extraordinary see thr'jit ; wide p. 6, 73, 74, 176, 181, and Table XXXVIII.-Nacshatra Che.</p>
+<p>Nacshalra, cru ; the Sphere of the fixed Stars. NA’D’IMAND‘ALA, (waszoé Q)._.( written in the TextNarimandula)-The Celestial Equator. (Vide‘p.</p>
+<p>v5, 91. NA'GAVA, (TKé)-The 10th and extraordinary Carana. Vide p. 75. NANDANA, (506§)-The 26th year of Jupiter’s cycle. vVide Chr. Table I. NARA', (56)__The eternal omnipotent Being. NARA’DIYA, (Wtféd’XS)__,Tbe name of an Astronomical work composed by Naratla. ,NARA‘SIMUA, (5 6k0@,)___The 4th incarnation of Vishnu as a Lion. .Vide p. 31!. NA’RA‘YAN’A, ('5‘ ya S’J)_-A name or incarnation of 1"ishmi. N-A’TA' (§é)--The are of distance of any Planet from the Zenith.__Naléns’a or Nu'm bhaga, 'Zenith distance.</p>
+<p>Glide p. 91, 96. NAVAMI, (5536);!“ 9th Lunar day of the Pacsha. Vide p. 70. NAZI“, on. NA'SHICAY, (WW5), [EITWQQCQ—A Tamil term meaning an Indian hour of time. Vide p. 71. NELA, (Ti? Q)_ln Telugu, a month. NERMADA, on NKRMADA, (5g 6°)_A great River called in our Maps the Nerbudda, which from time immemorial has marked the boundary between Hindustan and the Deckan.</p>
+<p>It takes its source</p>
+<p>(373)</p>
+<p>near the Vindha mountain in the Province of Malwa and flows into the Sea near Surat.</p>
+<p>This river is the same as that which Ptolemy} calls Namadus.</p>
+<p>The Indian name is a compound San scrit word, which signifies the river of delight ; from Norma, pleasure, and Da, she who bestows.</p>
+<p>Independently of the use made of this river in Geography, to separate two sects it serves also of Astronomers, who divide time on different principles.</p>
+<p>Thus whereas the Vfihaspati or</p>
+<p>Jupiter’s year of the cycle of sixty, is reckoned at Oogein and Banana, and down to the</p>
+<p>Nerbudda, to be equal to the time during which that Planet describes one Sign of its orbit, in</p>
+<p>And whilst all all the Deckan,dovn to Cape Comorin, it is taken to be equal to a Solar year.</p>
+<p>the Northern Astronomers reckon the latter to be of 365d 6h 12' 34', agreeably to the doctrines of the Suryah Siddhanta, those who reside South of the Nerbudda make it only 365d 6h 12' 30"</p>
+<p>from this class, however, we must except that subdivision called the Sitlandzj, or inhabitants of the Southernmost part of the Peninsula, whose year difl'ers only one second of time in minus,</p>
+<p>Vide Pr. p. ix ; Test, p. 7; the HM Memoir from from that of the Northern Astronomers.</p>
+<p>p. 199 to BIG, and Chr. Table I. NIJA, (K) (fly-Proper, self._Nija Aszeina, the proper month of Asm'na, in contradistinction of Atht'ca Alzcr'na, the intercalated Lunar month. Vide p. 69, 72, 146, 342. NIMESIIA, (a “£3 ‘§.}-The 1-3600th of an Alipala (vide Alipala), or the time for the twinkling of an eye.</p>
+<p>Vide p. G. NIRACSHA, (Q6t5)-The Terrestrial Equator.--Nr'racsha dém, the Equatorial parts of the Earth.--Nirac lie under the Equator, of which Lanca is one.</p>
+<p>ska-para, the four fabulous cities supposed to</p>
+<p>(Vidc Lanca).</p>
+<p>For Opadi', thus wrongly written in the Text, see Upha'di. PACSiIA, (3,353 )_ilalf the Lunar month.-Sucla or Salim pacsha, the time from the new to the full Moon.</p>
+<p>Crishna or Bahula pacsha, that from the full to the new Moon.»Each l’acslm, whatever he the real duration of the Lunar month, contains 15 Tit/it's, or Lunar days, each being called numeri cally, so that there are two Tithis of the same name in the Lunar month.</p>
+<p>Vide p. 68, 69, 314,</p>
+<ol>
+<li>PA'DA’, (WED-The fourth part—The Quadrant of a Circle._~Thc Pu'dés of the Jyamins’a;</li>
+</ol>
+<p>the four</p>
+<p>Quadrants of the Epicycle, or parts of the Arc described by the istpoint of the Tropical Zodiac in consequence of the precessional variation. Vide p. Si, 217, 218, 308, 313, and Tables XXXV and XXXVI, p. 46 and 47 of the Tables. I’A’DACIIA’RUM, on CHA’RUM, (Qwefiwfiopfiometimcs Wroneg spelt in the Text Isharum)_-A term</p>
+<p>(874)</p>
+<p>used in the Halenc'u and Ephemerides for signifying the position of the' Planets on a particular day ; being one of the five articles of the Panchanga. Vide p. 73, _75, 308. .PA D‘YAMI, (31535133-Jl'he 1st day of the Lunar pacsha, or demi.month. Vide p. 70. ' PALA, e)_-r minute of time, Hindu account. ' PALABHA, (QOQYLJTIIE midday Shadow of a Gnomon, when the Sun is in the Equinoctial points. Vide p. 9,</p>
+<p>9-1, and Table XXXIV, p. 45 of the Tables. ' PANCHA BHUTA, ({1ch 'rle" I5)‘—The five elements of Nature, including Ether. PANCIIA’NGA, (it tiff—“OKy-A Kalendar so called from the five principal articles contained in the Epheme.</p>
+<p>rides. PARA, (fiSL-A second of time, IIindu account, or 24" European time. ’ I‘ARA'BHAVA,</p>
+<p>“OE-The 40th year of the cycle of Jupiter.</p>
+<p>Vide Chr. Table I. ‘ PARA DRAHMA, (&#36;6</p>
+<p>3’53)_A name, or epithet of the Supreme Being. L PARAMA'PAMA, (éthéJ-w fitéQ)-The inclination of</p>
+<p>Ecliptic.-_Parama'pama a. Planet’s orbit to fire cramajya, the Sign of its greatest Declination.-N. B. When this term is applied to the Sun, because according to Hindu theories the obliquity of the Ecliptic is always 9.4“, it_ means the</p>
+<p>Sine of the Sun's greatest declination. PARA'S’ARA, (QB—“(‘86)_An Astronomer who wrote when the Equinoctial points were in 23' 20' of the Sign</p>
+<p>Meshm-Modern commentators pretend that the Partim‘ra Siddhénla is a spurious treatise, written by Arya bhalla, so late as the beginning of the XIVth century; and consequently cannot have been written by I’art'zs’ura, who flourished about_the year 575 before Christ. PARAS'URA'M A,</p>
+<p>(1.1; 6 Q'O'Pég)-Qne of the Avatar-as or incarnations of Vie/uni, in the form of a Brahmin.__</p>
+<p>Modern commentators fix his epoch in the year 1170 before Christ. He is said to have been a great encourager of Astronomy.--Also an [Era which is still folloWed in Malayéla’ (that part of the</p>
+<p>Coast of Malabar which extends from Mangalore to Cape Comorin).-_This )Era is reckoned in cycles of 1000 years; each of which begins on the Sun's entrance in the Sign Canya rm (Indian</p>
+<p>Virgo).-_There were, therefore, on the 14th September 1800, tvvo cycles, and 976 years of that</p>
+<p>[Ere expired. Vide p. 298, 302, and of Chr. Tables p. vi, vii, 8: Table I. PARATASI, on PURATASI, (Hlbkn@)_The 6th Solar month, Tamil denomination, answering to the</p>
+<p>Hindu Amine, when the Sun is in the Sign Canya rm. Vide p. 5, and Table III. PARIDHAVI, on. PARIDHA'PI, (EQQTZU—The 46th year of the cycle of Jupiter. Vide Chr. Table I. PARIDHI, (Ki fl@ )_Properly means the circumference of a Circle; but it is more generally used in the sense of an</p>
+<p>Thus I’urirlhz' an’sris, or bliu'gas, mean degrees counted on an Epicycle, always in.</p>
+<p>Epicycle.</p>
+<p>ratio, to those of the Default..- The Manda pm'z'dhi, is used for computing the given is variable, being called Yugma first inequality or Anctt'ialistic equation of 1 Planet.</p>
+<p>375 paid“ in the Apsides, and Voja paridhi at 90' therefrom._The degrees of these divers dimensions of the Epicycle vary therefore relatively to those of the Deferent, as the Planet’s</p>
+<p>Anomaly is between the points above mentioned, decreasing inversely as the Sines of the mean</p>
+<p>Anomaly.</p>
+<p>At the distance of 3 Signs from either the Apogee or radius of the</p>
+<p>I’erigee, the</p>
+<p>Epicycle becomes equal either to the eccentricity; or to the Sine of the elongation, if it refers to an inferior Planet—This assumed difference in the magnitude of the Epicycle, (and consequently of its degrees relatively to those of the Deferent) is what the Hindus call Paridhz‘ an‘sé, between l’fshama, and Sumo (odd or even); for a right application of which we are to remember that from the lst to the 3d Sign of Anomaly, 8. Planet is in Vishama; from the ad to the 6th, it is in</p>
+<p>Sama; from the 6th to the 9th, it is again in Vishama; and lastly, from the 9th to the l‘lth, it is in Serum-The Sig/Ira paridhi is used for computing the second inequality, answering to the annual Parallax of the superior Planets, and elongation of the inferior ones.</p>
+<p>This Epicycle is also variable, being called Yugmanlara paridhs' in the Sizigies, and Vojanlara paridhi at 90'</p>
+<p>therefrom-Sam, Sena, or Siva-desa-paridhi, a Circle of Longitude in any given Latitude. Vide p. on, 95, and Table XXXIV. PARIGHA, (&#36;B@)_The Yoga Star of the 19th Lunar mansion.</p>
+<p>Uncertain; but supposed to be 34 or 35</p>
+<p>Scorpii. Vide p. 74. "' PA’RIJA’TA', (magi—“55)_The Tree of Plenty._.ln some parts it is taken to be an emblem of the year;</p>
+<p>but this is unknown to the Pundits of the Csrnatic. \:PA'RTIIIVA, (gj-e'é)—-The 19th year of Jupiter": cycle. Vide Chr. Table I. PASCHA, 0n PASCHA‘MA, (fiibfég) ~Til‘é West point of the compass. PA'TA, (3)16)_The Node of a Planet’s orbit. Vide Ayanunsa and Dhruva, also p. 86. . PATACA, ((16 §)-An Astronomical Table. PATANA, (0’06 §)-Latitude, when referred to the Planets. PATRA, ({J g )_-Literally, a Leaf; but used in several parts of india for Panchanga, a Kalendar; because these are usually published on Palmyra leaves. Vide Pr. p. vii, xii, and Text p. 312. PAUiLASTYA SIDDHA'NTA_(§;—sojpggog106)__The third of the four authentic Su'stras, which treat of Astronomy. PAUSIIYA, (@3S)_The 9th Solar llindu month, when the Sun is in the Sign Dhanus 1 , answering to the</p>
+<p>Tamil Margali; vide p. 5 and Table IlI._l’aush_ya is also the 10th month of the Luni.solar year, so advanced by one in the order, on account of Chaitra, beginning that sort-of year. Vide p. (39.</p>
+<p>on PURNIMA, PAVAR'SAMI,</p>
+<p>(3)1919— QQ)—The 15th Lunar day of the Pacsha. Vide p. 70. ' P’IIALA, (~40)_An Equation—“men applied specially to the Sun or Planets, it means their Anomalistic equa.</p>
+<p>is a compound equation used by the Tamil Kalendar makers for tion._-P’haln try descnlara,</p>
+<p>(376)</p>
+<p>computing, by means of certain Tables, and a short operation, the Arcé bahuphula, and the effects of difference of Longitude in Solar and Lunar computations. Vide p. 38, 230, 333, and Tables</p>
+<p>XXII to XXVI for the Sun and Moon, and from XLI to XLV, part 2, for the Planets. PIIALGUNA, Ann PHALG UNI,</p>
+<p>8‘2)_Phalguna the 11th Hindu Solnr month, when the Sun is in the</p>
+<p>Sign Cumbh’l 2‘: ; answering to the Tamil Maurri ; vide p. 5, and Table III._According to the Luni-solar Kalendar Phalguna is the 12th month of the year, because it begins with Chaitra;</p>
+<p>wide p. 69.-Purva Phalguni the 11th, and Uttara Phalguni the 12th Lunar mansions. Vide p. 74. PINDA'</p>
+<p>(3.) 065)-'1'he 1-24th part of the Quadrant of a Circle; equal to 3' 45', the constant ratio of the Hindu</p>
+<p>'I'rigonometrical Tables. Vide p. 87 and Table XXX. PING ALA, (&amp;)OKO')--The blst year of the cycle of Jupiter. Vide Chr. Table I. PITRI, “nigh-Certain Genii or Spirits, supposed to reside in a sphere or region, some say above the Moon;</p>
+<p>The I’llris are also taken to be the spirits of deceased ancestors.--P‘ih;ya others residing in it.</p>
+<p>dina; a day of the Pilris equal to a lunation. PLAVA, (é,é)-The 35th year of the cycle of Jupiter. Vide Chr. Table I. PLAVANGA, (5.36, 0 K)-The 415: of the same. PUNGONI, ’WQOKQQ)_The 12th Tamil Solar month, answering to the Hindu Chitra, when the Sun is in the</p>
+<p>Sign Mina x. Vide p. 5, and Table III. PRABHAVA, (éqfé)_-The 1st year of the cycle of Jupiter. Vide Chr. Table I.</p>
+<p>15 33me Epicyele on which ancient Astronomers corrected the precession! PRAC CIIACRA variation. Vide Cranli.Pala-Gati, and p. 84 of the Text. PRA'JA’PATI, (égwéEFA name of Brahma._-An epithet common to 10 divine personages who were first created by Brahma._l’rafjrlpnli; the 5th year of the cycle ofJupiter; vide Chr. Table I.—</p>
+<p>Prqua’paQ/a ma’na, a certain mode of reckoning the year; also, a Mamcantara. PRAL’AYA, on. JALA.PRALAYA, (éqcflFA name for the universal deluge. PRAMADI 0a PRAMADICIIA, ( é‘tSFThe 47th year of the cycle of Jupiter. Vide Chr. Table I. PRAMAN'A’,(®§JWSQ)—Refers to diurnal revolutions.-_Aha pra/min'a; the Sun's revolutions from the horizon to the same again._Dina prama'n'a, the time of any Planet from rising to setting..</p>
+<p>Rulri prama’na’, the same from setting to rising. PRAMODA, (6)) '53-”6)_The 4th year of the cycle of Jupiter. Vide Chr. Table I. PRAMAT‘III, (5)) {pg-afi)_The 13th of the same. PRA'NA’CA'LA, (&#36;1) 893’ :f'fi-The 1.6th part of n "cicala.</p>
+<p>See fllzirla, and p. 5, 77, 104. PRATHAMA, (é) §&#36;)_The first.--Pralhamu til/u“, the first 'l'ithi or Lunar day in the month; that which always follows the day of last conjunction; vide p. 70, 79, 103, 112, 137, 172, 2‘29.--Pralh(:ma chm'a, Ascensionaldill‘erence of the lat Sign of the Hindu Tropical Zo'liac; ride p. IDLE—The same for the Sun’s declination and Amplitude; wide p. 102, 103.-_Prathamajien, the Sine of the first I’z'lztlu. Vide p. 39 of the Tables.</p>
+<p>(377) PRI'TI, (3)) 8)_The Yoga of the ‘Zd Lunar mansion, supposed 35 Arietr's. Vide p. 74. PUNARVASU, (@5érm)*The 7th Lunar mansion. Vide p. 74. PANCIIAMI, (adamant? 51h Lunar day of the month. Vide p. 10. ' PURANA’S, (@UT‘EQ)_BOoks held in high veneration by the Hindus, treating of Theology, Literature'and</p>
+<p>Astronomy, and other matters, of which there are 18 principal ones : they take these produc.</p>
+<p>to he 'of the highest antiquity; but modern European commentators have been tions, as usual, to bring down the epochs of their respective very active and industrious in their endearours</p>
+<p>Many of the Puranas are now believed to be very recent, and</p>
+<p>_ compositions nearer to our times.</p>
+<p>one of-them in particularis conjectured not to be above 100 years old. PU'RNIMA’, (wrsrfirv)_~0pposition (sometimes written Puurnimri)_-l’émfma tithz', tlteday of oppo.</p>
+<p>sition or full Moon. Vide p. 67, 70, 313, 320, 33‘. PURVA, (@255 )_When referred to one of the Lunar mansions means the Fmsr, and in' the same manner as Ullara, means the Secos'n. Vide p. 74. PURU, (‘6 6}_The East point of the compass. PUSHYA, @135l—The 8th Lunar mansion, ride p. 74, where the word is sometimes wrongly spelt l'usliia. RA'C'SIIASA, (Tofkfb')-—The 49th year of Jupiter‘s cycle. Vide Chr. Table 1.. RACTACSIIA, (KELLpThe 58th of the same; RACINI'S, ('O'“%§)-_Spirits, or dongoddesses personifying the notes of music. RA’HU, (U‘é‘uy-Jl‘he Moon’s ascending Node.-_In a physical sense the Hindus consider it as one oftho obscure Planets, which occasion Eclipses</p>
+<p>\: but according to mythology, Ru'lru is the head of a monster, of which Célu</p>
+<p>(the descending</p>
+<p>Node, spelt Ketu in the Text)</p>
+<p>is the trunk._-lt is supposed by some commentators to be the TII/phmu of Hesiod. Vide the was of the Shras and</p>
+<p>Asfiras in the Mahébhérata), also p. 77, 308, 310, 310. RA'MA', (ravine principal ofthc Avafa'rar, or descents of Vishmi ,-. a grant conqueror, and the Prince whose reign forms the most important epoch of 'Indian history.a_Sir''illiam 'Joncs places the</p>
+<p>Mr. Bentley, after a much subjugation of india by Ra’ma‘ about the year 1810 before-Christ.</p>
+<p>more accurate research, fixes his birthion the 6th April of the year 961 before</p>
+<p>Christ.</p>
+<p>In‘hi!</p>
+<p>time and that of his father Das’aratha, Astronomy was much cultivated ; and it is supposed (not without much probability) that the first Astronomical Tables for computing- the places of the</p>
+<p>There was an Eclipse'ofl</p>
+<p>Planets were constructed on the observations made in Ra'ma'w‘time.</p>
+<p>the Sun on the 2d ofJuly of the year 940 before Christ, which,' according to Mr. Bentley, may be referred to with certainty, as an epoch of Rama"; reign. RA'MA'YANA, (chfijfl)_(of Valmici)_Au historical poem, being one'of the principal ones (viz:</p>
+<p>31's the Rtimliyana, the Blidgaralu, and the t’lluhu'blm’rala) which have been transmitted to pos.</p>
+<p>It gives an account of the epochs of the savvy, and dynasties of Princes; of the wars and terity.</p>
+<p>'battles (true or fictitious) which have been fought during their time, and of the heroes who have shed a lustre over their reigns; of the revolutions which the country has undergone ; and of the</p>
+<p>‘- origin and progress of the sciences in the infancy of time.__Modern EuroPean commentators fix the epoch in which the Ra'ma'yanu was written in A. D. r195; professing however, their belief that the events nhich it records are of much higher antiquity.-In the Ra'ma'yuna, Val/Ilia. is repeatedly mentioned as the name of its author. - RA’MI‘S‘VARA, on RAMA-ISWARA, (Fig) {5 6)_(written in the Text Ramissuram, and Ram-Isl“:</p>
+<p>rn)-_Is a small island, situated between Ceylon and the Continent of India, at the entrance of</p>
+<p>Palk’s passage in the Streights of Manaar; where there stands a very ancient Pagoda, and for merly an Observatory._-lt was found by Colonel Lambton‘s survey to lie in 79' 22’ 5" (53' 17'</p>
+<p>28" 20‘) Longitude of Greenwich; in 77' l' 50' (5h 8' 7'.30') East of Paris, and consequently in 3' 28' 50” (14’ 55" 20’”) East ofLanca its, Latitude being 9' 18’ 7' N.-_-Many Telugu, and</p>
+<p>Tamil Astronomers, as-Bélédilyaculu, and Mulliniljunud’u refer their computations to the</p>
+<p>Meridian of Rdmismara. Vide p. 9, and Tables XXX“! and XXXIV. RASA GI'RICA, (6265A 6T)_-(»ritten in the Text Raza thricq)-An element of the Vac’yam process, containing 12872 duys.,Vide p. H2, l32, 183, 33-5. RA'S’I, (T%)_A Sign of the, Zodiac, containing 30 degrees.--Modem' European commentators state that the</p>
+<p>Stars were only formed into Constellations during, or at the epoch of the war of the .S‘ura's and</p>
+<p>Astiras, which,-lcc0rding to them, refers to the middle of the Vlllth century before Christ-A</p>
+<p>'. Rlis’i is equal to £2} Nacshalra: or Lunar mansions.__The Hindu Signsare called by specific names when reckoned on the Sydercul Zodiac; but when counted on the Tropical, or moveable</p>
+<p>The figurative description of the Hindu Sign! with the cor.</p>
+<p>Sphere, they are called numerically.</p>
+<p>responding Lunar mansions, are as follows</p>
+<p>1, Aswini, Ram 7?;</p>
+<p>3, Mrigssirsha, Pair H;</p>
+<p>4, Pushya, Crab 25; 5,</p>
+<p>‘2, Critical, Bull (5</p>
+<p>Swati, Balance 2 - 8, Ant'tridhd,</p>
+<p>6,‘Uttara Phalguni, Voman Tm; 7,</p>
+<p>Asléshrl, Lion</p>
+<p>9, Mulu, 130w I 3 10, Uttara Ashadha, Sea Monster W; [1, Dhanishtha, Enerm;</p>
+<p>Scorpion rm;</p>
+<p>12, Purvu Bhadrapada, Fish X.-Rus‘i Chacrn, the Zodiac. Vide p. 5. R."I'RI, (T®)__'l‘he night.</p>
+<p>half the artificial night. Vide p. 92, 106._-7:yaj_ya Ralrr',</p>
+<p>Ru’lri ard/za;</p>
+<p>(vidc 'Izyajya Devi). RAVI, (Sauna name of the Sun._-Raei cam,- Sunday'; vidc p. 6, and Tables XX, XXII, XXIV, XXVII,</p>
+<p>XXV“! and XLVlI._Ravi mandocha, Sun’s Apogee, p. 83;</p>
+<p>Ravi matlliyn graha, mean place in theSydc-rtal Ecliptic, p. 83; Rari pane/tango, the Solar Kalendar, p. 63, 307, 313;</p>
+<p>Ravip’haln, Anomalistic Equation, p, 1‘18; Suyuna, Longitude, p. 101. RAUCHYA, (Flay—One of the 14 Patriarchs who are supposed to preside successively over the 14 Man.</p>
+<p>\:canIaras of the Colpa, and whose anniversaries are noticed in the Kalendar. Vide p. 311.</p>
+<p>(379) RAUDRA, (8‘ ® )-The 54th year of the cycle of Jupiter. Vide Chr. Table I. RAYAVATA, (166)—0110 of the 14 Patriarchs who are supposed to preside orer the 11- Manzcuntaras of the Cu/p'l, and whoe anniversaries are noticed in the Kalendar.</p>
+<p>Vide p. 31l. REC'HA, (~54))_Mcridian.-Used in the same sense as Europeans do when referred to the Longitude. Vide p. 9, and Table XXXIH. RE’VATI, (.8 63)__'1‘he 27th Lunar mansion. Vide p. 19, 74. RICSHA, (m)@)_.Properly a Bean—In Astronomy the general term‘ for a constellation, (vide Nacshutra).-_</p>
+<p>Muhrt-Ricsha may therefore be understood either as the constellation of the</p>
+<p>Bear; or as the great constellation.</p>
+<p>Whether the former denomination (which is the same as the name given by called the Great Bear) be merely accidental; or whether by that</p>
+<p>Europeans to the asterism term, both Europeans and Hindus, mean the sum object, is a question which is not to be resolved it does: in the Curnalz'c itis denied; we have in this place.</p>
+<p>In Tclingana it is allirmed that therefore only to observe that as the Great Bear is the most prominent constellation of the</p>
+<p>Northern hemisphere, it may very well (and withoutany reference to the animal of which it bears the name) be concluded that Malta Ricrha means the same object both in European and in Indian</p>
+<p>Astronomy. Vide p. 85, 9.45. RlNA, ('gam S'D)-—The Indian Sign of negation, or subtraction, which answers to the European - minus. BlSlll (min—An important term in Hindu Astronomy, which, in its scientific sense, means a line, or great circle, passing through the Poles of the Ecliptic, and the beginning of the first Solar Sydereal Sign, and first find Lunar mansion, of the respective ZOtllthu; and which said circle is supposed to cut someofthe Stars in the Great Bear, which most commentatms take to be Dhubc,0r ‘3 Ursa: Majoris, and Z l’iscium, although in reality no such circle could be made to intersect exactly these three points.</p>
+<p>This line, or circle, being thus invariably fixed, and the four (fixed and mow-able) Zodiac: being the variation of the moveable ones may easily be conceived to coincide at a particular Epoch, reckoned byits means, as ifit were an index. Thus suppose that the line of'the Ra's/ti: should have intersected the beginning of the fixed Lunar mansion Maghu, as was supposed to be the case in the</p>
+<p>1910th year of the Cali yug (1l9‘2 before Christ), and that at the beginning of the said year the line of the Riv/ii: was found by observation to intersect the middle of the moveable mansion</p>
+<p>Magha, then it would be said truly that the Rz'shr'c had got into 6‘ .101 (tries) of the “um-awe</p>
+<p>Maghu, and these 6' 40‘ would mark the absolute precessional variation which had accumulated since the time that the fixed and moveable Mugbas coincided; (vide Jyana, at that epoch</p>
+<p>Ayanama,Uranti-Pata.Gati).-_The above explanation of the term Rishi clearly justified by all the Hindu treatises of any weight which have hitherto fallen into the hands of Europeans;</p>
+<p>and here it may not be out of the purpose to observe, that when Ilz'pparchus (later than the 135th year before Christ) on comparing his observations of Spica: Virginis (the IIarrkana of the</p>
+<p>(380)</p>
+<p>Indians) with those that It'mocharis had made at Alexandria about a century before, and perceived by the results, that the Stars appeared to have advanced (though slowly) from Vest to</p>
+<p>East, relatively to the Equinoctial points, he was far from imagining that Indian Astronomers</p>
+<p>(prrhaps several centuries before his time, and in all probability by observations of the same after ages Sir Isaac Newton resolved</p>
+<p>Star) had already noticed the same variation, on which in and established the great problem of the Equinoctial Ptt'Ct'SSl0fl.—-Th0 celebrated Indian Astro nomer A'rya blialla, probably puzzled how to account for the change of the position of the line he admitted, had intersected the middle of the moreable Lunar mansion of the Rz'sht's which,</p>
+<p>Jllagha in the year of the Caliyug 1910, and which he pretended to cut (when he wrote) the beginning of Aszcini, imagined a curious system on the seven Stars of the Great Bear, to which be supposed apropcr motion to the Eastward, at the rate of 13' 20‘ (a Lunar mansion) in 100 years; which amounted to 159999 revolutions in a Calpa, and which squared his account.</p>
+<p>But this absurd doctrine has long since been abandoned by all manner of Indian Astronomers; many of whom, now in existence, have never heard of it.--The term Rislri is also applied (in a sense</p>
+<p>Of these the most totally different) to the Vun’lqn‘aslha Brahmins, or inhabitants of the desart.</p>
+<p>ancient and celebrated were the seven great RAM: or penitents, who had retired in the territory washed by the Indus; and it was to them, it is supposed, that Alexander the great applied for_ instruction after invading their country. Vide p. 85, 245.. RITU, (W3fl—A season, of which there are six of two months each in the Solar year, (vide Vnsantu, Gris):</p>
+<p>ma, Vm'slm, Sarutlu, "emanch and Sl'siru.)~ Vide p. 4. no'mxr', (3"? E’s—&#36;25) _'l‘hc 4m Lunar mansion. Vide p. 74. ROIII'I‘ACA, (31 2T1 6 if )_A mountain or place lying under the Meridian of Lanca. ROMACA, (5—83639’)_Onc of the four imaginary cities lying under the Equator. Vide Lanna. RUDIRO'DGARI,</p>
+<p>(a) 5 S’g'gfifij-_The 57th year of Jupiter’s cycle. Vide Chr. Table I._ RUDRA SAVARNIr-(d)</p>
+<p>méY‘Br)_(The_ same explanation as for Rauclzyn). Vide p. 31]. RUG, RUC, on. RIG VEDA, (2,)» 5-, team—AS a5)_'l‘he first of the inspired Vodal.</p>
+<p>Rig, signifying the teaches Astronomy, Astrology, science of divination, of which it principally treats.</p>
+<p>It also</p>
+<p>Natural Philosophy, and gives a particular account of the formation of matter, and the Creation of the world. RU’PA, (XJ‘PZQ) __An entire number. S.-’CA, ({L‘L-An epithet given to a Prince to whose name posterity refers an Era. (Vide Self-cabana). SA'CHA, (TDQ)._Department; branch of knowledge. SADUA'RANA, (3"?6 (YD—The 44th year of Jupiter's Cycle. Vide Chr. Table I. SA'DHYA, (251§8)--The Yoga Star of the 22d Lunar niausion, a Aquila, Vide p. 74.</p>
+<p>381 S'A'LIVA’HANA, (Ta-15"! {763)_Tlie name of a Prince who is said to have reigned in a country called</p>
+<p>.Magadha._-He instituted, or was the cause of the institution of an Era, which bears his name, the beginning of which is referred to the epoch of his birth.</p>
+<p>This event is supposed toghavo taken place when 3179 years of the Cali-ya; had expired, which makes it fall 78 years after the beginning of the Christian J‘Era.-_The Saca year is the same as, and begins with, the common</p>
+<p>Solar year. Vide p. 18, 203, 2°22, 228, 293, 296, 302, 303, and of Chr. Table p. vi, Table l. SIA'LMALA,_(T°_Q,Q)__An island lying East of Lance, supposed to be Ceylon. SAMA axo VISHAMA, (265.), {)‘c/Q‘égy-Literally even and odd (vide Parid/n', and I’arz‘dhi ansa)._Sama maml‘ala ch'kéyé, the Shadow of a Gnomon when the Sun is East or Vest of it. Vide p. 97. SAMA'GAMA, (K3501 Ka)-The occultation of a Star. SAM-RGA, (Kiwafbf)_A term used in the Kalendar to denote a middle state of abundance; neither</p>
+<p>Vide p. 312, 313.</p>
+<p>favourable nor unfavourable to the productions of the Earth. SAMVATSARA, (Kyotéig)§)_A year: chiefly applied to the Luni-solar year. Vide Mona; also p. 71, 77,</p>
+<ol>
+<li>SN“ VE'DA, (23"53§§)—The 3d of the inspired Vedas.</li>
+</ol>
+<p>This book treats of all religious and moral duties: It also contains many hymns in praise of the Supreme Being, as Well as verse in honor of the gods. .SANCRA’NTI, (26° ®°@)-The day on which the Sun enters a new Sign of the Ecliptic. SA’NCU, (foSfi)_-A Gnomon for Astronomical purposes.</p>
+<p>The Pillars which are erected in front of every</p>
+<p>Pagoda are real Gnomons. Vide p. 9], 9‘2, and Table XXXlV SANDI“, on SANDlIYA, (160&#36;, fi0§15)_'1‘he Twilight or Crepuscule. The Sandhy ofBrahma consists of 1728000 Solar Sydereal years; the same duration as the Crita, or Satya.yug, which quantity is used in its double capacity for constructing the Culpa.-Prlitas rand/lye, the morning twi hob... ‘deam sand/syn, the evening (low—W" B, The twilight of each gug is equal to 1.6th part of the some. Vide p. 78. sancrn'a' s .N’lTA, (meg-“8K r3 6)-Algebra (ride Kalapayadz')» SANGA .11 .‘t, (5f, ‘; K53)_Conjunction. (Vide Arcéndu sangama.) SANHlTA, (&#36;9 fisva-A treatise on any branch of knowledge. SANI, (§&#36;)_A name of Saturn: the most common of all ; vide p. 6, 189._Sani.vara, Saturday. SANIIHTA SARAH, (260 {bra '3'” 3° Zf)_0ne of the ancient cities which are stated in books on Hindu astro.</p>
+<p>nomy, to lie under the same meridian with Lanca and Uiani. Vide p. 9. S’ARADA, (&#36;55- )_The 4th season, comprehending the months of Astrina and Corticay, when the Sun is in the Signs Conga rm and Tale 2 ; anSWering to the Tamil mouths l’aralass' and Arpesi. Vide SARVADHA’RI, (&#36;55T5)_The 22d year of Jupiter‘s cycle. Vide Chr. Table I.</p>
+<p>(3S2) SARVAJIT, (fixes a 5- )-The 21st year of Jupiter's cycle.-Vide Chr. Table I. SARVARI, (75" 65 5)_The 34th of the same. SA'STRA, (T‘éojL-An inspired, or revealed book : this term is also applied to works 0f literature and science</p>
+<p>Those which treat particularly of astronomy, are distinguished by the additional in general.</p>
+<p>name of belis-h. S’A'STRI,(13‘o_?2 )_A Pundit, one skilled in the Sastras.—N. B. This word is always wrongly written</p>
+<p>Saslras in the Text. S‘ATABIIISIIA, (Xé@‘&#36;)-The 21th Lunar mansion. Vide p. 74. SATYA YUG, (fiéSfinX)-The same as the Crilu yug.</p>
+<p>The golden age of the Hindus; the first period of the four contained in a Illahuyug. Its duration is of1728000 Solar Sydereal years. Vide p. 7,</p>
+<p>77, 78. SA'VANA (BIIU'MI), (&#36;11.5 b'y-Natural-which refers to the Earth (written Sévan in the Text). Vide p. 79,</p>
+<p>80, 81, and article Srivana dinn. SA'VARNI, (&#36;15fir)_ln epithet, or cognomen, annexed to the names of five of the Patriarchs who preside over the 14 Manzcanlara: of the Culpa. Vide p. 311. SAUBHA’GYA, (@TXS)-_The Yoga Star of the 4th Lunar mansion.</p>
+<p>Uncertain ; but may he 87 Taurt'.</p>
+<p>Vide p. 74. SAUMYA, (2)1535)_-'I'he 4th year of Jupiter's cycle. Vide Chr. Table I. SAURA, (£1, 5/)_Sydereal. Vide p. 1, 5, 77, ‘202, and article Mano. SA'YANA, (&#36;1i)§)_The Longitude of a Planet reckoned fiom the Vernal Equinoctial point, as is the practice of European Astronomers.</p>
+<p>This element depends on the CraniLPala-Gnli', and i9 calculated by means of the Ayanrmsa, which latter element being added to the Planet‘s Splruld graha (its apparent place in the Ilindu Sydereal Zodiac) givesits Srlgana, or apparent Longitude.</p>
+<p>For a fuller explanation of this term see the two articles above referred to, and p. 74, 91, 104, 180. * SEPTAMI, (guy-This term when affixed to the name of one of the Signs of the Zodiac, indicates the day on which the Sun enters the same.</p>
+<p>Thus Macara septami means the day on which the Sun enters the Sign Macam V? s it is little known to the Pundits of the Carnatic. SEVA. on SIVA.DESA PARIDIII, (7’08 éféb¢)_The circumference of a Circle of Longitude in any point on the Globe of the Earth, removed from the Equator; or, as Europeans would say, which has I.atitude.-__The degrees of these small circles of the Sphere are take-n by the Hindus to be in the direct ratio of the cosine: of the Latitudes; and resolved into assignable quantities from the dimensions of the Equatorial circle, which they take to contain 5059 yojanas ; wide p. 91, 95,</p>
+<p>Table XXXIV, and article I'rjuna.-Sera dam madhya parid/zi; the circumference of the</p>
+<p>Terrestrial Equator.—Seva desa reydia, a term, (it seems obsolete) for the oblique ascension of 9.</p>
+<p>Planet; (vide Ull.lgna).-N. B. This element is important in the resolution of all Gnomom'c</p>
+<p>Problems; and for fixing the Longitude of places.</p>
+<p>Vide article 8 of the Second Memoir, p. 90.</p>
+<p>(383) SBUSTI, (&#36;239-Tho 6th Lunar day of the Pacsha. Vide p. 70. SIDDHA, (kg)-The Yoga Star of the 215t Lunar mansion.</p>
+<p>Uncertain; perhaps cp Sagittarii. Vide p. 74'. SlDDHl (on. ASRU) (l’ch-The Yoga Star of the 16th Luna-r mansion; perhaps 24 Libra. Vide p. 74. SI DDHANTA', (R‘ 3‘0 3)-literally signifying Demonstrated, established truth; also a conclusion. In Astro.</p>
+<p>nomy; a treatise on that science.</p>
+<p>There is at numerous train of treatises of this kind, of which it} The Suraya ,- 2Q The Brahma; 3': The four only are reputed to be of divine origin, siz.:</p>
+<p>Paulastyu; 49 The Somu Siddhantas..._Parrinira ,' Voréhu, and his son; Bhdscara and others have left Siddka'ntas and 'l'icas, which are now in repute.</p>
+<p>But doubts have arisen whether the</p>
+<p>Mr. Bentley decides</p>
+<p>I’aru'm'ra Siddhanla which exists, be a legitimate or spurious production.</p>
+<p>for the latter and believes it to have been forged by A’rya bhalla. élDDHAPURY, (kPSQjB)-One of the imaginary cities which are supposed to lie under the Equator at 90!</p>
+<p>fromtzach other. (Vide Lance). SIDllARTl, kg&#36;ryirhe 53d year of Jupiter’: cycle. Vide Chr. Table I. Sl’G “RA, (%®)_Answering to what European Astronomers call Parallax; (vide Chalurlha p’hala, andl l'irdhumandu p'hala)._Sighra ahnlurtha, the same as the last. SINHA, (R‘OIIP)-The Hindu Solar Sign Leo &#36;1. SIS‘lRA, ('3'8 6)_The 6th season of the year, comprehending the Hindu Solar months Mzigfm and l’llalgums'r when the Sun is in the Signs Macum v9, and Cumb'ha 2:, answering to the Tamil months</p>
+<p>7:11:</p>
+<p>and .lfuussi. SITTANDIJ,</p>
+<p>8)__A term used by Father Beschi to designate a certain sect of Astronomers who reside</p>
+<p>It is unknown to the Madras Punditsr in the Southern parts of the Peninsula. SIVA, (Q§)*The third person of the Hindu triatl, and the principal personification of time.</p>
+<p>The forms and names which this godhead assumes are without end, and therefore shall be pilSSt'd oven—Siva is also the Yoga Star of the 20th Lunar mansion and supposed to be the same as 5 Sagittarii.</p>
+<p>Vide p. 74'. S’LO'CA, (lgj §)—A verse: a. memorial couplet: also a technical rule for computing certain astronomical.</p>
+<p>problems, delivered in verse in the Suryali Skid/mule. SO’BHANA, (rs—g Q’5)_The Yoga Star of the 5th Lunar mansion.</p>
+<p>Very uncertain; but may be 1l3, HG, vide p. 74._&#36;6bhana means also the 37th year of aniler’s cy cle. Vide Chr.</p>
+<p>or 117 'I'uurz';</p>
+<p>Table S‘ODHYA, (’8’g @5)_cnllcd SOBllAClUTU in the Carnatic, (X‘sqfh'ég)_(wrongly written Sodfiyum in the THO-A constant number to be subtracted in certain computations, to the rule to a particular epoch, being the negative of Cs/Iépa, which see. Vide p. 54, 65, 81, 119, 210. SOMA, (fis§;)—-A name of the Meow—“Sonia vura, Monday. Vide p. 6. SPHUI‘A, (fQQ'&gt;¢Q)_(wr0ngly spelt in the Text Spula}._'l‘ruc, or apparent; in contradistinction of .lfodhyamc,</p>
+<p>(384)</p>
+<p>or moan,__Sphu!a moi, or Chumlru gruha, or golf, true or apparent place or motion of the Sun and Moon, in the Syderesl Zodiac. Vide the whole context of the second Memoir. SPRiC, ron SPROHU, g- )_(wrongly written in the Text Sprohu or Sprohon)_A Lunarintercalary day repented during two successive Solar days in the Kalendnr. SllA‘VANA, (Q‘Défl)_'l‘hn fourth month of the Hindu Solpr year, when the Sun is in the Sign Carcaléca EB, answering to the Tamil Audi; vidc p. 5, and Table Hl.-Also the .5th month of the Loni-solar year, owing to that sort of year beginning with Chaitra; vidc p. 69,-32'0'1‘11110, the 29d Lunar mansion. Vide p. 74. SRl', (éJ)_The Venus Aphroditus of the Indium, born like the Grecian Venus from the Sea.</p>
+<p>(See Lucshmi,</p>
+<p>Cris/znrl).-Sri-Crisfma is the 9th, and Sri.Rama the 7th incarnations of Vishmi, as 9.</p>
+<p>and</p>
+<p>Cshclria, and a Dwarf Brahmin, the anniversaries of which are observed.</p>
+<p>Vide p. 31], SRl’MUC'I-IA, (@m4&gt;)_1"nc m year of Jupiter": cycle. Vide Chr. Table I. SRISTYADI Dl UGONA, “(so</p>
+<p>{fin—(spelt Strostidi Digona' in the Text.)-_The number of natural;</p>
+<p>days expired from the grand astronomical epoch when the Planetary motions are supposed to have first commenced, to any other epoch for which their places are to be computed. Vide p. 79, 80,</p>
+<p>El, so, 243. STIHTYAIUDIIA, (2:; ésrfir)-_The time'i'roln the beginning of an Eclipse to its middle. STHIRA, (256)_A general term for the 4extraordinary Coronas. Vide Cal-rum, and p. 75. STHU’LA, (Egg-vu)-(Vidc Mérla.) SU’BIIA, (figsk'l'he Yoga Star of the 23d Lunar mansion, a Delphini. Vide p. 74. SUBHACRIT, (figp’ 9's 5. )_The 36th year of Jupiter’s cycle. Vide Chr. Table I. SUBHANU,</p>
+<p>)__'Ihe 17th of the same. SUCARMA, (Km §§6)-The Yoga Star of the 7th Lunar mansion, [3 Gemjnorum.</p>
+<p>Vide p. 74. ‘S’UCLA, on SUDIIA,(?&amp;)§‘,?&amp;325)_The 1st or enlightened half of the Lunar month-The 3d year of Jupiter’:</p>
+<p>cycle. Vide Chf'l'able I. SU’C’HI, (way-The Earth’s disc in computing Eclipses.__'l'he fourth term of a proportion, which is to the</p>
+<p>Moon’s equated motion, as the diameter of the Earth, is to her mean motion.</p>
+<p>This proportion serves in the computation of Lunar Eclipses, to adapt the Earth’s shadow, to the Moon's distance and apparent diameter. S’UCRA, (K) §J)__One ot' the names of the Planet Venus. J’ucraxrrra, Fridsy.-_.S"ucra or Subra, the Yoga</p>
+<p>Star oi'the 21th Lunar mansion, perhaps it Aqurrrii. Vide p. 74 and Table XL! V. S’UDDHA COTI’, (fiaéfifi)_0ne of the sides of a right angled Triangle; the second being sometimes called</p>
+<p>Bhlg'a, and the hypothcnuse Carna. Vide p. 91, 01.</p>
+<p>(ass) S’UDDHA DINA, (figfitg)-(wrongly spelt Soola dim: in the Text)-_The day on which a particular phat.</p>
+<p>nomenon is to occur. Vide p. 8, 79,81, 83, 243, 244, and Tables XLVIII and XLIX. SU'LA, (KI-v0)-The Yoga Star of the 9th Lunar mansion.</p>
+<p>Uncertain; perhaps 49 or 50 Uancri. Vide p. '74. SUME’RU, (m’°%)6))_The Northern hemisphere._A fabulous region over the North Pole, where Indra is said to preside over the Szir'us or Hemline. (Vide Cuméru). SU'NYA'IlGA,jX5—.:E'=S§pp')-A term meaning scarcity,- or a time unfavourable for agricultural undertakings.</p>
+<p>which occurrence is, from time to time, predicted in the Kalendar. Vide p. 319. SUPTAMI, (éé@)_'l‘he 7th day of the Lunar Pacslza. Vide p. 70. QSURZA, (mtg—A measure of time equal to the L60th part of a para, which see. Vide also p. 6. SURABIII, (mfiapl__The mythological Cow that grants every boon in allusion to the Spring. SURA DEVI, “(ulségfl—The goddess of wine : sometimes used figuratively to signify the year. SURA’S,</p>
+<p>8)-_Benign spirits governed by Indra, harbouring about the North Pole, who with the .lmras churned the ocean, and extracted the Amr‘z’ta or water of immortality, pending which a furious war broke out among them, in which Vishnu took a part, as well as Surya and Chandra, who were the occasion that Hahn's head was severed from its trunk by the irresistible operation of</p>
+<p>Vishnu’s c/zucra; ,all which allegories figure an Eclipse of thesSun, which-occurred near the</p>
+<p>Moon's ascending Node. (Vide Devalas and Asziras). SU'RYA, (@55)_The name most generally given to the Sun (vide Ravi)'._-Szir3/a :acarni, one of the '14</p>
+<p>Patriarchs who preside successively over the 14 llflmzcanlaras of the Cal/m. Vide p. 311. SU'RYA SlDDHA’NTA, (épfg%1g°oé)_'l‘he first (though not the oldest) of the authentic and inspired</p>
+<p>Swims, held in great veneration by all manner of Hindu Astronomers, although they acknowledge that its elements, without the assistance and use of the tikas, or commentaries, no longer furnish means for representing the true positions of the Planets.</p>
+<p>it is pretended that this book was revealed 1000 years before the beginningcf the Trcfa yug (A. 3027l01~ Ante Christum).___</p>
+<p>European commentators, however, have all agreed to reduce considerably this enormous antiquity, though they still difi'er vastly in their opinions touching its true epoch ; some supposing it to have been written 2050 years before Christ (i. e. 98 years after the Flood),v others in the IQCSth year</p>
+<p>Mr. Bentley, however, seems to have proved, after a very profound of .the Christian flfira.</p>
+<p>the antiquity of the Suryri siddluinlu be what it may, it only came into research, that let general use in A. D. 53S._-Vide the whole of the second Memoir of the Kala Sankalila, and particularly p. 7, 17, 63,‘ 69, 90, 199, 200, 239, 216, 325, .39, and Tables XVII, XLYIII'</p>
+<p>and XLlX. SU’TRA, (&#36;.P@)_A rule, a precept, a computation. SWA’RO’CIIISI'IA, (3‘95 'fifiifesy-One of the 14 Palriurchs who preside over the 14 Manrcanlara: of the</p>
+<p>Calpa, noticed in the Kalendar. Vide p. 311.</p>
+<p>(386) SW’ATI, (fits 8}--The 15th Lunar mansion. Vide p. 74. SWA’YAMBHUVA, (731‘s 3530;.fo é)-_One of the Patriarchs as stated, article Saaréchisha. Vide p. 311. TADYA, (6&amp;fi‘) -The 3d Lunar day of the Pacrha. Vide p. 7'0. 'I‘A’MASA, (B'°5g‘¢&lt;)_0ne of the 14 Patriarch: (side article Szct'zréulu'slza). TAMIL, (6 Sufi—The name of a language, and of an extent of country where that idiom is in general use</p>
+<p>.(spelt Tumul in the 'I‘ext),-and fer which the Solar ’Kalendar (Ravi Panchanga) is computed.</p>
+<p>Several European writers, and particularly Missionaries, speak frequently in their books of the land of Tamil, as it" it were delineated upon the Map of India, like the territory of a particular state ; but I am perfectly satisfied that none of them entertained any distinct idea of the country</p>
+<p>The obscurity into which this designation is involved, has induced me to they were speaking of.</p>
+<p>make some researches of the probable position and extent of the land under consideration;</p>
+<p>and what follows is an abstract of'my information.('*)--“ The Tamil land is the same with Dravira,</p>
+<p>“ and comprehends all the districts in which that language is spoken,euclosing a portion of the</p>
+<p>“ Eastern parts of the Peninsula."_-“ Vlhen Draoira was confined to the C/rola Pane/ya, and</p>
+<p>“ Chem principalities, its Northern boundary was the Pal-aur river.</p>
+<p>When the Chola Princes</p>
+<p>“ colonized Tondamaudala, it was extended M'estward</p>
+<p>Ti'ipeti, in a line with Pulicat, at</p>
+<p>“ which some pretend that the land of Dravira was met by that of 'l'cllingana.</p>
+<p>Other autho.</p>
+<p>“ rities however, extend it to the North, up to the river Chris/ma; and the latter supposition</p>
+<p>“ agrees best with our‘modern notions of the Geography of the country.”</p>
+<p>But if we attempt to estimate the extent of the land of Tamil by that through which the language of that name is spoken, we fall into the region of conjectures, some of which, however, may be grounded on what follows: “ The Indian dialects which originated in Sanscrit, are said to be ten ; viz.</p>
+<p>1‘} The sacred language used by the Priests and Bhullisl: in the Island of Ceylon. 2‘} The</p>
+<p>“ Tamulr'c, spoken in the Dcckan and some parts of the Malabar Coast. 3? The Blalabm‘,</p>
+<p>“ extending from Cape Comari (Comorin) to Mountllli (Dilly), which Separates Malabar from</p>
+<p>“ Canara. 4‘: The Canarian, used in the districts of Illi and thence to Goa.</p>
+<p>5‘] The Maratlah,</p>
+<p>“ spoken by the various nations of that</p>
+<p>6? The Telugu, (Tellinga) used on the republic.</p>
+<p>“ Coastot' Orixa and in-Golconda the Nizam’s territor 1‘ down to the river Chris/ma. 70 The licngalesc, spoken in the province of Bengal. 8') The llinduslrmec, which is principally used</p>
+<p>“ in the upper provinces Of the Bengal Presidency, but known throughout India, where it has</p>
+<p>“ become an intermediate means of communication between people speaking dilll-rent languages.</p>
+<p>“ 9'} The Gu:aralic, introduced into Guzm'al, Baroach, Surat, Talia, &amp;c.</p>
+<p>10‘} The Nepalic,</p>
+<p>“ of which eight dialects are spoken in Nepal.”_“'hat the second article of this is stated in</p>
+<p>Ve may therefore enumeration, agrees well enough withv the former Geographical description; U) 'l‘hese particulars vcrcubligingly communicated to ll'll‘ by Dr. Wilson of Calcutta, and Captain D, Moutgnmcrie, Deputy Sunrynr General in Ind‘fl.</p>
+<p>SS7 take the land of Tamil (when that term happens to be used in a general _wny) to mean that extent of country which begins on the Southern banks of the river Clirishna, and dividing from thence the Peninsula into two nearly equal parts, descends on the East, dunn to Cape Coniorin. TA MUS, (65.35)—The Earth’s shadow in an Eclipse. TA'RANA, (WKE'JyJI'helSth year of Jupilcr‘s cycle.</p>
+<p>Vide Chr. Table I. TATPARA, (556‘) 6)_(wrongly written Turpury in the Text)-A space of time; the same as Para. Vide p.</p>
+<p>71,131,132, 339. TAYTALA, (@QQJ-(written th'lala in the Text)—-The 4th regular Corona. Vide p. 75. TE’DI, (1?. @)—(Telugu and Tamil)-A date, according to Solar account»_(wrongly written in the Text tlwiill).</p>
+<p>Vide p. 73, 77, 164, 313. rl‘ELUG U, (BEEKJL-(written in the Text Tellingn)r__Theland of Telingana, which "is now partly suljt ct to the British power, and partly to that of the Nizam, is bounded to the North by the river Godu very; to the East, by the Sea; to the South by the river Clu‘z'shna; and to the ’(;st by the river dlmmjcra, which runs into the Godavcry at Sungum.</p>
+<p>'l‘he Telugu language is prevalent throughout that extent of land; therefore when Telugu or Tellinga Astronomers are mentioned in the Text, those of the said countries are to be understood; and the same of the Telugu year and Kalendar, when so specifically named, ulthougli that year be in fact the common C/umtlra mans, which is more or less prevalent in all parts iof'india. Vide l’r. p. vii, viii; Text p. 61,</p>
+<p>161, Q04, 304, and article Tamil. TI CA’, (3'5‘)_A commentary.--Most of the sitldlumlilc which have been written by modern Hindu authors, such as the A'rya, I’arlis'ara, and other treatises known by that designation, as ell as the (lads of Bluircura A'clrrirya, Vm‘élm Milzira, and others, may be considered as commentaries on the four principal siddlztmtas.</p>
+<p>r8§)_(wrongly spelt ,lll'tI/li‘ill the THO-The 1.30th part of the time which the Moon tahes to more 'I'lTlIl', through a Synodical revolution, whatever be its true duration._-It is also considered as the time during which the Moon’s motion to or from the Sun amounts to 12“._A mean til/1i (of “hick there are 37t very nearly in the Solar year) is equal to 59&#36; 3' 391’ of Hindu time (23h 37' Q7",2</p>
+<p>European time); so that 6-4 mean lithz's are very nearly equal to 63 Solar days, and this differ, is the occasion of the Cslu/yu, or eXpunged tithis, once of one day, in the said period of time, which in the Kalendars are called Aura-Julia or Spr‘k (wrongly spelt Sprolzoo in the Text) and which recur once in about 64 days...-thn no 117115 begins or ends in a Solar day, the preceding lillu' is repeated in the Kalendar, and the some numeral answers to two Solar days : it is then called Alhz' or Albina—“lbw two til/11's end in the same Solar day, the intermediate tit/ti is expunged and called Cslulya._The 30 lit/22's of the Lunar month are dhided in two parts, called</p>
+<p>Pucslius, of 15 tithis each.</p>
+<p>(See article l’acslta)._-The first Iz'Ilu', independently of its proper name Péd’yami, is also called Pralkamag and the last (Pavarnami) Amaviisya, meanng [hilt it</p>
+<p>(388)</p>
+<p>is the tithi on which the conjunction falls.-_The 15th tithi (also called Pavarnamz')</p>
+<p>distin.</p>
+<p>guished by the name of Prirnimd, meaning that it is the day of opposition. Vide p. 60, 70, 72,</p>
+<p>76, 90, 109, 112, 117, 164, 172, 307, and of Chr. Tables p. Xvii and Table II. TITIII TATWA, (8:236 65 )._A particular Kalendar which marks all the fasts, religious observances, and ceremonies prescribed on certain days of the year. TRAYO’DAS’T, ( r8)-The 13th Lunar day of the Pacsha. Vide p. 70. TRE‘TA YUG, (@Td/IDK)_The 3d period of a. Muhuyug used in the Construction of the Calpa; the</p>
+<p>Hindu silver age, consisting of 1296000 Solar Sydcreal years. Vide p. 7, 77. TRIDI SPRIC,</p>
+<p>Sr)-(wrongly written in the Text Tridina spro/too)-Vide articles Sprfc and</p>
+<p>Alhica. TRl‘JYA, (@FS)_A term answering to Radius, being the Sine of 3 Signs or</p>
+<p>90". Vide p. 101, also</p>
+<p>Duqiya, p. ‘28. TRIN, on TRAIRA'S’ICA, (@“F'b—A rule of proportion.-The common rule of three; constantly used in the resolution of Problems of Hindu astronomy.--N. B. This rule is to be found in almost every article of the two first Memoirs.</p>
+<p>§1 {tn—A Triangle. TRICO'NA, TRIVALORE, (3&amp;wwwz&#36;)_a village in the Tanjore province, to which certain Astronomical Tables</p>
+<p>According to the Hindu Geography, it lies 3’ 32' 58" E. of Lanca in Longitude, and in refer.</p>
+<p>10' 44' N. Latitude. Vide Tables XXXllI and XX XIV. TULA, (am)_-The 7th Sign of the Hindu Sydereal Zodiac, Libra 2. Vide p. 5 and Table I". TUNGA, UCHA, (&#36;30K, (fizzy-Superior, higher._Tunga mandu, or leunduoclm; the superior Apsis or</p>
+<p>Aphelion of a Planet. Vide p. 83, 84. TYNJYAI, (615358)_(wr0ng|y spelt in the Text Tkyqjum and Thyngum)_That portion of a Nacahalra, which is deemed unlucky, is called ijya, and the period of its duration is the Tylijyli._It is called Devi when it occurs at day time; and Ravi when at night.</p>
+<p>It is therefore an astrological element: but is nevertheless registered every day in the Ephemeridcs</p>
+<p>; where the instant of its commencement is registered.</p>
+<p>Its mean duration is about 4 guddias (1h 30" European time), so that the beginning being known, the end may be supported, with sufficient accuracy for practical purposes, without actual computation.</p>
+<p>Vide p. 75, 181, 307, also article Vmg'ya. TYE, ('51.)_The 10th Tamil Solar month, answering to the Hindu Mu'glu'r, when the Sun is in_the Sign Macara</p>
+<p>V?- Vidc p. 5 and Table III. ‘5 VACIJ,</p>
+<p>)QSpelt in the Text Vnchzj, after Father Bcschi’s orthography—This term, like that of</p>
+<p>Sillumlij, is unknown to the Madras Pundits, but it is unquestionably used in the provinces of</p>
+<p>(389)</p>
+<p>Madnra and Tinnivelly to designate: particular sect of Astronomers who reside in the Northern parts of the land of Tamil; vide p. 7 and Table I. VAIDHRITI, (E§68)_The Yoga Star of the 27th Nacshalra or Lunar mansion, z Piccium ; wide p. 19, 74,</p>
+<ol>
+<li>VAISA'CHA, (—2175stle first month of the Hindu Solar year, when the Sun is in the Sign Méslza Y‘, answering to the Tamil Chilmm. Vide p. 5 and Table HI. VAJRA, (§@)_The Yoga Star of the 15th Lunar mansion, Arcturus. Vide p. 74. VAKYAM, (wg’5)-(as written in the Text, but according to adopted system Vaoyam)_.The Solar process for all manner of astronomical computations; ride the whole of the second part of the 2d Me.</li>
+</ol>
+<p>.moir, from p. 118 to 148.--Vacyam dharmavana, an element of this process, being the remain.</p>
+<p>der after division of the Aha'rgana by a vedam, rasagérz'ca, czZl'u'm'la and déoaram, which remainder, expressing a number of days expired of the current dév/n'am, is the argument for using the first racium' table (the XXVIth of this collection). Vide p. 19, 118,</p>
+<p>122, 13.2, 133,</p>
+<p>230, 3116, and Tables XXVI, XXV“, XXVHI and XLVII. VA'MANA', (m&#36;§)-One of the incarnations of Vishmi in the form of a Brahmz'n Dzmrf; the annirer.</p>
+<p>sary of which is noticed in the Kalendar. Vide p. 311. VANA'i'A'NS’A, (§§TO§)_(M spelt in the Text, but according to our orthography Aranutunsa)~</p>
+<p>Altitude._doanalamu biz/lgas, degrees ofaltitnde of an object above the horizon. VA’RA, on VA’SARA, (316, W'éfi)_;A week of seven natural days, named after the Planets and arranged in the same order as they are in the European week.</p>
+<p>The name of each day (beginning with anlay,and adding mm to each) are, 1? Ravi. if Stimu. 3‘} Mangula. 4Q Bud/ta.</p>
+<p>5'} Guru.</p>
+<p>Sacra. 7? Sém'.--The tabular notation of the ferim, or days of the week is, O for Sunday,</p>
+<p>1 for Monday, and so forth to 6 for Saturday ; 7 being accounted zero. ,Vide p. 6. zi’ARA’HA, (émfiyv)--One of the incarnations of Vie/ml}, in the form of a lVild Hog, the anniversary of which is noticed in the Kalendar; vide p. 31 l._An Astronomer, the reputed author of a system of Astronomy referred to in the S'érya, Vasist'ha, and Show Siddhantas, and therefore supposed by modern Saslrz's to be anterior to them all.</p>
+<p>But European commentators entertain a belief that the work which goes by Varaha's name in present times, is not the real one; and that the is a fabrication of no older date than the [Kill century”? Vanilm treatise which has reached us,</p>
+<p>Me’hira, another Astronomer, thought by many to have been cotemporary with the Emperor</p>
+<p>Acbar; but whom others are apt to confound with</p>
+<p>Vanilla Acharya, and others of the some name._N. B. The Telugu Astronomers pretend that Vardha Milziraflourished in the SGOCth year of the Cali yug (A. D. 499), i. e. at the close of the 2d l’aduh of the Ayanausa,_when the</p>
+<p>Sun, Moon, and Equinoctial points (according to the doctrines 01' the Surya Siddhazzla) were in</p>
+<p>(390)</p>
+<p>the first point of the Hindu Sydereal Zodiac ; or, in other‘ words, when the Rirlir'r were in the lst point of the Solar Sign Masha Y‘, and in the same. of the Lunar mansion Amim'. VARGA, (&#36;Kr)-See I'urga. VARl'YA, (1'56 iray-The Yoga Star of the 18th Lunar mansion, Antares ; vide p. 74. VARJYA, téajgr')_(wrongly spelt in the Text qurjum)_A certain point in each Nacshatra, or Lunar mam sion, called its Dhruea, determines the duration of this astrological element; and the time which the Moon’s disc takes to move across this ilLomened point, is called the Iyajyd; the mean duration of which is about 4 ghadyas oftime (lb 36' E. T.); but its true duration is greater or less according to the Moon‘s continuance in the incumbent Nacrhalra, which depends on her position relatively to her Apogee, and determines whether her stay in the mansion be more or less than 60 glrudyas._The lydjyé of the omit/a is always punctually registered in the Ephemerides of the</p>
+<p>Kulentlar, of which it is one of the five permanent articles, by stating the time of its beginning.</p>
+<p>Pendingits duration, all voluntary business of importance must remain suspt nded ; hutas the instant of its ending is not announced in the Kalendur, people calculate generally on 4 ghadi) as of inaction from the beginning of the oarjya. VARSIIA, {iv—pm“ third season of the Hindu</p>
+<p>Solar your, comprehending the months of Srurana and</p>
+<p>Bbudrnputla, when the Sun is in the Signs Carcatu 95 and Sinhu -’_‘-, answering to the Tamil'</p>
+<p>months Audi and Auvani; vide p. 4. VASANTA, (BE (toad—The first season of the year, comprehending the Solar months Clmflra and Vuisac'fll,</p>
+<p>Whtll the Sun is in the Signs Mina x and Masha Y‘, answering to the Tamil months Pungom'</p>
+<p>and Chitram ; ride p. 4. VAVILALA CUClHNXA, (-31 30-00, gq-qsxg)_1t Telugu Astronomer who is supposed to have flourished</p>
+<p>He has left some tables for computing the position of the in the 4399th year of the Cali _yug.</p>
+<p>Planets, and some tracts on the construction of the Lani-solar Kalendar, of “illt‘h the Appendix to the second their of this collection is one.</p>
+<p>Thrse are much estcvmtd by the Astronomers in</p>
+<p>Telirguna.</p>
+<p>Vavilala’s computations refer to the meridian of Lam-n, and agree better with the doctrines of the Surya Siddhanln than those of any of his compatriots ; vidc p. 81, 153, l67, the</p>
+<p>' Appendix to the 2d Memoir, and the Tables from XLI to XLV, VA'YU, (T'tfiw)-The Atmosphere. VE'DAM, (1860)-An element of the caeyam, or Solar process;</p>
+<p>containing IGCO’JEH days; side part 2, second Memoir, and p. 122, 132, 133, 335. Ya DAS, (-55</p>
+<p>)-The inspired books, four in number, viz.</p>
+<p>1'} The Rig; 2? The Sdma;</p>
+<p>3'} The Yajur;</p>
+<p>4-_' The Alharcana vellus. (For the particulars of each, see the respective terms). VE'Dll El, roa VE'l'lil'II, (755,5)_-An astrological element, an account of which is given at pages 76, 308 and</p>
+<p>309 of the Text, and noticed in all the Ephemerides.</p>
+<p>(391) VELLI", ('E£)_The Tamil name of Venus. VLARCE'NDU SANG AMA, (165-570 55.))__(wrongly spelt in the Text Valarca.Intlu.Sangama)_Con,</p>
+<p>Vide p. 70, 89, 90 ; also Art'éndu Sangnma).</p>
+<p>junction of the Sun and Moon. VIAQSEI, (Ewe '8)__The 22d Solar Tamil month, answering to the Hindu Jaisht’a, when the Sun ii in the</p>
+<p>Sign Vrisha (j ; vide p. 5 and Table HI. VIBIIAVA, (Z) §§)_The 2d year 01' Jupiter’s cycle; ride Chr. Table I.</p>
+<p>(.1) § 0*»me 1-60th part of a wild. YICALA,</p>
+<p>The second 01' a degree. VlCARl, (g) Tb)_The 33d year of the cycle of Jupiter; ride Chr. Table I. VICRAMA, (Z) ®&#36;J)_The 11th year of the same. VICRAMA’DITYA, (3®§J—»&amp;65)_A Prince who'has given his name to an Era, Ind “ho is said to have</p>
+<p>Its epoch falls when 3014 years of the Caliyug had flourished 135 years before Stilivéhana.</p>
+<p>The JEra Vicramadilya is little used in the Peninsula of India, although its current expired.</p>
+<p>year be generally inserted at the head of the Kulendars.-In those provinces where it is current, it serves to number the Luni.solnr years, in the same manner as the [Era Salivahana in the Carnatic for the Solar ones ; ide p. 18, 293, 295, 302, 303, 313, 318, and of the Chr. Tables p. xii, and</p>
+<p>Table II. VICRITA, (Z) K68);The 2-1th year 01' Jupiter's cycle ; vide Chr. Table I. VI'CSHEPA, (g) akin—Celestial Latitude (ride l’alrmu)._ [Yer/111m</p>
+<p>Dhl‘lll‘l, the greatest inclination 01' I</p>
+<p>Planet’s orbit ; ride Parama'pama and p. 71, 9|, 31‘2._ Vim-hrpa palaca cala. See Tablent p. 34‘2'. VIDIYA, 0R D‘i'lTYA, (&#36;éjAJ-v’ QS égbj'v)_-The second Lunar day of the l’arslm ; ride p. 70, 112. VlGIIAD'IYA-, (Qabcfirv)-§spelt in the Text viguddiu)__The</p>
+<p>1-60th part of a ghadiya; an Indian minute, equal to ‘14 seconds European time. VIJA'YA, 'OR VIJYA, (Qa'fifi)_-The 27th year of Jupiter's cycle ; vide Chr. Table I. VILAMVA, on VlLl'IM Bl, (£§0@)-The 32d of the same. VlLlPl‘A, (381T)--See Virdla and Mairla). VIMARDIIA‘RDHA, (b&#36;g'¢=,r-§;‘—)-The time"l'rom the apparent conj‘unction to the end of an Eclipse.</p>
+<p>(Vitle Sthr'lyrrrdhn). VINADICAY, ta wig—5")_-The l-GOth partnf a nushz'cay; ride {1. 5, 71. VJPALA, (Qée)-The same as a prnnacn'la , the l-Glh part of a pnla ; vide p. 5. VIRDHAMANDA P'IIALA, (éogefigO é ‘4)Q)~_The equation of the second inequality in the motion of the inferior Planets. (th'e highra and Sighra Clmlurflm). vmoomcnrr, (g) 365:0 ff)_'rhe 45th year of Jupiter": cycle ; ride Chr. Table I. VlRO'Dl", (Dfi@)—The 211d 01' the some ; ride (10; VISA'CHA, (31514))_The lOth Lunar mansion ; wide p. 7.1. YISIIAMA, (3135;)_A Planet is said to be in eishama when it is in 90‘ from the Apritles.__Th@ Sun is in</p>
+<p>392</p>
+<p>'Qishrma, when he is in the Equinoctial points.-J'ishama ch'htiyti, the Shadow of the Gnomon at midday when the Sun is in the Equinox“, (ride Palabhu).-_Vishama carna, the hypothenuse et' a right angled triangle formed by the Sancu (Gnomon) and the two sides of the Shadow ; vide</p>
+<p>Sam: and Paridhi, also p. 91, 94. VISHCAMB’IIA, (&#36;12.3 q)’)_The</p>
+<p>Yoga Star of the 1st Lunar mansion ; supposed to be '7 or {3 Arielt's;</p>
+<p>vide p. 74. VISIIU, (am)-~The Tamil name for the 15th year of Jupiter’s cycle,__the same as BI't'IJI. VISIINU‘, (aggy-The second person of the Hindu triad,-the preserving power, too ell known to be further</p>
+<p>‘ particularized._-_Vi|hnit is often taken as a personification of time, as well as Siva; vidc p. 3l1.</p>
+<p>._V|'slmu llhérnmottara, a treatise on astronomy. VISIIUVA, (QB/M&#36;J-The Equinoctial points, called also Ayanas, Dhrumu, and Cranli.Pafa.r._Vishura</p>
+<p>(lino, the day of the Equinoxes.-—Vishuva ch’lzéyé, the Shadow of the Gnomon at noon on those days ; vide Virhama, and p. 84, 313. ‘ VISHWA'VASU‘, (&#36;7528 §KQ_The 39th year of Jupiter’s cycle ; vide Chr. Table I. VlS‘l‘I, (gap-(spelt Vuin in the Text.)-A name for the 7th and ordinary Carana, also called Bhudra ; vide p. 75. VRIDDHI, (éégp-The Yoga Star of the 11th Lunar mansion ; very uncertain; perhaps 70 or 71 Leonie:</p>
+<p>vide p. 74. VRIDDHYARGIt;,(1éfi&gt;§5gxr)_sk term used in the Kalendar to signify Abundance; Plcnly._It also means the time favourable for agricultural operations (astrological) ; vide p. 312. VRiHASPATI, on VARAHASPATI, (33913“ “gnaw—One of the most common names of the Planet Jupiter.</p>
+<p>-_ Vrt'haspuli chacra, the cycle of 60 years thlch gives a specific name to all the Solar and Lani</p>
+<p>- Solar years.--Vr1haspati mana, the year of Jupiter, during which he describes one sign of his</p>
+<p>' orbit.--N. B. The Telugu Astronomers make no diti‘erence between this and the common Solar year; vide p. 70, 147, 195, 212, 296, 303, and the Tables from Kl to XIX,- also Chr; Table I. .VRISIIA, &#36;é§)_.The Solar Sign Taurus 25 ; vide p. 5 and Table III. W'RlSCllICAfléo</p>
+<p>§)_The711indu' Solar Sign Scorpio n1;</p>
+<p>vide do. 'TRITHAM, (6)60 )--Fast, or day of fasting; vide p. 311. YURGA,{§KF‘}~(§0 spelt in the Test, but perhaps more correctly Vm‘ga.)_The square of a number..__</p>
+<p>Varga mtila or meta, the square root of the same ; ride p. 343. VYAYA, (ésrjfig)_'l‘he 20th year of Jupiter’s cycle ; ride Chr. Table I. VYA'Gll ATA, (Té‘qqué)_The Ihga Star of the 13th Ifunar mansion : uncertain; perhaps 7 or 8 Cor-vi. VYANGULA’, 5507695)_The l-GOth part of an angula', or digit (wrongly spelt in the Text vincula)-A measure used in the computation of Eclipses, and Gnomonic Problems. WYA’SAM, VISHCAMBIIAM, VISTRIT!, (3'187o0)-Terms used to express the diameter of a circle.</p>
+<p>393 VYA'I‘i'l’A‘TA, riéfij-vé)_Tho Yoga Star of the 17th Lumr mansion, 3 Scorpii. Ville p. 74. VYVASVA'I‘A, (2351,18 6)-One of' the 14 Patriarch! who preside successively over the H Manuantaraa of the Culpo. Vide p. 311. UCII., (&#36;'§Q7_The Apses of n Planet’s orbit. (Vide M'Indt'rcha.) UJANI, fi)§%—(Wmngly spelt iu the Text [/jquz'nO-A city under the some meridian as Lancn;</p>
+<p>sup posed to lie near the modern town of Oogein. It: Longitude from Greenwich, is therefore 75' 35'</p>
+<p>16" E. Its Latitude i: 23' 11' 30" North. Vide p. 9. ULLAGNA, fig‘KA)_Tlie Lagna of: particular place,- answering to the oblique ascension of the asters, in any place which has Latitude; vide p. 92, lOl7 103, 104, where the Ut'lagna of Madras is given for every Sign of the Zodiac; and Table XLVl, for the Latitude of 16' 15’. UPHA'DI, (&#36;31 (id-(wrongly spelt in the Text Opadi)—A term to the Loni-solar Kaleudar, referring and meaning no expunged day. Vide Tillu'; also p. 79., 311. UTPA’TA,</p>
+<p>{by—Some natural prodigy or phmnomenon. UTTAMA, (53—515; )--One of the 14 Patriarch: who preside successively over the 14 Manzmntara; of the</p>
+<p>Culpa. Vide p. 3t). UI‘TARA, (fi32‘) )._(wrongly spelt Var-Ira in the Text)__The North point.__“'hen Uttaro is prefixed to the name of a Nucshalra, it means the second of " e same name. (Vide Purva.) UTTARA JYA, (fifoPSFSFThe versed Sine of an Arc. Vide Table XXX. WARNIJA, (555)-(epelt in the Ten IVarnqji)__The 6th and ordinary cm“. Vide p. 15. WURJUM, (éero)_See Varjyai WUTRA'J YA, (&#36;3: HTS—An element of Hindu Spherical Trigonometry. Vide p. 99, and for the demon stration p. 42 of the Tables. YAJUR VEDA, ((&#36;533)</p>
+<p>(‘5)——The second of the inspired z'édas, which comprehean the whole science of religious rites and ceremonies, such as fish, festivals, purification: and sacrifices. YAMA, (fifly-Jl'he godhead who presides over the Asl'arus or Daily/1s. (Vide Devalas). YAVA COTI, (@Tég-séi)_0n'e of' the tour imaginary cities supposed to lie under the Equator at a di:tance of 90' from each other, Yuva-coli being Vest of Lancu. Vide p, 9~ YECADASI; (QT é'i)__The 11th Lunar day of the Pacaba. Vide p. 70.</p>
+<p>(394) ( afim3)_An Astronomical and Geographical measure, deduced from the ratio of the diameter~ YO'JAXA,</p>
+<p>The dimensions of the ybjana, like of the Earth to the circumference of its Equatorial circle. those of any other measure, originate in an arbitrary division of extent, for which the Hindus</p>
+<p>By that common have chosen a finger or rmgulu', as a standard to be found in nature. measure they estimate not only distances, and the dimensions of the</p>
+<p>Earth, but even the and</p>
+<p>- (when referred particular points on distance of the</p>
+<p>Planets, the their Parallaxes,</p>
+<p>The Hindu surface of the Earth) the efl'ects of their Longitude and Latitude as time. Mathematicians divide the diameter of the Earth into 1600 parts, whence they have this espres sion J10X160025059,6 yéjanas</p>
+<p>.An angle of one for the snlue of the Equatorial circle. minute of a degree is supposed to be subtended by 15 yéjanas, at the mean distance of the Moon; so that dividing the Earth’s semi-diameter (800 yéjanas) by 15, we have 53' 20‘ for the Moon’s mean horizontulparallar.</p>
+<p>result that 53' 20' of the Moon’s orbit will</p>
+<p>It follows from this measure 15 yéjanas, and that her whole orbit (360‘) will measure 324000 yéjanas. Hence 5059 (the circumference of a great circle of the Terrestrial Globe in yéjanas) is to 800 yéjanaa</p>
+<p>(its semi-diameter), as 324000 (the circumference of the Moon’s orbit in yéjanas) is to 51235 y6janas her mean distance from the Earth : from which it follows that this distance (according to the estimates of Hindu Astronomers) is about 64 semi-diameters of the Earth.-'As the Moon supposed to complete 57753336000 Sydereal revolutions in n Calpa, this-number drawn into gives 18712080864000000 yéjamu for her absolute motion during that'time.-lt is a 3‘24000, principle in Hindu Astronomy “ That the absolute motion‘of each Planet in a day, or any other “ given time, is equal to the. absolute motion of the Moon in the same. time."--Hence if the absolute motion of the Moon during a Calpa, be divided by the number of mean revolutions completed by any Planet, during that period, it will give the Crlcshu, or circumference of the .Planet’s orbit in yi'rjanos.-_To convert degrees opratitude and Longitude into yfajanas, they use the following proportion : “ As 360° ; to the proposed number ofdegrees; so 6059 ybjana: (the “ circumference of the Equatorial circle), ,to the number of yéjanas aought.”_The Hindus subdivide the ybjana into great number of parts, in the following manner: [The yojana -1- 4 crosas -1- 1000 dhanush, or dam/as + 4 rules, or cubil: -§- 2 ritistis, or spam -1- Qpldas, or foot breadtlts -—§- 6 angulas, orjingcr breadth: -I- 4 game—Some make the crosa :: ‘2000 dam. .shu, or half a yojona, which agrees better with that in which the distances are usually computed. Vide Art. 8, Sect. I of the lst Pargof the 2d Memoir, p. 92, and the 2d Fragment, p. 330. YECJYA, ((ngg—“534Vide Duojya, Trijyrr). YO'GA, (apK)-_The leading or principal Star of a‘Luuar mansion, the position of which is given in the Hindu Astronomical Tables._On these we shall only observe that in taking the Latitude and Longitude of Stars, as laid down in these catalogues, the former is to be considered as an arc of</p>
+<p>(395) the meridian which intersects the Star and the Ech'plic; and the latter as the portion of the Ecliplic which is intersected by the same meridian, and the Equinoctial Colure.</p>
+<p>There are 23 Yoga Stars (including Abhg'jil) in the Lunar Zodiac: but with the exception of 16 or 17 of these (on the identity of which there can belittle doubt), it is very uncertain to which of the Stars in the European catalogues, the remainder corresponds.—Ilm'shana (which no doubt is the same as our Spica Virginia) seems to be the Yoga which drew most the attention of the ancient Ilindu Astronomers; probably on account of its convenient magnitude, and declination; which at the beginning of the lXth century was 9' 38' 13' S._-To this Star they referred the beginning of the 7th month of their Solar Sydereal year, from which they concluded its beginning; and there is every reason to suppose that it was on the result of observations of Ilarshana that they established their Cranfi.l’ola.Gali, or precessional variation;</p>
+<p>as surmise which, if correct, offers a singular concurrence of circumstances, for it was by observations of the same Star that Uipparchus first dis; covered (in the lid century before Christ) the motion ofthe fixed Stars from West to East; vide p. 19, art. 9._Y¢5gu, a term so pronounced by the Telugu Astronomers, and thus written in the Test, but Yoga as spelt by the Cnrnatic Srulris, is an astrological element, containing the same number of accidents as there are Yoga: in the 27 regular mansions of the Lunar Zodiac ; bearing the same names, and arranged in the same order; but having no sort of Astronomical reference to them.— A 1’0ng is the time during which the sum of the motions of the Sun and Moon, amounts to one Nncshalra, or 13°20.</p>
+<p>Its mean duration is 595 29' 21P,75 indian time (23h 47' 44' 24' European time); 17 of which are nearly equal to lGdays; which occasions an equation somewhat similar to that of the Cshuya lilhi (which see). Vide p. 7, 19, 7 i, 77. YOGHIADI PATACA, (figs @885 9.655 §)—The second Table of the</p>
+<p>Vacyu process (the XXVllth of this collection), giving the equation of the Sun’s motion, considered at the rate of 1 degree for a day, to his true motion for every 8th day in the year. Vide p. 124 and following. YUDIIISHT'IIIRA, (fiié6)_.k Prince of great celebrity in Hindu history, who according to Indian authors, reigned about the beginning of the Caliyug ; some, however, fix the epoch of his reign</p>
+<p>He is said to have been cotemporary with 653 years later, or in the year 2448 before Christ. the Astronomers l’arésa'ra, and Garga. YUG, on YUGA, (5533K)_Signifies properly the conjunction, and sometimes the opposition of the Planets. It is, however, more generally Med for signifying a long period of years, at the expiration of which certain phmnomena, or circumstances, recur.-_The principal Yugs made use of in present times in Astronomical computations, have been mentioned and explained under the respective heads of Malta yug, Satya, Trela, Dzonpara, and Cali yugs, and need not be repeated in this article._It is, we believe, generally admitted that ancient Astronomers invented their Yugs with reference to some of Jupiter and the Sun‘s cenjsnctions, in the beginning of the Zodiac; and</p>
+<p>395 that more recent ones, (with a view to lengthen their periods), have referred them to those of</p>
+<p>Saturn and the Sum-_But modern European commentators have made such prodigious alterations in the epochs and durations of these Yugs, without changing their names, that we shall not attempt to follow them in 1! Glossary, which was only intended for facilitating the reading of the present Work, and the study of modern Hindu Astronomy, with reference to that system of</p>
+<p>Chronology, which was followed in India since at least, thirteen centuries, an estimate which is by no means overrated, even if we adopt the opinions most urtfavourahle to the antiquity of the Surya</p>
+<p>Siddhanla ; ride p. 7, 77._-Yuga dfna (sometimes written gargadia) means the anniversary of the day on which the current Malmyug, and any one of the four lesser Tug; began ; which anniversary is always noticed in the Kalentlnr._Telugu Astronomers use sometimes the term Yugmlr'a, for</p>
+<p>Ahargana. Vide p. ‘240, and Chr. Table ll. YURKA, Ol-t GURUJAII, (cfi);§r’ K 685) --'l‘he 5th fllld ordinary Carana. Vide p. 75. YUYA‘, (m5)-The 9th year of Jupiter": cycle. Vide Chr. Table I.</p>
+<p>END OF THE GLOSSARY.</p>
+<p>INDEX Of Arabic, Persian, Hebraic, and Hindustan“ words, and terms, tried in‘the Kala</p>
+<p>Sanhalita.—N. B. The orthogrqphy is that qf the French Chronologers of the last century.</p>
+<p>The language: are distinguished by A fir Arabic, P.jbr Persian, H for</p>
+<p>Hebraic, and led. for Hindustan“.</p>
+<p>Dibadln, P. 297. Aaronal-rashid, 219.</p>
+<p>Dibadur, P. 297. Ab, H. 301.</p>
+<p>Din, P. 297. Aben, P. 291. Abib, H. 301. Adar, P. 297, H. 301.</p>
+<p>Efl'abt (Yoomml) A. 2'21. Adu, H. 300.</p>
+<p>Elul, or Ehanim, ll. 30!. Allirer, or Asairer, P. 597.</p>
+<p>Epagomenex, 297. Ahld (Yoom-el) A. 221.</p>
+<p>Erd, P. 297. Albutegni, 219.</p>
+<p>Bsphenrlarmer, P. 297. Alfrngan, 219.</p>
+<p>Epheudarmod, P. 297. Album, 219.</p>
+<p>Etwar, Ind. 221. Almamon. 219. Ahnoud, P. 297. Aniran, P. 297.</p>
+<p>Fevardin, P. 297. Arbaa (Yeom-el) A. 221.</p>
+<p>Fun—lee, of Indian Chr. Table: page ix, and Ardihast, or Ardisuht, P. 297.</p>
+<p>Table 11. Ardabshest, P. 297. Arzasht-l. 219. Ashnoud, P. 297.</p>
+<p>Ginmadi, or Giumnil (cl-Aral, Ind eLAu.’</p>
+<p>km) A. 221, 224, 2'26. Asrudia, or Aphrodia, P. 297. Avnl Hal'ta, 1nd. 221. Azur, P. 297.</p>
+<p>Hejira, I, 219, 230, 233, 296, and refers to page ix and xiv and Chr. Table III. Badu, H. 300.</p>
+<p>Heshounesh, P. ‘297. Behen, P. 291.</p>
+<p>Hormozd, P. 297. Beheran, P. 2.07. Bellman, P. 297. Bed, P. 297.</p>
+<p>Islar, H. 301. Bul, H. 301.</p>
+<p>Jiar, H. 301. Cardi, P. 297.</p>
+<p>Jumma and Jenna: Rhlnt, Ind. 221. Char Shumbol, Ind. 2‘21. Cialeu, or Casleu, H. 301.</p>
+<p>Kamis, (Yoorn.el) A. 221.</p>
+<p>Kebie, H. 300, 301. Dgelal-ul-deen ; Dgelalesn, 297.</p>
+<p>Khordnd, P. 291. Dgiooma, (Yoom-el) A. 221.</p>
+<p>Khour, P. 297. Dghioush, P. 297. D1, P. 297. Dibameher, P. 297.</p>
+<p>Mah, P. 297</p>
+<p>(398) Mahorum, A. 221, 224, 226, 232.</p>
+<p>Saros, or Sossos, 59, 302. Marasfend, P. 297.</p>
+<p>Sen, Marshesvam, H. 301.</p>
+<p>Shahaban, A. 221, 225, 226. Neil, P. 297.</p>
+<p>Sharivar, P. 297.</p>
+<p>Shavval, A. 221, 225, 220. Meets, and Medina, 220. Merded, or Mordad, P. 297.</p>
+<p>Shebeth, H. 301. Mungul, Ind. 221.</p>
+<p>Shirbirir, P. 297.</p>
+<p>Sieban, H. 301.</p>
+<p>Sonroush, P. 297. Nabonassaar, 220, 294, 302.</p>
+<p>Sufl'er, or Sepher, 221, 224, 226. Nisan, H. 301.</p>
+<p>Tarik Dilcarnaim, H. 296.</p>
+<p>'Thaleth (Yoom.el), A. 221. Olympiads, 294, 802. Omar, 2| 9.</p>
+<p>Thamuz, H. 301.</p>
+<p>Thani (Yoom-el), A. 221. Osman, P. 297.</p>
+<p>Thebeth, H. 30:.</p>
+<p>Thebith.Ben-chora, 86, 219.</p>
+<p>Tilil', P. 297. Peer, Ind. 221.</p>
+<p>Thisri, ll. :01.</p>
+<p>Tir, P. 207. Rabi (el-Avul and el-Aukeer), A. 221, 221, 226. Ram, P. 297.</p>
+<p>Vahelt, P. 297. Ramadan, or Ramazau, A. 221, 225, 226,</p>
+<p>Ve-Adlr, H. 299, 301. 3l6. Ramiad, P. 297. Rt'geb, or Regihab, A. 221, 225, 226.</p>
+<p>Yezdegird, Yezdegirdic, 297. Rush, or Roush, P. 297.</p>
+<p>Zoolcada, or Zoolcnyadah, A. 221, 225, 226.</p>
+<p>Zooledge, or Zoolcagiadah, A. 221, 225, 226. Saabath, H. 301.</p>
+<p>(399)</p>
+<p>On the Hindu Holy days and Festivals. I stun: offer but a. few words on this subject, which has long since been laid before the public by Sir William Jones in his translation of Raghunandtma‘s tract, containing an account of the rites and ceremonies observed generally by the Hindus during the course of the Luni.sol.rr</p>
+<p>My sole motive for enumerating these epochs anew, was to comply with the wishes year. (*) of several Pundits with whom I had intercourse during the present research, and who conceived that my account of their various Kalendars would be incomplete if the present article were omitted. I have compared the present list with that given in the Tithi Tatara ; and with the only exception that the latter is much fuller, and consequently more satisfactory than the present one, I have</p>
+<p>The variations which occur are to be ascribed to local found no material difference between them. customs and circumstances; and therefore the present catalogue must be especially referred to the inhabitants of the Carnatic, although the some observance: may be kept in other parts of India.</p>
+<p>0f the fixed and moneable fcaslr. These words are to be understood in their literal sense when referred to the respective Kalendars on which the festivals depend ; but not so when these are compared, or referred to the European Kalendar. Thus for instance the festival of Srirémamavoml", always falls on the ninth Tithi of the first Pacsha, of the Lunar month Chaitra, and therefore, in as much as the Chandra Panchangum it isajixcd holy day.</p>
+<p>But it is clear that it must occur sooner or later every is C005iiul'tti, year, when referred to the Ravi Panchangum, according as the beginningI of the Lunar falls ntarer or further from that of the Solar year. The Hindus of the Carnatic observe 37 principal feasts during the course of the Luni-solar year; 32 of nhich are fixed, and 5 are moveable, in the sense above explained.</p>
+<p>there are five holy days governed by the Solar Kalendar: four of which are Besides these, .determined by the Epochs when the Sun is in the Equinoctial and Solslilia! points of the Sydcreal</p>
+<p>The fifth is only one of recreation.</p>
+<p>The natives‘of these Provinces observe, therefore, licliptic. fortytwo holy days in all.</p>
+<p>Of the hon days which are governed by the Lani-solar Kalendar. 1. Yugatli Punrlaga._.The lst Tithi (Lunar day) ofthe Chandra Samoalsara, called Siddhanla Chandra menu in the Carnatic, and reckoned in Bengal according to the style of Vicrnmaditya. 2. Srt'rtimumavamL-JI‘he 91h Tithi of the lst lecsha of the Lunar month Chuitra; which is the anniversary of the incarnation of Vishnu in the shape of a Rajah, or Prince of the cast of Cshelria.__A day of prayer and recreation, though some devout Brahmins keep fast.</p>
+<p>(') Vide Asiatic Researches, vol. III, p. EST.</p>
+<p>(400) 3. Madrmn-lrayédan'.-A festival in honor of Crime déva the god of love.</p>
+<p>This is observed on the 13th Tithi of the 1st Pascha of the Lunar month Chaitra;</p>
+<p>but principally in the Northern Provinces. 4. Chiltcra Pavurnnmi._The 15th Tithi or day of full Moon in Chaitra, on which day Chiller; Guplu (the recording spirit of Yama’s chancery) is commemorated. 5.. Unlaramu .Iuycnli; AcshdJ/d Trr'liyu._The 3d Tithi ofthe month Vaiiz'tc’ha, lst‘Pacsha.. N. B. l'hen certain days of the Moon</p>
+<p>{all on certain days of the week, they are called</p>
+<p>The present festival is subject to this contingency; but it is not Acshriyés, or impcrz'shable. considered so in the Carnatic._This Tithi is the anniversary of the beginning of the Trrla yug, and a clay of recreation. 6. ersinha, or Narasz'mma Jayenli.--The 14th Tithi of the 1st Pacsha of the Lunar month Vaisit’cha; being the anniversary of Vishnii’s incarnation as half a lion, and hall'a man. 7. Vyasa Pavurnami or Da'namii vasyacam.-The 15th Tithi or full Moon ot'the Lunar month</p>
+<p>He was one of the most A'shrfd'r'za, kept in commemoration of Vyasa (one of the Avalaras). celebrated Penitents, and the reputed author of the 18 principal, and 18 inferior Purunas, and also of all the Mantras or forms of prayer, in existence. 8. Garurla Punchami ; or Nrign punchamz'.__The 5th Tithi of the Lunar month Sréz'ana, on 'which day the serpent of Vishml is worshipped. 9. Vara Lacshmi Vn'llum.-_(Moveable).</p>
+<p>This holy day is always kept on the Friday which precedes thefull Moon of the Lunar month va/ma, reserved for Lacshmi’s worship. 1Q, Rugoopu/t Curm_lfni.-_(Moveable); to be observed on the dayfwheu the Moon is in the</p>
+<p>The Brahmins begin to read the Rigveda on this day. Nacshatra Srat‘rma.</p>
+<p>Ejurupa Curmum._The 15th Tithi, or day of full Moon of thedhunar month Sravana. On this day most ot'the Brahmins renew their sacrificial chord; and begin to read the ljur veda.</p>
+<p>Cris/mu Juzmuirhlami._'l‘he 8th Tithi ot' the 2d Pucsha of the Lunar month Sraaqna. The anniversary day of Vishmi’s incarnation into the person of Srl-Cri:~ltttt1. 13. Semi/pa Curmum.-_The 3d Tithi of the lst Pacshn of the Lunar mouth Bhrulrrqmda; on which the Brahmins u'hofollotv the doctrines of the Same oeda renew their sacrificial chord ; and brgin to} read that rule. (*) l4. Vinnyaka, or Ganésa Chantrl'lri; also Ueritrilz'cri.__'l‘he 4th Tithiol' the 151 Pacsl1a_of'_the</p>
+<p>An inauspicious day ; because Cris/um vas falsely accused in his childhood month Bhadrrqmrlrl. to have stolen a gold gem__t'rom Pruséna on that day,</p>
+<p>Risliipunclzruni.__'l‘he 5th Tithi of the same month and Pacsha, (.m which the memory of the seven principal R'irhr's or penitents is commemorated. 16. Ananta C/rulurrldsi._'1'he 147th Tithi of_ the same month and l’acsha;</p>
+<p>sacred tolVishnii, under the epithet of infinite. 17. Mrth laqyarambp, or Aparnpacsba, and En”: ma stivflri._~'l‘lze lst Tithi of the 2d Pacsha (*) The Atharu reJa, is ci:her supposed to be lost, or to be concealed as :1 bad back; an] therefore never read {at least avmvcdly) by the Brahuiins.</p>
+<p>(-401 ot' the Lunar month</p>
+<p>Blzddra, on which the Hindus begin to worship the Pit/"is, or spirits of (ltrCttlSQd ancestors. i8. Mall/rye Astamz'._The 8th Tithi of the same Pacsha and month; a day on which it is meritorious to observe the Srardum, which when done, produces the same effect as if that core. mony had been-performed during every other day of the Pacsha. 19. Calz'._yugmli._'l‘he 13th Tithi ot' the same month and Pacsha; being the anniversary of the beginning of theCulz'yug. 20. Nararélricam, or Amine Sud/um].__'l'lie lst Tithi of the month Amino, consecrated to</p>
+<p>On this day the Dussera feast the worship of the goddess Durgé.</p>
+<p>is celebrated.</p>
+<p>It is one of the most important and splemlid of the your. 2!. Saraswati Puja rumbha.--(Iloveable) ; to be observed on the day when the Moon is in the Nncshatra Mala in the lst Pacslra of the month Astcinu.</p>
+<p>this day all llindus begin to collect their books, and the instruments of their trade and profession, for the purpose of future adoration. 2‘2. Saraswali Puja, or Mahdnnvmni.-_The 9th Tithi of' the lst Pacsha of Amino ,- a day of devotion ; bathing and reading certain Mantras. .93. Fiji/yd Desami.-The tOth Tithi ofthe some PM'ShB and month ;on this day are worshipped all the books, arms, and instruments of trade tlllcll were collected on Saraszculi l’uja rumbha. ‘2}. Nuraca clmlurdusi, or Bluila chalurdslsi Yumutcrpunam._-The l-lth Tithi of the ‘Zd Pncsha of-the month dswina, on which Yuma (thejudge of the dead) is worshipped : the ceremonies performed on this day'begin with the morning twilight or Pratha Smulhya.</p>
+<p>Dz'pavale', or Lars-Itmipvjé (liplinz:r'iri._.'l‘he 15th Tithi or day of full Moon of the month Aszez'nn. On this day the Hindus begin to Wear new clothes, and on that occasion entertain their friends: this is also the epoch for settling accounts, and hoarding up treasure. At midnight all the votaries of Lacs/uni shut up theirmonoy in acetic-r, and worship it in honor of their tutelat’ goddrss. 26. Scanda-shflsli._-The 6th Tithi of Cortica, 1st Paesha. A day of tasting in honor of Subra mania, son of Siva. 27. Grim Yugmli or Durgri nunami—The 9th Tithi of the lit Pacsha of the month Curlicu; and the anniversary of the beginning of the Crila yug. 28. »U/l'llllflfllt‘litllli‘i.~Th8 llth Tithi of the lst Pacsha of the same month, the anniversary of that on which Vishmi awoke from his slumber of 4 months: a day for contemplation. 29. Survaluyu Dccpum, or I)u'namévas_yucam.—The 15th Tithi, or time of full‘Moon of the month Carlie”.- on this day all the pagoda: and private houses are illuh'tinated, and the rich entertain their friends. 30. Crirlilra Decpum.—(Movczble) ; this festival depends on the day on which the Moon isin the Nacshntra Crilica during the month Urirlica: it is a day of tasting in commemoration of Subru mum'rt. 31. Moocolz' Yacadcsi.-The 11th Tithi of the lstPacslta of the month Margasfras. A general</p>
+<p>(409) fast to be observed in honor of Viskmi, and kept all the day and night: no one should indulge in sleep during the whole course of the Tithi. 3'2. Rad/m, or Buscura Septami._The 7th Tithi of the lst Pacsha in Magha. A fast in honor of the Sun, as a form of Via/mt). 33. Bishma Yucudcsz', or Bhaz'mz'.__'l‘he 11th Tithi of the lst Pacsha in Ma'gha.</p>
+<p>Ceremonies to he performed with Tila or Sesamumdn honor of B/u'ma. 31. Malia Siva Reilri._The 14th Tithi of the Qd Pacsha in Mdgha. Arigorous fast to behept, with extraordinary ceremonies in honor of SivaJr'nga, the Phallus of the Indians. 35. chapara _yugudi._-The Amavasya or conjunction day which determines the end of the Lunar month Mag/m, being the anniversary of the beginning of the Dwripnra yug.</p>
+<p>Camaduluinum IIolz'ca, or Phalgulsava; vulgarly called [MIL-The 15th Tithi or full Moon of the month Phalguna.</p>
+<p>This festival was ordained on account of the near approach of</p>
+<p>All classes of Hindus sport on this day in honor of Govinda, who is carried the Vernal Equinox.</p>
+<p>it may be compared to the Sulurnalz'a of the Romans, for all classes of about in a palankeen. Society are confounded whilst it lasts. 37. l’ungoni Ullura._(Moveable) ; this festival, which is kept in commemoration of the is to be kept on the day when the Moon marriage of Siva, Vishnii and other gods, is in the</p>
+<p>On the above account this day is held auspicious for marrying. Nacshutrz Phalguui.</p>
+<p>Sal/1r Feslirals. 1. Varslmrumbum._The beginning of the Solar Sydereal year; kept therefore on the lst day ofthe month Vaisz'tc’ha (Tamil Chitram) when the Sun enters the Sign Mes/m 1‘.</p>
+<p>This holy day is kept by resorting to the sacred rivers, giving aims, and.sacrilicing to the l‘i'tris, or spiritsof deceased ancestors: also a day of recreation. 2. Deahanuyan‘a l’unia Calum.__'l‘he lst day of the month Sra'vana (Tamil Audi) when the</p>
+<p>The same observances as for Vaz'sdc’ha. Sun enters Carcala &lt;23. 3. Andy Punzluga.—The last day of the same month, a day of recreation and entertainment; on which the llindns feast on boiled cocoanuts.</p>
+<p>Virhu Punia Calum.._The lst day of the month Czirtiga ('l'amil Arpesr') when the Sun enters the Sign Tula 2 : the same observances as for Vaisac’ha. 5. Ulluraylma Punia Culum._'l‘he lst day of the Solar month Magi] (Tamil Tye) when the Sun enters the Sign Carcula v9. This is the grand festival of the Pungol, on- which day, after the usual bathings, giving of aims, and sacrifices to the Pitris, the Hindus offer boiled rice to the Sun, then scatterit over their fields to propitiate abundance. At the end of the ceremonies, they worship the Cow, and then it is pretended that some ill luck falls on a particular animal which becomes a victim for the‘generzil safety. Illa/00 Pungol.—This is a continuation -of the feast which began on the preceding day.</p>
+<p>The worship of the Cows and Bulls continues: all the cattle are decked with flowers, painted horns, 61c. and driven about the fields, as if for their amusement. N. B. For the anniversaries of the accession of the 14 Menus, see Text, page 311.</p>
+<p>torot» r:</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0395.jpg" alt="Page 395 of the scan: a picture, a plate or a page with little text." loading="lazy" width="887" height="1165">
+<figcaption><strong>Scan page 395.</strong> Page 395 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 395–448 of the <a href="https://archive.org/details/KalaSankalita">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p411-1">
+<p>It has been observed</p>
+<p>at page 4 in the note (i) that the Tamils reckon their SPltsolls to begin one month later than the rest of the Hindus; so that in the present case the Tamil Season of Grishmn would comprehend</p>
+<p>the months of Aunt“ and Audi.</p>
+<p>In order not to perplex the-reinier’s attention by multiplied explanations, the present observation</p>
+<p>will not be repeated in the other fll'i’idt'l which refer to the Seasons.&#160;<a class="footnote-backref" href="#fnref:p411-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="fragments.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: FRAGMENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+FRAGMENTS
+</div>
+</div>
+</a>
+<a href="errata.html" class="md-footer__link md-footer__link--next" aria-label="Next: ERRATA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+ERRATA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1083 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-kalasankalita-text/fragments.html">
+<link rel="prev" href="appendix-iv.html">
+<link rel="next" href="glossary-and-index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>FRAGMENTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#fragments_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+FRAGMENTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Kala Sankalita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kala-sankalita.html" class="md-nav__link">
+<span class="md-ellipsis">
+KALA SANKALITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+FRAGMENTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="fragments.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+FRAGMENTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#fragments_1" class="md-nav__link">
+<span class="md-ellipsis">
+FRAGMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="glossary-and-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY AND INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomical-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASTRONOMICAL TABLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-chronological-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN CHRONOLOGICAL TABLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#fragments_1" class="md-nav__link">
+<span class="md-ellipsis">
+FRAGMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="fragments">FRAGMENTS<a class="headerlink" href="#fragments" title="Permanent link">&para;</a></h1>
+<h2 id="fragments_1">FRAGMENTS<a class="headerlink" href="#fragments_1" title="Permanent link">&para;</a></h2>
+<p>FRAGMENTS.</p>
+<p>FRAGMENT IL On the Formulae oft/2e Hindus for calculating the Eclipses, the Tables of Sines and</p>
+<p>Extracted from the French Ephemeridcs diccrs other Astronomical Problems.</p>
+<p>Tears) for the year (Connoissance des</p>
+<p>1808, and- ascribed</p>
+<p>Delambrc.</p>
+<p>.ZlI'_ (Page 447.) fruits: Formulae will be found in the second volume of the Asiatic Researches.</p>
+<p>Altho’ they may have been long since known in Europe, nevertheless as the original Memoirs first printed iii Calcutta, and subsequently reprinted in London, are rather scarce, we deem it expedient to' announce them to our readers, who, for the most part haVe never heard of their existence. Ducham,</p>
+<p>Bailly', and Le Gentil, have published that the Indians have, for calculating the Eclipses, certain methods which they follow without understanding them. The author of the Memoir referred to, Mr. Davis, combats victorionsly thht'assertion, by giving in the minutest details, the computation of the Lunar Eclipse of the month of Nsmnsct 1789, which he worked by the Indian Formulae; hisdemonstrations and illustrations being ground ed on the precepts of the Surriah Siddhsnta. The space which I have at command is too confined to enter into particulars; I shall there fore only state, that I have revised all these calculations with attention, and with the exception of a few points of the Indian doctrines, and of certain suppositionl,rthe proofs of which are not very evident, one may aver that all the rest posseSses all the perspicuity which the subject matter requires; I cannot however, abstain from offering a few words on the Indian Table? of Sines, and on the two methods according to which these are calculated ; for since the publication'of the Memoirs, I have noticed in a note inserted at the foot of the Tuble, thatI had not suficiently appreciated the merits of the Indian method, because I have been led into a mistake by a constant number which seems to me not to have been exhibited in the Memoir with sufficient clearness. In the Table under consideration the Sines are expressed in minutes; it proceeds 3"} to 3% degrees, supposing the Radius to contain 3438’; or rather 3437',75.-On the same line with the Right Sines,‘ the/Fable gives the Versed Sines. Ifthe process- prescribed by the Indian author be examined carefully, one perceives easily that his method consists merely in calculating in the first'instance a first difference which at the same time is the first Sine of the Table.</p>
+<p>After which, in order to obtain the second Sine, he calculates the second difference, which he subtracts from" the first ditl'a'ence.</p>
+<p>This process gives the first difl'erence between the first and second Sine ; and consequently the second Sine ; after which he</p>
+<p>(320) calculates another second difference to deduce therefrom a new first difference and a new Sine, and so forth to the end of the Table. That process is precisely that which I indicated in the preface to the Decimal Tables of Borda, without knowing that this method, which seemed unknown even to the modems, had been so long practised in India.</p>
+<p>(‘3) Sin A : M 4 Sin 9% A A Sin A :~ Chord 9A A Sin A. My Formula: is A</p>
+<p>See Decimal Table, page 48. A being the 0111‘". _A A, being a constant quantity in the Table of Sines, itfollows that in order to have the eucc, A the Arc. second difference of any Sine whatever, that Sine must be multiplied by a constant number. Now A A in the Indian Table is 3' 45’, therefore 4_ Sin 2% A A : 4 Sin 2.</p>
+<p>1‘ 52’ 30” .0,0012321= “*7”, from which it results that the constant factor for finding the second diffe. rence is 33531, that is to say, that thelast Sine found must be divided by 755,33. But according -to the Memoir under consideration, that constant divisor, is 315?, which leads me to suspect that some typographical error has occurred, the more so that the numbers of the Indian author do not agree well with that divisor of 225, whereas with mine 33%;, and following besides literally the precept, I find (with the exception of a few fractions) the same quantities; as may be seen in the following Table.</p>
+<p>dines by the</p>
+<p>Divisor.</p>
+<p>ll erences.</p>
+<p>Drfi'erencos.</p>
+<p>000</p>
+<p>000,00</p>
+<p>225</p>
+<p>294,85</p>
+<p>224,85</p>
+<p>449</p>
+<p>448,75</p>
+<p>225,89</p>
+<p>0,96</p>
+<p>071</p>
+<p>070,71</p>
+<p>221,97</p>
+<p>1,92</p>
+<p>890</p>
+<p>219,10</p>
+<p>889,81</p>
+<p>2,87</p>
+<p>1105</p>
+<p>1105,10</p>
+<p>215,29</p>
+<p>1315*</p>
+<p>1315.50</p>
+<p>210,50</p>
+<p>15202.</p>
+<p>1520,59</p>
+<p>201,93</p>
+<p>5,93</p>
+<p>1719</p>
+<p>1719,01</p>
+<p>198,42</p>
+<p>1910</p>
+<p>1910.07</p>
+<p>19‘106</p>
+<p>8:18</p>
+<p>18188</p>
+<p>2998</p>
+<p>2092,95</p>
+<p>8,96</p>
+<p>2257</p>
+<p>2269,85</p>
+<p>9.71</p>
+<p>173,9“!</p>
+<p>2451</p>
+<p>2431,08</p>
+<p>164,21</p>
+<p>10,41</p>
+<p>153:“</p>
+<p>2585</p>
+<p>2584,88</p>
+<p>2728</p>
+<p>2727,01</p>
+<p>142173</p>
+<p>2859</p>
+<p>2858,95</p>
+<p>131105</p>
+<p>12124</p>
+<p>2978s</p>
+<p>2977,47</p>
+<p>115,81</p>
+<p>12,33</p>
+<p>3084</p>
+<p>3083,55 lgg’gg</p>
+<p>13:61</p>
+<p>2177*</p>
+<p>3179,90</p>
+<p>703,-</p>
+<p>14,94</p>
+<p>3250</p>
+<p>8255,54</p>
+<p>14,22</p>
+<p>6511;;</p>
+<p>14,41</p>
+<p>35-21</p>
+<p>3.320535</p>
+<p>3372</p>
+<p>5372,04 gé’og</p>
+<p>3109</p>
+<p>5408,59</p>
+<p>,0’05</p>
+<p>14169</p>
+<p>1’36</p>
+<p>“172</p>
+<p>5130,74</p>
+<p>31.11</p>
+<p>L38,</p>
+<p>7,86</p>
+<p>3430,74</p>
+<p>321 This Table supposes a Radius greater than 3437,7, and less than 3438,4; according to Archimedes, the Radius would be between 3436,3, and 3438,5 ; mean 387,4. One may perceive that with the exception of some Sines, on which we only differ by a few tenths of a. minute, the concordance is perfect in all the Table, whereas with the divisor 2‘25, one would only obtain with approximate exactness the three first Sines, after which the error would increase with rapidity.</p>
+<p>I suspect that this erroneous divisor, is only a repetition of the divisor 225, which serves for finding the first of the first differences. The Indian author does not state how he has found his divisor, therefore it can only be verified</p>
+<p>Now the fact demonstrates that he has employed a divisor very little different from by the fact. mine. That process is extremely curious : one finds nothing like it in the Trigonometry of Ptolemy, 1nd in order to find some vestige of it, one must, after having vainly poured over all the authors on Trigonometry, come to Briggs, who knew that divisor, which he seems to have found out by in comparing the second dimwences obtained by other means; for Briggs himself was the fact, not aware that it was the Square of the Chord of the differential Arc A A. But one may ask, why the Indians took A A : 3' 45', instead of 1°.</p>
+<p>Here I believe follows it appears to me to have a considerable degree of probability. the answer knew the following theorems, Sin 9 A + There can be no doubt but that the Indians Cos. 2 A : Radius—9; Versed Sine A : Rad.</p>
+<p>Cos. A : 2 Sin 9% A: whence Sin</p>
+<p>Now (é Rad._--§Cos. A) s.</p>
+<p>three theorems are sufficient for finding all these the</p>
+<p>Sines of their Table, and can give none elem-they have therefore achieved all that they could, and their Table shows the limits of their science.</p>
+<p>Indeed one sees at page 290, that they have really employed these three Formula: for calculating that Table, and that they knew besides that: the Sine of 30° is equal to half the Radius, which seems to leave no doubt on what I have said. Their 'l‘able thus constructed, they will have examined the first and second differences; and will have remarhed that the first went on decreasing, but they will not have seen at first according to what law?</p>
+<p>The second differences on the contrary, went on increasing, and it was no difficult: matter to discover that they were proportional to the Sines, for the second difference opposite to 30° is 7,36, and that opposite to 90' is 14,722, the double of the preceding one : and to find the ratio of the second difference to the Sine, they will have divided the Radius 3437,75 by 14,72, and found the quotient to be 233,53.</p>
+<p>Dividing thus every Sine by its second difference, they will constantly have found the same quotient, whence they will have concluded that in order to have the second difference, it suflices to divide the Sine by 233,53. The Rule. for the first differences is not so obvious, for the difference of Sin A :9. Sin-’zA, Cos; (A + §A A), and the Sines (A + % A A) are not in the Table. But the first of the first differences, is at the same time the first Sine in the Table; from which</p>
+<p>(329) they have concludtd that with the first Sine, the first of the first and second- ditl‘erences, one had all that was necessary for calculating all the rest.</p>
+<p>But in truth the Table was already calculated when the Hindu computers gave their dill'erential method, and the proof is, that to make their Table be such as they have given it, they had need to make the first Sine 224,85 and not 225, which would have given the first difl'crences a little too great, and the Sines too small.</p>
+<p>is true that the Sarriah Siddhuntn directs to divide by 8 the number 01 minutes which is contained in one Sign, in order to have the first Sine, which comes to the same thing as taking</p>
+<p>\: gig-)9. —__- 225' : 3° 45', whereas the true the Sine to be equal to the Arc.</p>
+<p>Thus value found by the three theorems, is only ‘2‘! ',85.</p>
+<p>Observe that there is nothing conjectural in all this but the reasoning, which I suppose to be that of the Indian computer, for the Hindus had reallyall the knowledge which I ascribe to them.</p>
+<p>I do not pretend either that they used decimal fractions; it is with a view to shorten process that I employed these in reconstructing their Table of Sines, for it is well known that all their calculations are sexngesimal. They might- in taking proportional parts (the use of which was-well known to them) extend their Tables to every degree of the circumference, but these interpolated degrees would have had Sines much less accurate, and they have preferred giving those which resulted immediately from their formulae, and to preserve in all its purity the Table which was to serve for the computation of all the others ; but they have given from degree to degree their Tables of Equation of the Center. Their theory for calculating these Tables of Equations was incomplete and inexact ; although they used Epicycles as well as the Greeks for computing the inequalities of the Planets, that Calculus was with them less exact than that of Ptolemy: they had introduced an empyrical Equation ill' contrived enough, and they supposed that from 90' to 180' the same Equation! returned in an inverse order.</p>
+<p>In that respect the Greeks were more advanced than the Hindus; their Trigonometry was more perfect, altho' that of the Hindus resembles ours most, and that the Hindus seem to have had some theorems unknown to the Greeks.</p>
+<p>These Tables of Equations, however defective, present nevertheless a curious consideration ; which is, that in the explanation given of them by the Hindus, the ditTerences of the Equations are proportional to the Sine of the Anomaly ; or (what comes to the same nearly) that the variation of the Sine is proportional to the Cosine. It will be found also in that Memoir, that the Hindus found the Latitude of a place by calculating the length of the Shadow of the Gnomon, particularly when the Sun was in the EquntOI' : they might find it also by means, of the Sulsticial Shadows on employing. the greatest declination, which according to them was 24”. " For determining (he Longitust they observer]</p>
+<p>Eclipses and compared them the to the computations made on the Lunar Tables constructed for their first Meridian. A! page 315 one sees how, by means of their Sines, and without knowing the Tangects, they</p>
+<p>(329) computed the Sun’s Right Ascension.</p>
+<p>Also how they computed the Ascensional difl'erences and the point ofthe Equator which rose with each Sign of the Ecliptic.</p>
+<p>Their Table for the same was published by Le Gentil, who acknowledges not to understand upon what principles it is constructed; that principle is disclosed in the Memoir and l have commented upon it at full length in a Note.</p>
+<p>If we were “'e shall enter into no discussion on the antiquity of the Surriah Siddhnnta ('). only to consider the form of their Tables, their ideas on the precession of the Equinoxes, their Obliqnity ot' the Ecliptic of 24', and the theory of the Eclipses, we might suppose the Hindu</p>
+<p>On the Astronomical books to be more ancient than those of the Alexandrian Astronomers. other hand, finding that they possessed knowledge which is not to be found among the Greeks,</p>
+<p>All that is common between them is the one would be tempted to suppose them more modern. system of Epicycles for the Planets, but less perfect than that of the Greeks, from which circum. stance one might conjecture that the doctrine of the Indians has passed into Greece, where it was extended and improved.</p>
+<p>It would be less natural to suppose that the Hindus have received from the Greeks, through the channel of the Arabs, theories which are to be found in their hands but in a crude and incomplete state.</p>
+<p>All that we can atiirm is, that the Memoir under consideration without teaching us any thing that might advance our real knowledge, or serve to the progress of</p>
+<p>What renders the reading of Astronomy, is nevertheless singularly curious for all Astronomers. it somewhat difficult, is the great number of Hindu technical words preserved in the translation. One might have given a second version where an European idiom alone would have been employed, and I had some thoughts of undertaking it, but to do this with success I had need of some further notions, and researches for which I had no sufficient time.</p>
+<p>[Connoisslmce dc: Tems, Annee 1808, page 447.<sup id="fnref:p375-1"><a class="footnote-ref" href="#fn:p375-1">1</a></sup></p>
+<p>FRAGMENT II. On certain infinite Series collected in affluent parts of India, by various Gentlemen, from Native Astronomers.--Communicatcd by George Hyne, Esq. of the 11. C.’s .Medical Service. I have stated in a Note at the foot of page 93 of the Key to the Siddhanta Chandra Mann, (article Hindu Gnomonics) that in Mr. Hyne’s opinion the Hindus never invented the Series referring to the Quadrature of the Circle which were found in their possession in various parts of that Mr. “’hish, from whom he had obtained some of those which were communi India; and cated to the Madras Literary Society, after having first expressed a belief that they were indi. genons, had subsequently reasons for thinking them entirely modern, and derived from the Europeans ; observing that not one of the Jyautish Sastras who used these Rules, were capable of demonstrating them. Since the time that I wrote the Note referred to, Mr. Hyne has done me the favour to corn. municate to me an account of the Series which had come to his knowledge ; and I now lay the same before the reader in that Gentleman's own language, being well persuaded that it cannot fail to interest much all the votaries of science.</p>
+<p>“ MY Dun Sm, to which I alluded in a former note to you, I have much pleasure in communicating the Series, posed to have been invented by regarding the quadrature of the circle; and which some have sup the Hindoos.</p>
+<p>urnfereuce: then the value of c may Let d be the dinmetcr of a circle, and c its circ obtained by any of the following formulte.</p>
+<p>131 (3) c = 2d+ 21-1 _ fl—l+ 01-1“ " '</p>
+<p>3.5 + "' QTY-332:1) (49° = §IT1+6TJ1+EFJ' "'1 “‘13 + 3.7+ 9.“ +"' mgn—jl). (5" =4d—thr-nrr—m---==4d(l— 5—1-9</p>
+<p>2-31" 4-5-6</p>
+<p>Lin (7) c = l—&#36;+4-l "'3s-,_'-43+ “+4.5 " =‘d (5.1 *5-1+10-51 +s-r+io.5i+to-n’ All these series, are very easily derived from that, which expresses the arc of a circle in terms of the radius and the tangent.</p>
+<p>Then, by the theory of Let 2 be an arc of a circle, of which t is the tangent; r being radius. functions, or, by the difl'erential calculus, z = r (t— l;- + if; _--'7—7 + ‘5— - - .).</p>
+<p>If r = 1 andz=45‘,thent=l;cndc=8z=4d(lM§-+%__' + g.--» whichis the first:</p>
+<p>sill-+- IW;</p>
+<p>30 , then t</p>
+<p>3%, and c</p>
+<p>6d (3k</p>
+<p>12th (</p>
+<p>If 2 SLL‘ICS.</p>
+<p>l‘2z</p>
+<p>.- .), which is the second series.</p>
+<p>If the difl'erence of each pair of terms of</p>
+<p>5.31 the first series be taken successively, then c = 4d (1 - .j, + {s _ s + t __ T'; . . .) = 4d x (‘33 + 327 + 5.2“. . - .), which is the fourth series: and, if we begin after the first term, then</p>
+<p>4d(I</p>
+<p>IS the fifth</p>
+<p>Wl’llCl't</p>
+<p>If the two last series, which are equal to each other, be added together, and each term of series. thesumbedmdedby two, thenc=lig(1 {UL—3 __I5—+ ETH— W + - .. (.5. + £3. - 5% + be]? . .), which is the third series.</p>
+<p>If the terms of the following series</p>
+<p>ZI—c 63- 371-0 - . - be added and subtracted to Ind from those of the first, thus t+h—%TH—_gwnhm i—T’ E 65—, m - - . m be added And subtracted to and (7) If the terms of the series 5-, from different terms of the series 1 _- s} + -} -_ § __ thus;</p>
+<p>1~a+s—s+e-~:LH</p>
+<p>'2_%+ 3%_|6:35+ Kitten-125315143? thenc:4d 1213;1'137—5), which is the seventh formulze.</p>
+<p>I am, my dear Sir, most sincerely, your’s, Mums, 17th August 1325.</p>
+<p>G HYYE ”</p>
+<p>(332)</p>
+<p>FRAGMENT</p>
+<p>III.</p>
+<p>On the Tumul Divisor of 576 years.__Text, page S. Isnrarzxocm'mr of what has been said in the Text and Commentary of the Divisor 576, I shall remark one of its peculiarities which has hitherto escaped attention. It is sometimes convenient in the course of investigation, and particularly in cases where the juxta position of Epochs is required, to set 06' on one side from a. Root free from fractions. Now the period of 576 years enables us to resolve the Problem with great ease, provided an Epoch whose Root is an integer, be given. For if out of Table I, we take the abstract Root for 576 years (") we will find it to be (4‘) 0‘ 0' 0", and as there are seven days in the week, on each of which the Saura Hana may begin, if we multiply 576 by 7, We have 4032 years for product, whose abstract Root by Table I is</p>
+<p>Exsmmu. Let the initial Root of A. C. 3330 current, or 33°29 complete, be resolved, it will be,</p>
+<p>3329—3l02:1. D. 227.</p>
+<p>Epoch A. D. 200,TableIX,</p>
+<p>200</p>
+<p>Initial RootA.C. 3330 complete</p>
+<p>(0) 000</p>
+<p>Hence it' to the Epoch A. C. 3329</p>
+<p>‘Ve add (or subtract) abstract Root for 576 years</p>
+<p>W'e have</p>
+<p>Sum (4)</p>
+<p>Difference (3) But if instead of the abstract Root for 576 years we use that of its multiple 4032 years, viz. (0") 0' 0' 0’;</p>
+<p>it is manifest that the Epoch will remain as it was, relatively to the initial feria.</p>
+<p>(‘) For the abstract “out for 516 years, Table I</p>
+<p>Abstract Root. (t) For the aim-act Rootof the period of 4033 years We hnyc, Table l,</p>
+<p>1000</p>
+<p>4000</p>
+<p>Abstract Root</p>
+<p>4032</p>
+<p>(333)</p>
+<p>me manner if there be an In the sa fraction in the</p>
+<p>Years</p>
+<p>Years</p>
+<p>Year!</p>
+<p>Ante proposed initial Root, or Epoch, the fraction in both</p>
+<p>Saca</p>
+<p>Cnliyugam nltlal complete Christum. F complete case: will remain unaltered.</p>
+<p>erm.</p>
+<p>lltdth"'lRt</p>
+<p>3304 On the principle are ca cu a e</p>
+<p>00 s</p>
+<p>3228 e initla</p>
+<p>2652 of the following years, which exhibit every possible</p>
+<p>449</p>
+<p>1025</p>
+<p>2076 change which may occur where the generating Root or</p>
+<p>1603</p>
+<p>1500</p>
+<p>2177</p>
+<p>9524 Epoch consistl of integers only.</p>
+<p>2753</p>
+<p>348</p>
+<p>ADM DominL Generally, in the period of 403! years the Series of</p>
+<p>329</p>
+<p>298</p>
+<p>£905 initial integer Roots progress mil be gum</p>
+<p>840 in ascending</p>
+<p>G en mg 76a"</p>
+<p>l 4 O</p>
+<p>&amp;c. Ind</p>
+<p>1302</p>
+<p>4431</p>
+<p>1380 d 86</p>
+<p>1878</p>
+<p>5057</p>
+<p>1956 0’ 3’ 6’ 2’ 5’</p>
+<p>2454</p>
+<p>2532</p>
+<p>5633 This, however, is not to be mistaken for a Solar</p>
+<p>4950 Cycle, excepting as far as the ferixe which begin the</p>
+<p>4132</p>
+<p>7361</p>
+<p>4758</p>
+<p>7937</p>
+<p>4836</p>
+<p>5334</p>
+<p>8513</p>
+<p>5412 Solar years are concerned.</p>
+<p>5910</p>
+<p>9089</p>
+<p>5988 rxm xvii</p>
+<p>FRAGMENT 17v, Computation of an Eclipse of the Moon by means (f certain memorial and artificial words, and of shells in lieu of figures; the formqu for which refer to the four Valciam Tables (the XXVIllz, XXVIIlh, XX VIII”: and XL VIIth) published in this collection._B_y Sumi Naden Sushia, a Kalendar maker residing in Pondicherry. I had often read and heard of the singular process by means of which the common Indian Almanac makers computed Eclipses; scoring their quantities with shells, instead of writing them in figures; and dispensing with the use of Tables, by means of' certain artificial words, and syllables; which recalled the required numbers and Equations to their recollection, and “as long desirous to obtain a positive proof of the truth of that report, which I always suspected to be much exaggerated.</p>
+<p>After a long search for one of these mechanical computers, a person was introduced to me by my venerable friend Abbe Mottet (one of the Missionaries of the Institution do Propaganda Fide in this part of India), and I found the Sashia thus introduced to me, com.. petent to my object, for (as I wished) he did not understand a word of the theories of Hindu Astronomy, but was endowed with a retontise memory, which enabled him to arrange very. distinctly hisoperations in his mind, and on the ground. This person, whose name was Sami Naden Sarhia, computed before me the Lunar Eclipse which forms the subject of the present Fragment; and after a due examination of his process, that the artificial words which were supposed to elicit I concluded (as indeed I had expected) results, were only designed as vehicles for finding the arguments of the four Vukiam Tables. published in this collection, and of, some others notincluded therein, without which it would have been impossible-for him to perform his task. With regard to his calculating with shells and' counters,</p>
+<p>(the latter representing zeros) amounts to nothing more than scoring any_number of points when playing at cards with similar</p>
+<p>The multiplication and division of numbers, these computers articles,but on a larger scale. abridge by means of particular Tables, generally constructed by themselves, which contain the numberof multiples of' the Elements-which are likely to be wanted in the operation; so thatin the first case, they find the product at once; and in the second, by help of the nearest quantity to the dividends they find the quotients in the adjoining columns, the operations being thus reduced to addition and subtraction._ The foregoing explanation may I believe, dispense me from representing all the figures resulting from the various dispositions of the shellsin the dilhrcnt branches of the Problem,_and admit oft</p>
+<p>(335) my using figures in the more complicated part of this computation ; this being necessary to avoid is no cancelling on paper, a rule which they confusion in explaining the process; for there cause to vanish by mixing the shells the instant that its results have been obtained; preserving only the latter for future application in a distant part of the ground on which they operate.</p>
+<p>Numerical account of the Sounds.</p>
+<p>Ka ; Tha ; Psh; Ya or Yum; Kiah; vvin ;'Stahn ;.nninm.</p>
+<p>“flauifilwfi</p>
+<p>Kha; Thaha; Paha; Rra; Km; Ra; Rd,</p>
+<p>Ghen ; Dheu ; Bheu ; in; ms.</p>
+<p>Gaha ; Dhaha; Baha; Va; Ve; Koon.</p>
+<p>Ghnnk; Nanh; Ma or Mun; Na; Sa.</p>
+<p>Tsha ; Ta ; Ton; Shah ; Utsha; Cshe; Recshe.</p>
+<p>Tshaha ;Taha ; Saha; Zn.</p>
+<p>Djn ; Dehen ; ha; hi ; Dheua ; Do.</p>
+<p>Djiha ; Dhaha ; Lhah ;, DhR.</p>
+<p>Gnin. Na. Ni. Rno.a. (the last, or zero; being always expressed svitli a connten) A near approximation to all these sounds is considered as included in the list, and therefore renders their articulation very numerous. This variety of sounds for the same number was invented for the purpose of avoiding cacophony, when using them to express large quantities, wherein the same figure may be repeated several times; and also to give to the collected syllables the resemblance of a rational word. When a regular technical term istoo short to be split into as many syllables as the quantity which it at pleasure and construct by that it eXpresses contains of digits, then they lengthen I means, a memorial word which answers their. purposes.</p>
+<p>This will be exemplified in the following exposition of the Elements of the Vakiam process,</p>
+<p>Ve_do_da__GniaF-na_tou_Staha.</p>
+<p>The Vedam,</p>
+<p>The Raza Gherica, Rn_na_Gheu_ri_ca.</p>
+<p>The Knlanilam,</p>
+<p>Kl—ll-nl—ll</p>
+<p>The Devararn,</p>
+<p>Dheu._va_ra. These syllables they expound by inverting their arrangement, beginning with the last,-and‘ ending with the first ; and scoring from the right, thus: Staha I -tou gg': -- Na 0- Gnin O -- Dha :::2' - Do :::' Vedam, or 1600984 days. Kn ' _Ri n -- Chen 0 o o - Za ',',°." _- Ra no a Raza Gherica or 12372 days ' In 000 _- Ni 0 --ln 000 __ Ka o a Kalanila or 3031 days. Rra n _ Va :: -_- Deheu :-:::</p>
+<p>a Devsram or 248 days.</p>
+<p>(336) Al for the Chandra Vakinm Dhurmauana, because it varies on each- day of a Devlnm, the computer retains that Element numerically in his mind; and the three digits which it contains (and can never exceed) I'CCll to his recollection one of the Q48 artificial words, which he learnt by heart ; the sounds of each of which indicates the Moon’s Equation due to the Drum of the day Computed for.</p>
+<p>Thus, as will appear presently, the Chandra Vaka'am on the 20th Vyassei (Bengal Jyaishtzi) being tilt), the computer says unto himself, Di_-wia_va_'lta_Dja,vv_rhich inverting he finds in his memory,</p>
+<p>Dja "" _Rn oo__Vn</p>
+<p>, . __ win 0 __ Di :' ° ' which indicates -8‘ 24' 18’. Il'it had been fora Vakiam of 101, it would he, Dja-_no_-mn_-nnium-hi 0, and by inversion hi :::: _- nnium o __ ma 1'} _no 0...- Dja :,':: which gives 8’ 15' 8“, vide Table XXVI.</p>
+<p>For the Ahargana and Sootn. dine. We need not repeat here what was so fully explained in the body of this work on the subject of</p>
+<p>As the Almanac makers make their computations periodically, the Almrgana these Elements. of the preceding year, furnishes them the means of finding that of the Sun for the beginning of</p>
+<p>And the absolute duration the succeeding one, which is done by adding 365‘ 15‘ 31' 15" thereto. of each Solar month, such as giren in Table III of this collection, (which they all know by heart) enables them to find that for any particular dam the year, without any formal computation. As for the recurrence of the new Moons, most of them use a Cycle of 19 years, like that of Meton ; and with regard to the Eclipses (both Solar and Lunar) I believe many of them have learnt from the Europeans the use of the Chaldaic period of 2'23 Lunar months, or 18 years and 10 days; and that they venture to compute on a probability that they will hit on the proper dajq I suppose that their knowledge of that period is of foreign origin ; for I see it mentioned no where</p>
+<p>Certain it is however, that the common Tamul Kalendar makers, do not in their Astronomy. trouble themselves about the Loni-solar Ahargana, and that in their computations of Eclipses, every thing rests on the Solar one.</p>
+<p>Alt-non I. The computer having established that 41 Lunar Eclipse is likely to occur on the 20th day of- the Solar month Vyassei (Bengal Jyaishta) of the Chacra year Parfhiva, being the 4926th of the Cali yng, and the-1747th since the birth of Salivahana, calculates his Aharglmaal above described, and finds it to be 1799318“ 2‘ 18' 15", which he expresses thus, with his shells.<sup id="fnref:p382-1"><a class="footnote-ref" href="#fn:p382-1">2</a></sup></p>
+<p>.iU'Q and dividing the sum of days by 7, he finds that the last expired day fell on Tuesday, and the current one on "’edizcsday; because altho’ they count the remainder after division from Friday as zero, for the beginning of the years and months, they reckon Friday as 1, for the intermrdiute‘ days of the month. If we want to find the European date of these, Tuesday and PVedncsd'ly, we may have recourse to the methods which were disclosed in the first part of the Key to the Madly/(mm Saura mmm and Tuesday will be found to fall on the 31st of May (QOth), and [Vednesiluy on the 1st of June 1825, (21st Vyassei).</p>
+<p>Anne“ 2.</p>
+<p>For the Sun's apparent place. The next step to be taken is, to compute the Sun’s apparent place at his rising on the Snow dina, which was etiplained at full lengtlr at page. 1‘24 and following, (Key to the Siddhnnta. Chandra mans, Part II), and therefore need not be repeated here.</p>
+<p>I shall only give the abstract of the Rule, as follows:</p>
+<p>The Ahargana for the 2'Jth Vyassei, (besides the sum of days) gave a fraction of which retrench from remainder—Tn which guddim, ciguddias,</p>
+<p>&amp;c. are to be added as calas, uicalas, &amp;c. to the Sun’s Santa degree-S. (H. To proceed.</p>
+<p>For the Sun’s Saura place.</p>
+<p>On the ‘20th Vyassei the Sun had mend through one complete Sign (that of Mesha)</p>
+<p>Take for 19 complete days</p>
+<p>57 guddias</p>
+<p>4l viguddial</p>
+<p>45 paras</p>
+<p>Sun’s Saura place at Sun-rise</p>
+<p>1 19 57 41 4T5q</p>
+<p>To equate which, we have by the Yughz'adi Table (XXVII) for the first 8 days in Vynssei<sup id="fnref:p383-1"><a class="footnote-ref" href="#fn:p383-1">3</a></sup></p>
+<p>(333) But we want for 2' 19' 15’ less</p>
+<p>(page 337); therefore as vwe hare 22° for 8 days, it is "T: : 2' 45‘ for 1 day, and 60': 2” ~15' ::</p>
+<p>'2‘ 18' 15 : 6' 20', which retrenching from</p>
+<p>.51" give</p>
+<p>G's Saura place</p>
+<p>19' 57' 41’ 45" the Equation sought 50’ 53' 40' subtractive.</p>
+<p>Equation</p>
+<p>@‘sSpulaGruhasought</p>
+<p>AR'rrch 3.</p>
+<p>For the illonn's afpnrent place. 1': We are first to compute the Moon‘s Druvrl ; which is performed as indicated at page 132 and 133 of the second Memoir; it being remembered that the common Killendar makers perform their divisions and multiplications, by the help of Tables of multiples as stated at page 334 of this is 1 vedam; 16 mm article; and the result in the present instance g/rerz'car; 0 calrmilcm, 1 derarrlm, with a remainder of 120, being the Chandra P'ulrz'am Dhm'muvanham.-_The and four Elements they multiply into the respective Lortgitudcs, as shcwu at page 133, the products being as follows</p>
+<p>1 vedam l6 rnza ultericas</p>
+<p>No calanilnm</p>
+<p>1 devaram</p>
+<p>Chandra Druva which is to be equated by means of that operation which they call Phalu Trimw Detentara, (ride page 134, and Table XLVII.)</p>
+<p>It will have been found that after having diridcd the Aliarga“ hl’ the rm" Elpments, 213 there was a remainder of 1‘29 days, which is the Argument of Table XXVI.</p>
+<p>Now these figure] recal to the memory of the computer, the following artificial syllables. Di-_ria_va ~ra_dja,._which being reversed and expounded</p>
+<p>\:11: "ll</p>
+<p>.000</p>
+<p>.Via 3;; Di produce 8" 21" 18’, which is the first part of the Equation required.</p>
+<p>For the Equation of the Desenlaru calas, we are to refer to Table XLVII, and find that</p>
+<p>And those due to the preceding month, Chailram (Bengal Vaiu'rcha) are 15', always additive. for the Arulra virulas, the same Table gives us for Vyussei, itself__ 10'. Now the odd degrees, minutes and seconds of the Sun‘s apptrent place, being</p>
+<p>X --.10 (present page) multiply the same by you have which, (as was explained at page 184), are to be subtracted from the Dcsentura color, being the second Equation sought.</p>
+<p>(339) 4*) Lastly, for the Madhya Gati cicalar, we are to resort to the Chandra Valium, (or Argument of Table XXVI) 129.</p>
+<p>Referring to the said Table we find the Moon's Spru'a (iati, or true</p>
+<p>8% coin motion, for that number of days But the Sun‘s mean motion is</p>
+<p>791</p>
+<p>Diderench‘Sd the division of the Ahnrgmm by the four and as for each drozrnm (248 days) elicited by Elements, there is an Equation of 3‘2 tarparies or thirds, and as in the present case there was only we. have 35X32' : 1120 ("pm-3&amp;5 : 18v 4,01; “d on one devaram in the results (page 337), account (If-10' my 19 vicains, which is the third Equation required.</p>
+<p>With these rcsnlts we come to the following conclusion.</p>
+<p>Moon‘s Drura</p>
+<p>10‘ 21' 34' 53'</p>
+<p>Chandra Phala</p>
+<p>Moon’s approximate Longitude</p>
+<p>13:“:3‘2 “53*</p>
+<p>Desontara culas (Inge 338)</p>
+<p>Andra vicalas (page 338)</p>
+<p>Equation</p>
+<p>Madhya Gati vicalu</p>
+<p>Chandra Sputa Graha, 20th Vyassei It is always to be understood that all those additions and subtractions are performed by the play of shells, which is very expeditious, but would have become tiresome it represented every time on paper.</p>
+<p>Anrrcce 4.</p>
+<p>For Ihe Argument of the Purnima Tidhi. This article is for finding the instant of opposition, which is always the end of the 15th Tidhi</p>
+<p>The operation in the Lunar month.</p>
+<p>the ditl'erencc of the Sun and Moon's consists in taking Longitude, and then by the method indicated at p'lge 137, to find the instant when it occurs after that of true Sun rising, on the particular day referred to, for which last article see also page 105. These respective Elements the mechanical computer disposos, with his shells, in the following order.</p>
+<p>Distance.</p>
+<p>D’s Longitude.</p>
+<p>(D‘s Longitude.</p>
+<p>0090.</p>
+<p>00000</p>
+<p>00.00 coo.</p>
+<p>(340) and prom-ding as above stated, he finds that the instant of opposition occurred on the 215t Vyasaei, at 0‘ 30' 0" after true Sun rising at the place computed for. It is not however, to bu believed that the common Almanac makers calculate the true duration of the artificial day and night in the manner that was exPluinc-d in the second section of the 8th article of the Key to the Siddhanta Chandra mana, the problems of which are far beyond their</p>
+<p>They have a Table where the time of the Sun rising and setting for every day comprehension. in the year, is ready computul; which serves them for a. great number of yelrs, and to which they</p>
+<p>When unable to construct it themselves, they procure one from their refer the end of each Tidhi. more learned colleagues.</p>
+<p>Anrrcu: 5.</p>
+<p>For the apparent place of the Moon's Node, called Rahu. Of the theory of this part of the Problem I could not obtain even the most general account; and circumstances of a prinfnl nature, have prevented me from investigating it as I intended 10</p>
+<p>I give therefore the computation as I received it, with a beliefhowever, that with the have done. assistance of the data contained in this work, there will be no dilhculty to demonstrate its several propositions.</p>
+<p>The Tarnul Almanac makers use a constant number, recalled to their memory by the sounds Cshe-tba_nn_Gnia—ltno_ltccshe_yam, which inverted as usual gives</p>
+<p>Yum—llecslie_Ruo_Gnia-na__tha-_-Cshe this number they subtract from the Aharguna (page 336)</p>
+<p>1799313</p>
+<p>1600066</p>
+<p>Remainder</p>
+<p>199247<sup id="fnref:p386-1"><a class="footnote-ref" href="#fn:p386-1">4</a></sup> 4? Proceeding to the aid division, we have</p>
+<p>169809) 1793928 (10 day!</p>
+<p>109909</p>
+<p>X 60</p>
+<p>) bro—7&amp;3 (33 guddiu The quotient 10° 33' 36' 50' they put down</p>
+<p>50‘91‘27</p>
+<p>513710 under the shells which marked the first time</p>
+<p>509127 199247 * (page 340), and subtracting it from</p>
+<p>104233</p>
+<p>X 00 the “me, they find a remainder of 19923611</p>
+<p>) 6256980 (36 viguddial</p>
+<p>509427 26‘ 23' 10' (wide supra),</p>
+<p>1162710</p>
+<p>1018354</p>
+<p>113856</p>
+<p>X 60</p>
+<p>) 8631800 (50 para!</p>
+<p>8490450</p>
+<p>'340810 and this remlinder they again divide by a. number, recalled by the sounds, Cshe_tha_mum;</p>
+<p>Mum-tha-Cshe which answers to In order not to confuse his shells, the computer performs that division in tWo or three steps, so as to bring out round numbers, as much as he can; thus</p>
+<p>566)]9923G(350 flgnl</p>
+<p>1698</p>
+<p>555</p>
+<p>2830</p>
+<p>1136</p>
+<p>Stop here</p>
+<p>Then arrange the shells thus</p>
+<p>1136' 26' 23' 10'</p>
+<p>X 30</p>
+<p>Multiply by 30</p>
+<p>31093 Divide again the degrees by 566) 34093 (60 : 2 signs, which add to 250 above found.</p>
+<p>3396</p>
+<p>Stop here</p>
+<p>133</p>
+<p>7980 Add the minutes of the dividend</p>
+<p>566) 7991 (14'</p>
+<p>566</p>
+<p>2331</p>
+<p>2%64</p>
+<p>"—4020 Add the leconds of the dividend</p>
+<p>566) 4055 (7'</p>
+<p>3962</p>
+<p>93 which neglect.</p>
+<p>( 342 Rene. vre have I. quotient of 352‘ 0‘ 14’ 7" of which retrenching the complete revolutions, we have</p>
+<p>4! 0‘ 14" 7‘ From 12 signs</p>
+<p>Supplement</p>
+<p>7 ‘29 45 53 And add a Bijah of (*) Saata Rahu, or true place of &#36;2,,</p>
+<p>0 25 53</p>
+<p>Aa'rrcu'. 6.</p>
+<p>For the Patum Chandra Puram, or Argument of the Moon’s Latitude.</p>
+<p>Retrench Rahu‘s place from the Moon’s, increased by 12 signs.</p>
+<p>Moon’s Sputa. Graha, (page 339)</p>
+<p>Soota Rahu</p>
+<p>Take the Bhujah (page 86)</p>
+<p>Argument of Vicihipa calar, or minutes of Latitude</p>
+<p>Table of Vicshipl.</p>
+<p>Pataca cnia.</p>
+<p>With 11' refer to the Vrcrtha Pataca cola Table hen 'annexed, you find</p>
+<p>For</p>
+<p>N/ja Vicshipa calm Proportional parts for 20’ 52'</p>
+<p>which keep in reserve.</p>
+<p>Anrrcu: 7.</p>
+<p>For the Chandra Mandala Libitnngula. The Chandra Vnkt'am Dhurmavanham, which was found to be 129 days (page 338‘, when, referred to Table XXVI, shewed that the Moon’s true motion on the said devarum day was 826'.</p>
+<p>Divide the same by</p>
+<p>25)325'(33’ The quotient 33’ 2' is called Chandra Mandala Libila.</p>
+<p>25)60(2</p>
+<p>TE) which neglect,</p>
+<p>The addition at these 40 cum in all computation: of the plant at" the Moon’s Node, h; the Knlcudu: mum, appear! to me manifeitiy cmy}_§ical</p>
+<p>(343) Put down this quotient in two places&gt;</p>
+<p>‘ Add Multiplythe lltby Halve it</p>
+<p>Halveit</p>
+<p>115</p>
+<p>165-</p>
+<p>Mum: Yogurdu Libila Carry it over</p>
+<p>Subtract Nr'ja Vieshipa calas (vide supra)</p>
+<p>Graham; Libila,</p>
+<p>(Difl‘erence) which lay by (N. B.-_Here we have two sides of a the Mana Yogarda right angled triangle, viz.</p>
+<p>or say 49"</p>
+<p>Libila,</p>
+<p>And the ija Vicshipa Cala which keep in reserve.)</p>
+<p>Anna! 8.</p>
+<p>For [he Csh’shnn, or quantity of the Disk eclipsed. Having found the diti'erence of the above two Elements to be 4' 39 if ; or say 4’ 40‘, we are to divide the same by the Chandra Mandala Libila, 33' 2'(1982'&gt;found at page 342, for which purpose we are to raise that quantity by repeated multiplications into 60, until the latter may</p>
+<p>4’ X 60 + 40' :: 280‘ and 280' x 60 : 16800” divide the former.</p>
+<p>1982)16800'(S,47 &amp;c.</p>
+<p>15856</p>
+<p>9440 which neglect</p>
+<p>7928 &amp;c. and the quotient is the Csh’sbna, shewing that 8.60ths of the Moon’s Disk “ill be eclipsed.</p>
+<p>Aa'ricu-z 9.</p>
+<p>For the middle, beginning and end of the Eclipse. 1? Square the Mana Yogurda Lz‘bila, 57’ 49" (Tamul process).</p>
+<p>399</p>
+<p>343</p>
+<p>441</p>
+<p>255</p>
+<p>245</p>
+<p>228</p>
+<p>100</p>
+<p>2793</p>
+<p>2401</p>
+<p>3249</p>
+<p>2793</p>
+<p>Divide the 4th product by</p>
+<p>60) 2401 (40</p>
+<p>Add the quotient to the 3d.</p>
+<p>2793</p>
+<p>2833</p>
+<p>Addthesd</p>
+<p>2793</p>
+<p>Divide by</p>
+<p>60) 5020 (93.46</p>
+<p>2‘26</p>
+<p>Add the quotient to the lit</p>
+<p>8219</p>
+<p>Mano Yogarda Vurga</p>
+<p>3312 the square of 57' 49'.</p>
+<p>(344)</p>
+<p>Square the ija Vicshr‘pa Call 53’ 9'.</p>
+<p>159</p>
+<p>477</p>
+<p>477</p>
+<p>265</p>
+<p>2809</p>
+<p>60) 31(1</p>
+<p>Divide the 4th by which neglect:</p>
+<p>Add the quotient to the 2d.</p>
+<p>477</p>
+<p>478</p>
+<p>Add the second</p>
+<p>477</p>
+<p>60) 955 (15' 55'</p>
+<p>355</p>
+<p>Add the quotient to the 1st</p>
+<p>2809'</p>
+<p>1"icslu'pa Cala Vurgu U)</p>
+<p>23°21</p>
+<p>For the M0010 Vurga, or square of the third side of the triangle.</p>
+<p>From the Mann Yogarda Vurga</p>
+<p>3312'</p>
+<p>Subtract Vicahipa (mla Vurga</p>
+<p>2824</p>
+<p>Monla Vurga 41} Find the square root of the Bloch Vurga, (Tamul process.) Dispme the figures with</p>
+<p>Double.</p>
+<p>117 remain</p>
+<p>Single.</p>
+<p>Single.</p>
+<p>that divide]00by40 (because shells thus</p>
+<p>Say QX2:4</p>
+<p>4" is placediu the column Place the product under of tenths). 5, and over 1 (*) subtract '</p>
+<p>40)100(‘2)&lt;40:80 the latter.</p>
+<p>Add 17 (x)1‘lucetl10 quotient 80 &gt; after division of 100 under</p>
+<p>Sum 37 (x) 117, and subtract</p>
+<p>Say again'QX“’: (1') 4 which place at top in the</p>
+<p>Subtract column above 7, and under</p>
+<p>7 below, from which sub.</p>
+<p>tract. Multiply the remainder 33 by 60; and add to the product the 51 odd vicaias, i. e. 33X50+51 E2031”, which divide by 44 expressed at the top of the Rule (* and +).</p>
+<p>402031010,</p>
+<p>1760</p>
+<p>Stop here -</p>
+<p>271</p>
+<p>The lit square by the European rule is 3312' 46' l', the 2d 2824' 55’ ‘21', and the square root of the 3d i; 22' 44' IV, the dill'crencc proceeding from the Hindu rule neglecting the hut fractions.</p>
+<p>345 For the quotient 40 place 4 (1) in the column at top between (H 4 and 1.--Squnre the last quotient 40X40==1600, which divide by CO)1600(26’ 40’, and because the fraction 40 exceeds 22 (the ballot the divisor 4-1) take 9.7.</p>
+<p>From the preceding remainder</p>
+<p>271</p>
+<p>Subtract these ‘27</p>
+<p>Which divide again by</p>
+<p>44) 214 (5 24</p>
+<p>Sum</p>
+<p>2‘20</p>
+<p>174 nml because the remainder exceeds 2‘2, take 6 (*), which quotient place at top in the column between (t) 4 and 7. Lastly, take the half of 44 (* and i) which amounts to 22, then the Mvola Vurga Meta, or the square root of the curtato distance, or Mann Yogartla Libila (page 343) is 22 calas', 46 vicalas, which lay by (ride note page 344.)</p>
+<p>.Alt'rlcu: 10;</p>
+<p>For the Grahana Tinooria Padhi, or half the durah'on of the Eclipse. Ve have already seen (page 842) that the Moon’s true motion for 129 days of a devaram was</p>
+<p>8‘26 calas. And the Sun's true motion on the 20th Vyassei by Tamul account (*) is</p>
+<p>Hen; The relative motion is therefore or in vicnlas</p>
+<p>461’25" Now as we are to divide the Mach: Vurga Mela 22‘ 46", by the Sun and Moon's relative motion, raise it by repeated multiplication into 60, so that it may be divided by the latter, thatis 22 X 60 + 46 X 60 : 81980.</p>
+<p>Then</p>
+<p>40125) 81960 (1 guddia.</p>
+<p>46125</p>
+<p>35835</p>
+<p>) 2150100 (46 viguddias</p>
+<p>184500</p>
+<p>130le</p>
+<p>276750</p>
+<p>28350</p>
+<p>) l7010006 (36 paras</p>
+<p>138375</p>
+<p>317“25O</p>
+<p>9767.50</p>
+<p>40500 which neglect, and the quotient is the half duration of the Eclipse, viz. 1‘ 46' 36'.</p>
+<p>The Sun‘s true motion on the 20th V) asset, by Table XXVI", is 57’ ll'.</p>
+<p>346</p>
+<p>ARTICLE 11.</p>
+<p>For designing the time of middle, beginning and end of the Eclipse. It was stated at page 340, that the Purniml. Tidhi ended on the</p>
+<p>21st of Vyassc-i at 0" 30'</p>
+<p>Now by the Tables which give the duration of the artificial days after true time of Sun rising. and nights for every day in the year, it appears that the duration of the day is</p>
+<p>Of the night 20th to 21st Vyussei. 28‘ 25' mark therefore the true instant after Sun setting when he</p>
+<p>But the rises again. Purnima. Tidhi ended (the instant of opposition, page 310) at after (9 rise. Let it therefore be added to after 9 set.</p>
+<p>End of Tidhi from preceding Sun act End of Tidhi From which retrench Grahana 'I'inooria Padhz' (page 315) evenina'.</p>
+<p>To the time of beginning</p>
+<p>Add 2 X</p>
+<p>1; 46V 36?</p>
+<p>so time?</p>
+<p>But the Sun rose on the 21st at bfi'afl—si therefore the time of end ofvEclipse on the let after Sun rise is, 2'1; 16' 36p,</p>
+<p>Concwsron. Hence the Phases, or Galas, of the Eclipse under consideration, are as follows:</p>
+<p>Beginning ‘ZOth Vyassci</p>
+<p>27g</p>
+<p>8' 24-?</p>
+<p>after Sun set,</p>
+<p>Middle after Sun rise.</p>
+<p>ilst</p>
+<p>End after</p>
+<p>Digits eclipsed 8.60ths of the Moon‘s Disk.</p>
+<p>ARTICLE 12. The Phases of the Eclipse as computed by the Tumul Formulm, compared lo the same calculated for the Meridian at Madras according to the European method. h’e have seen (present page) that the duration of the niaht from the 20th to the ilst Vyassei, answering to that of the Slst May and 1st June 1825,</p>
+<p>Indian time.</p>
+<p>European time.</p>
+<p>was</p>
+<p>285</p>
+<p>The half of which is</p>
+<p>(347)2 which indicates that according to the Hindu account, the Sun rises on the 21st Vyassoi at 5‘ 41' A. u. C“) To the time of Sun rising Add that wanting from the end of Purnima Tidhi (page 340)</p>
+<p>me 36</p>
+<p>Middle of Eclipse Add and sub. §duration (page 346) i</p>
+<p>38 ‘24</p>
+<p>End of do.</p>
+<p>38 24</p>
+<p>Beginning of do. which furnishes the following comparison.</p>
+<p>European.</p>
+<p>Tamul.</p>
+<p>Difference. Beginning</p>
+<p>10,35</p>
+<p>4',‘25 Middle</p>
+<p>53,00</p>
+<p>23,00 End</p>
+<p>35,63</p>
+<p>5l,63 Disn-</p>
+<p>12' 30'</p>
+<p>Onsmn'rron. Vhen itis considered how very coarse and undefined as to the place for which the Eclipse is computed, the process used by the Tamul mechanical computers undoubtedly is, it is really results should come no wider from the truth.</p>
+<p>It is not however, to be surprising that these believed that they are always equally successful in their predictions, and that the people who are bound to religious observances when these phccnomena recur, are never disappointed in their</p>
+<p>I recollect a. circumstance which occurred not many years ago, when an Eclipse expectations. of the Moon had been announced the Madras Panchangum ; in for a certain evening in consequence of which crowds of people had resorted to the Beach for performing their ablutions; but. no Eclipse appeartd; a circumstance which in China might have endangered the mistaken Astronomer’s life, but with the gentle Indian, only occasioned a good deal of noise ; and with</p>
+<p>The case</p>
+<p>I refer to may have proceeded u few, some merriment on ill proficiency.</p>
+<p>his from the ignorance of the Sartre ,- but it is certain (and will be readily believed) that even where the most skilful Astronomer is employed, no reliance can be placed on those raw predictions which are never certain within several hours of the time when an Eclipse is to occur.</p>
+<p>originally my intention to have added an example of a Solar Eclipse to the foregoing It was one ; but family afflictions, and want of health, have prevented me from further gratifying the reader‘s curiosity with disclosures of Indian mysteries. (') The Sun rise: at Madras on the lst June at 5h. 39', the difference of the two accounts is therefore 2‘.</p>
+<p>245 I shall therefore, take a final leave of the Kala Sankalr'la, and trust it to it‘state with allit‘l imperfections; taking this last opportunity for expressing my gratitude to the Supreme Government of India, to those of Madras, Bombay, and Prince of Wales’ Island, for having, whilst the edition of this work was in progress, manifested by public acts, their approbation of the author’s intentions, and perseverance, in a pursuit in which he only engaged from sincere and unaffected desire of paying :1 tribute of respect, (which he thought might prove acet'ptable) to l Government in whose service he has spent the most active part of his life.</p>
+<p>THE END.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0369.jpg" alt="Page 369 of the scan: a picture, a plate or a page with little text." loading="lazy" width="883" height="1154">
+<figcaption><strong>Scan page 369.</strong> Page 369 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0370.jpg" alt="Page 370 of the scan: a picture, a plate or a page with little text." loading="lazy" width="883" height="1157">
+<figcaption><strong>Scan page 370.</strong> Page 370 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 369–394 of the <a href="https://archive.org/details/KalaSankalita">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p375-1">
+<p>(') A learned Englishman formerly assigned 3840 years of antiquity to that bank from the Epoch when he</p>
+<p>Since that time (in A. D. 1199) he has reduced that number of years to 73], i. e. to the year HOS of wrote. our [Eru&#160;<a class="footnote-backref" href="#fnref:p375-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-1">
+<p>Vide Tnhle III this collection.</p>
+<p>Sami Naden acknowledged to me, that he had learnt how to determine when an Eclipse was possible, from Christian Missionaries .- but that there was nothing about it in his books.&#160;<a class="footnote-backref" href="#fnref:p382-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-1">
+<p>calas Do. 2' or 16 days And for 4 days that remain</p>
+<p>of 22)</p>
+<p>Sum 51 Vide Note at the foot of Table XXV“, part I.</p>
+<p>But then-here we are to take 19', and not 20', for the ‘20th 01' Yyassci ; otherwise we would have to subtract 2’ 18'.&#160;<a class="footnote-backref" href="#fnref:p383-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-1">
+<p>They next put doWn this remainder in two places,</p>
+<p>199217</p>
+<p>ghlultiply the 2d by } of the Periodical</p>
+<p>199947</p>
+<p>revolution of the Moon, or (vide infra)</p>
+<p>1793223</p>
+<p>190230 3'} This product is to be divided by another constant number recalled by,</p>
+<p>Dhu_na__Djn_Dhu_tou-pum</p>
+<p>Pum_-_tou-Dhu—-Djn--nn_-Dhu which gives (1*) The daily motion of the Moon's Nude being 3’ 10" 45" 6" 5‘2"”01'3'10' 45'”,l-i-lti &amp;c, if we snpposo It to be in any point nt'the Ecliptic at the beginning of a {marital of 1600966 days, it “ill be precisely 6 Signs behind it, it the end of the some.&#160;<a class="footnote-backref" href="#fnref:p386-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-iv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX IV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX IV
+</div>
+</div>
+</a>
+<a href="glossary-and-index.html" class="md-footer__link md-footer__link--next" aria-label="Next: GLOSSARY AND INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+GLOSSARY AND INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

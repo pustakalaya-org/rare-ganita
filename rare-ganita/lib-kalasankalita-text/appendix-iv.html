@@ -1,0 +1,818 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-kalasankalita-text/appendix-iv.html">
+<link rel="prev" href="appendix-iii.html">
+<link rel="next" href="fragments.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX IV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-iv_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX IV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Kala Sankalita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kala-sankalita.html" class="md-nav__link">
+<span class="md-ellipsis">
+KALA SANKALITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-memoir.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH MEMOIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX IV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-iv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX IV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-iv_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="fragments.html" class="md-nav__link">
+<span class="md-ellipsis">
+FRAGMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary-and-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY AND INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomical-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASTRONOMICAL TABLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-chronological-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN CHRONOLOGICAL TABLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-iv_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-iv">APPENDIX IV<a class="headerlink" href="#appendix-iv" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-iv_1">APPENDIX IV<a class="headerlink" href="#appendix-iv_1" title="Permanent link">&para;</a></h2>
+<p>_ooßel®lQSOo—</p>
+<p>ON THE HINDU EPI-IERIERID ES.</p>
+<p>(307)</p>
+<p>APPENDIX IV. Giving same account qf the Hindu Ephemerides and of the subsidiary articles qf the .Kalcndars. Tm: Solar and Luni.solarKalend-ars contain each the lame articles, but differently arranged; and as the former is computed by the Solar, or Vakirzm, process; whereas the latter follows the Sydereal rules of the Surrish Siddhanta, there is a difference in the results which may sometimes amount to six hours of time.</p>
+<p>As for the rest, the explanation of the contents of one, is perfectly Iufiicient for understanding those of the other.</p>
+<p>Of the. Ravi Panchangum. The Solar Kalendar, independently of the months and civil days, which (like all others) it</p>
+<p>The Sela: Kalendar. registers, gives also the time when the most remarkable phmnomena occur. " The word Panchangum implies five articles, which are permanently inserted in its margin; hut besides these, there are several others, which, not being Ephemeral, appear of course only when’occasion requires it. - The margin of the Solar Kalendar always opens with an accessary article, independent of its</p>
+<p>Its contents. year, but intimately connected with the moral habits and superstitions of the Hindus. It registers the name of, and the time when, with any Solar day in the year, the Tidhi which is coupled terminates: It also notices in wlnt Pacsha (the demi-lunar corresponding month)</p>
+<p>the time is running: and lastly, when a Tidhi is repeated, or expunged out of the Chandra Panchangum. ; The permanent articles, as we have stated in article 2 of the Key to the Siddhanta Chandra</p>
+<p>Five permanent articles. mana (page 73), are</p>
+<p>The name of the Nacshatra in which the Moon happens to be on any particular day; with</p>
+<p>The</p>
+<p>Nacsbltra</p>
+<p>Moon which the the time of her passing to the next.</p>
+<p>happens to be.</p>
+<p>The Yogii (an Astrological Element) or the space of time during which the sum of the</p>
+<p>The Yoga, Sun and Moon’s motion, amounts to one Nacshatra, or 13' 20’, with the time when that Arc is completed.</p>
+<p>The Curna (another Astrological Element) or space of time during which the Moon’s</p>
+<p>The Cnrna; motion from the Sun amounts to 6", there being two Curnas in I. Tidhi, and the Kalendar register ing the time of its ending.<sup id="fnref:p353-1"><a class="footnote-ref" href="#fn:p353-1">1</a></sup></p>
+<p>(308)</p>
+<p>period of the day, the mean duration of which is about 4 guddias</p>
+<p>(1'l 36‘ European time), pending which all voluntary‘busiuels of importance ought to be suspended ; marking the time of its beginning.</p>
+<p>“'hen the Vurjum occurs at day time, it is called Deni, and when at night Ralree. The lshnrum</p>
+<p>The Isharum or Tclmrum ;'_being an account of the position of the Planets, (including 'I'charum.</p>
+<p>Rahu &#36;2, and Ketn ‘8) on any day in the year; and the time when either of them enters any of the four quarters, or'Paglahs, ,of la Nacshatra; marking thus the time of theirposition at every</p>
+<p>3" 20’ of the Lunar Zodiac.</p>
+<p>N. B.—-Whenever the Planets are mentioned in the following statement, it is always to be Rahu</p>
+<p>'23 and Ketu considered understood that the Moon's ascending and descending Nodes are. considered to he of the number, l'taneu.</p>
+<p>according _to the Hindu notions, which account for the Eclipses, in a physical sense, by supposing these to be ohscuroPlanets.</p>
+<p>The accidental articles arc_partly Astronomical, and partly Astrological,li_ke the-permanent Accidental articles.</p>
+<p>ones; and are as follows and</p>
+<p>Lunar Solar</p>
+<p>The Solar and Lunar Eclipses; the time when the Sun is in the Equinoxes or the Solsticee Eclipses; the Sun in Equinoxes the</p>
+<p>(Masha Ayana, Tula Ayana, meaning the</p>
+<p>Equinox-cs ; Vulra Ayana, Dclchana Ayana, the Seistices, and enter ing .1 new Sign.</p>
+<p>Solstices) ; and also the time of his entering a new Sign.</p>
+<p>The Cranium (an Astrological 4 Element).</p>
+<p>I have been atrsome pains to understand The Cranium, distinctly the nature of this article, aswell as that of the Vethez', which is connected with, and follows it; and I am not without some doubts whether after all, I have construed either</p>
+<p>What follows is therefore, the best that I could make out of the account given to me accurately.</p>
+<p>of both by my instructor.</p>
+<p>_ The literal meaning of Cranium, is overpowered; and that of any Planet, is when it is in conjunction with, or is overpowered by, the Moon ; which consequently implies, that the time of new Moon is the Sun‘s Crantum.</p>
+<p>Mars, Saturn, Peahu &#36;2, and Ketqu, have a bad influence in Crantum, and mark unlucky days.</p>
+<p>The other,Planets hare also their Craniums, but being innoxious, they areth noticed in the</p>
+<p>Panrhangum.</p>
+<p>The Velhei (also an Astrological Element).</p>
+<p>The literal meaning of this word is to The i'rthei.</p>
+<p>The Velhei is determined by the Planet to which it refers, break, to cleave, or to corrupt.</p>
+<p>being in opposition to the Moonin-a particular arrungement of the Lunar Zodiac; which certainly does not imply in all cases a real opposition in the Heavens;</p>
+<p>it is supposed to be the The construction of converse of the Cranium, and to partakeof its good and bad influences and qualities. the Crnntum and Yethct explained.</p>
+<p>The Native Astrologers use a Diagram. to explain these pltwnomena, of which hero follows a.</p>
+<p>repre sentatiotn</p>
+<p>(309)</p>
+<p>Let the 27 regular Nncshatras, together</p>
+<p>|LttI_J</p>
+<p>with the Abhijit (r) or extraordinary and,</p>
+<p>25 T be disposed in a square, each side of which 6” - - D 251 ' ' ‘ ' 6</p>
+<p>Let the Earth contains seven Nacshatrns. cranium stand somewhere in the interior of this</p>
+<p>231</p>
+<p>T 13 square, and conceive the Planets to revolve around it, the Moon being the nearest to the</p>
+<p>21 ‘20 19 18 17 1‘ 15</p>
+<p>Earth. The magical square so constructed, is called Seroaloo Bhudra Chucra. Now the day on which the Sun or Planet is in a Nacslzatra with the Moon on a line with j , 5 , is the Cranium of the Sun or Planet referred to. But, (every thing besides remaining as before) if the same Planet, instead of heingin a", happens to be in 6' in a Nacshatra as for distant from B, ns</p>
+<p>1) is of A, then it is in Velhci. Thus if A represents the Nacshntra Ancim' (the lst), and the Moon be in the third before A, i. e. in Farm: Bhadrapada (the 25th), andif the Planet Mar: appears from the Earth in the latter Nacshatra on the same day, then it is overpowered, or in Cranium. But if at the time that the llfoon is in three Nacshatras behind A, Mars is in three Nacshatras before B, or which is the same thing in ten before A, (which in the present supposition will be Ila-glitz), then 8" is in Velhcz', or corrupted. It needs no great reflection to perceive that such a scheme belongs neither to regular Astronomy, nor Astrology ; but savours more of the art of magic than any thing else: for even Astrology, where it is connected with Astronomy, is symmetrical; and uses regular constructions, even though its ultimate object be fantastical. Here on the contrary, we see the extraordinary Nacshatra Abh'jil, which contains only an Arc of 5' (3° 20' of which it borrows from Ullara A'sltdll’ha the 215t, and 1° 40 from Srévuna- the 22d, so as to leave the Lunar Zodiac to consist, as before of 360°) reckoned in the magical square as an entire and additional one of 13° 23’. And again, ifthe Moon happens to be at the top or bottom of the square, and a Planet be in Vethez', so far from the line which passes through the Moon, the Earth and the Planet, dividing the Heavens into two equal parts, (as an opposition implies) it cleaves it in two segments of 21 and 7 Nncshatras each. In either cases of the Cranium or Val/101', Mars, Saturn, Rnhu &#36;2, and Ketu if, have an evil influence -. and therefore, no marriage ceremony, nor any other of rejoicings ought to he</p>
+<p>But the Srardum, or ceremonies for deceased ancestors, or relatives, may go on as performed. usual.</p>
+<p>The Lotta (also an Astrological Element).</p>
+<p>This word literally means struck, kicked,</p>
+<p>The Lalla. and like the former, has its application to the concerns ofmnnkind'.</p>
+<p>(310)</p>
+<p>There are two sorts of Laltas, viz. the Eastern and the Western; those of like Sun, Mars and Saturn, being accounted East, and of Rahu Q, and Ketu Q? Vest.</p>
+<p>The conception of this fanciful Element is as follows:</p>
+<p>‘l'henerer the Sun is in 1Q Nacshatras (the other Planets have a different scale) counted East.</p>
+<p>ward from that in “hich the Moon happens to he, then it is Lotta or struck.</p>
+<p>Mars, and Saturn’s Manuer of comput iu; the saute.</p>
+<p>Laltas are also East, but they are struck, the former in the 9th, the latter in the 3d Nacshatra.</p>
+<p>from that of which the Moon is in possession.</p>
+<p>On the contrary, Rahu &#36;1, and Ketu ‘8 because</p>
+<p>I Suppose their motion is retrograde) are kicked in the 8th and 9th Nacshatra from the Moon, on</p>
+<p>The other Planets not mentioned in the above list, have also their turn of chastiscment, the Ian.</p>
+<p>but as they bear it patiently, and do not repeat it on mankind, no notice is taken of it in the</p>
+<p>Pauchangum.</p>
+<p>When the Latta is accounted East, the Nacshutras are to be counted from the Moon, according to their order in the Lunar Zodiac; and when West, contrary to it.</p>
+<p>Thus, for example, if we suppose the Moon in the Nacshatra Srcu'li (the lSth) and if the Sun be in Uttara Bhudrapudu</p>
+<p>(the ‘ZGth among the regulars, but the 27th on account of the Ablzl'jil), then it is Latta.</p>
+<p>But if</p>
+<p>Ruhu Q, be at the same time in Pushia (the 7th in the Zodiac, and as the Moon is supposed to be in the 15th, the 8th from the Moon), then itis also Latte.</p>
+<p>This critical circumstance, which can only occur once in a month for each of the above The days on which the. l‘rantum. l'cllm', mentioned Planets, imposes the same restrictions as the Cranium and Vcthoi. and Lana fall. “hen referred to the inn,</p>
+<p>Such are the principal Astronomical and Astrological articles of the Indian Ephemerides; Mars, saturn, Kuhn and Ketu, are inaus which 1 have endeavoured to understand, and explain, in order to shew the cause of those pretences picious ones.</p>
+<p>of religious and moral inhibitions, under the screen of which the Natives of all classes postpone business, or neglect their duties, often to the great inconveniency of the public service, but more particularly of that of private individuals. (1’)</p>
+<p>Besides the articles above particularized, the Panchangum exhibits a variety of notices which refer principally to religious observances. Such are the birth days, accessions, and anniversaries of memorable events and feats of certain gods, goddesses, spirits, patriarchs and other worthies;</p>
+<p>including the anniversaries of the beginning of the Calpa, Mantvantaras, Mahayugs, and of m.</p>
+<p>four lesser Yugs of the Manwuntara in which we live.</p>
+<p>The anniversaries which are more particularly specified, are those of the ten incarnations of lnniversuries gene rally observed.</p>
+<p>Vishnu ; those of the-Gowrz'cs (certain female spirits or gcnii on which the Vrz'lham or solemn fourteen in number ; which are supposed fast is to be kept) and the accession .of the patriarchs,</p>
+<p>(') There is an opinion among a certain set of Brahmins, that in those Lani-solar years where two months</p>
+<p>.re repeated, and one is cxpuugetl, no religious ceremony ought to he performed during the first intrrcalatcd</p>
+<p>Lunar month of the said year.</p>
+<p>This proposition havir; been argued in the year 1822 (Iilltil prescntrd a case in a full Snnln-drim nt' Brahmius and Pundits at Madras, was cutldcmuld as heretical ; and the Brahmin in puis!)</p>
+<p>who supported it was excommunicated to preside successively over the fourteen Mauwantaras (308448000’) which, with the Sand/'rya or twil ight (17280000’) constitute the Calpu (4390000000’). It is the opinion of some divines, that the Calpa formerly consisted only of'nine Manwantaras, each of which Contained, as at present, 71 Mahayugs: but as it does not enter into the plan of this article to enterinto the Cosmogony or Theology of the Hindus, I only mention it with a YiCW to a. few remnrkson the namesofthe fourteen patriarchs or Manus, whose anniversaries are now kept,</p>
+<p>The H Mamie; and whose names I shall give, because they are little known; stating at the same time, the Lumr months, Pacshas, and Tidhis on which they are respectively observed.</p>
+<p>rl‘idhis on which observed.</p>
+<p>Names and number of Manul.</p>
+<p>Lunar months.</p>
+<p>Pacshasf</p>
+<p>Names.</p>
+<p>Numeral.</p>
+<p>Swityambhuva</p>
+<p>Dundesi</p>
+<p>Cartiga</p>
+<p>Sacha.</p>
+<p>Nnvnmi</p>
+<p>Aswinn.</p>
+<p>Snitrét hisha i Uttamn</p>
+<p>Chaitra</p>
+<p>'l‘ritia</p>
+<p>Bluidrnpadl.</p>
+<p>'i'anmsa</p>
+<p>'l'ritia</p>
+<p>Rnyvata</p>
+<p>Yeckadesi</p>
+<p>Pa ushia</p>
+<p>' Icshwacn</p>
+<p>Desami</p>
+<p>A'shz'id’hl</p>
+<p>I Vnywaswnta.</p>
+<p>Scptami</p>
+<p>Magha.</p>
+<p>Brahma. Stivarni</p>
+<p>Parurnami</p>
+<p>Phalguna.</p>
+<p>I Rndra Savnrnl</p>
+<p>Astami</p>
+<p>A'shz'td‘ha.</p>
+<p>Christna.</p>
+<p>Dacsha Sivan-iii</p>
+<p>Astami</p>
+<p>Curtiga</p>
+<p>Agni Saivarni</p>
+<p>Amavasya 'l‘h.</p>
+<p>Srnvnna</p>
+<p>Astami</p>
+<p>Siirya Sinarni</p>
+<p>Bhiulrapada</p>
+<p>Rouchya</p>
+<p>Chaitm l‘nurnami</p>
+<p>Sacha.</p>
+<p>Bhouchya</p>
+<p>Pavurnami</p>
+<p>Jyuishta. Among the names of remarkable that five bear the additional one of</p>
+<p>Remark the patriarchs, their number and mum-s. Stirarm' ,' that the name of the 8th is Brahma, the 9th [Indra (the same as Siva), and that the 12th bears the name of the Sun.</p>
+<p>Whether Dacsha the 10th refers to Vishnu, and Agni the llth to the Moon, I do not pretend to know ; but this seems possible, from the quality, and arrange. merit of the five which bear the cognomen of Szirarm'.</p>
+<p>If so, it would be a strong indication that (since three bear evidently no patriarchal names) the whole have been interpolated. The remaining anniversaries, as has already been stated, are those of the ten incarnations of</p>
+<p>The 10 incarnations of Vishnu. Vishnu U) and of the Gowries, on which the Vril/zam is kept ; but I am not sufiiciently versed</p>
+<p>Fast: of the Gen'ries. in Hindu Mythology, nor have I space enough at command, to give a specific account of their nature, names, and dates of observance. (*) There are ten names under which Vishnu appear!</p>
+<p>‘2, Cuormn.</p>
+<p>in the</p>
+<p>Kalen'lnr, viz, l, Matsynticv-‘I. Varaha.</p>
+<p>4, Narmimln.</p>
+<p>Vamann.</p>
+<p>Paranirnma.</p>
+<p>Rain-ramn,</p>
+<p>Bit-ranm.</p>
+<p>Sri'krishnn.</p>
+<p>\:1 Tortoise, a Wild Hog, l0, Cali or Cnlhi, according as he assumed the aspect of a Fish,</p>
+<p>Iron</p>
+<p>Ofthc Generics, tam and Man, a Dwarf, n. Brnhmin, a Cshctria, 2. Shepherd, and a Horse nith : human face. total the number is considerable,</p>
+<p>(312)</p>
+<p>The Panchongurn also notices the local holy days, and the feasts of the' most considerable Local holy days. Fen-sis of the prin p'igodas, situated about 100 miles around the place for which the Kalendar is computed l'lpnl pagoda: in the</p>
+<p>; beside! neighbourhood.</p>
+<p>other items of a religious, or superstitious nature (for even an idolatrous religion may know these distinctions), which will be easily understood when met with in the Kalcndar, and therefore need not be enumerated.</p>
+<p>There will be found in the margin of the Panchangum certain articles of a civil</p>
+<p>Lastly: Civil articles.</p>
+<p>description, such as the length of the artificial solar days, and nights, indicated at least once in Duration of the artificial days and the course of the month ; the Sun’s entrance into the different Signs of the Tropical Zodiac, and nights.</p>
+<p>those predictions, of abundance (Vridhi'arga), middle state of prosperity (Samarga), and of Prediction of nhun dance and scarcity.</p>
+<p>scarcity (Sooniarga), intended to point out the proper seasons for rural occupations ; just in the same manner as these contingencies were formerly announced in a far fumed Almanac, Rural occupations.</p>
+<p>published at Liege, under the fictitious name of Matlzieu erdrbcrg, which sold for six pence throughout the Continent of Europe, and might hue vied with, and perhaps excelled, the Indian</p>
+<p>Patras, in the absurdity of its articles.</p>
+<p>N O T E.</p>
+<p>All the articles of the Hindu Ephemerideu inserted in the Patras, are given in an abridged form ; and are so contracted, that what fills live pages in the translation, is contained in one of</p>
+<p>In the Peninsula, the Ravi Panchangum, is generally published in the Tamul the original.</p>
+<p>idiom ; and the Chandra Panchangum, in the Teloogoo : on which account they are known by the name of the Tamul, and Teloogoo Kalendun.</p>
+<p>(313) A translation of the first page of the Tamul Solar Kulendar (Ravi Pane/gangum) for the year of the Culiyug 4926 current, answering to A. D. 182%, computed in SJlLll' time and the Latitude and Meridian of with the Elements given in the Aria Siddhanta for Fort St. George.</p>
+<p>Of the [Era Vicramaditya</p>
+<p>From the birth of Salivahana 1746. Years of the Caliyug elapsed 4925.</p>
+<p>Of the</p>
+<p>Tellinga account, anzmn</p>
+<p>Do. Bennrcs account, 1881.</p>
+<p>Vrihaspati Chacra,</p>
+<p>(the lSlh). Manmnt’hn (the 29th). Ofthe Grahaparivrithi or Cycle of 90 years, the 48th.</p>
+<p>Ksmsmn.</p>
+<p>Moxru CUAITRAM (Bengal Vais-icha). European Tirhvitli or</p>
+<p>Tamul date,</p>
+<p>Feriaa.</p>
+<p>Eplzcmeridcs. April.</p>
+<p>date.</p>
+<p>Sunday.</p>
+<p>Triodesi (the name of the concurrent Lunar Tidhi) it’s end 47: 20' (after apparent time of Sun rising)_--) in Nacshatra Purva. Phalguni, passes to the next at S; 33v__</p>
+<p>Yogi Vriddhi (the 11th) ends at- Q; 50v__l)o. Dhruva (12th) ends 53: 5v—Curna</p>
+<p>Coulava (the 3d) ends 10; 50u_Th_v:1gum of Vurjum,- Devi (day time) begins at</p>
+<p>‘20; 41Y~Mesha Vishuvat: (indicating which religious ceremonies that certain depend on the recurrence of the Vernal Equinox are to be performed.-Samarga.</p>
+<p>(mean state of agricultural prosperity__time proper for sowing the fields)_-Ahua</p>
+<p>(or Dinnrda. duration of the artificial day) 30% 4OV-Mercnry enters the Second APRIL.</p>
+<p>l’adah (quarter) of Nacshatra Aswini “big—Jupiter enters the third Padzih of</p>
+<p>Nacslmtra A’rdral IGE—Mars' Crantum in Nacshatm Purva Phalguni (no mnrrilige ceremonies on account of the Crnntum)_'l'he Sun and Rahu (D‘s Q) are Lntta_..</p>
+<p>Soonia (state of unfavourable prospects) no Sra rdum (ceremonies for deceased :inces_ tors)—Mudana. Triodesi (the last day of a. festival begun before). 1824.</p>
+<p>Chaturdasi, ends M42; 529—) in Nacshatra Uttara Phulguni, ends :1th 28v__</p>
+<p>Monday.</p>
+<p>passes on the some Tidhi into Nacshatra llrzsta, ends 57;; ‘BY—Yogit V)at;lllh1</p>
+<p>(lSth) ends 49; 43v-Curna Gnrujah or Yurka (5th) ends 15% (SK-Th} ngum of</p>
+<p>Wurjum, begins 21; 34Y-Venus enters 1st Padah (quarter‘)</p>
+<p>of Nacshatra Uttarw</p>
+<p>Bhadrapada ng—No ceremonies allowed on this day.</p>
+<p>Tuesday.</p>
+<p>Pnrnima Tidhi (day of full Moon), ending at time of'appnrent opposition, which occurs at. 39g IGV— ) in</p>
+<p>Chitra, end 565 26V_Yogd Hershana (Nth)</p>
+<p>Nacshntra.</p>
+<p>ends 445' 5v-_Curna Bhadm (7th) ends I]: 5v_Thyngum of Vurjum, Devi(day time) begins 17;; SOL-Mercury enters 3d Padah of Nncshatra Asviini at (Hg-Mars is Lam-Accession of Rouchya Mann (one of the fourteen presiding spirits of the KALINDAR. European 'l‘heidi or</p>
+<p>Vuz'slichrl, or Ch aitram, continued.</p>
+<p>Ephemsrides‘. Tnmui date, Ferize. April. date. Calpa divided into 14 Manwantaras)—Chaitra Purnima (day of full Moon in Chai. tram) a Tidhi of general Observances and ceremonies. Christna Pacsha (the dark half of the month) Padyami (lat Tidhi of the said Yednesd. Paeshn) ends ‘36; 41'-- I) in Nacshatra Swati, ends</p>
+<p>115; 50v—Yogi‘i Vajra(l5th) ends 393 13v—Curn: Biiaiava (id) ends 75 58v_'|'hyagum of “'urjum, Devi (d. t.) begins 10: 18v__Sun enters 2d Padah of Nacshntra Aswini 16; “ZN-Venus enters 2d Padah of Nncshatra Uttara Bhadrnpadn, 58;-_Saturn enters 3d Padah ot' Nacshatra Critical 31:. Duitia T. ends 355 0'_1&gt; in Nacshatra Visac'ha, ends 56: 2-1u-Yogi1 Siddhi or Thursdn) Asrij (16th) ends 35; QOV~Curna Dhitnia (4th) ends 5: 51v__Th_yagum of Wurjum, Devi (d. t.) begins 9: 58Y—Mercury enters 41h l’adah of Aswini 312;. Tadya T. ends 31g 4l'_)</p>
+<p>Nacshatra Anurédhzl, ends 585 Kin-Yogi Friday. Vyatipzita (17th) ends 32: 24v_Curna Warnaji (6th) ends 4: 51'--Thyn5nm of Wurjum, Devi (d. t.) begins 6; 42'__Garooiavahana, 'l‘ripiicanc feast. rChouti 'l‘.. 3.5: ~1‘2v_) in Nacshatra Jyést'ha, ends (mg—Yogi: Vari'yns (18th) APRIL. Saturday. ends 305 27R~Curna</p>
+<p>5!! 11'_Thyagum of 'Wnrjum, Devi</p>
+<p>Bil-iva (lst) begins 12g 56Y-_Sun enters 3d Padah of Nacshatra Aswini 39:; 52V_Mercury entch lst Pndah of Bharani QGZ-Venus enters 3d Padnh of Nacshatra Uttara Bhadra 41;. Punchami T. ends 1375 50'_-}) in Nucshatra Jyést‘ha ends 1'; i7'—~Y0gl‘1 Parigha. Mutiny. (Will) 29; ISL—Cums]. Couiava (3d) ends 65 4Gv_'l‘h_yagum of Wuljum, Devi (d. t.) begin: 2°25; 43L-Matsyn deva (anniversary of Vishnu’s incarnation as a Fish). Shusti '1‘. ends 41; 10v--) in Nacshatra Muin, ends 5: Mil-Yogi: Siva (iOth) Monday. Q9; 35v_Curna Garujah (51h) ends 9: 30v__Th)-ngnm of Vurjum, Devi (d. L) begins 1; 20Y_a 2d Thyagum, Ratii (night time) begins 0; 47v_Mercury enters 2d Padah of Bharani 192. Septami ends 45: 30v~» in Pursz A'shnd'ha, ends 10?, 531—.Yyflglfl Siddha (921st) i'uesdny. ends 305 92f_Curna Bhadra (7th) ends 135 QO'-_--'l‘!i_vn;um of Vurjum, Ratri</p>
+<p>13 55v--Mercury visible, West ‘26§~»-thus enters 4th Padah of t.) begins Nacshatrn Uttara Bhndrapada Qig~llahu ()’s 3,) Ci'nntnm in Nacshatra Punk 1’sb.id’im._Ra/'zlot SUZ‘IHH, feast 0f the great chariot in 'l‘ripiicane. “'ed n esd. Astami T. end: 50516'-_) in Nacsimtrn Uttaia A’shaid’ha, ends 165 ESL-Yogi</p>
+<p>(22d) ends 318 32v_Curna Bhalnva rid) ends 175 53'_Thyagum of Sndhya. Wurjum, Devi (d. t.) begins 27: 58'_Snn enters 4th Pariah of Nncshatra Asvvini 6: 10‘--Sun also enters the Tropical Zodiaeal Sign Viishn (j at 14g 35v~Mercury enters 3d Padah of Nacshatra Bharani It iflg—Ahus (duration of artificial day) 318</p>
+<p>(315) KALENMR. léEZgJiii‘iHn or</p>
+<p>Vaiséchrl, or Chailram, continued.</p>
+<p>Ephemorirles. Tamul date, Fcrizc. April. (live. Navami 'l'. 55: 17'.» in Nneshntra Srfuana</p>
+<p>3: 16v_.Yns,ii Subha (23d) 335 Thursday 0v-_Curn:t Dhituia (4th) 225 45v_._'l‘hyagum of Wurjum, itatri (night time) 33 20' wSatricat Vethei (no marriage ceremonies). Desami T. 605—» in Nacshatra Dhanish'tzi 295 luv—Yogi) Subra (24th) 348 20" Friday _-CurnaWnrnajee (6th) 27: 47'—Tbyagum of Vurjum7 Ratri (nighttime) 18:; 27v_. Mercuryenters 4th Pariah oi'Nacshatra Bharani 4§_Venus enters lst Padah of Revati 7;__This Tidhi (Desami) is Adigah, being repeated and called Tridina Sprohoo. Dcsami T. 05 16L“ )</p>
+<p>in Nacshatra. Sntabhisha 35g -le~-Y05il Brahman (25th) h‘aturdny 35: 27'_Cnrna Bhuddrava (7th, only one in advance from the last instead of two,on account of the day being repeated) 0: 16'_-Thyagum of Wurj um&gt; Ratri (night time) 22!: 2v_Sun enters lst Padah of Nacshatra Bharnni 32: 4‘2'_Mercury enters lst Padah of Nacshatrn Criticn 57g.</p>
+<p>l’arra. Bhadrapada 415 3'_Yogn Maha chadesi '1‘. 4g 35'_ ) in Nacshatrn Sunday Indra (26th) 36§_Curna Bhaiava (‘24) 4g 35V_N0 Thyagnm of Vurjum_Venus enters second Pudah of Nacshatra. Revati 50ghKetu (VS ‘8) is Latte.</p>
+<p>A general PR1 fast, the men’s foreheads to be painted according to castes. Duodesi '1'. 8: 01-1) in Nacshatra Utter: Bhadrnpada 45s QSL-J'ogh Vaidrithi Monday</p>
+<p>005; 50'_Curna Dhitaia (4th) 85 O'___'l'h_yagum of Vnrjum, Devi (day time) (‘27th) C: 487-Mars cease! to be retrograde and begins to proceed direct 425 _Icrcury enters 2d Padah of Nacshatra. Critica in Vrisha (j 56g~Varnha Jyunti’s birth day. Triodesi T, 105 18L")</p>
+<p>in Nncshatra Revati 4S; 36V~&lt;Yogil Vishcamhhn (lst) 'l'uesday 34; 43V_CurnaWarnajee Gth) i0: 18v_'l‘h_yngum of Wurjum,Devi (day time) 175 lv-_Sun enters 2d Pndnh of Nacshatra Bhnrani 59;: ‘2"-_Mars is Vcthei kno marriage ceremonies; the Srardum or observance for the dead as usual). ChnturdasiT. 11&#36; ‘lOv_)</p>
+<p>in Nacshatra. Aswini 508‘ 32'_Yogii Priti (2d) 32: Vednesd. 35v_&lt;Curna Snynrni or Shakoni (8th) extraordinary 11&#36; 20"__'i‘hyagum of Wu-rjum, Ratri (night time) 95 8'_Venus enters 3d Pndah of Nacshatra Rcrati 33!. Amavnsaya or conjunction day (being the 30th Tidhi of the Lunar month and the Thursday</p>
+<p>15th of the Christna Push)</p>
+<p>11: 10v_» in Nucshntra Bhnrnni 51g [8' last or Yogi) Ayushmat (3d)</p>
+<p>‘29: 28v-_Curna Nayara</p>
+<p>11: 10v_.</p>
+<p>(lOth extraordinary) Thyagum of Vurjum, Devi (day time.) 14!; 50v__1ercury enters 3d Padah of Nac</p>
+<p>On Amurasaya or con. shatra Critica 35-Sun‘s Crantum in Nncshatrn Bharaxi. junction, a general observance of principal rites. Padyami or Prathama Tidhi (lst of the Suchn Pncsha or enlightened half of the Friday Lunar n1onth)9:46v-_) in Nacshatra. Critica.</p>
+<p>50'; 53v_Yogii Silubililg)a (4th)</p>
+<p>(316) KtLi-ZNDAR. iiumpcan Theidi or—</p>
+<p>Vaisécha, or Chailram, continued.</p>
+<p>Ephemeridea. Tamui date, Fcrim. May. date. 25; SOY-Curna. Bhava (lst) 9: 46v-Thyagum of Wurjum, Devi (day time) 9.1; 8v...‘ Saturn sets Vest 37:, his Crantum (no marriage ceremony)-This day is the lat of the Luni.solar month of the Tek‘ingas_-The Moon’s crescent begins to appear this evening at Sun set, and the Mahommedan Civil month Ramzan commences. May Duitya or Vidya. 7g 13'-_) in Nacshntra Rohini 49: 42L-Yogii Séhhana (5th) Siturday 205 32v__Curna Coulava (3d) 7513'-_Thyagum of Wurjum, Devi (daytime) 308 6v_. Sun enters 3d l’aduh of Nacshatra Bharani ‘25; 45'__Mercury enters 4th Padah of Nacshatra Criticu. 215--Venus enters 41h Pariah of Nacshatra llevati 16:-_Trituyuga dina, or anniversary of the day on which the Trita yug begun—Birth day of Balaram Dem-Aeshayu Tritya (the current Tidhi), a lucky day. Trityzt '1‘. 3g 41'._'l‘he next Lunar Tidhi, cniied Chouti, is a Cshaya or expunged ‘unday one (and therefore intervening between Tritya and Punchnmi) ends at 558 3291—) in Nacshntm Mrigasiraa 47;_Yogi‘1 Atiganda (6th) 14551'_Curna Yurka (5th) the some as Garujee 3g 41Y__Second Curnu (on account of expunged Tidhi)</p>
+<p>Vurnaja (6th) 275 *iGY-fl‘hytlgum of Vurjum, Devi (day time) 3; 5v____Ahu§ (duration of “(L ficial day) 31:; 15'_'l'his is marked Avamaha on account of the expunged Tidhi. MAY. Punchami T. 515—- ) in Nncshatra A’rdrz‘t 43g 54v_Yogil Suuma (7th) 35 26v__ Monday Curna Bhava (1st) 26: 37v_.'l‘hyagum of Wurjum, Devi (d, 1,) 6; 52v___Me|-cury enters 1st Pedah of Nacshatra Rohini 4‘25_Jupiter enters 4th Padah of Nacshatrn A’rdrzl {fig—Venus enters lst Padah of Aswini in Mesha 'r 595- Kcm’s (y; 8) Crantum feast-Yem</p>
+<p>(no marriage ceremonies)--Sun’s</p>
+<p>Vethei_Streeperrnadore bramanu's birth day. Shasti T. 48; 23L.) in Nacshatra Punarvnsu 40g 14v_Yogh Dhriti (8th)1§ 3U Tuesday ; -_the next Yogu Shin (9th) 52; 42v—Curua Couiava (3d) 31: 12v_'l'hyogum of Wur ijum, Devi (day time) 12; 4v_2d d0. Ratri (night time)</p>
+<p>‘27; {NSF—Sun enter! 4th l’adah of Nacshntra Bharani 52g 14'.</p>
+<p>42;; 32v_ )</p>
+<p>in Nacshatra Pushia 366 18'_Yogi1 Ganda. (10th) Septami T. Walnut]. 46; SSW—Coma. Garujee (5th) 153 28'_-Shesi;a (complement of) Thylgum 28 54'— favournbie day for marrying. Thursqu Astami T. 36; 28v-) in Nacshatra. Asieshai, 39g “Sh-Yogi Vriddhi (11th) 398 OV~Curna Bhuddra. (7th) 98 3OV-'_Th_vagum of “’uljum, Devi (day time) 6: 10'— Mercury enters 2d Paduh of Nacshatra Rohiui llg__Venuc enters 2d Padnh of Nacs. Aswini 425 Nnvami T. 30; 33v_-) in Nacshatra Maghd, 28: 14'~Yogd Dhruvn (12th) Friday, 31;; 25V--Curl13. Bhaluva (2d) 3,: 29v_'l‘hyzgum of Wurjum, Devi (dly time) 03 15v-2d Do. Ratri knight time) 155 36v-Saturn's Latte.</p>
+<p>(317) KALEN 0 AR. European—Thvidi or'</p>
+<p>Ephcmcrides</p>
+<p>Vnisécha, or Ckuilram, continued. Tn mul date, Ferim. May. date. Dcsami T. 21: 46v__) in Nacshatra Puru Phalguni 21&#36; 25v_YogflVyéghrita ‘aturday. 243 7vv_Curna. Garujee (5th) 245 46v_'l‘hyagum of Wnrjum, Ratri (night time)</p>
+<p>Critica‘i. 185 [wk—Mercury enters 3d '10; 1v_-Sun enters lat Padah of Nacshatra Padah of Nacshatra Rohini 455._N. B. On Desarni Tidhi the Srardum (ceremony for deceased ancestors) to be observed. Yacadesi T. 19?; Btu-p in Nacshatra Phalguni 21; 8'_Yogi‘1 Hershana (14th) &lt;unday. 172 10v-_Curnn Budhrava (7th) 195 34'_'l'hyagum of “'urjurn, Ratri (night time) 105 35V_Venus enters 3d Padah of Nacshutra Aswioi £5g_5aturn enters 4th Padnh of Nacshatra Critica‘a 59g_-Mercury's Crantum-Rahu’a () ’5 &#36;2,) Latta. Duadesi 'l'. 1566'-- ) in Nacshntra Hum 185 34v_-Yog|) Vajra (15th) 105 45'_-. Monday. Cum: Bhalara (Qd) i5; 64-'[‘hyagum of Wurjum, Ratri (night time) 6: 30'_.</p>
+<p>The Ceremonies suspended on 'l‘ryadesi, the</p>
+<p>1st day of this Solar month, (Mesha man or month of Aries) to be performed on this day. Tryadesi T. 11: 20v_-) in Nlcshatra Chitra 16&#36; flit-Yogi} Asrij or Siddhi Tuesday. (16th) 5: (iv-next Yogh Vynipém (17th) 54: 55'-_Curna Dhitala (4th) 11: 20v__ Thyagurn of Vurjum, Devi (day time) 30; 34'-_Sun enters 2d Padah of Nacshatra CriliCai, in the Solar Sign Vrisha 5 468 47'_-Mercury enters 4th Padah of Nacshetre Rohini 27:_Sun and</p>
+<p>Mars’ Latte.</p>
+<p>The ceremoniel suspended on Chaturdesi to be performed on this day. End qf the Solar month Chaitrain, or Vaisa'cha.</p>
+<p>(318) A translation of the first page of the Tellinga Kalendar (Siddhanta Chandra mana) for the Luni-sularyear 4926 “commencing, answering to the lHTth of the /Era of ‘Saliva 'hana ; the expired years of the former being the 499.5%, and of the latter the 1746M; and qfthe z’Era Vicramaclitya the lSlet, all corresponding to the year qf Christ [824. The name qfthe currentyear of the Cycle of 60 (Vrihaspati) being Tnl'illifl, according to Tellinga account; and Maumat’ha, Benares reckoning.</p>
+<p>Computed zcith the Elements qf‘the Surriah Siddhantafor the Meridian and Latitude off/art St. George.</p>
+<p>KALENDAR.</p>
+<p>Solardatc,</p>
+<p>Lunar Month Chaitra, the first of the Luni-solar year.</p>
+<p>Ephemeridcs. European</p>
+<p>Chaitra,</p>
+<p>'l‘amui</p>
+<p>Poongoni</p>
+<p>Luni-so. date,</p>
+<p>Fer-in. March.</p>
+<p>lar date.</p>
+<p>Such; Pncshn, or enlightened half of the month.</p>
+<p>Chaitram.</p>
+<p>End of Tidhi 36; 3'-Moon in Nacshatra Reuati, passes to the next at</p>
+<p>Wednes.</p>
+<p>27; 31'-Yogh Malia Indra ‘26th) ends 145 18Y_Curnn Khimostogana</p>
+<p>Tropical</p>
+<p>Zodiacal</p>
+<p>(llth) ends at 55 43v-No 'l‘hyajum of Wurjum_Sun enters 2d Padah</p>
+<p>Sign Me.</p>
+<p>(quarter) of Nlcshatra Revati, at 46: 34v__Sun’s Crantum_Mars’ Vethet'</p>
+<p>sha'r</p>
+<p>-Annull fast of Samvatsara Gowry Vrilham (bathing and other rites). April</p>
+<p>End of Tidhi 36: 18"_-Moon in Nacshatra Aswini, passes to the next at</p>
+<p>Thursday</p>
+<p>99: SOL—Yogh Vaidhrz'ti (27th) ends 1‘2; 13'_Curna. Bhalan (2d) ends</p>
+<p>6311'_ThyajumofWurjum, 1. Devi (daytime) begins 195 11'. 2. Ratri</p>
+<p>(night time) 235 2v-_Mercury enters 4th Padah of Nacshatra Utlara</p>
+<p>Bhaclrapada, at lSS—Veniu</p>
+<p>Padah of Nacshatra Purva enters lst</p>
+<p>B/mdrapada at 293_~Duration of the artificial day, (Din Arda, Sungscrete;</p>
+<p>Alma, Tellinga) 305 20'.</p>
+<p>End of Tidhi 355 l7Y—D in Nncihalra Bhamni, passes to the HEX! ll</p>
+<p>Friday</p>
+<p>30: l5v_Yogh Vishcannbha (lst) ends at 9: 7V—Curna Dhitala (4th) ends</p>
+<p>5; 48'_-Thyajnm of Wurjum, none—Accession of Uttama Manu (Patri arch)-Vritham or fast of Gowri Suzo baghia.</p>
+<p>End of '1‘. as; out) in Nacshatra (ii-mm 29; 56v._1. Yogh Priti</p>
+<p>Siturday‘</p>
+<p>(2d)48£ 5‘21. 2, Yogi} Ayushmal (3d) 553. 7Y_Curna Vlrnajee £601) 45 11'</p>
+<p>-__-Thyajum of Wurjum, Devi begins 0; 3V_Mercury enters lst Padah of</p>
+<p>Nncshatra. Revati Qg—Saturn’s Cranium.</p>
+<p>End of T. 29; 50".» in Nacs. Rabi/ii, passes ‘28: 25v__Yogh Sau</p>
+<p>Sunday bl'uigya (4th5 ends 54:10'_Curna Bhava (lst) ends 15 271—1'hyajum 0‘</p>
+<p>Wurjurn, Devi begins 8; 5~iv~Do. Itatri 181; 25'_Snn enters SdPadah of Nacshatra. Revati 93 57Y-1lercury enters 2d Padah of Revati 05 0'—-. 319 K A r. suns n.</p>
+<p>Ephemeridu.</p>
+<p>Chailra, continued. Poongoni April. Chaitra. Ferim. Sacha Pacsha. Chaitram. V~~nus enters 2d Padah of Purva. Bhadra {as-Calpa din, anniversary of the beginning of Calpa. End of T. 255 Min.) in Nacshatrs. Mrignsiras (5th) issues at 26: 7'— Monday Yngt‘s Sébhana (5th) ends 475 42v-Curna. Dhitala (4th) ends 25: 46v_. 'l‘hyajum of Wurjum, Ralri begins 15; 32v_Tidhi Shusti, on which there is Srardum, or ceremonies for the dead. End of'l‘idhi ‘20; ilk-D in Nacshatra A’rdrA (6th) issues 23:; 1v_Yogi1 '1'uc=day .Xtiganda (6th) ends 405 43L-Curna Varnajee (6th) ends ‘10; 5il'__'1‘hya jum ot' Wurjum, Rah-i begins</p>
+<p>20&#36; 45"_Mercury enters 3d Pudah of Naeshatra Revati 34g-Venus enters 3d Padah of Nucs. Purva Bhadrapud: at 385—Ketn’s ( ) ’s '23) Cranium—Sun’s VMimi—Tidhi Duitia—Santara Septumi; ceremonies for the dead, (meaning that the ceremonies which ought to have been performed on the 2d Tidhi are postponed until this day.) End of Tidhi 15; 27v_ 1) in Nacshatra Punlrvasu (7th)issues 195 ‘25'-_ Wednesd Yogfr- Sucarman (7th) ends 325 21V_Curna Bhum (lst) ends 15; 27v-_ Thyajum of Wurjum,</p>
+<p>Rntri begins 7; 35'_Qun enters 4th Padah of Xucshatra Revati at 33: 38v__i1uvami TidhiJrardum ceremonies for the dead-Sri Ram‘s birth day.</p>
+<p>Nncshatra Pushia 155 27'—Y0gh Dhritt End of Tidhi 9g 33v_1) Thursday (8th) 255 40v_Curna Coulava (3d) 9;; 33'1-Thyajum of Vurj um, Ratri {night time) begins 14; 42V-_Mercury enters 4th Padah ot' Nacshatra “M'Rti 205. Friday</p>
+<p>88 29"_Oppadi Find of Tidhi</p>
+<p>(expunged)</p>
+<p>Tidhi, ends</p>
+<p>54g 0', its</p>
+<p>Asleshit 11&#36; 18v_Yogn name Yacadcsi._)</p>
+<p>in Nacshatra</p>
+<p>(9th)</p>
+<p>Silla.</p>
+<p>lv~_Curna expunged 183</p>
+<p>Garujuh</p>
+<p>(5th) 35 o29'_-‘2d</p>
+<p>Curna the day) W'urnajee (6th) ‘27:; O'_Thyajum of Vurjum, Ratri (night time) Sink-Mars retrograde, enters 2d Padah of Nacshatra Phnlguni 8;_-_ Cshaya. Venus enters 4th Padah ofNacs'. l‘urva Bhadrapada in the Solar Sign Min X 31.2 _On account of the Oppadi, or Avamuhn Tidhi Yacndesi, the distin guish'mg marks of castes to be generally painted on the forehead. lind of Tidhi 51g 50v_-) in Nacshatra Mngha‘t 7g IOV—Yogu Gandl Saturday (10th) 10; 25‘_Curna Bhava (lst) 21g 40v_'l‘hynjnm of Vurjum,</p>
+<p>Devi (day time) 9.5g wit-Sun enters</p>
+<p>1st Pad-1h of Nncshatra Aswini and the Sign of the fixed Zodiac Mesh: at 57}: 43v_Mercury enters 1st Padah of NM‘Shltl‘l Aswini in the Sign Mesha at fig-Saturn’s Lain—This Tidbi Yacadesi, afast for the followers of Vishnu.</p>
+<p>(520) KALsann.</p>
+<p>Ephemerides.</p>
+<p>Chailra, continued. Chaitram April. Chaitra. Feriae. Sucha Pacsha ends.</p>
+<p>(Christna Pacshe</p>
+<p>(or dark half of the month) begins. Vaisiicha. End of Tidhi 465 24'——) in Nacshatrn</p>
+<p>Phniguni ends 35 iundny l’urvn --Do. in ~Uttarn Phaiguni ends 565 41'_Yog1 Vriddhi (11th) ends 25 57' _Do. .Dhrnra (Nth) ends 538 0L-Curna Couleva (3d) ends 19: 5'_.. 'l‘hyajum of ~Wurjum, Devi dny time) begins 20: IQY-Mereur, enters 2d .Bnds of Nacshatra Aswini 54g-Jupiter enters 3d Padah of Nncs. Alldfl‘i ng-Mnrs’ Crlntum—Sun and Rnhu's (113’: &#36;2,) Crantnm (no marriage ceremony)-Vishuvat Paniaeala (certain ceremonies recurring about the Equinoxes to be performedFSamarga (middle state of agricnitnrai pros. perity)time fonsqwing the fields. End of Tidhi 418431 --J in Nacshatrn Haste ends 57: 2‘21__Yogil _.londay Vyzighittn (13th) 49; 25V_Curna Gnrujee (5th) ends 14: 5v_Thyajum of Wurjum, Devi (daytime) begins 215 2'-Yenus enters 1st Pariah of Nine. sbatra Uttara Bhadrapada 15;. End 0! Tidhi 37E IMF-J) in Nacshatra Chitra ends 555 IGL-Yogn ' Tuesday -l'lershana (14th) ends 435 9.7V-Curna Bhadrn (7th) ends 9; 30v_Thya_ jum of Vurjum, Devi (day time) begins 165 31V_Mercnry enters 3d iPadah of Nacs. Aswini (trig—Man? latte-Accession of Rouchya Mann r (the 13d: of the 1,4 Ruler: of the Calpn)-_Chitra_Purnimn Tidhi, (the Lunar Christna PilCSh’l. day of opposition or full Moon) geneml obsernnces. Wednesd. End of Tidhi 84: 23'-) in Naeshutra Swéti, ends 54; t9v__Yogb Vajrn (15th) ends 385 ‘21Y_Curna Bhalam (2d) ends 55 55V_Thyajum of Vurjum, Devi (day time) begins 8: 58v-Sun enters 2d Padah of Naeshatra Aswini 21: 5iv-_-Venus enters 2d Pndnh of Uttara Blinds-apada. 58s-vSaturn enters 3d_Padah of Nacshatra Critice‘t 348—]3eginning of the Triplicane feast. The. Ghristnn Pncsha (obscure half of the month) begins. Thursday End of Tidhi 32g-‘25v_-»-D in Nacshatra-Visac'ha, ends 54;; 34v_Yog&amp; Siddhi (16th) ends 34g lOY--Curna Dhitala (4th) ends 31; 24v-Thyajum of Wurjum, Devi (day time) begins 85 23v._Mercury enters 4th Padnh of Nacshatra Aswini 345. End of.Tidhi 31; 44v-) in‘Nacshati-n Annridhi, ends 565 0'_Yogq Fiiday Vyntipitta (17th) ends 308 55Y—Curna Vnmajee (6th) ends 2; 5v_. Thyajum of Wurjnm, Devi (day time) begins 4: 48v-Triplicane feast continues—Procession of Guruiatsavam. End of Tidhi 32g 15v_p in Nlcshntrn Jyést‘ha ends 58:; MIL—Yogh Siiturday Vari'yas (18th) ends 28: 39h.Curna Bhnva (1st) ends 2; Ov--Thyajurn KALENDAR.</p>
+<p>l Chaitm, continued.</p>
+<p>Ephemeeidu. Chaitram April. Chaitra. Christna Pacsha. Vaisz'icha. of Wurjum, Devi (day time) 105 38V_Sun enters 3d Padah of‘Nscshstrn. Aswini 46g QQV—Mcrcury enters lst Padnh of Nacshatra Bharani 265__. 'Venns enters 3d Padah of Nacshatra Uttll’l. Bhadrapada 415. End of Tidhi 34&#36;;10v_) in Nacshatra Mula ends 60g_.Yogii Pari. gha (19th) ends 275 30v~Curnn Coulava. (3d) 33 IQY‘Thyajum of Wur</p>
+<p>Devi (day time) begins 20: 0v_2d' Thyajum, jum,</p>
+<p>Ratri (night time) begins 27: 30'1—Matsya deva’s day, (anniversary of Vishnu’s incarnation as a Fish). End of Tidhi 37; 9v__) in Nacshatra Mull. ends 2; Sift-Yogi) Siva. (20th) ends 273 11V-Curns Garujee (5th) 5: 4Q'_Complement of Thy njum (the Moon having left the Nncshatrn Mula on the preceding day at 60 guddias complete) called Shesha, Devi (day time) 25 21'_2d Thyajum, Devi (daytime) begins 31285 35'-Mercur_y enters 2d Padah of Nacshatrat Bharani 193. End of Tidhi 4t: 5'_) in Purva. A'sh'ad’hzl, issues at 75 38v_Y0g|1 Siddha (21st) ends 275 42v_Curna Bhudra (7th) begins 95 7Y-'l‘hynjum of Wurjum, Devi 29;; 28'_Mercury visible in the West at 26§_Venus enters</p>
+<p>Padahof Uttara Bhadrapada at 245__Rahu‘s () ’s 52,) Cranium in 4th Form</p>
+<p>Velhei-Rabtot Savam (feast of</p>
+<p>'shfid'hdgKetu’s the great: chariot) in Triplicane. End of'l'idhi 45546L-) in Nacshatra Uttara A’shid’htl, issues 13; 21v @Yogzi‘i Sédhya (22d) ends at 28g 47v_Curns Bhalara (2d) ends 13; 26v Tropical -_Th_yajum of Wurjum, Devi begins 24: fish-Sun enters 4th Pndah of Zodiacal Nacshatra Aswini at 12; 40v_Sun enters the Tropical Zodiacal Sign Sign Vrishs. (j Vrieha U at 21; 25V_Mercury enters 3d Pulah of Nacsbatra. Bharani at 12g_Akus (Dinarda, or duration of artificial day) 315 0'.</p>
+<p>at 505 55V-_) Tidhi ends in Nacshatrl. Sravana, issues 195 44'... Yogi} Subha(23d) ends 305 12'_ Curna Dhitala (4th) 188 QOVQThyajum of Wurjum, Ratri begins 30: 50Y--Saturn’c Vethei. Tidhi ends 55; 57v_ )_ issues 26: 18V_ in Nacshatra Dhanish’tai, Yoin Sabra-(24th) ends 31: 48'_Curna W'arnajee (6th) ends at 235 26' “Thy-njum of' Wurjum, begins 15&#36; IOV—Mercury enters 4th Paris); of Nacshatra Bhlraai at: It's—Venus enters lst Pariah of Nacshatra Revati at 7%. Tidhi ends at 005— ) in Nlcshatra Satabhirha issues 3‘1; saw-Ange KALss'nsn.</p>
+<p>Chaitra, continued.</p>
+<p>Ephemeridel. iChaitram Ferian. Chaitrl April. Christos. Pacsha. Vaisz'scha. ilrahman(15th) ends at 335 7'__Curna Bhava (Mt) ends‘28515'_Thyajum of Wurjum,</p>
+<p>Ratri begins st 18; 57'_Sun enters lst Padah of Nlcshstrs Adicah Tidhi. Bhnrani, at 39: flit-Mercury enters 1st Padah of Nacshatra Critical. at 57g_-Tridina Sproohoo (the meaning of which is that the Lunar Tidhi Chaturdusi is repeated.) Tidhi ends at 0; Sit") iundny.</p>
+<p>Nacshatra Purva Bhadrapnda, issues fin-Yogi‘s Maha Indra, ends at 33: 48'-_-Curnn Bhaiava (2d) at 38: ends 05 34v_Thyajum of Vurjum, none -_Venus enters 2d Padah of</p>
+<p>SOs—Kent‘s ( D’s if) Luna-a. general fast—the men's Nacs. Revati foreheads to be painted according to their castes. Tidhi ends at 4: 161-) Monday.</p>
+<p>in Nacs‘natra Uttara Bhadrapsds, issues at 42:43V—Yogi1 Vaidhriti (27th) ends at 331; bin-Cums Dhitals (4th) ends at 45 16v__Thyajum of Wurjum, Devi begins at 3; 55'_Mars commences to be retrograde at 42s-Mercury enters ‘Zd Padnh of Nacshstra Critical (in the Solar Sign‘Vrisha b) It 566-Varaha Jyanti’s birth day, celebrated Astronomer). End of Tidhi 7g 5v_)</p>
+<p>in Nacshatra Revsti issues 46: 141__Yo;i ‘ Tuesday. Vishcumbhnflst) ends</p>
+<p>3‘25 56V—Curna Varnsjee (6th) ends 7; 5v__ Thyljum of Wurjum, Devi begins 14: 29'_Mars' Vethoi. End of Tidhi 85 32v_D Wednesd.</p>
+<p>in Nacshstrl. Aswini, issues at 48: 861,-. Yogh Priti (2d) ends at 315 12'--Curna Soylmi, or Shakoni</p>
+<p>(8th ext". ordinary) ends at 85 32v.__Th,-sjum of Wurjum, Ratri begins at 7B 4v__ Sun enters 2d Padsh of Nacshatra Bharani at 65 (JV-Venus enters 3d Padah of Nacshatra Revnti st 385. Amansya Amlvasya, or conjunction, occurs at 85 47'-) in Nacshatra Bharnni Thursdly issues at 49: 41V_Yogu Ayushmat (3d) ends at 28: 27'_Curna Nagava (10th extraordinary) ends at 8: 47v_Thyajum of Wurjum, Devi begins at 13:; 2V-Mercury enters 3d Padah of Xacshatra Critic-i. ct Sig-Sun’s Cr'nnlum. End of the Lunar month Chaitra.</p>
+<p>END OF APPENDIX IV.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0351.jpg" alt="Page 351 of the scan: a picture, a plate or a page with little text." loading="lazy" width="883" height="1158">
+<figcaption><strong>Scan page 351.</strong> Page 351 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0352.jpg" alt="Page 352 of the scan: a picture, a plate or a page with little text." loading="lazy" width="883" height="1156">
+<figcaption><strong>Scan page 352.</strong> Page 352 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 351–368 of the <a href="https://archive.org/details/KalaSankalita">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p353-1">
+<p>The Thyajam or Thyagum of the Wurj um (another Astrological Element), being the unlucky</p>
+<p>The Thyajum of the</p>
+<p>Wur'imn&#160;<a class="footnote-backref" href="#fnref:p353-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-iii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX III">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX III
+</div>
+</div>
+</a>
+<a href="fragments.html" class="md-footer__link md-footer__link--next" aria-label="Next: FRAGMENTS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+FRAGMENTS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
