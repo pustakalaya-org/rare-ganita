@@ -1,0 +1,949 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-journalofasiatic2685asia-text/architecture-details-pagan.html">
+<link rel="prev" href="the-temple-senphyokoo-pagan.html">
+<link rel="next" href="notes-on-the-indian-species-of-lycium.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. ARCHITECTURE DETAILS PAGAN - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-architecture-details-pagan" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. ARCHITECTURE DETAILS PAGAN
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Journal of the Asiatic Society of Bengal (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="journal-of-the-asiatic-society-of-bengal.html" class="md-nav__link">
+<span class="md-ellipsis">
+JOURNAL OF THE ASIATIC SOCIETY OF BENGAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="journal-of-the-asiatic-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+JOURNAL OF THE ASIATIC SOCIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-temple-senphyokoo-pagan.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE TEMPLE SENPHYOKOO PAGAN
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. ARCHITECTURE DETAILS PAGAN
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="architecture-details-pagan.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. ARCHITECTURE DETAILS PAGAN
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-architecture-details-pagan" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ARCHITECTURE DETAILS PAGAN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-the-indian-species-of-lycium.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Notes on the Indian species of Lycium
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-on-the-progress-of-the-magnetic-survey.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Report on the Progress of the Magnetic Survey
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mean-temperature-and-fall-of-rain-in-darjiling.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Mean temperature and fall of rain in Darjiling
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings-of-the-asiatic-society-of-bengal.html" class="md-nav__link">
+<span class="md-ellipsis">
+PROCEEDINGS OF THE ASIATIC SOCIETY OF BENGAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meteorological-observations.html" class="md-nav__link">
+<span class="md-ellipsis">
+Meteorological Observations
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-architecture-details-pagan" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ARCHITECTURE DETAILS PAGAN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-architecture-details-pagan">Chapter 2: ARCHITECTURE DETAILS PAGAN<a class="headerlink" href="#chapter-2-architecture-details-pagan" title="Permanent link">&para;</a></h1>
+<h2 id="21-architecture-details-pagan">2.1 ARCHITECTURE DETAILS PAGAN<a class="headerlink" href="#21-architecture-details-pagan" title="Permanent link">&para;</a></h2>
+<p>&gt;y H MSfa.4</p>
+<p>Axt's fl/lfar, and dado with recessed pannels projecting blocks set alternate (PL IY. Pigs. 11, 13.) The true meaning has fortunately been preserved of these Ananda in some the more shattered buildings.</p>
+<p>well these the pannels are occupied by moulded the tiles relief. Ananda the a variety of somewhat rude groups represent tiles figures and animals with alphabetic characters over them. In other smaller buildings we seen them glazed and have artistically embossed, representing a variety of ornamental figures, some-</p>
+<p>Greek</p>
+<p>6), prancing horses, times the honeysuckle (Pig.</p>
+<p>pelicans, &amp;c. In the Sudha Muui these impannelled like those were, tiles of the battlements, coloured iu enamel. Most bases and of the shafts well capitals pilasters, arches, flamboyant spires of the door and window canothe cusped pies, &amp;c., and often too the cornice and basement mouldings, appear have been sculptured the stucco)</p>
+<p>with great originally</p>
+<p>And and often other richness this foliage effect.* effect, ornamentation, is produced by very slight indications and incisions have been made</p>
+<p>These plastered with the surface.</p>
+<p>incisions such instinctive art, and suggestive viewed that, skill, little distance, the most elaborate modelling could scarcely have produced the desired effect more completely.</p>
+<p>ruthless hand All disappears the this before of the restorer, and rude replaced plastered scratched without surface</p>
+<p>The rough old work, as it is sometimes, art result. taste, bold rough of an accomplished</p>
+<p>The work the sketch artist.</p>
+<p>repairer, compared with a school-boy’s chalkings on the like it, is the wall. I may now venture to point out a few analogies bearing on the origin of this remarkable architecture. My attention has ancient Hindu previously been turned not architecture, and</p>
+<p>Presidency there are over great part of this scarcely any remains to become affording opportunity acquainted<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">1</a></sup></p>
+<p>But with the result of the search that have been able to since my make in the Library of the Asiatic Society, return from Burma, will perhaps establish the fact that nearly the whole of the details are of Indian origin.</p>
+<p>Pagan</p>
+<p>I have noticed the resemblance the spire of these to the common Hindu shiwala.</p>
+<p>But temples absolute idenity its a more ancient of Hindu with form temple seen by will of the Ananda comparison of the</p>
+<p>(PI. I.) with the ancient spire Indian “ Vimana” as given by Mr. Pergusson.</p>
+<p>The most and</p>
+<p>Pagan the universal characteristic feature of flamboyant architecture perhaps the pediment, canopy,</p>
+<p>Compare spires over the doors and windows.</p>
+<p>Pigs. 8 and</p>
+<p>10 of</p>
+<p>Bam from</p>
+<p>Essay copied</p>
+<p>Baz’s the</p>
+<p>Architecture the window of Dhamayangyi at Pagan southern with</p>
+<p>India, shewn</p>
+<p>PI. IV.</p>
+<p>and</p>
+<p>Pig.</p>
+<p>impossible,</p>
+<p>I think, to will doubt that this feature was derived from India. The doorway resemblance closer the of the great still temple of Dambul</p>
+<p>Tennent’s</p>
+<p>Ceylon, as given</p>
+<p>Sir book on Christianity in that island.</p>
+<p>I have not been able find any good views of the Ceylonese remains, otherwise I doubt not of the Burmese architecture would be traced closest type that the in these. Compare again the horned and grinning heads which occur so constantly at Pagan in the ornamentation of pilasters, as in Pigs. 8, 9 and 14, of PI. IV. with heads of a similar character over the doorways in Bam Baz’s examples just referred to.</p>
+<p>If there is any doubt as to disappear when we the identical it must of these origin find Pagan a head</p>
+<p>IV. Fig.</p>
+<p>7.) occupying exactly the same such the</p>
+<p>Indian doorway, and surrounded by the same position as in both cases.</p>
+<p>This Gorgon-head, as Baffles calls flame-like spires the same</p>
+<p>Javanese it, in nearly all the ancient temples, occupies position over the doorways.</p>
+<p>It is there usually on an exaggerated</p>
+<p>; but it assumes its most monstrous form in the “Tiger-cave” scale of Cuttack, where a colossal tusked and head grinning envelopes the whole entrance.</p>
+<p>(See Journ. As.</p>
+<p>This</p>
+<p>Soc. of Bengal, 1847.)</p>
+<p>arch and Gorgon-head, the cusped well indications of the by the late Major Kittoe, flamboyant are seen points, plate, of a niche at Badeswur containing an image of Parbati. vol. VIII. p. 384.)</p>
+<p>and Take the monstrous trunked toothed again creatures, the Dhamayangyi over the disgorging scroll-work, pilasters window just referred to, and set them</p>
+<p>Indian monsters the as shewn and almost</p>
+<p>Pigs.</p>
+<p>the similar position,</p>
+<p>Who can doubt that the one is derived directly Plate of Analogies. from the other ? Look ornament of beads and the festoon pendant tassels the mouths of monstrous grinning heads, seen the from Gaudapalen (PL</p>
+<p>9,) and in the Sembyo-ku.</p>
+<p>is one</p>
+<p>Pig.</p>
+<p>details which first sight were strongly suggestive of those</p>
+<p>But European origin.</p>
+<p>with absolutely identical the adornpillar in a temple on the Madras coast given by Col. ments of a ornament Mackenzie</p>
+<p>Similar seen the his collections.</p>
+<p>late number of the Asiatic Society’s Assam remains described in Journal, on a in Rajpootana given by Pergusson pillar at Barolli</p>
+<p>Rajasthan; and on at Jajeepoor from Todd’s a pillar</p>
+<p>Cuttack, by Major Kittoe the Journ. As.</p>
+<p>Ben.</p>
+<p>VII.</p>
+<p>Soc.</p>
+<p>Vol. figured two sculptured pillars found the sands of p. 54;</p>
+<p>as well as in now the Ganges</p>
+<p>Pubna, which near stand the door of the</p>
+<p>Society’s Museum</p>
+<p>Calcutta.</p>
+<p>modified rendering Asiatic</p>
+<p>Oldham some found same, the of the tells which</p>
+<p>Benares</p>
+<p>College are have been fragments said</p>
+<p>Buddhist Pagoda of Sarnath near that brought from the ancient sculptured which city, and very stone lately lighted the Nurbudda</p>
+<p>Remark on among those the forests valley.</p>
+<p>so many acroteria which terminate peaks of the curious little the Pagan temples:</p>
+<p>mouldings projecting see all flat and 17.)</p>
+<p>a feature found</p>
+<p>Pigs.</p>
+<p>Fergusson one given over</p>
+<p>India.</p>
+<p>the all of a ManlApa, in his generalized drawing characteristics vestiancient Hindu of an temple appears bule</p>
+<p>Lieut.</p>
+<p>Maisey’s drawings seen represented</p>
+<p>Kalinjar pillars</p>
+<p>Col.</p>
+<p>; and the closest Mackenzie resemblance, not only in this feature the manner but its application, will seen glance</p>
+<p>Bhubaneswar comparing the gate</p>
+<p>Orissa given very common</p>
+<p>Fergusson, with form that doorway of which an elevation is shewn in PL Pagan,</p>
+<p>The</p>
+<p>Fig. same</p>
+<p>Assam column seen the feature figured</p>
+<p>Capt. Dalton, and is found on a large scale the temples of Java (see Baffles, vol. II.)</p>
+<p>The remaining figures in the plate of analogies have been brought together the sake resemblances of character.</p>
+<p>for defined less however, has been made out, Enough,</p>
+<p>I think, to shew that all, or of work at Pagan must have nearly all the had an details</p>
+<p>Indian</p>
+<p>But this is far from removing the perplexity connected with origin.</p>
+<p>Grant that all details were borrowed the origin of these buildings.</p>
+<p>But where shall we from India.</p>
+<p>any model</p>
+<p>India of the find composition? where anything approaching classical beauty of the the Sem-byo-ku, stupendous the architectural majesty of the Thapinyu and the Anauda ? #</p>
+<p>The Burman, rejecting indeed, the pride philosophy, his the of an Eternal Divinity, but recognizing the eternal sancidea tities of nature and and conscience, has reared nobler faues far true God more worthy become temples the the than the Hindu with his deities so numerous and impure. I have said above, that nearly all the details at Pagan must have</p>
+<p>But had an Indian does not apply origin.</p>
+<p>this to construction. The arches and vaults, which are such marked features in the Pagan are quite unknown to ancient Hindu temples, architecture.</p>
+<p>as my own knowledge and researches go ,” says Mr. Fergusson, far “lam certain that I have never been able detect any trace any</p>
+<p>( Ancient Arcliit. of arch ancient</p>
+<p>(Indian) building.” Hindoostan, p. 12.) Having no more to say on the general subject of this architecture, a few of remarkable temples not yet I have still to offer notices described in this lleport.<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">2</a></sup> About three quarters of a mile south-east of the ancient city the great temple of Dhamayangyi. This temple which dates from the reign of Kala-Kya Men</p>
+<p>(“ The king dethroned by about A. D. 1152, in its general foreigners”)* arrangement resembles the Ananda more closely than any other, and covers about the same area, though bulk of the the greater of the main vestibules, and greater of the height walls building, must have rendered it, when perfect, even more imposing.</p>
+<p>Views of Dhamayangyi of some of the given architectural details are</p>
+<p>The upper part of the temple is all in</p>
+<p>PI. IV. Pigs. 7 and and and crowning sad the have decay, six terraces spire well nigh become a shapeless pyramid of brick rubbish. The lower story, however, is in good general preservation</p>
+<p>; and, as it is nearly stript of its plaster, it affords a good opportunity of examining the admirable workmanship of these of which have already spoken.</p>
+<p>buildings, Where the plaster-work remains, it shews a boldness and richness superior to anything in the more</p>
+<p>Por the perfect temples.</p>
+<p>usual horn-like wing of the door pediments here generally substituted a monstrous animal disgorging upcurving scrolls from gaping his jaws (see PL IV. Fig.</p>
+<p>Here too are seen perfection those their quasi-Roman mouldings perplexing with pilasters</p>
+<p>(Figs.</p>
+<p>; and here, to my delight, I discovered and 7)</p>
+<p>brickperfect flat of these in each wing of a window.+</p>
+<p>There were two arch over the temple, and one of them particular was perfect conin joints and radiation, as any London builder could turn struction,</p>
+<p>Col. Forbes (Eleven years</p>
+<p>Crawfurd’s</p>
+<p>Ceylon)</p>
+<p>quotes the allusion this dethroned founder of the temple, as remarkably confirmatory Narrative of a passage in Tumour’s Epitome of the Singhalese chronology. This passage states that “ the king of Cambodia and Arramana” having inflicted many outrages and insults on Singhalese subjects and ambassadors, the king Praa-krama-bahoo, who came to the throne A. D.</p>
+<p>sailed with</p>
+<p>1153, great in Arramana, vanquished the enemy, and obtained full satismament, landed faction.</p>
+<p>that Arramana “ comprises Turnour probably the provinces between says referred to Mramma , the true form I</p>
+<p>It may Arraean and</p>
+<p>Siam.”</p>
+<p>perhaps believe of Burma. t See this arch in PI. IV. Fig. 3.</p>
+<p>No suggestion of European</p>
+<p>Indian aid would out.</p>
+<p>help here.</p>
+<p>I doubt flat brick-arch was the</p>
+<p>12th century the least known in Europe,* and I know that in the</p>
+<p>19th one of the most things to get done decently in India.</p>
+<p>In one of the difficult other buildings, Mr. Oldham told me he saw not that only flat however, correctly radiated,) but arch, also a segmeutal dis-</p>
+<p>(not, charging arch over it. The interior of Dhamayangyi contains but one accessible corri-</p>
+<p>All the openings leading further inward have been dor.</p>
+<p>built for some unknown reason.</p>
+<p>I did not succeed in finding the stairs</p>
+<p>Major Phayre was more leading to the fortunate roof.</p>
+<p>his opinion never was that temple in the this finished plastered upper part.</p>
+<p>I think there are good reasons ou the but other side, the question is perhaps not worth arguing. The arch of the western main entrance, and probably the others, have the edges of the iutrados entirely composed of roughly dressed as headers and arranged stone voussoirs, regularly stretchers.</p>
+<p>of the building and in the minor arches, stones In the corner are noticed by</p>
+<p>This has been introduced occasionally binders. J Mr. Cravvfurd, as well as the inscribed stones which are found the northern and western</p>
+<p>‘In the latter, opposite the vestibules. entrance, is a remarkable group of sitting figures. The Dhamayangyi is encompassed by a high brick-wall of some is built with as much care and skill, 250 yards</p>
+<p>This square.</p>
+<p>wall and with edifice which almost elaborate mouldings, the</p>
+<p>More beautiful encloses, and consequently it remains very perfect.</p>
+<p>The anywhere. brick-work could scarcely seen gates the centre of each side are, however, dilapidated.</p>
+<p>or more eastward of the Dhamayangyi Half a mile is another</p>
+<p>Sudak remarkable temple</p>
+<p>Muni.</p>
+<p>called the construction</p>
+<p>Tlie only flat s/one-arches that I recollect to have seen in mediaeval buildings in the of Eoslin</p>
+<p>Chapel, in the chimney-piece of the great hall are side-aisles in Glammis castle, and in the magnificent Saracen gateway of Cairo called Babel-Fitoor. f See PL IV. Fig. J Do. Fig. 2. § Given well in Capt. Tripe’s Photograph (No.</p>
+<p>is smaller, and lias never been repaired resembles the Thapinyu, bub is much</p>
+<p>The brick-work of the upper part dilapiin later times.</p>
+<p>But that this as much so nearly as that of Dhamayangyi. dated,</p>
+<p>The plaster on the temple was finished there can doubt.</p>
+<p>leading to the upper-terraces, at the height of walls of a staircase a man’s shoulder, was rubbed and polished, as if by the passage multitudes during ages of occupancy. Major Phayre did not visit this temple, and</p>
+<p>I have not learned</p>
+<p>No one of the remaining structures to what date it is attributed.</p>
+<p>buildings must have been gives so vivid an idea of what these</p>
+<p>The plaster-work of the the brilliancy their original condition. pilasters and mouldings which remains florid and of a highly battlemented crown character of the parapet artistic</p>
+<p>; the set with large tiles embossed and the dado enamelled colours the basement the form diamonds, with smaller tiles settes, and other ornamental patterns</p>
+<p>; and in the flamboyant rays and spires of the pediments even up highest remaining terthe were composed of pointed glazed white tiles, which races the tips must once have given an extraordinary lustre and sparkling effect the a good of which is perceptible even in the elevation, deal present decay. The ground-plan vaults and the single corridor, walls which have been originally covered with 'tasteful diaper painting</p>
+<p>This remains visible on the soffit of the arching, in bright colours. but the have been white-washed over, and repainted iu an walls inferior style with life-size saiuts and Buddhas, and with smaller series of the Jats or pre-existences of Gautama. The plan upper rather more complicated than of the story</p>
+<p>There principal image chamber, with usual.</p>
+<p>well-lighted corridor running all round it, but this inner chamber has not been placed, as in the Thapinyu, centrically under the spire. Au enclosure wall surrounds the temple, equally remarkable with of Dhamayangyi the that beautiful the brickwork.</p>
+<p>for fiuish To the north of this there is a second surrounded on court, three sides by a curious range of vaulted and now dilapidated cells. could not ascertain the object of these, whether the residence for of the the accommodation religious of worshippers ordei’, for of Gautama. from a distance, or merely for the of images deposit</p>
+<p>At one side there was of the latter remained.</p>
+<p>traces least a small house-like building, apparently once two-storied, which may have been the of the Poongyee, or Prior, if this was inresidence deed a conventual establishment, as it most probably</p>
+<p>There was. was small tank surrounded by</p>
+<p>The whole of also brick steps. this court appeared to be of later date than the temple enclosure, and of inferior workmanship. The Shwe Ku or</p>
+<p>‘ Golden Cave,’</p>
+<p>which an of which inscription, Mr. Crawfurd has given translation by</p>
+<p>Judson, assigns to about the year 1552, is a very elegant and elaborately white building of no size, and stands on an elevated terrace, within the great city walls and near the Thapinyu.</p>
+<p>of the same general plan</p>
+<p>It is but with much and church-like appearance</p>
+<p>Gaudapalen, the</p>
+<p>The projecting vestibule faces concentrated ornament.</p>
+<p>the north, which all the other temples, which are not unusual.</p>
+<p>nearly symmetrical on entrance absolutely the four the sides, principal</p>
+<p>The to the unusually light and interior spacious east. proportion to the area of the building.</p>
+<p>It is a square vaulted chamber, in the centre of which rises a square mass of masonry supportso many and of which the the ing four sides are spire,</p>
+<p>; two of them, Gautamas.</p>
+<p>very</p>
+<p>It contains several inscriptions</p>
+<p>Burmese characters, being built into the clear and elegant square wall, and, as noticed by Crawfurd, covered with a very hard black marble, though pefectly resemble black a knife varnish forcibly applied to the edge will shew the sandstone beneath. There are several other minor temples of interest near</p>
+<p>Thapinyu.</p>
+<p>south, and outside the ramparts, stands a group of the little temples the which</p>
+<p>Sem-byo-kii, beautiful called details</p>
+<p>The most have several times conspicuous of the referred.</p>
+<p>ruins a very curious dome of Thapinyu is marked the westward of the Ceylon Dagoba form, but both dome and and spire spire being polygons twelve</p>
+<p>This from sides.</p>
+<p>building, several</p>
+<p>The peculiarities of aspect, is suggestive of great antiquity.</p>
+<p>intervault, which is of considerable height, springs from the ground nal on every side.</p>
+<p>In one part of the entrance which, length its thick mass of brickwork, exhibits various heights and construethe used, now tions, a painted timber lintel lias been utter decay. Another of the entrance part vault triangular arch (see PI.</p>
+<p>about or 10 which</p>
+<p>Fig.</p>
+<p>feet span, the outer arch the doorway being of the usual pointed form.</p>
+<p>This temple defines is called Putho-Budoh-nya. Between this and</p>
+<p>Thapinyu, an almost shapeless ruin, instead now of au arched doorway, has a massive stone broken.</p>
+<p>lintel, containing Hindu</p>
+<p>The This is noticed by Crawfurd as sculptures.</p>
+<p>; two inside and sculptures remain framed pannels on several</p>
+<p>The figures have arms, and the exterior.</p>
+<p>nearly four have all very Hindu them one action strongly character also its usual Hindu of the Monkey-god Hanuman, resembles the images</p>
+<p>Major</p>
+<p>Phayre but the head temple defaced.</p>
+<p>visited this the Woondouk, company with and has furnished a very interesting note on the subject, which is given below of the Buddhism of Burma<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">3</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">4</a></sup></p>
+<p>Some distance of Sembyo-Ku south of a</p>
+<p>Thein-ma-tiet, size the common run of the Pagan temples, larger than considerably are also two empty places for upright images right and</p>
+<p>; and left of the throne above these are deep niches for smaller images, one of which is still occupied. An image of either kind, standing and displaced from the has been sitting, original position, and these now lie on the ground</p>
+<p>They are of the temple.</p>
+<p>One of the standing figures has disappeared altogether. stone. That which has come from the smaller niche above seated figure with the the Buddha legs crossed, somewhat</p>
+<p>The figure has four arms, long attitude.</p>
+<p>or crown upon the head.</p>
+<p>The two left arms hold pendent ears, and a high cap the upper right hand has a a conch shell, and a mallet (?)</p>
+<p>discus tselc* the other hand is broken.</p>
+<p>The figure supported by a ga-loon* or bird with a man’s head.</p>
+<p>This is evidently an image of Vishnu. The and was pronounced by the standing about four high, figure feet Woondouk who accompanied to represent the same person as the sitting in the two right also has four arms however, figure.</p>
+<p>This, error.</p>
+<p>(supposed by the Burmese to be a sword and hands are placed trident,</p>
+<p>The image is much disthe left hands are a club and a mallet. lotus hud.)</p>
+<p>visible, and beneath the its Indian anklets are is an animal figured, but feet half broken away, but which probably represents a</p>
+<p>The image no doubt bull. is that of Siva. The figure up in the niche was too much concealed by the gloom to be minute-</p>
+<p>It was apparently riding on a bird. ly observed. The Woondouk considered and the standing the figures above seated of Pa-ra-mee-thwa,t a Nat worshipped by Brahmans, and scribed as being images as some standing figures of plaster around the central throne, that they, as well had been introduced subordinate guardian</p>
+<p>Nats, honour</p>
+<p>Buddha’s</p>
+<p>This image was no doubt image, which once occupied the central place. plaster and has decayed by time.</p>
+<p>of Hindu</p>
+<p>Buddhist This view of the deities being introduced into fact in Burma. temple is quite consistent with practice of the present day the the Shwe tsee-goon Pagoda in Pagan, which attracts more worshippers than any of Nats to which the people make the enclosure there are figures other, of Buddha’s images, though such is contrary to offerings, in the very presence the tenets of strict Buddhism.^ supposed by Crawfurd, the principal objects That these stone figures were, small temple where they see no reason for conare found, of worship in the<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">5</a></sup></p>
+<p>still to be classed as small among giants such though as Thapinyu is very much on the model of the latter, and and</p>
+<p>Graudapalen. is surrounded by a brick enclosure-wall containing remains of other</p>
+<p>On the wall, of paintings buildings.</p>
+<p>of large figures.</p>
+<p>full the Gautama was were some against which sixteen placed, personages which depicted, looked excessively like stiff old figures of the apostles on painted glass.</p>
+<p>In this, or another temple near the whole corridor was diapered with minute paintings of Gautama about an inch and a half square. Not far having from the outside brickwork partly fallen this, it became manifest that it was from small conical pagoda, solid brick-and-mortar palimpsest.</p>
+<p>had been actually built real another, and that other of highly finished construction, adornover with moulded tiles, &amp;c.*</p>
+<p>This formed beautiful building</p>
+<p>I rather think with the Woondouk they were simply guarsidering probable.</p>
+<p>to whose memory dian Nats around the</p>
+<p>Buddha, temple has been erected.</p>
+<p>the The Woondouk added, however, that images may have been these put into the</p>
+<p>Brahminical worshippers, which, as from indications elsewhere, temple to attract employed Indian workmen been the Pagan temples and have apparently is not improbable. sculptures, be a common Buddhist<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">6</a></sup><sup id="fnref:p71-2"><a class="footnote-ref" href="#fn:p71-2">7</a></sup></p>
+<p>with another pagoda sort of similar appearance, in front pair of a small temple of the church character, and the possible object incrustation was make of the it symmetrize with s;ze its neighbour. In passing eastward from the pagoda just mentioned we arrived</p>
+<p>San-dau, a large and lofty pagoda of the Rangoon and at the</p>
+<p>Shive Prome type, on a high pyramidal base, and once apparently gilt. Near it, our attention was attracted by a long gabled house, lighted by a few small windows with flat arches in brick of a peculiar conat a small arched doorway, we found</p>
+<p>Looking the struction.</p>
+<p>of Gautama house</p>
+<p>Brobdignagian recumbent contain figure</p>
+<p>But a on his</p>
+<p>It was built apparently brick plastered.</p>
+<p>side. finger of the hand from been knocked which the had plaster off, if some was be of sandstone gilt, least of the seen part colossus had belonged to a former image of more splendid material.* The were open, and the which was eyes the best part face,</p>
+<p>The wore the usual of the long the placid smile.</p>
+<p>vault figure, chamber lay was which rudely enough, with painted, over-</p>
+<p>The recumbent shadowing dimensions of the giant palm-trees. were as follows</p>
+<p>Top of bead to fork, feet inches.</p>
+<p>Fork to feet,</p>
+<p>Nose,</p>
+<p>Width of chin,</p>
+<p>Length of ear, most of the Topes examined in Afghanistan and the Punjab show signs of these increments, and successive deposits, one above the other.” (Hand-hook successive of Architecture, 1. 9.)</p>
+<p>in some The same peculiarity is found of the Nubian pyramids, and in the Etrurian tombs.</p>
+<p>(Id. p. 291.)<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">8</a></sup></p>
+<p>Breadth of shoulders,</p>
+<p>Length of arm,</p>
+<p>Feet (Length,)</p>
+<p>Toes (ditto.)</p>
+<p>Hand,</p>
+<p>Face, huge image our mentioning our return the this after</p>
+<p>They missed their way but a party steamers, started visit but much lighted on similar character greater another, size This last, I think, was stated 90 feet long. On the east side of the Shwe San-dau was small cromlech, unmistakable used depository character table offerings.</p>
+<p>the Burmese It is the only thing of the kind</p>
+<p>I have heard countries, and is perhaps an accidental construction, and no relic of</p>
+<p>The whole ground about primeval customs.</p>
+<p>of the the base Shwe San-dau on that side was paved with large masses of sandstone and this may about long and ten inches thick, both have feet six afforded the material and suggested the erection. So much of Pagan and its remains we saw, but vast area by any of the party, and doubtless much ruins remained unvisited</p>
+<p>The time which we of interest has still to be examined.</p>
+<p>spent altogether was three days and a half in going up, and nearly Pag&amp;u in coming down, two days but one whole was nearly day public and private devoted letter-writing, and necessarily other whole day was abstracted by an attack of fever, I should have come away with much material the of these less for illustration remains, had it not been for the kind assistance deeply interesting of Mr. Oldham, and Lieut. Heathcote. I may conclude by introducing, not inappropriately, a note with</p>
+<p>Major Phayre has favoured me on the Burmese habit of scribwhich bling on the w'alls of temples, instances of which abound at Pagan.*<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">9</a></sup> Notes on the Indian species of Lycium.—By T. Anderson, Esq.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0059.jpg" alt="Page 59 of the scan: a picture, a plate or a page with little text." loading="lazy" width="899" height="777">
+<figcaption><strong>Scan page 59.</strong> Page 59 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0060.jpg" alt="Page 60 of the scan: a picture, a plate or a page with little text." loading="lazy" width="486" height="832">
+<figcaption><strong>Scan page 60.</strong> Page 60 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 59–73 of the <a href="https://archive.org/details/journalofasiatic2685asia">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p61-1">
+<p>See examples of this</p>
+<p>stucco-work</p>
+<p>in PI. [Skt.] Figs. 14, 15 and</p>
+<p>16, for</p>
+<p>wiiich I am indebted</p>
+<p>to the</p>
+<p>kind</p>
+<p>help of Mr. Oldham.</p>
+<p>illness on</p>
+<p>Capt. Tripe’s</p>
+<p>our second short visit to Pagan unfortunately prevented the photographic illustration of these and other details.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>Perhaps the nearest analogy in general form is to be founded in the rock-cut Baths (as they are called) of Mahabalipuram near Sadras. There is also something, suggestive of the Pagan</p>
+<p>in the general</p>
+<p>arrange-</p>
+<p>style</p>
+<p>great Javanese temples described by Baffles, (including the pecument* of the</p>
+<p>in some of the</p>
+<p>details which</p>
+<p>I have liarity of the</p>
+<p>cruciform</p>
+<p>plan,) as well already noticed.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>Considering</p>
+<p>very</p>
+<p>proximate</p>
+<p>derivation</p>
+<p>the</p>
+<p>Ceylon, may from the Buddhism</p>
+<p>some</p>
+<p>not</p>
+<p>throw</p>
+<p>the</p>
+<p>following</p>
+<p>passage&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>The Malabar king3 who at an early period had acquired light on the subject.</p>
+<p>sovereignty of Ceylon, on</p>
+<p>of the native dynasty introduced the</p>
+<p>the the</p>
+<p>failure worship of Vishnu and Shiva into the same temples with that</p>
+<p>of Buddha.</p>
+<p>The innovation has been perpetuated, and to</p>
+<p>day</p>
+<p>the</p>
+<p>present</p>
+<p>the</p>
+<p>statues of these conflicting divinities are to be found within</p>
+<p>the same</p>
+<p>buildings</p>
+<p>; the</p>
+<p>Diwalas of Hindooism</p>
+<p>are erected within the same enclosures as the Wihares of the Bud-</p>
+<p>; and the Kappoorales</p>
+<p>of the one</p>
+<p>religion</p>
+<p>the</p>
+<p>ahnost dhists</p>
+<p>officiate</p>
+<p>altars beneath the same</p>
+<p>the priests and neophytes</p>
+<p>roof with</p>
+<p>of the</p>
+<p>(Sir</p>
+<p>other.”</p>
+<p>The same singular fact is Emerson</p>
+<p>Tennent's</p>
+<p>Christianity</p>
+<p>Ceylon,</p>
+<p>222.) mentioned by Mr. Hardy.</p>
+<p>(Eastern Monac/j-ism, p. 201.)</p>
+<p>close to the Thap-pyi-nyo</p>
+<p>is a small ruined pagoda,</p>
+<p>standing</p>
+<p>temple, This of the usual form of Buddhist hollow Pagodas.</p>
+<p>has</p>
+<p>a stone-frame</p>
+<p>to the</p>
+<p>been broken, from the</p>
+<p>which</p>
+<p>This</p>
+<p>has doorway,</p>
+<p>is unusual.</p>
+<p>imperfect</p>
+<p>con-</p>
+<p>the doorway</p>
+<p>of the arched brickwork above.</p>
+<p>side of</p>
+<p>either</p>
+<p>are struction</p>
+<p>These are</p>
+<p>all vacant but four niches in the outer</p>
+<p>wall</p>
+<p>of the building.</p>
+<p>one, in which</p>
+<p>is an erect stone-figure about eighteen inches high.</p>
+<p>It holds a lotus bud in each hand and has a pointed crown or cap on its head.</p>
+<p>There are other niches, on</p>
+<p>side and back</p>
+<p>walls of the</p>
+<p>the</p>
+<p>building,</p>
+<p>containing</p>
+<p>similar</p>
+<p>stone</p>
+<p>character, and one with a monkey-face</p>
+<p>These appear to be Indian in figures. no doubt represents Hanuman.</p>
+<p>throne, on which an image had evidently once been Entering the</p>
+<p>temple, the</p>
+<p>is now vacant. placed, occupies as usual the centre of the</p>
+<p>building.</p>
+<p>There&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>The dialer and Garur (Sansc.) are both appendages of Vishnu. t This term seems a corruption of Purmeshwar, applied I believe, to Siva. X See page 226.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>This</p>
+<p>incrustation of a sacred building</p>
+<p>appears</p>
+<p>The great Shwe Madau at Pegu</p>
+<p>thus</p>
+<p>to have been practice.</p>
+<p>said</p>
+<p>originally built by two merchants, shortly after the age of Buddha, and to have</p>
+<p>been</p>
+<p>only</p>
+<p>('Symes’s Embassy, p. 192.) one cubit high, raised by the same individuals to 12. Speaking of a great Pagoda</p>
+<p>at Bintenne</p>
+<p>near Kandy, Mr.</p>
+<p>Fergusson</p>
+<p>writes</p>
+<p>the mode by “The Mahawanso</p>
+<p>Buddhist</p>
+<p>of Ceylon, describes</p>
+<p>great</p>
+<p>history which this building was raised by successive additions, id a manner so illustrative of the principle on which these relic shrines arrived at completion, that it is well worth quoting.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-2">
+<p>The Thero Sarabhu, at the demise of the supreme Buddha</p>
+<p>receiving</p>
+<p>his</p>
+<p>and</p>
+<p>pile the thorax bone</p>
+<p>brought</p>
+<p>deposited funeral</p>
+<p>that identical</p>
+<p>relic, dagoba [in which a lock</p>
+<p>of Buddha’s</p>
+<p>hair had been previously</p>
+<p>placed.]</p>
+<p>This</p>
+<p>high, and en-</p>
+<p>a dagoba</p>
+<p>be erected twelve inspired personage causing</p>
+<p>cubits</p>
+<p>The younger brother of King Devenampiatisso shrining</p>
+<p>it, thereon</p>
+<p>departed.</p>
+<p>discovering this marvellous dagoba constructed another encasing it,</p>
+<p>250,)</p>
+<p>King Duttagamini thirty cubits in</p>
+<p>height.</p>
+<p>while</p>
+<p>residing</p>
+<p>161)</p>
+<p>there,</p>
+<p>of the Malabars, constructed a dagoba encasing that one during</p>
+<p>subjugation</p>
+<p>his</p>
+<p>the Mohayangana dagoba completed.</p>
+<p>Thus was eighty cubits in height.</p>
+<p>addition some new</p>
+<p>deposit was made possible</p>
+<p>that</p>
+<p>at each successive</p>
+<p>at least&#160;<a class="footnote-backref" href="#fnref:p71-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>These gigantic figures are probably direct</p>
+<p>of what</p>
+<p>ancient Bur-</p>
+<p>imitations</p>
+<p>At Dambool in that man</p>
+<p>pilgrims had seen</p>
+<p>Ceylon.</p>
+<p>Eorbes</p>
+<p>island,</p>
+<p>says (I. 370,) a “ chamber</p>
+<p>gigantic and well executed</p>
+<p>figure of Buddha</p>
+<p>contains</p>
+<p>statue, as well as the couch and pillow on which he reclines, recumbent, and</p>
+<p>the</p>
+<p>is 47</p>
+<p>The chamber is cut from the solid</p>
+<p>This</p>
+<p>in length.</p>
+<p>rock.</p>
+<p>figure</p>
+<p>feet</p>
+<p>; Gautama</p>
+<p>Buddha’s</p>
+<p>narrow and dark</p>
+<p>position and</p>
+<p>placid</p>
+<p>the long,</p>
+<p>aspect,</p>
+<p>tend</p>
+<p>to impress the visitor with the feeling that he is</p>
+<p>of the</p>
+<p>place, stillness</p>
+<p>all in the chamber of death.”&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>Had I thought of</p>
+<p>sooner I might have written an amusing page or two on the Burmese habit of scribbling upon walls.</p>
+<p>Brick walls white-washed are so uncommon</p>
+<p>that when one is met with, the people</p>
+<p>appear to cover every corner</p>
+<p>charcoal, and written of it with figures drawn with</p>
+<p>Their</p>
+<p>habit</p>
+<p>sentences.</p>
+<p>is as inveterate as that of the English. Some of these writings are the this respect mere names of visitors</p>
+<p>the temples, others</p>
+<p>facetious, a few</p>
+<p>are</p>
+<p>the</p>
+<p>grave&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-temple-senphyokoo-pagan.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. THE TEMPLE SENPHYOKOO PAGAN">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. THE TEMPLE SENPHYOKOO PAGAN
+</div>
+</div>
+</a>
+<a href="notes-on-the-indian-species-of-lycium.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. Notes on the Indian species of Lycium">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. Notes on the Indian species of Lycium
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
