@@ -1,0 +1,549 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-cihm-97113-text/chapter-x.html">
+<link rel="prev" href="chapter-ix.html">
+<link rel="next" href="chapter-xi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. CHAPTER X - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-chapter-x" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sulva Bay and after (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suvla-bay.html" class="md-nav__link">
+<span class="md-ellipsis">
+SUVLA BAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suvla-bay-and-after.html" class="md-nav__link">
+<span class="md-ellipsis">
+SUVLA BAY AND AFTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authors-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+AUTHOR’S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-x.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-chapter-x" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 CHAPTER X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="same-new-and-really-worth.html" class="md-nav__link">
+<span class="md-ellipsis">
+Same New and Really Worth
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-chapter-x" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 CHAPTER X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-chapter-x">Chapter 10: CHAPTER X<a class="headerlink" href="#chapter-10-chapter-x" title="Permanent link">&para;</a></h1>
+<h2 id="101-chapter-x">10.1 CHAPTER X<a class="headerlink" href="#101-chapter-x" title="Permanent link">&para;</a></h2>
+<p>Concerning Lemnos Hospit:</p>
+<p>For forty weary days I lay</p>
+<p>In a hospital tent at Lemnos Bay, RES StF</p>
+<p>And I longed for the things I could not get—</p>
+<p>Some book:, ‘ome beer and a cigarette.</p>
+<p>In London now, with plenty of.</p>
+<p>I long for a glimpse of Lemnos’ beach. gg sentsciteiisistechitiiiishe nintendo nesses Magse (CheniidienteceittnanesiRa meanceremecemmnenememisiancienisineny</p>
+<p>And the forty happy days I spent</p>
+<p>With fifteen friends in a hospital tent. At the end of the pier they hoisted me into a motor ambulance, laying me on one of the top shelves.</p>
+<p>There were four of us in it now, and an orderly to look after us on</p>
+<p>2 way. He was a wounded Lowlander, in .~ semi-convalescent state—quite a chi'7.</p>
+<p>Two Australians were up in fror‘ driving. Got One of my companiv: 3s in the car was a subaltern of my own regiment, whom I was very glad to see again.</p>
+<p>The same with a second ; but the third was the major with the wounded head.</p>
+<p>He seemed very excited. bet Soon the engines started with a rattle that made us swear, and then the car started off upon its journey.</p>
+<p>Road ther: appeared to be none. Huge pits and hillocks and heavy not see could driver which the sand, distinctly in the darkness, seemed to mark</p>
+<p>The Lowlander, with legs and the path. ts eda retttneapeentiniadii salt arms outstretched, tried to keep us from tumbling off the sides of the stretchers as for more than a mile we rolled and jerked and aaa a eestor jumped and rattled on—the most unpleasant journey, I should hope, that I shall ever make. The major was in a terrible state of exhila-</p>
+<p>‘Faster! faster!” he kept crying ration.</p>
+<p>Can’t out to the driver; “faster! faster!</p>
+<p>But, luckily for the you go any faster?” rest of us, the driver took his own way in his own time. At last the car came to a standstill, and we could make out the forms of innumerable</p>
+<p>Two huge Australians, clad in shorts tents. alone, lifted me, as if I had been a feather, from the ambulance, and strode down to one of the tents. There was a curious hush about the camp.</p>
+<p>to be talking in gruff Everyone seemed whispers, as though afraid of being overheard. All about there was a subdued bustle, and the muffled sound of footsteps moving in sand. My bearers stooped and went in under the</p>
+<p>Inside there doorway of a small marquee. was an uncertain light given out by an electric lamp tied up to one of the tent poles. The tent was yellow lined, but black with</p>
+<p>Eight or nine camp beds were flies asleep. ranged along each side, most of them full, and everyone was talking softly to each other. They rested my stretcher against the bh -d nearest to the doorway, and two more ordera ee</p>
+<p>The four of them lifted me on lies came up. to the sheets and the stretcher-bearers went</p>
+<p>I was bleeding again now, and the away. maggots were very active, stirred up, I suppose, by their recent jolting journey in the motor ambulance. One of the new orderlies was oldish, with a heavy black moustache ; the other was very young-looking and fair.</p>
+<p>They asked me about my wounds and said that a doctor would be coming soon.</p>
+<p>They spoke with a slow colonial drawl, and at length the elder leant down and whispered confidentially into my unbandaged ear,</p>
+<p>‘‘ Would you like a brandy and soda?</p>
+<p>It’s the last one left in camp.”</p>
+<p>It may have been very greedy of me, but I accepted with alacrity, and soon he brought me a tin mug, with a little brandy<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">1</a></sup> my good luck, and then the orderlies went off to a table in the corner, whereon were many tin mugs and bowls and plates and a ** Primus ” stove burning. The older orderly, who was evidently in charge of our ward, then made a speech. “Would any of you gentlemen like a little cocoa?</p>
+<p>We can’t give you anything else to-night.</p>
+<p>But the stomach cases mustn’t have anything at all.” There was a chorus of assent, and the cocoa was soon prepared and distributed in the tin mugs by Ralph, the younger orderly. We had scarcely finished this most welcome meal, when the doctor came in—-a major of the Australian Medical Corps—and made a hurried examination of our wounds in the dim light.</p>
+<p>We had all been tied up in the hospital ship, but my bandages had become detached during the journey in the motor ambulance, so they were now tied up afresh. I gave the doctor the message from the ship’s surgeon about operating on my arm, but he told me I must wait until next day, as there was no time for any but the most vital operations to be done that night.</p>
+<p>My new bandages were very warm, being made of a thick flannel, not altogether desirable in such a hot climate.</p>
+<p>No splints were put on my arm or leg. To begin with, there was a shortage of splints;</p>
+<p>and, secondly, neither my arm nor my leg was supposed to be broken.</p>
+<p>Indeed, I did not see how we could discover their true state, seeing that they were swollen to a 3urprising size and no bones at all could be felt through the swelling.</p>
+<p>I was not taken to the X-ray room (we called it the ‘ Picture Palace,” being next to the “ Theatre ”) for a month; but it made no difference, because the bones set themselves, and the splinters stuck on to them in a most satisfactory way, though, of course, the dressings, etc., would have been far less uncomfortable with splints.</p>
+<p>The shortage of bandages, too, was tiresome.</p>
+<p>“ Orderly, have those bandages come back from the wash yet ? ”’ used often to be the doctor's question when he came round the ward of a morning.</p>
+<p>For, as our old orderly —“ Bob ” we will call him—explained, the hospital was staffed for about 400 men and had to take in 1,100 on that single night when we arrived.</p>
+<p>The failure at Suvla Bay not only disappointed politicians, but it meant an unexpected torrent of casualties, that swamped the hospital ships and hospitals most cruelly.</p>
+<p>In France, of course, such sudden strains can be adjusted in a day or two.</p>
+<p>It takes a month or two to deal with unanticipated and unprecedented demands for feeding, doctoring, nursing and evacuating tens of thousands on what is practically a desert island; where food won’t keep; where water is worth gold; in conditions unfit for women to nurse; and itself thousands of miles from home.</p>
+<p>Soon after the doctor had departed a corporal came round with a supply of morphia and a syringe.</p>
+<p>He squirted some morphia into my fore-arm, but no effect was noticeable.</p>
+<p>Gradually we stopped what talking we had been doing and either went to sleep or tried todoso.</p>
+<p>Bub stayed inthe ward. said he always stayed in the ward all night when fresh cases arrived.</p>
+<p>He couldn’t leave it to the night orderly, who, owing to the shortage of the staff, was usually a convalescent Tommy, often as not suffering from dysentery, and generally too ill to keep awake.</p>
+<p>At least, so I found while I was there.</p>
+<p>So on this particular night Bob stayed in the tent, and I was very glad that he did so, for my bandages were too tight, and he knew how to readjust them—which he did, at the same time removing a number of maggots. I thought that night would never end. The darkness seemed eternal.</p>
+<p>But at last a faint glimmer of light arose, and through the tent door, at the foot of my bed, it was possible to make out something of the place to which we had been brought in the darkness. The whole country wa: composed of a reddish-yellow sand, utterly devoid of vegetation, which borrowed its general tint from any variety of light that there might be at the time. This morning it was a bluish-grey, deepening into a dark violet where the land sloped down to the sea, about two hundred yards away. The sea was a gigantic natural harbour, crammed with ships of every colour, shape and size; and beyond the harbour rose the high, encircling mountains, tipped with vermilion, this moment, where the rising sun was lighting up the hill-tops. Bob told me that one of them, a tiny point mauve rather than vermilion, was Mount Athos in Greece.</p>
+<p>And, indeed, in such a vlimate one might well see so far.</p>
+<p>The possibility of watching all the shipping crw in this great bay was most welcome for a pastime. There was constantly some ship or other moving in and out.</p>
+<p>There were warships of several nations—the low, thick battleships</p>
+<p>France, a__five-funnelled Russian cruiser,</p>
+<p>British battleships and British cruisers, and innumerable</p>
+<p>Allied ships of smaller size, from monitors and mine-layers down to submarines and hydroplanes.</p>
+<p>Between them ran an everlasting stream of picket boats and signals—flash signals at first, but, as the sun rcse, semaphore and flags.</p>
+<p>Besides these warships were forests of transports, carrying troups, guns, mules, food, coal and munitions of all kinds; and, most picturesque of all, perhaps, the swarms of small Greek sailing boats, which clung like parasites to the sides of the larger ships. There was, too, an incessant stream of hospital ships;</p>
+<p>some steaming in from Gallipoli with their cargoes of wounded men, some steaming out to fetch another load, and many recently arrived lying at anchor while they were unloaded, or taking in a new supply of coal. In the background, but towering over every ship in the harbour, I recognised that first morning the huge four-funnelled bulk of the Mauretania, which had recently arrived, I heard, with a brigade and a half of infantry on board, making the voyage out from England in under six days! Enough to make any Hun submarine’s mouth water for a year! As the sun rose up, innumerable ships, hitherto concealed in the heavy violet haze, stood sharply out in their own colours against a deep blue sea.</p>
+<p>Just then, in the French camp, which ran along to our left and front, between the Australian camp and the harbour, I heard the reiterated calls of our Allies’ ‘‘réveillé,” and shortly afterwards a party of French soldier-carpenters came up to the fence that divided the two camps just in front of our tent door.</p>
+<p>Short and stout, with huge pith helmets, crimson trousers and blue cu.amerbunds, they stood there in the sun, conducting a heated argument with many gestures, expletives, and pointings to the ground, the fence, the sea, the sky, the tents, and the island in genera]. After about an hour the paluver ceased, and they disappeared for a few minutes, to return with loads of timber and tools, with which for the rest of the day, in a perfect silence only broken by the gurgle of wine in thirsty throats, they ran up the neatest little wooden hut that you could wish to see. The French camp provided endless diversions.</p>
+<p>There was a jetty running out from it into the harbour, upon which a gang of Turkish prisoners, clad in a blue-grey uniform reminiscent of Huns, were working all day long at the unloading of stores. Huge stacks of empty sandbags as big as houses, and absolute mountains of hay and ammunition, were being erected everywhere, amid the greatest bustle, the creaking of countless primitive Greek carts, and the shouting of orders.</p>
+<p>The troops employed about their camp—an immense collection of shining tents spreading right round an inlet of the huge harbour—were of several colours and nationalities, bearing many different uniforms ; and, besides the troops, were French bluejackets and naval officers, resplendent in the white and gold of their summer uniform.</p>
+<p>To our right, and behind us, were the tents of the Australian hospital, all full and overflowing, the floors being occupied, in many cases, where the beds had run short. To the right, a little below us, were the isolation tents, full of men suffering from enteric, etc. The whole of the ground, or rather sand, between the tents was crawling with flies, just waking up for their day’s enjoyment and for our day’s aggravation.</p>
+<p>Here and there the bronzed Australian orderlies, in their usual charming deficiency of clothing, were fetching and carrying medical stores among the tents. A few were fixing up a small bell-tent, quite close to our marquee, to contain some poor fellow who for various reasons cvuld not be kept any longer among the rest in his own ward. Two men, with an iron wheelbarrow, were collecting large stones and placing them in patterns by the doors of tents. They also brought a pile into our tent, for propping up the legs of the camp beds, because the tent was pitched upon a slope and the wounded were slipping, mattresses and all, off the beds on to the floor, which consisted of a sandy sailcloth laid upon the sand.</p>
+<p>Down the hill, and away to the right, two stretcher-bearing parties were moving off towards the cemetery.</p>
+<p>That was all that I could see through the tent door, but it was certainly novel and varied enough a scene to distract me somewhat from my own surroundings and the pain. Altogether, I felt that I was immensely fortunate to be there, seeing that I was now upon a bed on terra firma, and would be able, probably, to get sufficient</p>
+<p>“ drinkle” prevent my suffering any more from thirst. There seemed, too, every prospect of my nerves enjoying a complete and badly needed rest;</p>
+<p>whereas in hospitals at home Engiand, I had heard, were visitors, hospital nurses, gramophones, telephone messages, thermometers and charts, not to mention bottles of medicine and many other torments for the severely wounded!</p>
+<p>Besides, London the whole ward would have been woken up by now and made to wash before breakfast, while in Lemnos basins, orderlies and water were much too scarce for such red-tape, being procurable only by an insistence which amounted almost to rudeness in the eyes of our dear old orderly, and to surliness, grousing, or sheer bad form in the eyes of one’s fellow-patients; and the same with the making of the beds. Washing and bed-making, therefore, became events rare and as pleasant in this peaceful hospital as circumstances could possibly make them.</p>
+<p><em>Scan pages 103–114 of the <a href="https://archive.org/details/cihm_97113">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p105-1">
+<p>and soda in the bottom of it.</p>
+<p>I promised not to tell “ the others ” about&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-ix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. CHAPTER IX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. CHAPTER IX
+</div>
+</div>
+</a>
+<a href="chapter-xi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. CHAPTER XI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. CHAPTER XI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
