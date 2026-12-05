@@ -1,0 +1,493 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-3016549-text/dynamical-theory-and-tidal-friction.html">
+<link rel="prev" href="the-presidents-address.html">
+<link rel="next" href="observation-of-the-transit-of-mercury-7th-november-1914.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Dynamical Theory and Tidal Friction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-dynamical-theory-and-tidal-friction" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Dynamical Theory and Tidal Friction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Journal of the Astronomical Society of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-journal-of-the-astronomical-society-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Journal of the Astronomical Society of India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-meetings-of-the-society-held-on-tuesday-3rd.html" class="md-nav__link">
+<span class="md-ellipsis">
+Report of the Meetings of the Society held on Tuesday, 3rd November 1914, on Tuesday, 24th November 1914, and on Tuesday, 22nd December 1914
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-presidents-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+The President’s Address
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Dynamical Theory and Tidal Friction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="dynamical-theory-and-tidal-friction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Dynamical Theory and Tidal Friction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-dynamical-theory-and-tidal-friction" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Dynamical Theory and Tidal Friction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="observation-of-the-transit-of-mercury-7th-november-1914.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Observation of the Transit of Mercury, 7th November 1914
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-short-paper-on-comet-1913-f-delavan.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A Short Paper on Comet 1913 F (Delavan)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-total-eclipse-of-the-sun-of-august-1914.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Note on the Total Eclipse of the Sun of August 1914
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nebulae-and-their-relation-to-cosmic-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Nebulae and their Relation to Cosmic Evolution
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-proper-motion-of-sirius.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Proper Motion of Sirius
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="facts-hypotheses-re-variable-stars.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Facts & Hypotheses re. Variable Stars
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-proper-motion-of-61-virginis-b-d-173813.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Note on the Proper Motion of 61 Virginis (B.D.—17°3813)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-what-is-the-nature-of-the-resisting-medium-in-space.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Note on “What is the Nature of the ‘Resisting Medium’ in Space.”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bengali-and-semitic-seasons.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Bengali and Semitic Seasons
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-possibility-of-a-collision-between-the-earth.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Note on “The Possibility of a Collision between the Earth and another heavenly body.”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-life-history-of-a-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Life History of a World
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="comets.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Comets
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-star-map.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Great Star Map
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jupiter-the-giant-planet.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Jupiter, the Giant Planet
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="saturn-and-his-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Saturn and His System
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-coming-of-night.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. The Coming of Night
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-dynamical-theory-and-tidal-friction" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Dynamical Theory and Tidal Friction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-dynamical-theory-and-tidal-friction">Chapter 1: Dynamical Theory and Tidal Friction<a class="headerlink" href="#chapter-1-dynamical-theory-and-tidal-friction" title="Permanent link">&para;</a></h1>
+<h2 id="11-dynamical-theory-and-tidal-friction">1.1 Dynamical Theory and Tidal Friction<a class="headerlink" href="#11-dynamical-theory-and-tidal-friction" title="Permanent link">&para;</a></h2>
+<p>have about five years before it actually fell into the Sun. H it was only as large as Uranus, it would only become visible to the naked eye as Uranus is now visible, and would reach the Sun in three years from that time. 5 We are therefore bound, you see, to have some warning of a collision of a dark body with the Sun causing such.an outburst as would destroy the world. The larger the dark body, the greater the collision, and the more extensive the final eatastrophy, the longer our warning would be, extending to perhaps twenty or thirty years. On the other hand if the dark body were of the smallest size that by its direct collision with the sun could cause the evolution of enough heat to destroy the earth we might only have a couple of years of warning.; Dynamical Theory and Tidal Friction. Questions regarding the tides have been recognised ag being of the very first importance by great sea-faring nations like.the English from the remotest antiquity. The ancients must have early discovered. that there was a connection between the ebb and flow of the tides and the diurnal motion of the Moon. Cesar shows us in his De bello Gallico that he possessed a rough and ready idea of that: connection. He must have noticed that the intervals between. the times of high water were equal to half those between the Moon’s meridian passage. Of course he did not know that the Moon could cause high tides when on the meridian below the horizon. For high water is not produced merely under the Moon, but equally (or to be more accurate, almost equally) on the side of the Earth furthest removed. from the Moon. These great tidal waves are separated from each other by } circumference of the Earth. As the Earth rotates, every part of its surface that is roughly in the same plane with the Moon, passes successively under these tidal waves. And then it is high tide at these particular places. But if the Moon’s. absolute attraction caused the tides, there would be only one high tide, whereas there ate two tides daily. Again if the Moon’s tidal force were equal on all the component parts of the Earth, there would be.no tides at all. Why then are these two lunar tides (we.are, for simplicity’s sake at present neglecting the solar tides) daily % ¥f the solid part of the Earth were fixed in space, and if the Moon were. also fixed then there would be but one high-tide heaped up always under the Moon. But Earth and Moon are all the time tracing out ellipses round each other, or to be more accurate, around their common centre of gravity, which is about 3,000 miles distant from the Earth’s centre, and so the conditions are quite different and more complicated. The great mathematician Newton was the first to give us anything like a rigorous theory of the tides. But he necessarily left this very difficult problem imperfectly solved. He showed that every particle of water on the Earth is attracted towards the Moon with a force proportional to her mass, and to the inverse square of her distance from the particle. Hence she attracts a particle nearest to her, more than a particle at the Harth’s centre, and still more than a particle on the furthest side of the Earth away from her. Therefore she diminishes the Earth’s attraction on any particle of water nearest her, and on any particle on the furthest side from her. New, if you have two bodies not far apart, and attach to them two long strings, and if then you pull the strings towards you, you will thereby also pull the two bodies towards each other. And this accelerating force driving the balls together, varies in the ratio of the distance of the balls from each other, and the inverse ratio of the length of the strings. Thus the Moon's tidal force on the waters which lie at 90° from the common plane of the Earth and Moon reinforces the Earth’s attraction there. But the Moon’s contractive tidal force at these points is only 4xher tidal differential or separative force above mentioned. Of course the Moon exerts a tidal force upon the Harth’s matter as well as on the ocean, but the firmness of the Harth’s solid matter destroys any apparent reaction to this force. But the fluid ocean is free to obey this tidal force, and thus to exhibit the change in its form. Now let us go more accurately and mathematically into the Moon’s and Sun’s tidal force on the ocean. We will, for the present confine ourselves to the tide-raising force of the Moon only. The attraction of the Moon on the Earth as a whole is the roduct of their masses divided by the square of their distance. + M and m represent the masses of the Earth and Moon and c be the Harth’s centre, and n be the point nearest the Moon, and f be the point furthest from her. Now the attraction by the Moon, on the Earth as a whole will be K 4% the Barth moving with acceleration K &lt;&gt;; towards the common centre of gravity. of Earth and Moon. Now at point n, the Moon’s attraction will be K &lt;= and is greater than at c, because the denominator m n is less than mc. Hence the Moon tends to accelerate the point.» more than the point c, and conséquently tends:to draw a particle at point n away 20 DYNAMICAL THEORY OF THE TIDES, &amp;O. [V, 1&amp;2. from the Earth’s centre. And this relative acceleration can be expressed by the formula 2k 4r- Again, at f the Moon’s acceleration is K%;, and this is less than K™,, because the denominator m f is greater than m c. Therefore the Moon tends to draw away the Earth from the point f, or in other words, the Earth’s attraction on f is diminished by the Moon's tidal force. Thus we have proved that water both at n and f£ tends to be separated from the centre of the Earth. We have said above that water at the points 90° from n and f tends to be driven towards the Earth’s centre by the Moon’s tidal force. Let p be the one point, and q the other. Thon the Moon’s accelerating force on pis K5Ey. This force can be conveniently resolved into its 2 components, which are parallel to c m and p c, respectively. But the component that is parallel to c m simply makes the particle at p move along with the rest of the Earth, and therefore produces no relative acceleration at all. Therefore it is only the 2nd component, viz. :—that which is parallel to p o, that has any effect on the relative acceleration of p. And this conatriotive force can be represented mathematically by the formula Km &amp; =Km=35K m-—yp- Similarly ot g the Moon tidally attracts g with relative acceleration K m ;45; = Km &gt;= K m~gr- Hence at either points p or q, &amp; particle of the ocean tends to approach the Earth by a foros == - Of course similar results arise from the attraction of the Sun, the solar wave tending to follow the apparent motion of the Sun, but to a much less degree, because this tide-raising force is in the ratio of the masses, but in the inverse triplicate ratio of the distances. And this distance in the case of the Moon is only 80 x EHarth’s diameter, but in the cage of the Sun 12,000 x Earth’s diameter.</p>
+<p>The mathematical ratio of the two tide-raising forces of the Sun and Moon, respectively, can be shown thus—</p>
+<p>2x gt 2 x 322,000</p>
+<p>Moon : = — 2! : SE;</p>
+<p>oon Sun g x (eo)? g x (83,000)8 = 6 &gt; 2 (nearly). Thus although the Sun is so much heavier than the Moon, the proportion of the distances cubed is far greater than the simple proportion of their masses. The Moon’s tidal wave is about 58 inches, that of the Sun only about 23 inches. Whilst gravity =15 million x Sun’s tide-raising force, it only = 6 million x Moon’s tide-raising force, or about 4 million x tidal force of Sun and Moon together. As a matter of fact however, as the Earth is a spheriod of revolution and not a sphere, the Harth’s.gravity is more than 4 million x tidal force of Sun and Moon together, being nearer 5 million times greater. It can be calculated mathematically, that the Moon’s tide-raising force =a of her whole attraction, because it is as twice the Earth’s radius divided by the Moon’s distance, or g, = y's. And as the Moon’s mass is st x Karth’s mass and her distance = 60 x Earth’s radius, therefore the fraction of the Earth’s gravity represented by the Moon’s differential tide-raising force =g x vo Xo 1 ‘And a (60)? 7 * 8,640,000" since the Moon’s constrictive tide-raising force =} her differential, her constrictive tide-raising force=g x aaa Thus if the constrictive force =1, the differential will’be 2, and there is a force altogether of 3 tending to make the water under the Moon higher than the water 90° distant. We can easily compare the tide-raising force of the Moon at points n, ¢ and f. For the attraction of the Moonat n=g x (598 =g x0:00000359.</p>
+<p>at o=g x ats =g x 0:00000847.</p>
+<p>at f=gx iy 2 x 0:00000335.</p>
+<p>It is impossible however actually to. observe by experiment the variations in the force of gravity due to the Moon’s tidal force, owing to the fact that they are such very small quantities. Darwin thus failed to measure them experimentally, because other causes offar larger amounts interfored. It should be remembered that the tide-raising force due to the attraction of the Moon or Sun varies inversely not as the square but as the cube of the distance, as we have shown above by the formulas 2k ;; r, (representing the differential force) and k qr (the constrictive). This can easily be shown thus.</p>
+<p>Since attraction atn = (aon?</p>
+<p>and attraction ate = Pa</p>
+<p>", tide raising-force at n=m(a —,</p>
+<p>=m 2d r—r* )</p>
+<p>\~ d4—2d8 r+d? r# interesting to compare the difference of the tide-raising forces of Moon ‘and Sun‘at perigee and apogee. Sinte the eccentricity of the Moon’s orbit is 34,, her distances at apogee and perigee are in the ratio of (1+ +4) : (l— 4) =17 : 15, therefore ‘the tide-raising forces are ‘as (17): (15)8 = (about) 7: 5. Since the eccentricity of the Sun’s orbit is yy, his distances at apogee ahd perigee are in the ratio of (1+ Ay): (l—y) =21: ‘19.' We have now investigated the amount and the ratios of Moon’s and Sun’s tidal-forces at the four cardinal points, ‘wiz.:—those in the plane of the attracting bodies, and those at 90° from these points. It now remains to enquire as to what will'be the effect of these tidal forces at other points than the four cardinal points. ‘The tidal forces will then be tangential forces tending to draw the water towards the plane of the ‘attracting bodies. This tangential force is the resultant of two component forces, one of which is parallel to the direction of the attracting bodies and the other perpendicular to this direction. This force will then have the effect, not of raising or lowering the water, but of imparting to it a motion. Its amount and direction can be represented by the length and direction of the resultant diagonal, divided by the cube of the distance, thus :—Km Si then! We have hitherto been chiefly considering the effect of the Moon’s tidal-attraction, we will now consider the tides as due to both Moon ‘and Sun. We have already shown that the Sun has its 2 tidal ‘waves as well as the Moon (although in actuality they coalesce ‘to form one ellipse) and that their ratios are as 7:3. At half “Moons the Sun is at 90° or 6 hours from the Moon. The Sun ‘ia therefore pulling crosswise to or athwart the Moon, trying ‘to make it high water when the Moon is trying to make it low water. But the Moon’s tidal-force is} x Sun’s tidal-force, ‘and as the actual tide is then due to the difference of the 2 ‘forces, the effect of the Sun is to lower the tide, so that it then arises and falls least, the height of the tide being then the difference of the lunar and solar tides. This is called “ Neap tide.” When the Moon is in syzygies (either hew or full' Moon) the Sun is then reinforcing her tidal-attraction and the result is the “ Spring Tide ’’, when.the tide rises and falls most. The height is then equal to the sum of the solar and lunar tides. The height of the spring tide =(1'+&#36;)=42 x that of the lunar tide alone. The height of the neap tide =(1—#) = 4 x the lunar tide. Hence the ratio between the spring and the neap tide =4,2.: 4==10: 4. When however the Moon is neithér at Syzygies or quadratures, the Sun’s tida]-interference with the Moon’s tide is of a different nature at every period of the month, the actual high water is either accelerated or retarded by the Sun. Thus in the Ist and 3rd quarters of the Moon, the Sun will tend to pull the tide westwards of the lunar direction, when the time of high-tide will then be accelerated for us on the Earth’s surface, and the opposite effect will take place in the second and last quarters, when the time of hightide will be retarded. . Because, when the two tidal waves do -not coincide, their combined culmination must-be at a point intermediate between them. Consequently the-tide is not 49 Minutes later every day, as it would be if it exactly followed the Moon, but some times it is as much as 11 minutes earlier than this 49 minutes period (7.e., 24 hours 38 minutes) and sometimes later by 11 minutes (i.e., 25 hours). This is called the priming and lagging of the tides. The approximate time of high water at any particular port in the afternoon of. the day when the Moon is in syzygies is called the ‘“‘ Establish; ment of the Port.” It represents the mean interval between the moment when the Moon crosses the Meridian, and the moment when it is high-water at that port. This interval depends upon local cirousmtances, as to how the tide has to reach the place. Except for the interfering effect of wind and barometric pressure, this “Establishment of Port’’ is constant. This comparative lateness of high-tide is due to the interference with the free motion of the tide due to large continents, the narrowness of channels, their length and depth etc. At London the establishment of port is ] hour 58 minutes, so that mean high tide occurg 1] hour 58 minutes later than the transit of the Moon, ¢.e,, when the Moon’s hour angle is 1 hour 58 minutes or 29° 30’ angular distance from the meridian. By correcting for the priming and lagging of the tides the lunar time of high-water can be calculated for any phase of the Moon. It is very important for maritime purposes to make accurate observations in reference to the establishment of ports, and these observations unfortunately are sometimes made incorrectly, owing to observers often confusing the time of high-tide with the time of “ Slack-water ’’ which is quite a different thing, and means merely the time when the tide ceases to flow qne way or the other. The heights of the spring and neap tides are proportional to the distances of Sun and Moon from the Earth. When both are in perigee, spring tides will be at their highest, When the Moon is in. apogee, and the Sun in perigee, the neap tides will then be at their lowest. The Spring tides are greatest, we have said, when Sun and Moon are in perigee, but they are in reality still greater at the Equinoxes, when the Sun is on the equator and ‘the Moon therefore necessarily only 5° from it, because then their pull is direct (that ia not oblique). “Phey are greatest. of all, when (added to all these favourable cireumist ances the Moon's nodes are at the Equinexes, which happens every O8 years, The variation ins the height of tides due to the declination of the Sun and Moon, is in consequence of the Gact that the vertex of the tide wave tends to take ite pocaticn immediately under or normal te the Sun amd Moon, and this when the Sun or Moon shifts North or South Che tides mit shift too. For example, if the Moon ia in North declination, and the place oon the Warth iain North latitude : of twas con. secutive tides, that which happens when the Moon is near the Zonith will be greater than that which happens when the Movs ix near the Nadir, beaiae the Moon's least. Anaith didtines is then less than her least) Nadir dixtance. The differenes will bo greatest when Sun and Moon are in oppeyition and in opposite declinations, ‘This ia called the Diurnal fnequabty? These inequalities in height of the tides ean he regarded as half periods, of a day or fortnight, But, after a foartuighe the Moon's declination will have the same value bat oppevate sign. Heneo a fortnightly tide, In the wane way thea in. equalities in the heights of the tides can be referred to the Sun, boing then semi-diurnal and sixemonthly. Wher both the Sun's and Moon's declination is Zore, of eaures there dane such difference in the diurnal, fortnightly or half yearly tides, It is interesting to note that the first attempts at finding the relative masses of Suncand Moon were made by means moasuroments of the relative heights of the Solar and lunar tides, ‘Thus, if the spring tide anywhere is avy 41 feet. and neap-tide ia 15 feet, then the ratio between hinar and solar tide = (41 +18): (41~-18) 228: 18, But tidal forces are pore portional to the mane and inversely proportional te the oubes of the distances, Now the Sun‘a diatanos |. awy x Moon's distance. Therefore the Moon's Masa = ® 1 «</p>
+<p>' 1 (ash)? Sun’s maga o</p>
+<p>“an” ere x Sun's nade, sat Rg?</p>
+<p>; 26,600,000 7" vl ove the Sun's maaa in known by other moana to be 24,000 » Barth's maa, therefore the Moon's masa 3240</p>
+<p>» Barth's masa =</p>
+<p>26,000, (KH) aie * Earth's mask, Again if the ratio of the Sun and Moon's mass in known, then by a similar method the rates of their distances can be caloulated. We should mention here that in speaking of “diurnal” tides, reference is made pot to solar, but lunar daya, bocanse the time of high tiles depends upon the Moon's motion relative to the tnericdian , the sun merely modifying these effects. The lunar day is the interval occuring between two upper transits of the Moon across the meridian. And since 28} lunar days=29} mean solar days, therefore one lunar day = (1 + or? mean solar days = 1, mean solar days = 24 hours 503 minutes. Besides irregularities in the tides due to the local configuration of the sea, base, and shore, etc., the tides are also affected by - the state of the atmosphere and the wind. The rise of the tide is roughly in inverse proportion to the (height of the barometer). Thus a fall of the barometer of &#36; inch will correspond to a rise of the tide of about 2 feet = Sinches. The ratio being about one foot for every inch of the mercury. Again the wind, if it blows into port, will make the tide rise often several feet above the normal. But then the tide will be delayed (curious as it may seem), because although the depth of the high water at the bar is reached before the proper time, yet the greatest depth is not attained till some time afterwards. And opposite effects take place in the opposite circumstances. If a tide has to run into a narrowing channel, it will attaina height much greater than the normal. If on the contrary the tide has to widen out into a large sea through a small channel (such as through the straits of Gibraltar into the Mediterranean), the tides will be almost imperceptible. It is very difficult to detect the tides in lakes or land-locked ‘seas. Their height ought theoretically to be in the same ratio to the height of a mid-ocean-tide, as the length of the particular sea is to the length of the Earth’s diameter. But, practically this theoretical valuation is so much masked by the effects of wind and barometric pressure (which are far greater ‘in their results) that it necessitates a long series of careful observations to separate real tides from the effects of these other causes. Tides travel up rivers at a rate proportional to the depth of the river, the amount of friction encountered by the rivers’s bed, and the river’s velocity. It usually ascends the river as far as the point where the velocity of the river =the velocity of the tide. At this point it will be ‘slack water,” as we before mentioned. It is the point where anything on the river’s surface would cease to float upwards. The tidal velocity in rivers is something between 10 and 20 miles‘an ‘hour, and it will attain a height far greater than the apex of the tide at the river’s mouth. We have hitherto been. treating chiefly of the great ocean in its statical aspect, i.e., as forming the figure of a prolate spheriod around the Earth (this prolate spheriod being generated by the revolution of the ocean’s ellipse about its major axis), which points in the direction of the tidal attraction. This no doubt would be s ‘perfectly accurate description of the form which the ocean ‘would assume, if the Earth did not rotate. But when we ‘take into account at the same time the Harth’s rotation, we find that the form of the ocean’s surface is groatly modified thereby, and instead of the major axis of the prolate spheroid pointing towards the Moon, we learn on the contrary the surprising fact that it would be low tide in direction of the tide-raising force and high tide at 90° angular distance from it. However, whether the Earth rotated or not, the tide-raising bodies would always tend to draw the water away from the poles towards the equator. Moreover from the equilibrium theory of the tides, certain useful deductions can ‘be made. For example, the height of the tide is proportional ‘to the ratio of the tide raising force to gravity, and hence inversely proportional to the intensity of gravity, which is ‘itself proportional to the density of the Earth. Another ‘mathematical consequence is, that the height of the tide is ‘proportional to the Earth’s radius, because both the inten- ‘sity of gravity and the intensity of the tide-raising forces are ‘themselves proportional to the Earth’s radius. We are thus enabled to calculate tidal quantities on different celestial ‘bodies. For if M represent the mass of the attracting body ‘and R its distance, and r represent the radius of the body -whose tides we are considering and d its density, then we have the formula =4*—to denote the height of the tide on that parti- ‘cular body. But as we have said this statical theory of the ‘tides is wholly intomplete, because it fails to take into account “the fact that the Moon and Sun besides merely raising the ‘tides, have to keep up their motion round the Earth, in the opposite direction from its rotation (viz :—from East to West). ‘The statical theory also fails to take into account the fact, that a tidal wave has impetus of its own. This impetus varies ‘according to the depth of the water and the force of gravity, abd the amount of friction it has to encounter. The dyna- ‘mical theory then which takes into account all these things ‘is a much more complicated and difficult problem. But what has been said above in connection with the statical theory is ‘absolutely necessary to be thoroughly comprehended before ‘we can understand the true dynamical theory. Now if the ‘Earth had no continents, but was entirely covered with ‘water, ‘the tidal waves would travel round the globe at a ‘constant velocity. And this velocity would be the apparent ‘velocity of the Moon, the vertex of the tidal: wave keeping ‘always under ‘her, if the depth of the water were as much as or more than 14 to 124 miles. If the depth were less than 12} miles, the tidal wave would travel 90° behind the Moon, whilst the water near the poles, since it has a far less distance to travel in each rotation than the water at the Equator would still be able to keep up with the Moon. There would thus be a.neutral latitude of tideless water between these two extremes. We must however distinguish between a wave whose motion is one of “‘ forced” or on the other hand ‘‘ free oscillation.” If an earth-quake should suddenly disturb the ocean and then the wave generated were to be left to take its own course, this would be an instance of ‘‘ free oscillation.’ In this case it can be mathematically proved that its (velocity)* will vary in the ratio of the depth of the ocean, and will be given by the formula v? = gh or v=i/ gh, which is the velocity which o body would acquire in its fall through the depth of the ocean. Thus in a depth of water of say 100 ft. the wave’s velocity ‘would be = 40 miles an hour, and in 10,000 ft. would = nearly 400 miles an hour. Now as the Moon passes daily from over the continent of America into the Pacific ocean, she generates after the manner of a forced oscillation an initial tide in the Pacific. The wave then continues its course much after the manner of a free wave, but not quite, since the Moon still accelerates it, because she travels slower than does the surface of the Harth at the Equator, and therefore relatively Westwards. Another tide wave is generated by her in the same place 12 hours later when she is on the meridian below the horizon. It also commences as a forced and continues merely as a free oscillatory wave. If we enquire moro accurately into the manner of the tidal wave’s motion round the globe, we notice that in the first and third quadrants of the Harth’s equatorial circumference, the Moon’s tidal attraction will pull the wave in a direction contrary to that of the Harth’s rotation, and in the 2nd and 4th quadrants the Moon will pull in a similar direction to the Earth’s rotation. Thorefore after the ‘first and third terrestrial quadrants the wave will be going comparatively slowly (having been retarded. by the Moon},. ‘but after the 2nd and 4th quadrants, the wave will be going at its fastest, having been accelerated by the Moon. Thus at quadratures the wave will be travelling slowly, and at Syzygies it will be travelling fast. And if the water be travelling fast (say for simplicity’s sake) in uniform canal it must be shallow when it is travelling fast, and deep when it is travelling ‘slowly. But as. we have shown, the place where it is travelling fast is in the direction of the Moon, and when it is travelling slowly is at 90° to that direction. Therofore from the dynamical theory of the tidal motion, we arrive at a result which is the exact opposite from the result obtained 28 - DYNAMICAL THEORY OF THE TIDES, &amp;C. [V,1&amp; 2. on the statical theory-, viz :—that under the Moon it will be lowtide, and at 90° from the Moon it will be hightide. This dynamical theory however, though being nearer the truth than the statical theory, does not give a result which is absolutely and mathematically correct in fact, owing to the extensive complications that arise from the varying depths of the ocean, etc., etc. Supposing for simplicity’s sake, the tidal wave to be running in a canal round the world of constant depth and width, let us see the results. You will easily perceive that the deeper the canal, the greater the amount of water lifted in any vertical column by the Moon, because more water is displaced in the case of a deep vertical column than a.shallow one: and hence the moro it will be elevated relatively to the water at its side. Now the only way the raised water is able to fall again to the normal level of the ocean, is by pushing forward and upward its adjacent column. And hence the motion of the tidal wave depends upon the ratio of the height of the tidal wave to the normal height of the surface of the ocean. And this depends upon the depth, as I stated above. To keep up with the Moon the tidal wave would have to travel over 1,000 miles an hour, which would necessitate a depth of from 12 to 14 miles. But the sea is nowhere anything approaching this depth, being nowhere probably deeper than 5 miles. And this would give a velocity of only 600 miles an hour, even if it were as deep as 5 miles all over. In other words gravity is quite unequal to the task of making the tidal-wave keep pace with the Moon, except perhaps very near the poles. ‘Let us now consider what is the motion of any individual particle composing the tidal-wave. When a particle is above the mean level of the ocean, it will be advancing, since the wave is produced by the pushing of a whole vertical column of particles. But when the particles are below the mean level, they are then receding. Hence, an individual particle describes a long ellipse. If, however, the water has an independent current of its own, the ellipse will travel along in company with the current either backwards or forwards. The velocity of any individual particle can be mathematically calculated. It bears the same ratio to the velocity of the tidal-wave, a8 the wave’s height, above the mean level of the ocean bears to the whole ocean’s depth. We will now enquire more fully into the components of the Moon’s tidal-attraction. At the four cardinal points, i.e.,the two points in the Moon’s plane (or at 0° and 180°), and the other two points at 90° and 270°, the water is pulled neither East nor West by the Moon’s action. But between these points and most of all at the half-quarters, the force is tangential towards the plane of the Moon. Therefore at these half-quarter points, the tidal-wave cannot rest in equilibrium, for it is being pulled backwards or forwards by the tangential force. And this. tangential force is counteracted by no other force, since, gravity is indifferent to motion forward or backward along the Harth’s circumference. And herein lies the.most glaring defects of the statical theory when taken alone, in that it absolutely neglects this tangential force which is really the most important force of them all, because it is quite independent of gravity. Thus whilst the tidal wave cannot keep under the Moon, it cannot remain (owing to tangential force) at any point from there up to 90°. Hence, not only, as we have said above, the true dynamical theory of the tides proves that it is low water under the Moon but it proves the still more startling fact, that the particles of the water under the Moon are flowing backwards, because water below the level of the advancing wave flows backwards in an elliptical curve, though of course much more slowly than the tidal-wave advances. The only matter that remains to be noticed, is the effect of friction, which is always acting as a drag upon the motions of the water. We have showed above that the head of the tidal prolate spheroid cannot remain in a line with the Moon, nor owing to tangential force can it lie between that point and 90° Hastwards. But even at 90° from the plane of the Moon’s direction, the wave cannot remain, because being a cardinal point, there is no tangential force there and gravity exerts no influence backwards or forwards, but the water is advancing with its greatest velocity there, and therefore meets with the greatest amount of friction in opposition. Consequently friction unopposed by any other force would carry the major axis of the tidal prolate spheroid still further back than 90°. But between 90° and 180°, both friction and tangential force would continue to urge the wavehead still further backwards, and so it cannot stay there. And as we have seen above, it could not stay at 180°. But it can at last find a resting place, so to speak, between 180° and 270°, because at a point intermediate (say 225°), friction is acting backwards or Hastwards with the Earth’s rotation, and the tangential force is acting Westwards, and so from these two forces in opposition, equilibrium is at last attained. Thus according to the true dynamical theory, the wave-head of the tidal spheroid has fallen back, 225° from the Zero point facing the Moon, which was the position which according to the statical theory it should have 30 ‘ DYNAMICAL THEORY OF THE TIDES, &amp;o. [V,1&amp; 2 assumed. And this looks for all practical purposes (because for practical purposes, it is of no consequence what particular end of the major axis points in either direction) as though the wave-head had only fallen back 45° from the direction of the Moon. We will next consider the actual course of a tidal wave. It-is as follows. It starts on the West coast of South America, and travels West through the deepest water of the Pacific Ocean at a rate of 850 miles an hour, so that the tidal-wave reaches New Zealand in about 12 hours from the start. It then passes on by Australia through the Indian Occan and arrives at the Cape of Good Hope in 29 hours. It then enters the Atlantic and verges towards the North at about 700 miles an hour. It arrives at Florida in about 40 hours from the start. But in order to get to London it has to go round the North of Scotland and then southwards through the North Sea, and arrives there in 58 hours from the start. Hence in the great oceans there are four great tides following each other at the same time, and nearly in the same paths. Their paths are however modified continually by the changing declination and. distances of Sun and Moon. In the middle of the great oceans the height of the tidal-vertex is not more than 2 or 3 feet, but on the continental shores it is a great deal more pronounced, And in bays which narrow very rapidly (for example the Bay of Fundy) the tide is nearly 100 ft. At Bristol it is 50 ft.. The shallower the bottom, the less will be the velocity and the greater will be the height of the tidal-wave. The height of the tidal-wave varies theoretically inversely as the fourth root of the depth. But this thooretical calculation is greatly modified in practice, by tides interfering with one another. For example, when a tidal wave beats up against a coast, specially if the water be deep there, it will be reflected for a very considerable distance back again into the ocean, and will meet the next tide coming in. And these so-called “‘ interferences’ greatly vary the height of' the tides even at places comparatively near to each other. Again there are places, where the tide comes in by two different routes. For example on the East coast of England the tide not only comes'round by the North of Scotland, but in a minor degree also up the English Channel. ‘This has the effect of producing tides at some places of twice the normal height, and at other places the tide is reduced to almost nil. We must not forget to mention a most important scientific fact, which ‘is ‘proved by the action of the tides, namely that the Earth’s interior ‘core is exceedingly rigid; a fact which goos cléan against the theories of the geologists, who held that the interior of the Earth was a viscous molten mass. The Earth's rigidity is. proved in this way. If the Earth’s core were viscous, it would yield somewhat to the tidal-attracting forces. And if it yielded the tides would be diminished. But the most careful observation shows that the tides are not diminished by the minutest fraction from what they ought to be if the Earth were as rigid as steel. Now we must consider the very interesting results which follow from tidal-friction. As the Moon revolves 27} times slower than the Earth from West to Hast, she of course moves relatively to the Earth’s rotation in a direction Hast to West, tending to drag the water of the ocean (or rather a portion of it) in a direction contrary to that of the Earth’s rotation. Thus friction is set up between the Harth’s surface and the ocean. Hence whatever water stays behind with the Moon must retard the Earth’s rotational velocity. This is due to the fact that liquids are viscous, and resist change of form, and in doing so convert part of their kinetic energy into heat. Owing to this friction, the Earth’s rotating surface drags the water along with it, whilst the Moon drags the water back. Hence a couple is formed, which tends to diminish the angular velocity of the Earth’s rotation. If the tidal motion consisted merely in the small variations of height twice a day in mid-ocean, tidal friction would be a quite negligible factor. The case is quite different however, when we consider the action of the tides against the continents. Here immense waves‘of water flow with great friction against the shores involving a great amount of energy which has to be made up for by the expenditure of an equal amount of energy from the Harth’s rotating motion. ‘This means a lessening of rotational velocity. As the amount however is really comparatively very small, the length of the day is affected to only a very small extent. The day cannot be more than j95 second of time longer than it was a hundred years ago. This excessive minuteness of the retardation of the Earth’s angular velocity is no doubt due to the fact that there is another cause which acts in an opposite direction tending to accelerate the Earth’s velocity. For the fact that the Earth is always giving out heat into space, means that the Earth is always contracting,-and hence the Harth’s radius is diminishing and hence (as far as this cause is concerned) its angular velocity is increasing. ‘However the frictional cause on the whole preponderates, resulting a3 we have said in the Harth’s rotation being diminished by zig, of a second in a century. But if the Moon exerts a couple on the Earth, it is obvious that the Earth will exert a counter couple on the Moon, Now the Earth’s rotating surface. tends to carry the</p>
+<p><em>Scan pages 23–36 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Journal_of_the_Astronomical_Society_of_Indi.../nid=3016549">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-presidents-address.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: The President’s Address">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+The President’s Address
+</div>
+</div>
+</a>
+<a href="observation-of-the-transit-of-mercury-7th-november-1914.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Observation of the Transit of Mercury, 7th November 1914">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Observation of the Transit of Mercury, 7th November 1914
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
