@@ -1,0 +1,593 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-242238-text/errata.html">
+<link rel="prev" href="table-of-contents.html">
+<link rel="next" href="formation-of-the-stem.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ERRATA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#errata_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Comparative Grammar of the Modern Aryan Language of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ERRATA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="errata.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#errata_1" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="formation-of-the-stem.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FORMATION OF THE STEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gender.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. GENDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="declension.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DECLENSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pronoun.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE PRONOUN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#errata_1" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="errata">ERRATA<a class="headerlink" href="#errata" title="Permanent link">&para;</a></h1>
+<h2 id="errata_1">ERRATA<a class="headerlink" href="#errata_1" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 8–22 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Comparative_Grammar_of_the_Modern_Aryan_Langu.../nid=242238">original scan</a>.</em></p>
+<p><sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">1</a></sup></p>
+<p>x ii</p>
+<p>ERRATA. Page 141, line 3, for “ fifty-three” read “ fifty-five.” Page 150, line 1, for read tft%.</p>
+<p>C O M P A R A T I V E G R A M M A R</p>
+<p>OF THE m o d e r n a r y a n l a n g u a g e s</p>
+<p>O F I N D I A.</p>
+<p>C H A P T E R I. CONTENTS.— f I. Structure of the N o i n .— § 2. Suffixes.— 5 3. Stems i</p>
+<p>-a .— § 4. A djectives F ormed fkom a -stems.— &#36; 5. E xceptions.— § 6. Stems</p>
+<p>NA, and -ANA. — § 7. Stems in -A preceded by a Semivowel.— § 8.</p>
+<p>Stems in -ISA.— j 9. T he JA -su if ix and its Ramifications.— § 10. Stems in -TJiA. — &#36; 1 1 . T reatment of Feminine Stems in</p>
+<p>— § 12. G roup</p>
+<p>Stums in the Palatal and L abial Short V owels.— § 13. The L o ngY owhls o f those Groans.— §«14. Stems in it.— § 15. D issyllabic and Consonantal</p>
+<p>S uffixes.— § 16. Stems of U ncertain Oriuin or Partial A pplication.—</p>
+<p>&#36; 17. Secondary Stems.— F ormation o f A bstract N ouns.— §§ 18, 19.— T ub</p>
+<p>20 - 22. T iit Same.— § 2,3. Stkmb</p>
+<p>Same— Possessives and A ttributives.— mtth D ouble Siifeixes. — § 24. F ormation of D iminutives. — &#36; 2o. Com­ pound N oi ns.— § 20. N umerals— C ardinals.— § 27. N umerals— O rdin als. — § 28. Other N umerals. § 1. Nouns arc divided into two classes: those which name objects, and are called appellatives, or in the older phraseology substantives; and those which describe the qualities of objects, and are called attributives, or in the older phraseology cujeclkt s. Both classes will be considered in this Chapter. Ihe noun as employed in Sanskrit contains three divisionsthe roof, the suffix, and the termination: the root and suffix taken together constituto the stem, the whole three combined form the pcrlect noun fitted for use in speaking or writing.</p>
+<p>VOL. II.</p>
+<p>FORMATION OF THE' STEM. Thus naras, “ a man,” consists of three parts, fiar+a-fs , where war is the root, a the suffix, s the termination ; nar + a — nara is the stem.</p>
+<p>The terminations vary with every relation or connexion of the noun, and their variations constitute what are called cases. In the modern languages the terminations of the Sanshrit noun no longer exist in their original form; in some of the seven languages no trace of them is nerccptible in the singular, and only weakened and half-obliterated traces remain in the plural; m none of the languages,are more than slight and doubtful indications of their prcsonco still obsorvablo.</p>
+<p>The •variations of case are expressed in the modern languages by pa Hides placed after the stem, just ns in modern European languages th e y are expressed by particles placed before the stem.</p>
+<p>The English declension, fish, offish, to fish, stands in the same re­ lation to the Gothic fish, ft skis, fiska; and French champ, do champ, a champ, in the same relation to Latin campus, campu camP °i as Hindi nar, nar kd, nar ko, does to Sanskrit naras, narasya, nar&amp;ya. Hie first, point then to be considered is the formation of the stem, and in this inquiry ouj attention is entirely concentrated on the final syllable or suffix. When treating, in the First Rook, oi Phonetic Changes, I exhibited, as far as the materials at my command permitted, those alterations and corruptions which have operated to change the form of the root; and the next step is to discuss the processes by which the stem, consisting of the combination of root and suffix, has been built up in its manifold developments. Sanskrit grammarians divide nominal stems into two classes. They do not admit the possibility of a noun being a primitive word, derived from nothing else, but hold that all the words ill their language are derived from verbal roots (called dhdtu by additions and changes of various kinds.</p>
+<p>Tho first class, therefore, consists of those nouns derived from the dhdlu directly these they call kridanta; the second, of those derived immedi­ ately from other nouns: these they name taddhita.</p>
+<p>I shall use for kridanta the term “ primary stem ” ; for taddhita, “ secondary stem.” § 2. Derivation is effected by the addition to the dhufu, or root, of certain syllables called prati/ni/a, or suffix. These suffixes in many cases not merely mid &amp; vowel or syllable to the root, but also effect som e change in the root itself, either by lengthen­ ing the vowel, eliding a final consonant, or in some other way, In order to indicate the effect (ho suffix bus on the root, the Indian grammarians have prefixed or added to each suffix certain letters, which servo as a sort of momoria tcrhnica.</p>
+<p>Thus ffDti “ cooking,” would be described as</p>
+<p>Vj*r, that, is, derived from the root tp^ “ to cook” by the suffix the effect of this suffix is principally to add a final ^5 to the root, but it . also lengthens the root-vowel, and this effect is indicated by the letter 'ST; it moreover changes a final palatal into a guttural, and this is denoted by the VT.</p>
+<p>Tbe number of pratyayas is very great, the grammarians having multiplied them without ' si int, in order to give expression to the large mass of minute distinctions with which they have encumbered their writings. -Vs, however, wo are not discussing Sanskrit grammar, but only the simpler grammar of its modern descendants, it will not be necessary to consider all these suffixes in detail.</p>
+<p>They may be conveniently thrown into groups according fo the vowel or syllables which they actually add to the root, the technical litters being referred to only when the distinction which they rn.ilk is of importance in its bearing on the forms of tbo spoken languages.</p>
+<p>Among the kridantas dr primary stems the Indian grammar inns include part iciples and verbal forms of all kinds, as well as aostract nouns.</p>
+<p>It will, however, be more in accord­ ance With the principles of linguistic science to reserve th'j consideration of participles and all verbal formations till the chapters on the Yerb are reached, and to discuss in this place merely those suffixes which form substantives and adjectives. Suffixes are monosyllabic or dissyllabic. Out of the vast mass o f suffixes mentioned by the Sanskrit grammarians, many may ho dismissed as unconnected with the present subject, inasmuch as the stems formed by them were so formed before the rise o f the modem languages, and the question of their construction is a matter not of modern, but of ancient, grammar.</p>
+<p>Our seven languages took over these words ready made, and, as far as we are concerned therefore, they may be regarded as primitive words.</p>
+<p>Only such suffixes will here be introduced as have left traces in the speech of the present times; and if it be necessary to speak of certain of them which are of purely Sanskrit use, it is merely because of their bearing on phonetic or structural processes o f recent introduction. § 3. Stems in -a.</p>
+<p>The nouns of this class are of all three genders, and make in the nominative case o f Skr., masc. -as, fern, -d, neut. -am.</p>
+<p>The s of the masc. nom., however, is not permanent; before a word beginning with a sonant letter, it, together with the a of the stem, changes into o.</p>
+<p>Inasmuch as the sonant letters in Sanskrit are more numerous than the surds, the form of the nominative case in -o was much more frequently heard than any other; and the vulgar, who are not careful of minute grammatical distinctions, appear even in the earliest times to have used the termination in -o to the ex­ clusion of all others.</p>
+<p>Thus Yararuchi (v. 1) gives it as a gonoral rule that o is substituted for su ( — as), the technical name of the nom. sing, ending, in all words whoso base ends in a, as vac/ichko, vaaaho, puriso, for rriltshas, rrishab/ias, puntsha8.</p>
+<p>He considers’ that the a of the suffix has been elided, though it is more probable that' the whole termination -as Changed into -o through the intermediate form -alt, the labial vowel owing its origin to the involuntary contraction of the .w g jx lips during the passing of the soft breathing indicated by the visarga.</p>
+<p>In Magadhi Prakrit the nom. is sometimes formed in -e, and in Apabhransa in -u. In more recent times two separate sets of stems developed themselves out of this a-stein.</p>
+<p>The first probably ended in u in all the languages down to about the fourteenth century; since then it has ended in -a in all but Sindlii, which still re­ tains the termination in -u.</p>
+<p>In old Hindi and Marathi the nominative in u is" distinctly traceable, and in the former is even lengthened to u at the end of a verse where the metre requires a long syllable.</p>
+<p>This is especially the case in Tulsi Ibis’s Ramayan, a work which exhibits a wide range of popular forms and phrases.</p>
+<p>Thus we have UITIts, at the ends of rhyming lines for Tl 0 in modern H.</p>
+<p>,'iarlr, blr.</p>
+<p>The second ended in o, which in the broad pronunciation of old Hindi sounds au, though the form in o is often used by the earlier poets; and there is no dis­ tinction between the two : it is merely a matter of manuscripts, some using one, some the other form.</p>
+<p>This o softened sub­ sequently still further.into d, in all but G. and S., which still retain o. Concerning the cause of the parallel existence of the two forms there has hitherto been much doubt.</p>
+<p>Hr. Trumpp con­ siders it a more matter of accident, and thinks the presence of "no form or the other is due to habit and daily usage.1 Hoernle, however, holds, and with justice, that this reasoning 'f lusufllcient, and would ascribe all words which exhibit the i. i munition to the forms of nouns with an added «B, which uro extremely common in Prakrit.</p>
+<p>To this opinion I in the main subscribe. I think myself fortunate in this second volume<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">2</a></sup></p>
+<p>Skr. f^Tf “ day,” H. f^ sj, so in all, S. f § 7tf.</p>
+<p>S k r.^ T "country,” II in the rest %?T, S.</p>
+<p>Skr. xm i “ noose,” H. tJTO, UTO, G. and the rest Tm^, P. W ’jrnfh xsrot-</p>
+<p>Skr. ■qrTSf “ ploughshare,” II. TfHijT, and so in all, but P. T535, S.</p>
+<p>Skr. ¥fT3T “ road,” H. TJTf, iTGT, in the rest ?PPT, S. ?m r.</p>
+<p>Skr. ^ffai “ world,”</p>
+<p>(“ people”), in the rest WfcS, S. ^ifab^ffal.</p>
+<p>Skr. cfyr “ bamboo,” H. ^i*T, ^ ’njT and so in all, S. cjtfl.</p>
+<p>Skr. cf^ “ banian-tree,” H. ^§, so in all, JI. O.</p>
+<p>S. cj^</p>
+<p>Skr. faq “ poison,” II.</p>
+<p>B. fq rj, M. G. id. and fg r§, p.</p>
+<p>S. f%Tg and f^ST.</p>
+<p>Instances might be multiplied to a large extent, but the above will suffice to show that the rule holds good in a vast majority of instances, Sindhi having uniformly u, the other languages a, though Gujarati now and then retains u.</p>
+<p>This final short a is not pronounced at all in Hindi, Panjabi, Ma­ rathi, or Gujarati, and very slightly in Bengali and Oriya. W e hear jdl, tdn, to/, ddnt, and so on, not Jala; words of this class may, for practical purposes, be regarded as ending in con­ sonants, except in M. and G., where it is necessary, as will be shown hereafter, to bear in mind the existence of the final mute a, in order to effect the necessary changes of the base in the. oblique cases of the singular. (2 ). Oxytones.— The list which follows comprises, like that which precedes, none but primary stems formed by simple suffixes, .3</p>
+<p>MSf and the like; but the words which it con­ tains are all accented on the last syllable, and accordingly it will be seen that they all end in the modern languages in<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">3</a></sup> SUr. W</p>
+<p>“ knife,” H. ®KT. and so in all, G. and S. W f -</p>
+<p>(In a11 the fem. a?_4^ is more common.) Skr.</p>
+<p>“ slave,” H. %gT, q ^ T . so in all, G. and S. •Skr. TJITJ “ dust,” H. q T J (“ powder” ), so in all, G. and S. ^ T t, M. and B. a l s o ^.</p>
+<p>“ dust,” Il.qsft (“ lime”), P. W-,M. qM 7, Md!l&gt; B. O. M*IT&gt; Skr. B.nlso q q , G. and S. ^ f t , ’^ f t - Skr. ^ t q “ candle,” H. f^q T . O. B. i(l., P. Skr.</p>
+<p>“ flag,” H. '5J3TT, P- " l , G. ^ p ft- Skr. qyqf “ stream,” H. qrr^T. and s0 &gt;" a11’ G* ’ TlcEt* and ^1735, S. ^rrft. Skr.-cpf “ snake’s hood,” II.qPTfT. M. B. 0. id.,G .t p ft , S.qjfTTf (.fern.). Skr.</p>
+<p>“ young,” H. qTf7, q ^ T , and so in all, B. ^ 7^ 7, G. S. q ^ i. Skr. ^</p>
+<p>“ spear,” H. 777*77- P. M. O. id., G. and S. *77*71• Skr. Ujnqj “ brother-in-law,” II. TTftsTT- P- M. ^7357, B. 0. TJ*)! &gt; G. and S. BToft, G. also 717351. Skr.</p>
+<p>“ shoulder,” H. eRfan, P- ^fcTT, M- &lt;37^7, 0. B. qrh07, &lt;&gt; s. qrnof. Skr. TjBfl “ post,” H. 7^*77, P- B. O. id. Skr. 7|q “ mouse,” II. 77¥T, P. B. id., 0. T7M7 •</p>
+<p>Skr. q q “ rain,” H. «7T777, ^ 1 ^ 7 - O. *77(777, B. M. id., G. w f - The Hindi in this, us in so many other instances, vindicates Is right to be considered the leading language of the group, by the fidelity with which it adheres to rule.</p>
+<p>The other languages are less faithful to the long vowel representing the oxytono, than they are to the short vowel derived from the barytone stems. Marathi especially diverges in this respect, but the divergence is probably due, as will be seen hereafter, to its practice in modifying the final vowel of the stem in the oblique cases.</p>
+<p>formation of the stem. to have hints from other and better scholars than myself, which were wanting when the First Volume was written. There is, however, one other possible way of accounting for the peculiarity.</p>
+<p>This is the influence of the accent.1</p>
+<p>It is vigorously denied by some that the Sanskrit accent has per­ sisted until modem times; but it may be urged that the idea is a new one, not altogether without support in facts, nor in any way d priori impossible, and it is not quite fair to dismiss it contemptuously without due consideration.-</p>
+<p>The influence of the accent is naturally confined to words of the early ladbhava class, namely to words which have come down uninterruptedly from those times when Sanskrit was spoken, and whose form depends on the ear, not on the eye.</p>
+<p>This is all that is claimed for it: it is not pretended that the Sanskrit accent has been preserved in words resuscitated from the written language by learned men, centuries after it had ceased to be spoken.</p>
+<p>"With these reservations, the reader is invited to examine the lists hereinafter given, given not in a spirit of dogmatism, but merely because I cannot satisfy myself in rejecting accentual influence in them, till I am met by something more convincing than sneers; though in the desire to arrive at the truth, which is the only object which these researches can possibly have for one in my position, I shall be ready to throw down my weapons and acknowledge myself beaten directly I feel, myself lairly convinced.</p>
+<p>In any case, whether the influence of the accent be admitted or rejected, the collection of words now given will be usfeful as<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">4</a></sup> ^ , .w^jX formation of the stem. affording instances of the development of the -a suffix, whatever be thought of the cause of it.</p>
+<p>Those who hold that the termi­ nation d—o is due to the Prakrit (and at times also Sanskrit) suffix ^ must explain to us why this =fi, producing a — o, has been so capriciously employed, why, in fact, Skr. W</p>
+<p>“ lip,” should not have taken a m and become Pr. "^Tf just as much as, according to them,</p>
+<p>“ egg,” took and became</p>
+<p>If, as is asserted, all nouns might and did take this &lt;S, why do not all nouns of this stem end in the moderns in d — o, why do some end in a = « ? (1). Barytones.— The Sanskrit words in the following list are all accented on Ike penultimate; they are all primary stems formed “by the addition to the verbal root of one or other of the simple suffixes, such as and the like: they are all therefore fair eases in point. Skr.</p>
+<p>-‘ lip,” l’r. ^ f r j, H. #</p>
+<p>3 , P. f r a , G. f t z , * &gt; 3 . M. ^<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">5</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">6</a></sup><sup id="fnref:p18-3"><a class="footnote-ref" href="#fn:p18-3">7</a></sup> Bopp’s rule1 for stems formed by the addition of simple a is that they carry the accent on the root-syllable in most cases. He excepts, however, a class of abstract stems formed from roots in i and i, which allow the accent to sink down to the final syllable.</p>
+<p>They are as follows Skr. fq q q “ destruction,” H. ^ q , P.%, S.</p>
+<p>G. q , M. Not used in B. and O. except as Tatsama. Skr. fq q q “ heap.” In compounds H. q ^ , M. q q , q q q , etc.</p>
+<p>Skr. fq q q “ victory.” In all q q or §t.</p>
+<p>Skr. fqi qiq “ smiling.” Not in use.</p>
+<p>Skr. f f f q “ horse.” f q and f in the old poets; often with an additional syllable'^ q f in Chand.</p>
+<p>Skr.</p>
+<p>q?q “ buying." In compounds II. fq ^ (fq q q ), B. O. id.,</p>
+<p>S. fqflfifr.</p>
+<p>Skr. q f q q “ fear,” II. q q , B. 0. id., P. q , s. qs; and q q , AI. G. q q.</p>
+<p>Skr. qV q q “ abode.” In the compounds with qfiqq, ns below, skr. ^qrqq “ temple,” ii. q q q , p. q q iq T, s. fq q t, o. qfas. Al. ^qr35, O. id., B. j»qq.</p>
+<p>Skr. q q r iq q “ father-in-law’s house,” II. qqT/tq, AT. qrq^.</p>
+<p>Skr. fq q q “ refuge.” In the compound y q q q , II. qtfTT'T. 1*. id; M. -qiqr, B. 0. id., o. ’q tq ft, s. qTqy, w ftK t-</p>
+<p>In all these words the inherent weakness of the q has led to the corruption of the two syllables of the Skr. into one iu such words as A6rd, decAlA, while in others it has been practically softened into a diphthong iu combination with the preceding consonunt.</p>
+<p>It may also be conjectured that'though the learned uecentuated tho last syllable of stems of this small class, the masses did not at any time observe this distinction, hut treated<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">8</a></sup> k s r — -T T y them as barytones, and the final vowel has therefore not been preserved. There is also a rule of a somewhat intricate character, which declares that stems of this form, -when simple appellatives, which, according to their original meaning, are nouns of agency, bear the accent on the last’ syllabic. Under this head are such words as nadti, “ river,” or the sounder (root M5 “ to sound ” ).</p>
+<p>plavii, “ ship,” or the swimm r (root Jjf “ to float”).</p>
+<p>chord, “ thief,” or the stealer (root NTT “ to steal” ).</p>
+<p>hard, “ hand,” or the maker (root ® “ to do” ).</p>
+<p>maghd, “ cloud,” or the icetter (root fifri “ mingere” ).</p>
+<p>deed, “ god,” or the shiner (root</p>
+<p>“ to shine” ). It is obvious, however, that nouns of this class may be formed to any extent by a little exercise of the imagination.</p>
+<p>Every noun in fact formed by the suffixes aeh, ghaii, or ap and the like, which merely add a vowel to the root, might be classed as u nomen agentis, and expected to be an oxytone.</p>
+<p>There is no reason why tjdrhha, “ womb,” should not bo considered as a noun of the agent, meaning the container (root</p>
+<p>“ to hold” ), or karna, “ the ear,” as the piercer (root</p>
+<p>“ to pierce’ ), or risha, “ poison,” as the pervader, from its action in stealthily creeping into the blood (root</p>
+<p>“ to penctrato” ); and as a matter of fact (he grammarians do so regard them all.</p>
+<p>The rule appears to bo too subtle lbr general practical use, and the following list of oxytones of this class, mostly formed with which is said specially to form agents, will show that- in a majority of instances the modern languages have not regarded these words as oxytones.</p>
+<p>Slu<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">9</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">10</a></sup><sup id="fnref:p20-3"><a class="footnote-ref" href="#fn:p20-3">11</a></sup> Skr. ^</p>
+<p>“ god,” H . ^ , ^ - 3 , so in all, S.% -3 and % ’S.</p>
+<p>(In Muham­ madan Sindh it means “ adevil.”) Skr. ^ ’IT “ gadfly” (the biter), II.</p>
+<p>, and so in all, S. ;g¥J “ the. bite of an insect or reptile.” Skr. cjT “ bridegroom,” (he who chooses the wife), II. c(T , P. B. O. id., § 4. Under this rule is included a large number of adjectives which are oxytone in Sanskrit, and end with long d or o in the moderns.</p>
+<p>It may, however, he observed, that the majority of adjectives from a-stems end in d or o in the masculines, except in B. and 0., where the habitual neglect of quantity has led to the final vowel being shortened.</p>
+<p>The rule therefore hardly covers all the examples, and is perhaps not meant to do so, os Bopp merely includes adjectives with the meaning of the present participle.</p>
+<p>W e may suppose that the rule, once established for this class of adjectives, gradually extended itself to the others also, on account of the facility which the variety of terminations so obtained afforded for making the distinctions of gender. those languages which pay little or no attention to gender, as the Bengali and Oriya, the distinction was not needed, and wo hear in 0 . such phrases as loru bhdi, “ eldest brother,” and lord bhaimi, “ eldest sister.”</p>
+<p>Examples of adjectives— (o) indicates oxytone, (b) barytone adjectives:</p>
+<p>(b) “ clear, good,” H.</p>
+<p>Skr. (“ white” ), B. O.</p>
+<p>Skr.</p>
+<p>(o) “ blind,” H. W T , P.<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">12</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">13</a></sup> Skr. ^</p>
+<p>(o) “ high,” H. Bf^T. !’ • W</p>
+<p>. S. tvTT. G. #*fT&gt; M. ^ B. O. id. Skr.</p>
+<p>(6) “ black,” H.</p>
+<p>P. M. cfiT33T, G. 3iT3ot&gt; B. “RT^T. ^ST«TT, O. ^ T - Skr.</p>
+<p>0 ) “ one-eyed,” H. afiT^T. P- M. ^TTOT. G. S. cfiinft, B. ^mtH, O. gruff. Skr. s tiffs (o) “ deep,” H. 3lfWTT» 3T^TT&gt; a"'1 so iu all&gt;</p>
+<p>7rf^T The Tatsama is also in use in all. Skr. *HS (o) “ intense,” 1 H. 71T5T. P- n*.&gt; G. ^IT^t, M- B. O. *11^. Skr.</p>
+<p>(_4) “ pale,” II. sfpfT, P. *&lt;?., S. G. tfltTt. M. (dimin.) afPC^T»</p>
+<p>3fn :T , b . i f t r • Skr. ’EJJJ (o) “ dense,” H. tg^TT, P. W T , S. G. VpiTf (many, much),</p>
+<p>^UJ, O. B. &gt;5(5J. Skr. gjfgsr (o) “ bard,” H. q ifsv f, O. B. id., P. SfiOT, °T!T, G.</p>
+<p>^ i r r . O. B. ■efifyfT, S. Skr.</p>
+<p>(6) “ right” (hand), H.</p>
+<p>O. ^TftTJT, B. ^ T ^ I- Skr. =rfaT (o) “ deaf,” II. *rfTT, T ffT T , M. id., G.</p>
+<p>S. cftgY B. ^ T T , O. ^ ffT T - Skr. ’JTtqj (o) “ dry,” H. W I , P. * in &gt; G. SgSfit, M. *B?TT. S. *p*t, O . ^ f w i , B. W There are very many other instances.</p>
+<p>Hindi preserves the long vowel which naturally arises from oxytones, and lengthens the vowel in many cases in barytones ; in a few Tatsamas like the long vowel is not taken. The accent is thus virtually neglected, and in this respect Hindi is followed generally by P. S. and G.</p>
+<p>Marathi halts between two opinions, sometimes taking the short vowel, sometimes the long; the latter, however, appears to be the more common of the two, as might be expected in a gender-ridden language like this. More remarks about the adjectives will bo found scattered amongst the various stems.<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">14</a></sup> § 5. The influence of the accent is only claimed for the early Tadbhava class, and it is natural therefore that there should he many instances in which it does not apply.</p>
+<p>Seeing that there are among the late Tadbhavas many which" approach closely in point of antiquity to the latest of the early Tadbhavas, the line</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p8-1">
+<p>E R R A T A. Pago 1! , line. 7, for nadd road nadd, i.e. the mark on the filial a is the accent,</p>
+<p>not the long vowel; and so in the six words which follow. Page 25, line 21, for</p>
+<p>read J if ifW - Page 20, line 14, for</p>
+<p>read f ^. Page 30, line 5, for</p>
+<p>read * lfg. Page 30, line G, for [Skt.] read [Skt.] Page 53, line 10, for =qtg*n read t j ’S’iT- Page 53, line 11, for ^ 'g * n read Page 58, line 27, im jdjaru rend jugarii. Page 05, line 23, for 'ErdnsTT read Page 70, line 8, for f^Tii'WT read f^ l« T T. Page 70, line 14, dele “ a ” after “ with.” Page 70, line 10, for W W ! read Page 78, line 0, for It. read Pr. Page 81, line 3 from bottom, for derivatives read deiiderativrs. Page 83, line 1, for gaufdsd read ganriisd. Page 93, line 8, for ^u!lol read ts q io f. Page 95, line 20, for ^</p>
+<p>read Page 100, line 10, for quarrel read quarrelsome. Page 113, line 18, for it read them. Page 122, line 7, transfer the comma from after ‘ mute" to after ‘ consonant,' Page 128, line 5, for ^TUdJIT read *1*12314. Page 1-28, line 5, for rlJTT read 2*1 Page 128 line 20, for *rRcTtJ?JT rend rinTJTinn. Page 128, line 20, for &lt;4f31 read 2P»I- Page 132, line 17, in “ su-moch-used” dele the first hyphen. Page 154, line 1, after ‘ except’ insert M. Page 161, line 17, for read tPIX Page 170, line 22, for future read past. Page 201, line 7, for ^"5T&lt;fl"5t read Page 201, line 7, for fjpfrrsfl' read Page 201, line 4 from bottom, for these read those. Page 202, line 23, for read Page 212, line 11, for oRl^ft read tfiffST [Skt.] Page 210, line 8, for read j^ T R - Page 254, line 3 from bottom, for read Page 267, line 13, for Page 260, line 6, for read Page 275, line 13, for read TEpj. Page 275, line 20, for TTTTt read Page 293, line 18, for termination read combination. Page 203, line 3 from bottom, for ^RfJTT read IT^TIT • Page 205, line 23, for read Page 207, line 22, for read [Skt.] Page 316, line 4, for read T fff [Skt.] Page 332, line 11, for you read yore.&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>Eine Ttccrcl scheint bci diesor Separation nicht vorge’wultot zu hnl hi, wenigstena habe itb bis jef/t noch Ueine entdeoken kdnnen, sondern dcr tagtagliche Qehmuch selieint sich fiir die einc odei undere Enduug ontsohieden zu huben.”—Zeitsch. d. D.M.G. vol. xvi. p. 131. u or 0. Skr. --ifTrj “ egg,” H. sshST, P. id., II. O. id., S. M. and G. are exceptions, M. Skr.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>worm,” II. 3 ^ 5 7 , and so in all, G. and S. affcjff.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>See Vol. I. Oh. I. [Skt.] 6, pp. 17 if. a Unfortunately little is known of the spoken accent in SUr.</p>
+<p>In the followin'; pages, the ruleslaicj down in Bopp’s Vtrglticliendes Accentuation,-system have been my guidu; hut perhaps since that ww written advances have been made by Kuropeuu writers. These, in my isolated position ia the depths of an Indian province, I have no means of obtaining. I am, however, qu.t.u conscious of the unfavourable effect isolation hu3 on this, and nil other parts of my work, and only wish my critics would boar it in tnind sometimes. tTT3. Skr. ^&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>enr,” Pr. W l , H. «*T*T, P. efijj, O. 51.15. O. &lt;*TR, S. Skr. tSTS “ wood,” H. ^fra, and so in all, but S. 3iT3. Skr. c(j^ “ armpit,” Pr. cficjgr, II. effig, P. ^</p>
+<p>, G. M. B. O. m m, Skr- -hTTr “ kos,” II. qfi'-fB, P. cPtf, the rest qffof, S. s '!r- ifTTT trouble,” H [Skt.] *f, P.</p>
+<p>51. f W</p>
+<p>- f ^ P T , S. R jttJ. Skr" ^&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>moment,” II.</p>
+<p>ftfS f, the rest</p>
+<p>S. fiiflj (fern.). f,kr- ^&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-3">
+<p>womb,” II. TIXiH. [Skt.] P. id. and 7J5^, 51. G. S)TH. S. S!u. m u “ village,” II.</p>
+<p>G. 3JT?f, 51. aft*, B. O. 3lf, S. 3TO. 3?r3- Ski, 3(t“ I</p>
+<p>net, ’ II. 3rr^T, so in all, but G. ^TTcfe, STTtl, S. Skr. m u “ tone,” H. m 5 f, B0 in d l, G. &lt;nm, B. HT^. Skr. tT&#36;i ‘ oil,” H. rjtyf, so in all, S. Skr. e^*fl “ tooth,” II. ^i?j, so j„ all, p,&#160;<a class="footnote-backref" href="#fnref:p18-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>Yurgl. Accentualionasyatem, [Skt.] 116.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>hand,” H. &lt;TfT&gt; and so iu all, S. ^T5- 8kr.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>river,” II.</p>
+<p>M. id., perhaps S.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-3">
+<p>tube," but also Skr. TfEI “ cloud,” H. Tf^I, and so in all, S. Skr. ■TtT* ‘ thief,” II. x()T&gt; and so in uli, S. xfT*.&#160;<a class="footnote-backref" href="#fnref:p20-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>5 1, Skr. ^Sr£ (A) “ half,” II.</p>
+<p>P. [Skt.] G.</p>
+<p>^tX X t, S. ^p} . 1 , b . ^tror, o. xsrtn,&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>Paed as a aahetuitire.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Deep [Skt.] strong (infusion of a drug), thick (cloth), oto.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="table-of-contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: TABLE OF CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+TABLE OF CONTENTS
+</div>
+</div>
+</a>
+<a href="formation-of-the-stem.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. FORMATION OF THE STEM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. FORMATION OF THE STEM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

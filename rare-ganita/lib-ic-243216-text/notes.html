@@ -1,0 +1,1732 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-243216-text/notes.html">
+<link rel="prev" href="tendency-to-analytical.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Language and Its Study (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-study-of-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE STUDY OF LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="linguistic-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LINGUISTIC SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="value-of-linguistic-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. VALUE OF LINGUISTIC SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="method-of-treatment.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. METHOD OF TREATMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="our-mother-tongue.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. OUR MOTHER-TONGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="peculiarities-of-meaning.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PECULIARITIES OF MEANING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="changes-in-the-english-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHANGES IN THE ENGLISH LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-force-produces-language-and-made.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. WHAT FORCE PRODUCES LANGUAGE AND MADE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="language-and-made.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LANGUAGE AND MADE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="analogies-between-linguistic-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ANALOGIES BETWEEN LINGUISTIC SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="why-linguistic-science-has-been.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. WHY LINGUISTIC SCIENCE HAS BEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-independent-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. FROM INDEPENDENT WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="all-formative-elements.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ALL FORMATIVE ELEMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="valuable-action-of-phonetic-corruption.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. VALUABLE ACTION OF PHONETIC CORRUPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="one-mode-of-formal-distinction.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ONE MODE OF FORMAL DISTINCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obliteration-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. OBLITERATION OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-sounds-into-one-another.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OF SOUNDS INTO ONE ANOTHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="phonetic-change-in-part-unexplainable.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. PHONETIC CHANGE IN PART UNEXPLAINABLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="grimm-s-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. GRIMM'S LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="changes-of-significant.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHANGES OF SIGNIFICANT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="processes-of-names-giving.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. PROCESSES OF NAMES-GIVING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ambiguity-and-precision-of-meaning.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. AMBIGUITY AND PRECISION OF MEANING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="attenuation-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. ATTENUATION OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="variety-of-derivatives.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. VARIETY OF DERIVATIVES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="degrees-of-consciousness-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. DEGREES OF CONSCIOUSNESS IN THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="processes-of-word-making.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. PROCESSES OF WORD-MAKING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="external-circumstances.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. EXTERNAL CIRCUMSTANCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="and-its-causes.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. AND ITS CAUSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rate-of-linguistic-decay.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. RATE OF LINGUISTIC DECAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rate-of-linguistic-change.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. RATE OF LINGUISTIC CHANGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-growth-of-dialects.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE GROWTH OF DIALECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="assimilation-of-dialects.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. ASSIMILATION OF DIALECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-the-german-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. HISTORY OF THE GERMAN LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-latin-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE LATIN LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. HISTORY OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="correspondences-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. CORRESPONDENCES IN THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="its-original-home-unknown.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. ITS ORIGINAL HOME UNKNOWN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="germanic-branch.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. GERMANIC BRANCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-linguamic-group.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THE LINGUAMIC GROUP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="romanic-or-italic-branch.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ROMANIC OR ITALIC BRANCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-greek-branch.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE GREEK BRANCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sanskrit-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE SANSKRIT LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="importance-of-indo-european-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. IMPORTANCE OF INDO-EUROPEAN LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-indo-european-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. OF INDO-EUROPEAN LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-comparative-method.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. THE COMPARATIVE METHOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="modern-etymology.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. MODERN ETYMOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="misapprehension-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. MISAPPREHENSION OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="linguistic-comparison-universal.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. LINGUISTIC COMPARISON UNIVERSAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="are-the-known-roots.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. ARE THE KNOWN ROOTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="roots-the-germs.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. ROOTS THE GERMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="development-of-speech.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. DEVELOPMENT OF SPEECH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="development-of-particles.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. DEVELOPMENT OF PARTICLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tendency-to-analytical.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. TENDENCY TO ANALYTICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes">NOTES<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h1>
+<h2 id="notes_1">NOTES<a class="headerlink" href="#notes_1" title="Permanent link">&para;</a></h2>
+<p>N O T E S.<sup id="fnref:p310-1"><a class="footnote-ref" href="#fn:p310-1">1</a></sup><sup id="fnref:p310-2"><a class="footnote-ref" href="#fn:p310-2">2</a></sup> P. 30, L 34.</p>
+<p>wrought—worked.</p>
+<p>The co-cxistenco of two forms of the same word, or doublets, as they have beou called, is very common in English. The preservation of these double forms is duo to each having acquired a different meaning.</p>
+<p>Cp. clothes and cloths, pennies and pence, cows and kine, &amp;c., waggon and wain, morrow and morning. P. 30, 1. 38, 39. '(Fords change their shape without losing their identity. Not only do they change their shnpo but they lose their meaning. Cp. our knave with O.E. cnapa, a boy ; orchard with O.E. ort-gcard,<sup id="fnref:p311-1"><a class="footnote-ref" href="#fn:p311-1">3</a></sup><sup id="fnref:p311-2"><a class="footnote-ref" href="#fn:p311-2">4</a></sup></p>
+<p>where the second of two terms is subordinate to the other.</p>
+<p>Tho^/r^ qucncy of the employment of any particular word in a compound has, of course, much to do with its becoming merely formal. P. 64, 1. 27true.</p>
+<p>Tho verb to trow, with its noun troth, and verb betroth</p>
+<p>(O.E. trdw-ian), and the adjective tri-m (O.E. tru-m), contain the same root.</p>
+<p>Cp. Lat. dur-us, San.sk. dhru-va, firm. P. 65, 1. 23. No word is unformed. This statement applies of course only to the very oldest tonus of the Aryan languages. P. 66, 1. 21. hateful is not an old compound.</p>
+<p>The O.E. is hetol; cp. O.E.<sup id="fnref:p312-1"><a class="footnote-ref" href="#fn:p312-1">5</a></sup> ^ T ^ p d before the Norman Conquest in that form of the Northumbrian Bpoech preserved to us in the Lindisfarno Glosses.</p>
+<p>Cp. forlorn (=O .E . forloren, M .E. forlosen) ; frore (= O .E . froren) = frozcn ; are = use. ? . 93, L 21</p>
+<p>The oA, in words like Ay&lt;«, hiKyA, &amp;c., was originally A, pro­ nounced some tiling like German ch. Cp. next = O.E. nchsi; also M.E.</p>
+<p>a i r, mP m 7 iL L - bu9^om , O.E. buhsum.</p>
+<p>In M .E. wo find hxtow = heat thou, fee. P. 93,1. 21.</p>
+<p>troth = trough.</p>
+<p>See note to p. 42, 1. 30. P. 93, 1. 28.</p>
+<p>v = th.</p>
+<p>Cp. Gr. Otjp, Lat./era, Eng. deer. P. 93,1. 29.</p>
+<p>p = QU ( = x). Cp- laX. quatuor, and O.E. father ( = four).</p>
+<p>maJce; bat “ M -E - cp. fetch M .E.fe t t e ; scratch — M .E. scratte. P. 93, 1. 36.</p>
+<p>Intorchango of r and l.</p>
+<p>Cp. Lat. marmot and English marble. P. 93,1L 38,39. Assimilation. Cp. best = O.E. bet-st; last = lat-st ; aossip = god-sib, &amp;c.<sup id="fnref:p313-1"><a class="footnote-ref" href="#fn:p313-1">6</a></sup><sup id="fnref:p313-2"><a class="footnote-ref" href="#fn:p313-2">7</a></sup><sup id="fnref:p313-3"><a class="footnote-ref" href="#fn:p313-3">8</a></sup> xSfr .«fj y (iia( jn e .E. for between that, in the mean time. P. 113, 1. 1C.</p>
+<p>Forgive = to give up entirely.</p>
+<p>For, like Latin per, has un intensitive signification (cp. pardon and forgive ; perjure and forswear). P. 113,1. 38.</p>
+<p>queer, ‘ crosswise,’ occurs in the Early English period. P. 114, 1. 31.</p>
+<p>1 the more, the merrier.'</p>
+<p>The word the in this phrase is now an adverb; originally it was the instrumental case of the definite articlo the.</p>
+<p>See ‘ Historical Outlines,’ p. 126, 199. P. 115, 1. G.</p>
+<p>Or is a contraction of M .E. other, anther, outlier (any one of<sup id="fnref:p314-1"><a class="footnote-ref" href="#fn:p314-1">9</a></sup> ' ■ &amp; W u h .- stand, stead, stem, staff, stiff, stuff, steer, stall, stool, stove, stow, stare, stark, stopple, stake, stock, &amp;e.</p>
+<p>ffmtiflji • stehen, stand, stall, stolle, stiitto, stier, stark, stuhl, stange, stock</p>
+<p>Stengel, stoif, stoppel, stutze, &amp;c. '</p>
+<p>be' 8l00K*</p>
+<p>Latin : stare, statue, sisto, stamen, statim, statio, vo-stibulum, intcrstia ju-sti-tium, sol-sti-tium, de-sti-na, ob-sti-no, stiva, stipes stinnln’</p>
+<p>stagnant, stultus, stolidus, sterilis, obstaciUum, atauro, restauro, taurug!</p>
+<p>locus ( = stlocus), prm-stolor.<sup id="fnref:p315-1"><a class="footnote-ref" href="#fn:p315-1">10</a></sup><sup id="fnref:p315-2"><a class="footnote-ref" href="#fn:p315-2">11</a></sup><sup id="fnref:p315-3"><a class="footnote-ref" href="#fn:p315-3">12</a></sup><sup id="fnref:p315-4"><a class="footnote-ref" href="#fn:p315-4">13</a></sup></p>
+<p>u i s PCt0’ pctiti0’ PctuIans&gt; Pennaj perpos, compitum, pmpcs, accipiter, Greek : irtropai, irorapos, irrtpov, OKu-irtr-ns, rrr-lXov, irrwijis. Plu (flowing). English : flow, flood, fleet, float. German : fliessen, fluten, fluss, floss, flotto. ^ pbstn im Ult’ pIu'ius' ploro&gt; esPloro) lintcr ( = plunter), plaustrum, E n g l i s h : thin, thunder. G crih a n : dUun, donner. L a tin : tenero, tondere, tunica, ta-herna, tonsillm, tcntare, tcmptare, tenor, " tenuis, protinus, tonaro, tonitruin. G r e ek • r a v u n v , TtiVuv, -rrtTOS, tokos, r a v a o t. Sk i, SKimi, Skandh (dividing). English : shed, skill, shiver, sickle, scatter, shun. G erm a n : scliciden, schindel, sichel, sache. L a tin : caidcrc, cieluin, cmsa, soandula, scindo, calamitas, scire, sciscere, scissura, erodes, cai-spes, ciementuni; a k in , a rc, secure, secula, serra.scgmen sccuris, serra, iusicia, sica, cuniculus, canalis, saxum. G reek:</p>
+<p>&lt;rX‘ E®&gt; &lt;rnto&lt;i, ax^o-aXpos, arxitpa, cr/clu., odious, JCl53w, h'ECPOS, KLVOUVOS. Dai:, Dal (dividing). E n g lish : to tear, tree, dolo, dead. G erm a n : zerren, theil. L a tin : dolium, dolere, delere. G r e ek : Upa&gt;, ot'pos, Ouipoi, o ip p a , Sapcris, 5a p is, c o p a , opus, S p v p ot, oiAtos,</p>
+<p>07iXiopai. BS i V i ;bh«S,,:“land,'bond, body, boddice bed, bundle. G erm a n : bindeu, bett, bast, bottich, bundol. Latin fldelia. tides, pcrfldtw, foedus, funis. P ro b a b ly Greek ireiS ep o s, irtia p a . belong to this root. SlEnglish : strew, strow, stream, storm, star, strand.</p>
+<p>lecti-stcrnium, strameu, S t e l l a, stellio torus, consteniare, indu-stna, streimus, Btragos, stragulus, struma. Greek : c r p * ^ , errop elp u , o r p a r o it c r p ^ a , r r p v p v n , a - a m P, a -</p>
+<p>CTTpOV, aTtpVOV. Pal, P ak, Pun (tilling). E n g l i s h : fill, lull, foal, filly, folk.</p>
+<p>Plus, populus, supp omentum, p.ebes, publicus, amplus. r r s .-l- ■ iri/iirAnm. ttu'Xis, iroiXoc, crXiiUm, trAourov. M ?n (rubbing</p>
+<p>Max Muller's ‘ Lectures on the Science of Language,</p>
+<p>Vjd. ii. P- 347. ^ ia&lt;S” nfan! fa-nm, infans, fanuin, facundus, fenestra, fateor, fovoo, favilla, G r e e k : 'patvui, &lt;pdis, tpautpns, ‘p a v o s, ip u u s, ip a h a p a , (puast, &lt;pt)pi, tptoirn,</p>
+<p>(p a ivu p ivov , f a v r a a i a , (jtidois, tp a e p a. Z ™f u t Z M iS f o Y lD ,° f a v e o , faustus, feniim, felos, felix fecundus. G r e e k : Auo&gt;, a -ip io s , tb u rov, ^&lt;pvon;, (p u p a , (p v ov,&lt; p v n, T/o in f o r ! ° ; ’ ' s V l r t p - s i jc ^ ’GrcLk'aoidsU and futures in -&lt;ri,-o&lt;u) is tbo on Bo#* m m iftb « » »5*«5 fc™, t ' z a, adjectives in Old English, which exists in whilom, seldom. P. 276,1. 9. Prepositions. Many prepositions still retain (especially in com­ position) much of their origiuul adverbial character. Cf. by ( = be), f o r and fore, o f off, under, -gain and again. P. 276, 1. 2. Conjunctions. Nearly all the English conjunctions are deriva­ tive.</p>
+<p>Many adverbs used as connectives have become conjunctions; and there are many late formations, as because, in order that, to the end that, nevertheless, fo r as much as, in order to, &amp;c. (See ‘ Elementary Lessons in</p>
+<p>English Historical Grammar, ch. xiii.’)<sup id="fnref:p318-1"><a class="footnote-ref" href="#fn:p318-1">14</a></sup><sup id="fnref:p318-2"><a class="footnote-ref" href="#fn:p318-2">15</a></sup><sup id="fnref:p318-3"><a class="footnote-ref" href="#fn:p318-3">16</a></sup><sup id="fnref:p318-4"><a class="footnote-ref" href="#fn:p318-4">17</a></sup><sup id="fnref:p318-5"><a class="footnote-ref" href="#fn:p318-5">18</a></sup><sup id="fnref:p318-6"><a class="footnote-ref" href="#fn:p318-6">19</a></sup><sup id="fnref:p318-7"><a class="footnote-ref" href="#fn:p318-7">20</a></sup></p>
+<p>T A B L E II. INDO-EUROPEAN NUMERALS.</p>
+<p>CARDINALS. S a n s k r it. G r e e k.</p>
+<p>L a t i n.</p>
+<p>G o T n ic.</p>
+<p>G e r m a n.</p>
+<p>E n g l is h<sup id="fnref:p319-1"><a class="footnote-ref" href="#fn:p319-1">21</a></sup><sup id="fnref:p319-2"><a class="footnote-ref" href="#fn:p319-2">22</a></sup><sup id="fnref:p319-3"><a class="footnote-ref" href="#fn:p319-3">23</a></sup><sup id="fnref:p319-4"><a class="footnote-ref" href="#fn:p319-4">24</a></sup><sup id="fnref:p319-5"><a class="footnote-ref" href="#fn:p319-5">25</a></sup><sup id="fnref:p319-6"><a class="footnote-ref" href="#fn:p319-6">26</a></sup><sup id="fnref:p319-7"><a class="footnote-ref" href="#fn:p319-7">27</a></sup><sup id="fnref:p319-8"><a class="footnote-ref" href="#fn:p319-8">28</a></sup><sup id="fnref:p319-9"><a class="footnote-ref" href="#fn:p319-9">29</a></sup><sup id="fnref:p319-10"><a class="footnote-ref" href="#fn:p319-10">30</a></sup><sup id="fnref:p319-11"><a class="footnote-ref" href="#fn:p319-11">31</a></sup><sup id="fnref:p319-12"><a class="footnote-ref" href="#fn:p319-12">32</a></sup><sup id="fnref:p319-13"><a class="footnote-ref" href="#fn:p319-13">33</a></sup><sup id="fnref:p319-14"><a class="footnote-ref" href="#fn:p319-14">34</a></sup><sup id="fnref:p319-15"><a class="footnote-ref" href="#fn:p319-15">35</a></sup><sup id="fnref:p319-16"><a class="footnote-ref" href="#fn:p319-16">36</a></sup><sup id="fnref:p319-17"><a class="footnote-ref" href="#fn:p319-17">37</a></sup><sup id="fnref:p319-18"><a class="footnote-ref" href="#fn:p319-18">38</a></sup><sup id="fnref:p319-19"><a class="footnote-ref" href="#fn:p319-19">39</a></sup><sup id="fnref:p319-20"><a class="footnote-ref" href="#fn:p319-20">40</a></sup><sup id="fnref:p319-21"><a class="footnote-ref" href="#fn:p319-21">41</a></sup><sup id="fnref:p319-22"><a class="footnote-ref" href="#fn:p319-22">42</a></sup><sup id="fnref:p319-23"><a class="footnote-ref" href="#fn:p319-23">43</a></sup><sup id="fnref:p319-24"><a class="footnote-ref" href="#fn:p319-24">44</a></sup></p>
+<p>TA B LE III.</p>
+<p>ORDINALS.</p>
+<p>S a n s k.</p>
+<p>G r e e k.</p>
+<p>L a t in.</p>
+<p>G o t h ic.</p>
+<p>G e r m a n.</p>
+<p>E n g l ish. 1st pra tha-ma-a irpu-ro-y pri-mu-s fru-rn-s for-ma er-stc first 2nd dwi-tiya-a</p>
+<p>Seu-repo-s al-ter an-thar-s</p>
+<p>6-thcr zwei-to, second<sup id="fnref:p320-1"><a class="footnote-ref" href="#fn:p320-1">45</a></sup></p>
+<p>1st PERSON DUAL.</p>
+<p>8anskrit.</p>
+<p>Greek.</p>
+<p>Latin.</p>
+<p>Gothic.</p>
+<p>German.</p>
+<p>English h'orr.. AvAm i'w, van wit wit wonting Acc. Avilm, nau uglcis, ugk unc In*!. AvibhySm Dai. AvabhyAm, nau i wir, vuv ugkis unc Abl. AvAbhayAm Gen. Avayos, nau ugkara unccr Loc. AvayOs<sup id="fnref:p321-1"><a class="footnote-ref" href="#fn:p321-1">46</a></sup></p>
+<p>DUAL.</p>
+<p>Sanskrit.</p>
+<p>Greek.</p>
+<p>Latin</p>
+<p>JTwn. Acc. vAch-au bc-e wanting</p>
+<p>Gen. loc. vAch-os</p>
+<p>Dat. Abl. Intt. vuk-bhyim</p>
+<p>[oir-o-ir] [Greek Gen. &amp; Dat. J<sup id="fnref:p322-1"><a class="footnote-ref" href="#fn:p322-1">47</a></sup><sup id="fnref:p322-2"><a class="footnote-ref" href="#fn:p322-2">48</a></sup></p>
+<p>TABLE Y I.</p>
+<p>CONJUGATION OF VERBS.</p>
+<p>As, to be.</p>
+<p>INDICATIVE MOOD. PRESENT TENSE. Sanskrit.</p>
+<p>Greek.</p>
+<p>Latin. Gothic.</p>
+<p>Old Enolibh.</p>
+<p>German. English</p>
+<p>( I. ns-nii «-|u s-u-m oo-m Sinn. ■&lt; 2. a-ai tV-tri. ct ca car-t ar-t</p>
+<p>( 3. as-ti tV-It(i')</p>
+<p>cs-t</p>
+<p>13-t ist</p>
+<p>(1. s-van Dual, a 2. s-thas co- toe</p>
+<p>(a-ijuts)</p>
+<p>(3. s-tls cV-TOE n s mas eV-ncV s-u-nius (s-ijunV) a-ind, s-indon, [ar-on] s-ind ar-e PUir 1 2* s-tha in-rc os-tia</p>
+<p>(s-ijuth) s-ind, s-indon, [ur-onl s-oit ar-c<sup id="fnref:p323-1"><a class="footnote-ref" href="#fn:p323-1">49</a></sup> IMPERFECT. Sanskrit.</p>
+<p>Greek.</p>
+<p>TjAT’ W. 1. a-dadAm (i&amp;Cfaov), i&amp;tSovv dabam 2. a-dadAa (iSiSw), itiSovt dabas 3. a-dadAt (c£idoj)t iiiSov dabat i' 'vs^^ar . int® l-'</p>
+<p>INDICATIVE MOOD.</p>
+<p>TRESENT TENSE.</p>
+<p>Sanskrit.</p>
+<p>Greek.</p>
+<p>Old Exglirh.</p>
+<p>Ou&gt; High Ger.</p>
+<p>English.</p>
+<p>(■ 1. dad hit mi</p>
+<p>Tiflij/xt tuom Stuff.</p>
+<p>-! 2. datuisi</p>
+<p>Tifl?)?</p>
+<p>dost tuos</p>
+<p>13. dadhiti rie^rtfy)</p>
+<p>doth tuot doth docs</p>
+<p>( 1. dadhvas</p>
+<p>[wanting]</p>
+<p>wanting wontW Dual, -j 2 dhatthas riflerov wanting</p>
+<p>[3. dhuttas ruLror</p>
+<p>( l . dadhmas riffeuty doth tiinmf.o Plur. 2. dhatlia riOere tuot doth</p>
+<p>1.3. duhati</p>
+<p>■.■COc'uri(i’)</p>
+<p>doth.</p>
+<p>tuont tl6'Zoi(v)</p>
+<p>PRETERITE TENSE.</p>
+<p>O . n. G e r.</p>
+<p>S a n s k r it.</p>
+<p>G r e e k.</p>
+<p>O l d E n o l is ii.</p>
+<p>E n g l i s h.</p>
+<p>1. dadlinu rlOnua didc teta rji-i</p>
+<p>2. dadliitha, dadhOtha r«0cot« didost tAti ri8tuct(v)</p>
+<p>3. datliiau dido tttS did"</p>
+<p>(•1. dadhiva wanting wanting</p>
+<p>1 2. dadhathus Dual.</p>
+<p>riffctKarov</p>
+<p>(.3. dadhatus</p>
+<p>WfleucarOK</p>
+<p>(l. dadhima rtBtuiafuv didon tAtumes did</p>
+<p>2. dadlm</p>
+<p>Tefliucan didon tOtut did Plur.</p>
+<p>(.3. dadhus</p>
+<p>It6ttKa&lt;n(v)</p>
+<p>didon tiituu did</p>
+<p>Yah, to carry.</p>
+<p>English, wag.</p>
+<p>INDICATIVE MOOD.</p>
+<p>PRESENT TENSE.</p>
+<p>Sanskrit.</p>
+<p>Greek.</p>
+<p>Latin.</p>
+<p>Comic.</p>
+<p>(■ 1. vahami vclio viga Sing, -j 2. vahasi</p>
+<p>»X&lt;tc (= lx*a i)</p>
+<p>vohis vlgis</p>
+<p>( 3. vahati e^ti (= &lt;XfTl)</p>
+<p>vohit vigith j'l.vahAvas wanting Dual. ' 2. vahathos</p>
+<p>«XftOt'</p>
+<p>vigfls</p>
+<p>1,3. valutas</p>
+<p>&lt;xtrov vignta eyofitv</p>
+<p>1. vnhAmas vehimus vigam Plur.</p>
+<p>2. vnliatlm</p>
+<p>«VeTe vchitis vigith</p>
+<p>(, 3. vahanti com, iovcri vehuufc vigand</p>
+<p>Yid, to see.1</p>
+<p>English wit.</p>
+<p>PRETERITE INDICATIVE.</p>
+<p>Sanskrit.</p>
+<p>Greek.</p>
+<p>Latin.</p>
+<p>Gothic.</p>
+<p>Old E n o.</p>
+<p>Enoi.ish.</p>
+<p>( 1. ved-a aT5-a vidi wait, wat wot sinff. ^ 2. vot-tlia oltr-fla vidisti waist wist wost wottcst</p>
+<p>(3. vcd-a olS-t vidit wait wat wot ’</p>
+<p>11. vid-va wanting witu wanting wanting Dual.</p>
+<p>2. vid athus i&lt;t~tov wituts</p>
+<p>(.3. Vid-atUH tlT-TOE</p>
+<p>Icr-fitv</p>
+<p>C1. vid-ma vidimus witum witen wit r iu r . * 2 via-a icr-r« vidistis wttuth witcn wit v&amp; vid-us</p>
+<p>Icr-din vidorunt witun witcn wit cognate forms show that English i?ot was originally a strong protorltc tense, viz, O.E. 1cult, hug. unit. w »nch after a time bocamo used as a present. After a time a weak preterite was formed.</p>
+<p>T A B L E V II.</p>
+<p>STATEMENT OF GRIMM’ S L W, I. I f the same roots or the same words exist in Sanskrit, Greek, Latin, Keltic, Slavonic, Lithuanian, Gothic,' and Old High Gorman, then, wherorer the Sanskrit or Greek has an aspirate the Gothic has the corresponding soft {sonant) rnuto. II. If in Sanskrit, Greek, Ac., we find a soft or sonant mute, then wo find a corresponding hard (surd) muto in Low German, and a corresponding aspirate in High German. IIT. If the six first-named languages show a hard or surd mute, the Gothic presents tho corresponding aspirate, and Old High German the corresponding soft or sonant muto.</p>
+<p>S a n s k r i t , G r e e k , &lt;tc.</p>
+<p>G o t h ic.</p>
+<p>H ig h G e r m a n.</p>
+<p>aspirate soft (sonant)</p>
+<p>hard (surd)</p>
+<p>soft (sonant)</p>
+<p>hard (Hurd)</p>
+<p>aspirate hard (surd'</p>
+<p>aspirate soft (sonant)</p>
+<p>TABLE OF COMPARATIVE SOUNDS.</p>
+<p>G o t h ic a n d n i T ) 1 Iim.</p>
+<p>M o d e r n<sup id="fnref:p326-1"><a class="footnote-ref" href="#fn:p326-1">50</a></sup><sup id="fnref:p326-2"><a class="footnote-ref" href="#fn:p326-2">51</a></sup></p>
+<p>I. ASPIRATES.</p>
+<p>G r e e k.</p>
+<p>E n o. (L o w G e h .)</p>
+<p>O l d D io n G e r m a n. Gutturals.</p>
+<p>goose kans (Mod. Germ, gems)</p>
+<p>Lit. anscr = honstr Denials.</p>
+<p>Bnp deor tior (Mod. Germ, thicr — tier)</p>
+<p>(Lat. /era) Labials.</p>
+<p>jnr/os bgecli puocha (Mod. Germ, biichr)</p>
+<p>(Lat. fa ffvt)</p>
+<p>n . sopt (sonant).</p>
+<p>G r e e k.</p>
+<p>E n o. (L o w G e r.)</p>
+<p>O ld I I io h G e r m a n. Gutturals.</p>
+<p>yevos kin chunui</p>
+<p>(Lat. genus) Dentals.</p>
+<p>ado two suoi (Mod. Germ, zieei)</p>
+<p>(Lat. duo) Labials.</p>
+<p>cdvraPis hemp han-f m . HARD (sitrd).</p>
+<p>G r e e k.</p>
+<p>E n o. (L o w G e e .)</p>
+<p>O l d H ig h G e r m a n. Gutturals.</p>
+<p>KapSia.</p>
+<p>heart</p>
+<p>1 herza (Mod. Germ, ha-:)</p>
+<p>(Lat. cor, cordis) Dontals.</p>
+<p>novs foot</p>
+<p>1 fuoz (Mod. Genu, fu ss)</p>
+<p>(Lat. pcs, pedis) Labials.</p>
+<p>rp‘ f tbreo drl (Mod. Germ, drei)</p>
+<p>(fat tree)<sup id="fnref:p327-1"><a class="footnote-ref" href="#fn:p327-1">52</a></sup> S a n s k r it G r e e k. 0 w a r r n &#36; * u (8J‘a 'ce. b lo w ), d h flm a (s m o k e )</p>
+<p>r u h (ru d h , t o in crea se)</p>
+<p>m a d h y a L a t in 7 a ~ p Pi'tiR, Punot (s m o k o )<sup id="fnref:p328-1"><a class="footnote-ref" href="#fn:p328-1">53</a></sup><sup id="fnref:p328-2"><a class="footnote-ref" href="#fn:p328-2">54</a></sup></p>
+<p>(See Table YET., p. 305.) Initial ft is rare in pure Toutonie words.</p>
+<p>In Sanskrit, Greek, and Latin, b has arisen out of other sounds.</p>
+<p>III. (7) h, h{g), g[h). Sanskrit. kas kaplla sliira ( = kira)</p>
+<p>kalanna</p>
+<p>Ikalya (sound) XlwOoB^rwhat they scorn.' The knowledge of this law at once puts us on our guard and keeps us from blundering—prevents us comparing the wrong words.</p>
+<p>Thus no sound etymologist would now think of putting aido by side English care and</p>
+<p>Latin cam, for * Grimm’s Lav.- * points distinctly to Latin gravit as the analcguo of care.</p>
+<p>In oliler English care meant sorroiu, grief.</p>
+<p>This law helps ua to recover lost or older forms in cognate dialects. Without the existence of Old English hen foil, wo should have been able, by applying Grimm’s Law in the comparison of Latin caput with English head, confidently to assert the loss of an pAatkiliary and relational words, their of meaning, 100-135,141-2; relations production, 117-20.</p>
+<p>of external and internal change, 101; A vesta, Zoroastrian scripture, 222.</p>
+<p>varying rata and kind of change,</p>
+<p>137-53: processes of change are what, Basque language, in Spain, 191.</p>
+<p>154 ; linguistic change causes the Bavarian dialectof Old High-German, growthof dialects, 154-5,159; generally of slow and gradual-progress, 163,211. be, 115.</p>
+<p>44, 123,183,277-8; exceptional cases<sup id="fnref:p332-1"><a class="footnote-ref" href="#fn:p332-1">55</a></sup> the processes of language-making, dialectic differences always imply 40-41, 50, 121-4.</p>
+<p>original unity, 178-SI. Conservalive forces in linguistic tradidid, 268; forms ending of English tion, 31, 43-4,148-51, 159.</p>
+<p>preterits, 00-61,81-2,235; auxiliary, Consonants and vowels, relation of, S9,</p>
+<p>117.</p>
+<p>discuss, 112. Conventionality of words, assigns of doff, 116, 262. ideas, 14. 32, 71, 128, 148.</p>
+<p>don, 116, 262. copper, 130.</p>
+<p>Doric dialect of ancient Greek, 221. Cornish language, 216, 218.</p>
+<p>double, 62. count, 261.</p>
+<p>Dravidianlanguagesof southern India, court, etc., 108.</p>
+<ol>
+<li>Craik, Rev. G. L., referred to, 211</li>
+</ol>
+<p>Dual number, in verbs, 267; in nouns, note.</p>
+<p>273 ; its loss, 274. Cultivated or learned dialects, 149-51,</p>
+<p>Dutch language, 164, 2 11. 182-4. Cultivation of a language, its meaning</p>
+<p>Eddas, Old Norse collections, 212. and effect, 182-4.</p>
+<p>Education gained in the acquisition of Culture and education, conservative language, 13, 15-16. intluencoof, on language, 17,149-51,</p>
+<p>Education, conservative influenceof, 15g_9_ upon language, 17, 149-51, 168-9. Cuneiform characters ; monuments, in</p>
+<p>Egypt, languages of, 150, 234. these characters, of Persia, 222;</p>
+<p>either or either, 43, 95. Persian language of, 222.</p>
+<p>electricity, 129. x''55E&#36;y5bology of a word the explanation their classification by it— see Giassiof its origin, not the ground of its fication. use, 14, 128-9, 132-4.</p>
+<p>Genius of individuals, its effect on la Euguvine tablets, Umbrian monuguago, 123. meats,' 220.</p>
+<p>genteel, gentile, gentle. 1 1 1. Euphony, seat of, in the mouth, not the</p>
+<p>Geology, general analogy between, ana ear, 90.</p>
+<p>linguistic science, '17 ; analogies m Europe, languages of, 18G-91, 209-21.</p>
+<p>special points, 62, 181, 253. 265.<sup id="fnref:p334-1"><a class="footnote-ref" href="#fn:p334-1">56</a></sup><sup id="fnref:p334-2"><a class="footnote-ref" href="#fn:p334-2">57</a></sup><sup id="fnref:p334-3"><a class="footnote-ref" href="#fn:p334-3">58</a></sup></p>
+<p><em>Scan pages 310–334 of the <a href="https://www.indianculture.gov.in/rare-books/title=Language_and_Its_Study,_With_Especial_Reference.../nid=243216">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p310-1">
+<p>L ecture I. p. 16,1. 31.</p>
+<p>I guess is used by Chaucer. P. 20, 1. 23.</p>
+<p>I t calls a donkey and a mule, . . a horse, &amp;c.</p>
+<p>See Farrar's&#160;<a class="footnote-backref" href="#fnref:p310-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-2">
+<p>Chapters on Language,’ eh. iii. p. 33. P. 27,1. 32. ‘ It omits endings and confounds form s altogether. I t says foots and mouses.'</p>
+<p>What children now do our forefathers also did.</p>
+<p>Such forms as my and thy are good instances of omission of case-endings, the older forms being mine and thine (O.E. mi-n and thi-n).</p>
+<p>W o lind too in M .E. many weak forms of verbs that have failed however to drive put the older strong form s; as, blowed, growed, shined, &amp;c.</p>
+<p>The plural foots actually occurs in the Romance of Sir Gawayno and the Green Knight. Fences, in 1 two six-pences,’ is as bad as mouses.</p>
+<p>K i-ne, children, and brethren are doublejduruls.</p>
+<p>(See ‘ Elementary Lessons in Historical English Grammar,’ p. 73.) P. 28, 1. 39.</p>
+<p>Doubt is not a good_ example of the dropping o f a letter. The word canto to us through Norman-l’roncli, and in our older writers is written as doutc.</p>
+<p>Tho b has been inserted under the notion that it came to us directly front the Latin.</p>
+<p>For the santo reason the b has been inserted in dette ; the c in victuals, &amp;c. 1’. 29, 1. 4.</p>
+<p>alms occurs in Early English under the form (clmcssc.</p>
+<p>In the Tudor period it is found under the form almous, alines, &amp;c. P. 29,1. 31-2.</p>
+<p>spake and spoke.</p>
+<p>The preterit spake is more archaic than spoke; the forrnor arose out of O.E. sprite.</p>
+<p>Tho Northern dialect of Middlo English kept the form in a ; in the Southern dialect the form in o (like the passive particle) was preferred.</p>
+<p>To the same class as spake belong bare and bore, brake and broke, stale and stole, tare and tore. The participial forms in o have no doubt tended to tbo preservation &lt;&gt;t the preterits ino, loading to the disuse of the older forms spake, brake, There is no doubt, too, that such past tenses as bit, bid (together with the archaic forms rid, smit, ris, writ), arc due to the passive participle- Also hung, wrung, bound, found, &amp;c. F. 29, 1. 17.</p>
+<p>See ‘ Historical Outlines of English Accidence,’ p. 74. P. 30, 1. 1. its.</p>
+<p>New possessive forms are very common.</p>
+<p>They are, of course, modelled upon older and more correct forms. After the model of mine and thine have sprung up in our local dialects hisn, hem, ourn, &amp;c. So too she's follows the formation of his, while the Hampshire sins’1 ( = hers) is like hisn, &amp;c. herb-garden, &amp;c. Lecture II. p. 38,1. 27. scooncr. Tho American origin of the word scooner is very doubtful. It is probably an altered form of the Dutch schuyncr. P. 39, 1. i. Words for proper names _are very common. Cp. macadamize, from McAdam, who died in 1835. See Trench, * Study of W ords/ P. 40,1.33. reliable, cp., too, unspeakable. Milton has speakabte, ' Par. Lost,’ ix. i. 648. See Horne Tooke’s ‘ Diversions of Purley,’ p. 667, ed. 1860;&#160;<a class="footnote-backref" href="#fnref:p310-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-1">
+<p>By the importation of blc or able into the language we havu gained a manifest advantage. Indeed, this termination, because emiuently usoful, has become so familiar even to the most illiterate of our countrymen, that by the force of analogy alone they frequently apply it (and with perfect propriety, too, as to its signification) to words originally English." I&gt;. 42, 1. 30.</p>
+<p>laugh, cough.</p>
+<p>The passing of the guttural gh (originally h) into f , and even into th, is of long standing, and was not confined to laugh, cough, rough, tough, &amp;c. In M. E. we find thof, thurf— thougn, through. Cp. the following versions of the same lines from the Cursor Mundi, p. 678, 11. 11823-4</p>
+<p>W it the crnche him tok the scurf,</p>
+<p>The fester thrild his body thurgh.—(Cotton text.)</p>
+<p>Wid the crache him toko the skurth,</p>
+<p>Tho festro thrilled his body thurgh.—(Gottingen text.) P. 56,11. 18, 19.</p>
+<p>For other compounds of this kind see a list in 1 Hist. Out­ lines of Eng. Accidence,’ p. 77. P. 57, 1. 21, fear-fnl.</p>
+<p>In Middle English we find willesful = full of will, = wilful.</p>
+<p>See ‘ Specimens of Early English,’ I. a. 70. There is a large number of nouns ending in fnl, as hand-ful, &amp;c. These words had once an adjective use and did not form their plural in s. See Elementary Lessons in English Historical Grammar, p. 78. Notice how the force of fill in fu lfil is weakened.</p>
+<p>It once meant to fill to the full.</p>
+<p>See Hamp'olo’s ‘ Pricke of Conscience,’ p. 15. P. S3, ). 35. iTm suffix ley in the word barley had once a longer form—he. There wns^n 0 . English berc-lic — barley ; here is an old word for barley. and -lie is the same suffix as ill gar-liek, hen.-lock, and is another form of the word leek (O.E. leac. an herb). P- 60, 1. 10.</p>
+<p>For other suffixes that can he plainly traced to independent words, see 1 Historical Outlines ot English Accidence,’ p. 218. P. 62,1. 23.</p>
+<p>duplicate. The word duple is not uncommon in Tudor English. It comes directly from the Latin, while double and other forms in -blc come from Latin through Norman-French.</p>
+<p>In some M.K. works the word double is itself used as a suffix instead of -bln or -fold.</p>
+<p>Soe ‘ The Book c ; ; / ^ ‘"Sht La Tour-Latidry.’ So ‘ an Kuui-ed double’ = &lt;r» hundred-j o d (p. 113); ‘ an hundred sithes double’ (p 1 4 4)= an hundredfold c o 'i i .■&#160;<a class="footnote-backref" href="#fnref:p311-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-2">
+<p>tfn hundred times double’) P (tT 1 H</p>
+<p>In Old English we find bco-m, 1 he.</p>
+<p>normative elements arise through agglutination or collocation, forg itol= forgetful. Wo find also hatclich in Early English ( = O.E. hetelic, hateful). Hateful, like forgetful, is of very lato formation. P. 70, 1. 31. did. This is a reduplicated verb. O.E. aide; Sansk. dadhau- Composition opens a wide field to the operation o f phonetic P. 70, 1. 15—17. change. The root is the accented syllable in the Teutonic languages; suffixes and prefixes, being unaccented, are liable to fall away. (S ee4 Iiist. Outlines,’ p. 76.) P. 72, 1. 33. bos'n. Cp. good-bye — God b' wi' ye=C o&amp; bo with you; tops’/’ turvy — top si’ t' o'r way — topsido that other way. Cp. wig for perriwig, bus for omnibus, cab for cabriolet, mob to H a il! from the old expression “ wes (be), thu (thou), hul (half),&#160;<a class="footnote-backref" href="#fnref:p311-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p312-1">
+<p>wes hul," which still exists in wassail. P. 79, 1. 1.</p>
+<p>The vowel-change of a to c and o to c or t is not limited to tno plural of nouns, we find it in other words.</p>
+<p>Cp. tell with talk, sell wlt“ sold ; food with feed, doom with deem ; gold with gilden ; fox with vixen, P. 79, 1. 23.</p>
+<p>nation and nation-al. Cp. goose and gos-ling, stripe and strip­ ling, dear and darling. P. 82, 1. 11. T’ho Germanic preterits.</p>
+<p>Sco ‘ Historical Outlines,’ ch. xm. !’■ 2G4. P. 84, 1. 21.</p>
+<p>Derivatives or compounds made tip of elements belonging to different languages ore called hybrids.</p>
+<p>See * Historical Outliuos,’ p- 39- P. 85, 1. 8.</p>
+<p>Tho 1 tendency to efface the distinction of form between tue imperfect and participle’ is seen in bit from the passive participle iusteatt of the older boot or bote.</p>
+<p>Hence such forms as rid, ris, writ, emit. P 86 1. 31. put.</p>
+<p>Verbs of this kind, to which belong rid, set, cast, «&lt;;•&gt; once had a distinct form for the past tense.</p>
+<p>Seo • Elementary Lessons i H ist. Eng. Grammar,’ pp. 154, 155. P. 86, 1. 1.</p>
+<p>lear-n, originally to be lered, is a passive form of the verD wre, O.E. laran. P. 86,1. 5. We are obliged to give a causative sense to many intransitive [Skt.] ■ and thereby render them transitive, because we have now no inflexions 0) which intransitive verbs may bo made causative.</p>
+<p>The verbs mah (in M.E. do and let), and cause, are sometimes used for this purpose. In O.E. we have a few causative verbs derived from intransitive verbs, ns, fell from fall, set from sit, raise from rise.</p>
+<p>Tho saffix tha caused this vowel-change has been lost. P. 86, 1. 24.</p>
+<p>shall.</p>
+<p>This verb originally meant, (1) to fail, bo guilty, W 1 owe. to bo obliged.</p>
+<p>It has this secondary meaning in the second an third persons.</p>
+<p>Cp. ‘ you should behave better.’ Witt unco meant to desire, wish. Cp. Latin volo. P. 86, 1. 33.</p>
+<p>J.oss o f subjunctive endings.</p>
+<p>Tho vowel C throughout singular, und en or on throughout the plural, are the only inflexions t beloiiaed to the subjunctive mood in the oldest English, P. 93, 11. 9—11.</p>
+<p>s (for th) as the ending of the third poison singular of verbs in Chaucer’s time was limited to the Northern dialects, and (.hauc uses it only when imitating the Northerner's dialect, it made its appear P. 101, 11. 6, 7. Cp. O.E. cnapa, M.E. knafe, a boy, which is onr knave though all its old meaning is gone. In M.E. payeisulso used fur ‘ a boy} P. 104, 11. 8— 12.&#160;<a class="footnote-backref" href="#fnref:p312-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-1">
+<p>Tho Romans called the elephant * the I .ucanian ox,' not boing at first familiar with its name, and knowing of no animal larger than the ox ; the giraffe they styled camelopardtts, from its point;-, of resemblance to the camel and the leopard, and ovisfera (or foreign sheep), from the mildness of its disposition ; and they know the black lion by the synonym of 1 Libyan boar.</p>
+<p>Tho Dutch could find no better name than bosjesbook, bush-goat, for the graceful African antelope; and in the Spanish name alligator wo see that they regarded that unknown river monster as a large lizard."</p>
+<p>See Farrar's ‘ Chapters on Language,’ od. I860, p. 33. How easily a word may come to bo transferred to something altogether different to its earliest use is seen in the word bead.</p>
+<p>The introduction of prayer from the Norman-French rendered the English bede (prayer) useless, but it was not allowed to go out of use, but was transferred lb the trinkets used for counting the beads or prayers.</p>
+<p>Seo Prologue to Chaucer’s Canterbury' Tales, 1. 169. P- 105, 1. 14.</p>
+<p>The proper name Wright carries us back to M .E. w igh t, a carpenter.</p>
+<p>(See Chaucer’s Prologue, 1. 614.)</p>
+<p>The original meaning was workman.</p>
+<p>Cp. whoel-itfriyAf, play-tonyAi.</p>
+<p>In E .E . we had bread-wright = baker. P- 106, I. 2.</p>
+<p>Katsir.</p>
+<p>This word occurs in M.E. P. 107, 1. 28. post = messenger in Shakespeare’s Hichard I I.</p>
+<p>It is also used us an adverb, = quickly , cp. in post haste. P- 107, 1. 34.</p>
+<p>head.</p>
+<p>Cp. the use of other parts of the names of other parts of the body ; as, the leg of a stool, neck of a bottle, arm of a chair, or of the sea.</p>
+<p>Seo Farrar’s ‘ Chapters on Language,’ p. 213. ■ 108. I. 13,</p>
+<p>he in become is another form of by.</p>
+<p>It is often written for bu m M.E.&#160;<a class="footnote-backref" href="#fnref:p313-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-2">
+<p>108,1. 28.</p>
+<p>kind.</p>
+<p>The original meuning is soon in kin ; and in ‘ kindly</p>
+<p>of the earth ’ in the English Prayer Book. A *’ *• second. Ref. ire wo adopted second from the Norman-French that ore of'/1* l*10 P'.'R'iidi equivalent</p>
+<p>The original meaning of other was</p>
+<p>J . 1 co, the first or the second, but mostly restricted to the second. p. 11111 14Cryn-ther [Skt.] morrow and°</p>
+<p>^ io aU(* io0’ through and thorough, waggon and wain,&#160;<a class="footnote-backref" href="#fnref:p313-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-3">
+<p>of’F a r r n 1 0,1 (^° 1160 of ” ietaphors in language, sec pp. 204—246</p>
+<p>r ** Chapters on Language/ two). Either is another form of other. I5. 115, 1. 7. again = O.E. ongegn, Gor. ent-gegen. The prefix and, against, exists in answer, a-long (O.E. and-lang, M.E. end-long). P. 115, 1. 18. body. Our compounds of body rose up in the Middle English period. In Tiers Plowman we find nobody, but before this wo had such phrases as a * doughty body ; ’ cp. ‘ busy-body.' See Elementary Lessons, p. 123. P 116, 1. 2. stood = was, occurs in Macbeth. P 116 1. 38. dout is still a provincialism for do out, i. e. put out. p ! 117’ 1 22. d = did. This is proved by a reference to the Gothic forms ot the perfect of weak verbs, in the plural of which the full form occurs. P 118 1 2 have. In O.E. have was not used as a mere tense sign. Tho participle after hare was put in the accusative case. P 119 1 11&#160;<a class="footnote-backref" href="#fnref:p313-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-1">
+<p>on the point of' occurs m M.E., as a sign of the future tense- P. 119 l! 35*.</p>
+<p>to before the simple infinitive is only a sign of the</p>
+<p>mood; before the gerundial infinitive it is a real preposition, and fo r may often bo substituted for it.</p>
+<p>Cp. ‘ a house to let’</p>
+<p>a house fo r letting.’ P 131 1 1.</p>
+<p>Caoutchouc.</p>
+<p>Tho Lancashire man calls it wood-eater, because it 'cats away marks made by wood or black-lead.</p>
+<p>Becon usespsalmograph for a psalmist. O.E. saim- 140,1.17- graph. P. llo 'L 26.</p>
+<p>ism.</p>
+<p>Cp. arch in Shakespeare as a distinct</p>
+<p>word, ‘ tf-Tf P 143* rihM 3-17.</p>
+<p>Tho prefixes dis, re, and the suffixes -meat, -ess, &amp;c-’ are added to Teutonic roots.</p>
+<p>Cp. dislike, renew, atonement, shepherdess, talkative, &amp;c. 143 1 29</p>
+<p>Composition. See Historical Outlines,’ p. 221. 146’</p>
+<p>rock oil.</p>
+<p>Old Walton uses oil peter.</p>
+<p>Cp. salt peter P 147’ 1 7-</p>
+<p>The inaptness fo r internal development.</p>
+<p>This is owing to tno fact that our language has lost very many of its original root-worm altogether while others occur only in compounds and derivatives an can no longer bo used by themsel ves.</p>
+<p>Cp. orchard, steadfast,gossip, # c; P. 147, 1. 12.</p>
+<p>See ‘ Historical Outliues,’ p. 31, and ‘ Elementary Lessons,</p>
+<p>These are one and the same dialect, P 171 [Skt.]</p>
+<p>^ Scottish and Yorkshire. descended from the Old Northumbrian.</p>
+<p>W e have only to corn#' [Skt.] Hninpule’ b 'Pricke of Conscience</p>
+<p>with Barbour’s ‘ Brus</p>
+<p>to see » the Yorkshire dialect of the former is identical in all essential points wi the Scottish of the latter.</p>
+<p>. , a0Ut- P 195 II 11— 13. Oheval and equus. Cp. 1r. tUc, Ital. testa for Lot. cap The original meaning of testa jvas an earthen pot.</p>
+<p>m thic p . 259 11. 26__35.</p>
+<p>Traces of the root i exist in O.E. co-de, went, troi i- ’ddja, Lat. i-re. Gr. Goat, to go.</p>
+<p>W e find ga in Gr. ifla, pi-oopa &gt; yam (to go), in Gr. paivu&gt;, Lat. ven-io, English come. A k (swift), sharp. English: edge (O.E. eeggo), eye (O.E. eago), n-ag (O.E. ehu). Latin : aeeo, acer, accerbus, acidus, aoiea, acus, acuo, occa, octor, H etpius, acc-i-piter, aeu-ped-iuti. ociter. Greek : ini), inis, auph, iiKuos, dapis, oapis, o£us, axcus. G r e t k : a r a p tv a i, a T a ro s , a-rur.ip, S h a rova s, c-rtpt'os, &lt;7Ttpp0's, a m o a e-Ttp«pot, o-rijX't, ffrox"'. «rxtX«, stt&lt;£^, a r d K - t f , a-r^pd-c’ TTu-to, aru-Aor, a-Toa, oral/po-f, a m p i n , a T tu .u a. Sad (sitting). English : sit, seat, set, settle, sad. German : sitzen, sotzen, sitz, satz, sessel, siedeln. Latin : sedeo, sedes, sella, sessio, de-ses, dcsidia, obses, residuus, sedatio. Greek : itypa i (= aiSopai), ioos, 'iSpa. K.t, Ski (lying, sleeping). English : ltivo, hind, homo, while. German : heim, weile. Latin : civis, quies, tran-qui-llus, ctelobs, cubo, cunibo, cubiculum, incubo. G reek: rsiXpai, Ku/aq, aof-xr;, Kippa, icn'Jto, ktlait, ktIKos.&#160;<a class="footnote-backref" href="#fnref:p314-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p315-1">
+<p>AD (walking). E n g lish : toot, fetch, fast, fetter. German : fuss, feste, fest, fassen, fessel. Latin : pcs, possum, pedalis, pedioa, compos, op-pidum, impedirc, pestis, pestilentia, acupedius, pedester, pedule. G )cek : Trt'itj, Trout, irioov, lu-Trtc-ov, irtSiov, ariZos, triX.a. &gt; as (staying, dwelling). E n g lish : was, past tense of O.E. w esa n , to be. German : weseu. Greek : koto, iaria, &gt;/tw, aartioe, «&lt;rrds. S ak (foil [Skt.] vornaclj us) curia (= covisia), vena, venoo, venum-do, vendo. E n g lish : seek.</p>
+<p>&gt;n, : B?'luor, socius, sequax, sccundus, seulna, sacer, sancio, adsccla. A n (Wowtng)°M“ ‘’</p>
+<p>"lr‘ W Old English : aefcni, 0. Norse ond, and M.E. (breath). G erm a n : odeiu.</p>
+<p>\: 2nima&gt; animus, animal. V aut (lum l'n^’</p>
+<p>dT/x05-&#160;<a class="footnote-backref" href="#fnref:p315-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p315-2">
+<p>e r ! * w"rth&gt; w-orlhv, to-wards. U tinn! WOrden, G r »e k '- Tort&lt;)&gt; verso, vertigo, divortium, de-orsitm, prostis ( = prorsus). SAIt, Sai P£ T u V'</p>
+<p>aT -dvri), o p r u £. English s, n' (g°IU,fr&gt; cr«&gt;Pinff)- G erm a n '-</p>
+<p>lo" salt, salve. Latin : si,] ■</p>
+<p>"*eide, salz, salbe, salbcn. reptilis K‘°' saItare&gt; serum, in-sul-a, salix, salignus, sal, salinus, repo,</p>
+<p>S6&gt;"pons. G reek: L</p>
+<p>a ip -o p p h . S W opai, hpa, ci'.Wiv, aXriip, &lt;rt-&#160;<a class="footnote-backref" href="#fnref:p315-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p315-3">
+<p>[Skt.] i i n n&#160;<a class="footnote-backref" href="#fnref:p315-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p315-4">
+<p>at (uying)</p>
+<p>aio?, tpirm, 'ipxfns. Greek : irXGm, irXupu, irXdos, irXuros. A d (eating). E nglish: eat. O.E. tes (food). German : essen. Latin : edere, media, edax, esurio, esca. PA^'(drillking)' v^rttpd=m ,-taT,jp), Map, io-cS-r{. Latin - bibero, bibulus, imbucre, potor, potio, potus, poculum. Greek : mow, iriros, - w o t »;(&gt;, itocis, rroros, iruua, iriuou. V ak (speaking). German : er-walinen. Lalin : vox, vocare, prteco (onis), invito, vagio, vapulo, vacca, convicium. Greek : tlirov, otto., tiros (root Vtir, ta x), oxp-. D iia (putting). English : do, deed, doom, deem. German : tliun, that, tbum. Latin : -do in condo, credo, &amp;c. f . in Lat. represents a moro original dh, hence dha occurs in f a-ber, facere, -ficere, -fecto, pro-fic-iscor, famulus. Greek : riOppi, Sri pa, St-a is, Stands, Sipts, Simij. Da (giving). Latin : dure, dator, proditor, donum, dos, damnum, indemnis, &amp;c. Greek : Sdptvat, Soros, Cor ijp, Starts, Swpou, So pa. There are traces of another rooh da, to divide ; in Latin, daps, dens ; Greek, Sauos, Saiuvpai, Sairvs, Sartopai, oSoos, Sdirrto, Sairuvi], Sttirvov, English, tooth; German, zalrn, ziofer (O.E. tibr, tifr). Ladh (tuking). Latin : rabere, rabidus, robur, labor. Greek : Xdtpvpov, Xapflavw, Xdfipos, Xaf}&gt;i. Gakmi (holding). English : calf; German, kalb. Greek : fipieftos, SiXtpis, SoXtpos, H-ftpttepva. Latin : germen, germanus, gretuium, grex, egregius, &amp;c. D ik, Dak (pointing out). English : teach, token. German: zeichen, zeihen. Lalin : dico, dicto, disco, doceo, index, ju-dex, vin-dex, decus, digitus, dignus, &amp;c. Greek : Sitrvupi, Sian, Sitarnpios, irpoSiaraip, StSaanw, SiSan, SdnroXoS- Buau (hearing). English : bear, bairn, barm (lap), birth, burden, bread, brother, barley. German : Gcburt, biirdo, brod, brudor, bahre. Latin : fero, fur, ferax, ferlilis, furina, feretrum, refriva, fors, far[impro]* per-ium, pro-br-um, frator, fors, fortuna. Greek : tyipw, epapirpa, tptiiiu, tpdppu, tpopros, tptpvn. K au (making). O.E. hr i f in mid-riff. Latin : orearc, creseere, cre-ber, cri-nis, corpus, cerus, caerimonia. Greek : apuiuoi, xt/po't, anpiov, avro-npd-rwp. T a, T a x (stretching). S i i c « « i * , -™ in * so much the better; the more the merrier. u&gt;nj strumental eases of w h o , w h a t. T A B L E I. INDO-EUROPEAN OR ARYAN [Skt.] (See Chap. VI.) A . EUROPEAN DIVISION. f (a) Cymric : (I) Welsh, (2) Old Cornish (dead), (a) Armorican.&#160;<a class="footnote-backref" href="#fnref:p315-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-1">
+<p>Keltic j ^ Gadhelic : (1) Irish or Erso, (2) Giulic, (3J Manx. f (1) Old Latin dialects: Oscan, Umbrian, Latin, from which have</p>
+<p>sprung&#160;<a class="footnote-backref" href="#fnref:p318-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-2">
+<p>I t a l i c ' &lt; (2) Romance languages: (1) Italian, (2) Langued'Oc (dead), Languo d'CEil, or old Provencal, (I) French, (i) Spanish, (ti) Portuguese, R o m a n ic (_(7) Koumanish, (S) Walluehian.&#160;<a class="footnote-backref" href="#fnref:p318-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-3">
+<p>H e l l e n ic f(l) Ancient Greek dialects: Doric, /Eoltc, Ionic, Attic, from which</p>
+<p>have sprung G h e c ia N (.(2) Modem Greek and its dialects. .(a) Low German: (1) Gothic (dead), (2) English, (S) Old Saxon</p>
+<p>(dead), (4) Frisian, (S) Dutch and Flemish, (6) Platt-Deutsch. J (b) S c a n d in a v ia n : (1) Danish, (2) Swedish, (3) Norwegian, (4) Ice-&#160;<a class="footnote-backref" href="#fnref:p318-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-4">
+<p>t e u t o n ic s</p>
+<p>la n d ic. (e) High German : Modem German with its older stages: Middle ■ High Gorman, and Old High German.&#160;<a class="footnote-backref" href="#fnref:p318-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-5">
+<p>T [Skt.] ( (1) Old Prussian (dead), (2) Lithuanian, (3). Lettish. L it u u a n ic ( ,(1) Old Slavonic or Church Slavic, (2) Bulgarian, (3) Russian, (4)</p>
+<p>Kroatiau, (5) Servian, (fi) Slovenian, (7) Polish. (8) Bohemian, Sclavonics</p>
+<p>Moravian, (10) Slovakian, (11) Sorbiau or Lusatian dialects,</p>
+<p>(12) I'ohibian. B. ASIATIC DIVISION. t(l) Sanskrit (dead), (2) Prakrit (dead), (3) Pall, (dead) (4) Modern</p>
+<p>Indian dialects (s p r u n g fro m S a n s k r it ): Hindi, Hindustani,&#160;<a class="footnote-backref" href="#fnref:p318-5" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-6">
+<p>I n d ia n</p>
+<p>Bengali, Mahratti, SliXhalcse, Gypsy* (a) Old Persian, Zend or Old Bactrian (dead), (2) Cuneiform in-</p>
+<p>script ions of the Acbttinenidan sovereigns (dead), (?, Polile&#160;<a class="footnote-backref" href="#fnref:p318-6" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-7">
+<p>Iranian</p>
+<p>Huxvarcah(dead),(4) ParslorPa*ond(dead). (5) irfoaern P^rti '•(b) (1) Armenian, (2) Ossetic, (3) Kurdish, (4) Afghan or Pushto.&#160;<a class="footnote-backref" href="#fnref:p318-7" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-1">
+<p>6-ka</p>
+<p>«Ui«r, /iia (f) u-nu-s</p>
+<p>ai-ns</p>
+<p>ei-n</p>
+<p>o-uc</p>
+<p>oi-no-s (old)&#160;<a class="footnote-backref" href="#fnref:p319-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-2">
+<p>dvra (dvi)</p>
+<p>5v&lt;o, iuo</p>
+<p>duo</p>
+<p>tvni</p>
+<p>zwei</p>
+<p>two&#160;<a class="footnote-backref" href="#fnref:p319-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-3">
+<p>trl</p>
+<p>rpelt</p>
+<p>trea</p>
+<p>tlircis</p>
+<p>drei</p>
+<p>throe&#160;<a class="footnote-backref" href="#fnref:p319-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-4">
+<p>chatur</p>
+<p>&lt;luatuor</p>
+<p>hdwflr</p>
+<p>vier</p>
+<p>four&#160;<a class="footnote-backref" href="#fnref:p319-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-5">
+<p>pafichon</p>
+<p>quinque</p>
+<p>flmf</p>
+<p>fUaf</p>
+<p>five&#160;<a class="footnote-backref" href="#fnref:p319-5" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-6">
+<p>shush</p>
+<p>sex</p>
+<p>saihs</p>
+<p>seehs</p>
+<p>six&#160;<a class="footnote-backref" href="#fnref:p319-6" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-7">
+<p>aaptau</p>
+<p>trra</p>
+<p>septcm</p>
+<p>sibuu</p>
+<p>Kicbcn</p>
+<p>seven&#160;<a class="footnote-backref" href="#fnref:p319-7" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-8">
+<p>ashtan</p>
+<p>oktw</p>
+<p>oeto</p>
+<p>ahtau</p>
+<p>aclit</p>
+<p>eight&#160;<a class="footnote-backref" href="#fnref:p319-8" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-9">
+<p>iiavun</p>
+<p>tv via.</p>
+<p>novcm</p>
+<p>niun</p>
+<p>noun</p>
+<p>utno&#160;<a class="footnote-backref" href="#fnref:p319-9" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-10">
+<p>doahan</p>
+<p>SIkol</p>
+<p>deeoni</p>
+<p>taihun</p>
+<p>zebu</p>
+<p>ten&#160;<a class="footnote-backref" href="#fnref:p319-10" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-11">
+<p>ekA daslian</p>
+<p>tvtcica</p>
+<p>undecim</p>
+<p>ain-lif</p>
+<p>elf</p>
+<p>eleven&#160;<a class="footnote-backref" href="#fnref:p319-11" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-12">
+<p>dwA dashan 6&lt;65oca</p>
+<p>duo-decim</p>
+<p>twA-lif</p>
+<p>zwolf</p>
+<p>twelve&#160;<a class="footnote-backref" href="#fnref:p319-12" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-13">
+<p>vifishatt</p>
+<p>*i-«co&lt;ri</p>
+<p>vi-ginti</p>
+<p>twai-tiggua</p>
+<p>jwanrig 100 shata</p>
+<p>U a jov</p>
+<p>centum</p>
+<p>taihun-tihund hundort</p>
+<p>Uund-red</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p319-13" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-14">
+<p>One</p>
+<p>Tho Sanskrit 4-ka shows that the stem is at and the root a demonstrative</p>
+<p>pronouni = that.— Greek &lt;tt ( = &lt;h-s) contains the stem jam, root so, found</p>
+<p>in Lot. sim -plex (ouo fold), sen d , tingn li.</p>
+<p>Cf. Sansk. sa-knt, Gr. a-traf.&#160;<a class="footnote-backref" href="#fnref:p319-14" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-15">
+<p>Two</p>
+<p>Gr. t C - t U ( = Sansk. dvis), twice, and oi-a, through, originally bdKcai (=»</p>
+<p>by-twain)— Lat. bi-ni = dvi-ni; bis — dvis.&#160;<a class="footnote-backref" href="#fnref:p319-15" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-16">
+<p>Three</p>
+<p>Tho root three is said to have signified originally follow ing (two, cf.</p>
+<p>second), from the root tar or tri, to go beyond.&#160;<a class="footnote-backref" href="#fnref:p319-16" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-17">
+<p>Four is said to bo compounded of cha (and) + tici (three), io. one and three; or</p>
+<p>cha = ka = one + Itc i = tri.&#160;<a class="footnote-backref" href="#fnref:p319-17" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-18">
+<p>Five</p>
+<p>There was an O.E. fd h er — four. Some derive this numeral from a root</p>
+<p>ft vmd in Sansk. pasheli-iR (after, belaud), the ablative of an adjective jmshcha</p>
+<p>( =pancha, following). Tho old Lat. was Pbbuis ; cf. Pontius, Pom pejvs.&#160;<a class="footnote-backref" href="#fnref:p319-18" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-19">
+<p>Six. The original form is seen in Zend khivas ( = tsea -k tia ). Gr. &lt;?£ = Doric F«{. T Seven. This is perhaps connected with a root sap, to follow. Gr. one, Lat. stgvor.&#160;<a class="footnote-backref" href="#fnref:p319-19" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-20">
+<p>Eight is the dual of fo u r.&#160;<a class="footnote-backref" href="#fnref:p319-20" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-21">
+<p>Nino is probably connected with n ew ; cf. Ix&gt;t. nevus. English nine has lost a g,</p>
+<p>representing a more original v.&#160;<a class="footnote-backref" href="#fnref:p319-21" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-22">
+<p>Ten probably contains (lea (two) and ashtan (S). Othors connected it with the</p>
+<p>root dak, dik, to point out; of. Gr. 6a*-niAos.&#160;<a class="footnote-backref" href="#fnref:p319-22" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-23">
+<p>Eleven is a compound in all the Indo-European languages = one -f ten. —In</p>
+<p>English eleven</p>
+<p>(one) + Irr — I i f — tig ■— ton ; — tig corresponds to Gr. - Stun,</p>
+<p>Lat. —decim, Lithuanian —Id a . Cf. English twelve — lira + U f — two + ton.&#160;<a class="footnote-backref" href="#fnref:p319-23" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-24">
+<p>Twenty. English twenty contains twain and ten = 2 X 10. Tho Sansk. vin-shati</p>
+<p>- - dvi-dathnt:</p>
+<p>(ir. et-Koo-i = ti-Ktm — Fti-eart — FC-Ka.ri. Ixxt. vi-ginti</p>
+<p>dvi-pinli</p>
+<p>= dvi-decinti, (ef. rpia-xoiua and Lat. tri-ginti).</p>
+<p>Tho original form was kan-ta. Cf. I.at. centum, —cento, — geuto, 100. Hundred.</p>
+<p>Gothic —hvndo, Q,S. hand, Gr. f in ejearoy = one. Tho Gothic tat-un, fif/t hund -a</p>
+<p>taihun-taihund — te n x ten. an-dor t d tri-tiya-s rpi'-ro-s tcr-tiu-s thri-dja thry-ddo dri-tte third&#160;<a class="footnote-backref" href="#fnref:p319-24" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-1">
+<p>li chatur-tha-s</p>
+<p>Wrap-re-v quar-tu-s</p>
+<p>(fidwor-tha) feor-tha</p>
+<p>vier-to</p>
+<p>fourth 5th paneha-ma-s</p>
+<p>avpir-To-s quin-tu-s</p>
+<p>(timf-ta)</p>
+<p>fif-ta</p>
+<p>fllnf-to</p>
+<p>lift!' Oth shash-sha-s</p>
+<p>ck-tot</p>
+<p>sex-tu-s</p>
+<p>sailis-tn</p>
+<p>six-ta</p>
+<p>sechs-to sixth</p>
+<p>iJISo-pos 7th septa-ma-s</p>
+<p>septi-mu-s (sebun-da)</p>
+<p>scofo-tha</p>
+<p>siobon-to seventh Sth ashta-ma-s</p>
+<p>oyjo-pas octa-vu-s</p>
+<p>ahtu-da</p>
+<p>oahto-tha aeh-to</p>
+<p>eighth</p>
+<p>evva-To-i non-u-s 9th nava-ma-s</p>
+<p>niuu-da</p>
+<p>nigo-tha</p>
+<p>ncun-to</p>
+<p>ninth 10th dasha-roa-s</p>
+<p>Aexa-To-v duci-mu-s</p>
+<p>taihuu-da</p>
+<p>too-tha</p>
+<p>zohn-te</p>
+<p>tenth 20th vi-shati-tama-s eixo-oro-i vice-simu-s</p>
+<p>twoutugo- zwanzig- twentietn</p>
+<p>tlia</p>
+<p>ste</p>
+<p>[Skt.] 1. Sansk. pra-tharaas = pratamas, the superlative of a root pro, exists in Lat. pro, p ra,</p>
+<p>p riu s, Eng. fo rt and foremost. 2. Tile words for second iu Greek, Lat., Ac., are comparative forms.</p>
+<p>Eng. ««on-( (ot N.</p>
+<p>French origin) has altogether replaced tho old of A- r ,- of. * every other day. The forma</p>
+<p>in -that, -mat; -tos, -po; ; -tus, -mut; -tha, -ta, are superlatives.</p>
+<p>T A B L E IV.</p>
+<p>PERSONAL [Skt.]</p>
+<p>1st person singular.</p>
+<p>English.</p>
+<p>S a n s k r it.</p>
+<p>G r e e k.</p>
+<p>L a t in.</p>
+<p>G o t h ic.</p>
+<p>G e r m a n. Norn aham</p>
+<p>tyu</p>
+<p>ich Ace. mlm, mi</p>
+<p>e p i, p i</p>
+<p>mik</p>
+<p>mec.nic raieh</p>
+<p>nio hut. inayA Dal. inanyam, me</p>
+<p>ip.tv</p>
+<p>milu</p>
+<p>uiis</p>
+<p>mir</p>
+<p>1110 Abl. mat, inattas</p>
+<p>t’prfo</p>
+<p>me (tned.) Oen. mama, tuo</p>
+<p>ipov, pov mci</p>
+<p>into</p>
+<p>meina</p>
+<p>moin Loo. inayi</p>
+<p>ip o i, p o t</p>
+<p>(mei)</p>
+<p>(mis)</p>
+<p>2ND PERSON SINGULAR.</p>
+<p>English-</p>
+<p>S a n s k r it.</p>
+<p>G r e e k.</p>
+<p>L a t in.</p>
+<p>G o t h ic.</p>
+<p>G e r m a n. Jfom. twem</p>
+<p>thu</p>
+<p>thu</p>
+<p>thou Acc. tv Am, tvA</p>
+<p>at, ri</p>
+<p>thik</p>
+<p>thee; the</p>
+<p>dich</p>
+<p>thee hut. tvnyA Dot. tubhynm, te</p>
+<p>tibi</p>
+<p>thus</p>
+<p>the</p>
+<p>dir</p>
+<p>thee</p>
+<p>retv, alt Ahl. tvat, tvattag Gen tava, to</p>
+<p>, rco.e eoC</p>
+<p>tlioina</p>
+<p>thin</p>
+<p>deto</p>
+<p>, (twue/ Lot. tvayl</p>
+<p>a o i</p>
+<p>(tul)</p>
+<p>(thus)&#160;<a class="footnote-backref" href="#fnref:p320-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p321-1">
+<p>n d p e r s o n d u a l.</p>
+<p>Sanskrit.</p>
+<p>Greek.</p>
+<p>Latin</p>
+<p>Gothic.</p>
+<p>O.E. German</p>
+<p>English Noin. yuvAm</p>
+<p>enjiai, in^i</p>
+<p>wanting (yut)</p>
+<p>git</p>
+<p>wanting wanting Jcc. yuvAm, vAm</p>
+<p>&lt;r£w, tytfnut</p>
+<p>iggkwis inc Insi. yuvAbliJam Pat. yuvAbhyAm, vim</p>
+<p>mjmiv o&lt;puv</p>
+<p>iggkwis mo Abl. yuvAbhyAm Gen. yuvayAs, vAm</p>
+<p>igkwani mccr Loc. yuvayAs</p>
+<p>ST PERSON PLUltAL.</p>
+<p>German. Eno.</p>
+<p>Greek.</p>
+<p>Latin. Gothic.</p>
+<p>S a n sk r it. Korn, vayarn osrao</p>
+<p>1103</p>
+<p>woi?</p>
+<p>wir Acc. asinAn, nas</p>
+<p>ajifWi rpibc</p>
+<p>nos</p>
+<p>unsis.uns us, usic</p>
+<p>uns h u t. asinAbhis Dai. asraabhyam,nas ujijau’, i)ju v</p>
+<p>nobis</p>
+<p>unzis,uns us</p>
+<p>uns Abl. osmat</p>
+<p>nobls^ Gen. asir.Akain, nas</p>
+<p>iufifan1, yj/iivv</p>
+<p>nostri</p>
+<p>unsara</p>
+<p>user, uro unscr</p>
+<p>our Loc. nsmAsu</p>
+<p>(xEol. aftntaiv)</p>
+<p>2ND PERSON PLURAL.</p>
+<p>Gek. Eno.</p>
+<p>Sanskrit.</p>
+<p>Greek.</p>
+<p>Latin. Gothic. Nom. yuy-am, yusluuO</p>
+<p>vos</p>
+<p>jus</p>
+<p>Rir Acc. yualimAn vas</p>
+<p>viifte.vn eoi,</p>
+<p>vos</p>
+<p>iswis</p>
+<p>oAwic, cOw</p>
+<p>ouch</p>
+<p>you</p>
+<p>vjias ' hut. vusbmAbhis Pat. yushniAhhyam vas vpfiiv</p>
+<p>vobis</p>
+<p>izwis</p>
+<p>cAw</p>
+<p>euch</p>
+<p>you Abl. yushmat</p>
+<p>vobis Gen. yuslnuAkam vas</p>
+<p>viw Jn, v/xaan’, vestri</p>
+<p>izwara</p>
+<p>eAwer</p>
+<p>cuor</p>
+<p>(your)</p>
+<p>VflttlV Loc. yushuiAsu</p>
+<p>T A B L E Y.</p>
+<p>DECLENSION OF [Skt.]</p>
+<p>SINGULAR.</p>
+<p>8an8Krit.</p>
+<p>Greek.</p>
+<p>Latin. Non. vAk</p>
+<p>vox ( = voc-b) voice Gen. vAch-iun</p>
+<p>on-a</p>
+<p>voc*cm Inst. vAch-A Dat. vAch-o</p>
+<p>oir-i</p>
+<p>voc-l Abl. vfich-ae</p>
+<p>voc-e Gen. vAch-as</p>
+<p>voe-is Loc. vAch-i</p>
+<p>ott'4</p>
+<p>[voc-i] PLURAL. Sanskrit. (sreek. Latin. Horn. vAch-as oir-te voe-cs Acc. vAch-as on--a? voc-ea Inst. vAg-bhis ■ Dat. A bl. vftg-bbyaa voc-i-bus Gen. vAch-Am on-mv voc-um Loc. vAk-shu oir-at (= Greek .Pat.) SIJfGULAR. Greek. G o t h ic, i O.H O- S a n s k r it. L a t in. Horn. ashvA (maro) X“ P“ fand) c'l'u (maro) gibafeifty gtfufeift) gSba (g*1*) Acc. ashvA-m X&lt;uPa*' equa-m giba gifo geba Inst. ashva-y-A (old ashva) Dat aahvft-y-tti (old asbvAi) X“ Pf eqmo (old gibai gifo gebo, g*b° oquAi) Abl. aabvA-yAa oquAd) Gen. ashvA-y.As r «lu&amp; ffibOa gifo gtib6,g“ba Loc. aahvA-y-Aro [RomteJ* Voc. aohvfl (old ashva) aqua (giba-i) gifo Mod. Germ, ba* gaJbe tbrougb“ut’ DUAL. Sanskrit. Greek. Latin. Gothic O.TI.G. Horn. Acc. aslivo X"Pa wanting wanting wanting Gen. Loc. ashva-yos Dat. Abl. Inst. asbvA-bbyam xtopair PLURAL. Sanskrit. Greek. Latin. GoTnic. O.IT.G. Horn. ashvA-s (old ashvA-sas) gibO-a gifa glibd, giibjj Acc. a«hvA-s X"P“ -5 cri'ia-8 gtW-s gifa gbbd, gi** Inti. aalivA-bhis Dat. ashvA-bbv is X“ PIl&lt;n equa-bus gibA-m gifu-ra gelA-ra Abl. ashvA-bhvas x ^ P y s oquia Gen. ashvA-n-am(oWaabva-m) upuv cqua-rum gito gifen-a glibo-n-d Loc. tislivA au Mod. Gcnn_&#160;<a class="footnote-backref" href="#fnref:p321-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p322-1">
+<p>on l lie ground.&#160;<a class="footnote-backref" href="#fnref:p322-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p322-2">
+<p>at Borne.</p>
+<p>gaben tbrougbouv-&#160;<a class="footnote-backref" href="#fnref:p322-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-1">
+<p>( 3. s-anti c-iitr.(i'). 3-unt</p>
+<p>3_iuJ</p>
+<p>s-iod, s-indon, [ar-on} s-ind</p>
+<p>ar-c</p>
+<p>e-Iair</p>
+<p>IMPERFECT TENSE.</p>
+<p>Sa n s k r it.</p>
+<p>G r e e k.</p>
+<p>L a t in.</p>
+<p>G o t h ic</p>
+<p>O l d . E n o.</p>
+<p>G e r m a n</p>
+<p>E n o l ib h</p>
+<p>,1. fts-am</p>
+<p>or-am</p>
+<p>wanting</p>
+<p>wanting</p>
+<p>wanting</p>
+<p>wanting Sing. - 2. as-is</p>
+<p>&gt;}c, l’ cr-Oa</p>
+<p>er-aa</p>
+<p>(3. as-it</p>
+<p>or-at</p>
+<p>p . tts-vn Dual. 2. at-tarn 5-ror (tjo-tot)</p>
+<p>[ 3. As-Um 4-TTji'</p>
+<p>1. As-ma</p>
+<p>er-amus</p>
+<p>2. As-tlia</p>
+<p>fl-re</p>
+<p>cr-atia</p>
+<p>at-an &gt;Jo-ay</p>
+<p>cr-ant</p>
+<p>II 111</p>
+<p>D a, to g iv e.</p>
+<p>INDICATIVE MOOD.</p>
+<p>PRESENT TENSE.</p>
+<p>Sanskrit.</p>
+<p>) ) Greek.</p>
+<p>Latin.</p>
+<p>/ 1. dad lira i</p>
+<p>SiSuiu Sing. " 2. dad A si</p>
+<p>das</p>
+<p>( 3. daiiuti</p>
+<p>Ji5win(r)</p>
+<p>dat</p>
+<p>M. dadvaa</p>
+<p>wanting Dual. - 2. dattlias</p>
+<p>Si&amp;orov</p>
+<p>( 3. dattas</p>
+<p>SiSorov</p>
+<p>&lt; 1. dadtnas</p>
+<p>ttiSoptv</p>
+<p>damns Plur. ■ 2. dattlia</p>
+<p>SiSorc</p>
+<p>datis</p>
+<p>(.8. dadati</p>
+<p>5u5u(icri(c), (Sificn/oa)</p>
+<p>dant (1. a-dadva wanting D u al. •&lt; 2. a-dattara c’oiJotok (_ 3. a-duttain i&amp;i&amp;OTrjv (1 . a-dadma iSiSo/irv dabamufl P lur. •( 2. a-datta i&amp;i&amp;on dabatifl (3. a-dadus c&amp;t&amp;oaav dabant [Skt.] Sanskrit. Greek. Latih p.ad/tm wanting ( 1. adAva D u al 2. adutatn ( 3. aditam €oot7]k (1 . adima P lur. -! 2. adata (S.adus [Skt.] PERFECT. Sanskrit. Greek. Latin. n . dad an dedi Sing. J 2 dftditha fcS ""f ^ c d f l ( 3. dadau dedit O . dadiva wanting D u al. J 2. didnthufl «W are„ (8. dAdAthu SdSw/ctLTTjy (1 dadlma M tu ta iu r dcdimus Piur. 2. dada dedistis ( 3. dadus &amp;ciu&lt;aa-i(v) dcdorunt SUBJUNCTIVE (SANSKRIT), [Skt.] (GREEK). Sanskrit. Greek. Latin Cl. dadyAm wanting Sin?. ( 2. dAdyfts ( 3. dadyat Cl. dadyAma P lur. ^ 2. dndyuta ( 3. dadyua Sttoawmr, SOott*&#160;<a class="footnote-backref" href="#fnref:p323-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p326-1">
+<p>j s s s t</p>
+<p>Ch 00</p>
+<p>Ch (g)</p>
+<p>7&gt; sz</p>
+<p>li (g, f)</p>
+<p>b(g,k)&#160;<a class="footnote-backref" href="#fnref:p326-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p326-2">
+<p>Gothic is bore taken as the liest representative of the Low German Mid [Skt.] ilnavian dialects, and Old High German of the other division of the Teutonic wo guages. ADDITIONAL [Skt.] OF GRIMM’S LAW. I- C1) &lt;jK X&gt; 9&gt; *• Sanskrit, liyas ( = gbyas) lib vah (carry) vOw vopros A«xto o^os (carriage) Gr e e k. ori h-eiv Latin. fieri ( = hosi) liortua lingo fel veho Gothic. gis-tra garde lAigd Rigan rigs (way) O. H. G. kfetar karto likdm eikau wagan (waggon) English. yes-tei(day) yard (0. E. gall owe, own way(O.E. weg) geard) (O.E. Agan) wag, waggon&#160;<a class="footnote-backref" href="#fnref:p326-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-1">
+<p>Irregular G o t h ic. d a u h t a r ,f lm u s C8m o k o ) motliUB O l d H ig h G e r m , ta h ta r to r (d a u n s s m e ll) raid is E n g l is h. d a u g h te r d o o r tA *im n io t a (r o d m iti K M3r a o o r d u a t ( = d u n s t ) r o d , r o o d m id d d o ( 3 ) hh, &#36;, f , jp. b h r i b h r a t r i b lrn u j ( = b h r a n j) b h a ra m l n a b h a s u b h a u fvu Et&lt;ficX»i &lt;Japou ( ra [Skt.] fr a n g e r o fu (in fu i) n u b es, n e b u la u m b o fora re&#160;<a class="footnote-backref" href="#fnref:p327-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-1">
+<p>[Skt.] Cb a lra b r o th a r</p>
+<p>b r ik a n</p>
+<p>b a i ■p^-Sr Vo1,? 11 (- tE3&lt;AK' P lru p r u o d e r</p>
+<p>p riiclia n</p>
+<p>p im (G er. b ln )</p>
+<p>n op u l (G er. n eb of)</p>
+<p>b cid fi</p>
+<p>p ora n k M jL is u. b o a r b r o t h e r</p>
+<p>b r e a k</p>
+<p>(I) b o (O .E . b o o m )</p>
+<p>b o th</p>
+<p>boro</p>
+<p>I t (4 ) g, h, ch. JnA jAnu jant</p>
+<p>gar (to sound)</p>
+<p>bhuj (= blirug)</p>
+<p>ajra</p>
+<p>yuj (to Join)&#160;<a class="footnote-backref" href="#fnref:p328-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-2">
+<p>ahskrit. yvuiiii ynvu yvwq</p>
+<p>ynpvto (s p e a k )</p>
+<p>ytws</p>
+<p>iypee G r e e k.</p>
+<p>*pyos^w ork) Latin. gnosoo genu</p>
+<p>garrio</p>
+<p>fruor, fungor</p>
+<p>gone</p>
+<p>ager</p>
+<p>jungo G o t h ic. k a n k n lu q u ^ M }</p>
+<p>b r u k ja n</p>
+<p>k in n u s</p>
+<p>a k rs</p>
+<p>w a d rk ja n (to w o rk )</p>
+<p>y u k (y o k o ) O l d H ig h G e r m, ch a n c h n iu c h e n a</p>
+<p>q u ir u ( t o g r o a n )</p>
+<p>c h in n i</p>
+<p>w Erah, G er. w o rk (w o rk ) jo h (y o k e ) E n g l is h. c a n k n e e</p>
+<p>j oaU</p>
+<p>b r o o k</p>
+<p>ch in</p>
+<p>w o rk</p>
+<p>y o k e S a n s k r i t. ip -id a u d a</p>
+<p>jd r u s (w o o d )</p>
+<p>a m i ( = d a sru )</p>
+<p>dash a n</p>
+<p>d a m a (h ou se) i7o&amp;6i t6(op</p>
+<p>Sdxpv</p>
+<p>Mica G r k e k.</p>
+<p>d r a m a s (tree)</p>
+<p>56fio«</p>
+<p>l&#36;pv* L a t i n. p ea (p e d is ) im a a</p>
+<p>lacru m a ( = da eru m a )</p>
+<p>d e c c m</p>
+<p>d o m u s G o t h ic. lfd tu s w a to</p>
+<p>ta g r</p>
+<p>ta ib u n</p>
+<p>tir n r ja (a b u ild e r) wazar (Ger. wasser) itriu</p>
+<p>za£ar(Ger. zlihre)</p>
+<p>zeban (Ger. zchn) Ger. zimmer O l d H ig h G e r h. v u o z vyater</p>
+<p>[tree</p>
+<p>tear</p>
+<p>tcn( = tehon)</p>
+<p>timber English f o o t *&lt;5v(jtov) n«ftoA&gt;) Kapa. KaXapae IkoAoi (fine) GREEK.. Latin. quis caput cere-brum calamus Gothic, hwas haubith hvairnei hails O.B.Ger. wer houpit (Ger. haupt hirpi halam, halm (Ger. heil) fcjNOLisn. who (O.E. head (O.E. heafod) M.E. hem (brain) haulm hale whole hwa) (8) t, th, d. Sanskrit. twam danta tan tanu tul Greek Mode nira rtu-aot TAijeai Latin. dons tondo, teneo tenor tull, tolll Gothic thu' tunth thanja thula O H Onn sand dunni (Ger. dllnn Ger. dulden Enousu. thou tooth to thin thin thole (Mid. Eng.) 8anskrit. pitri uparl saptan naptri Greek.. -trarrip vmp tnra K€7r-oo*&lt;5 nav-pc? Latin. nator a-uper septern uopos pau-cus, pau-lus Gothic. ladar ufar fawai Bibun O. II. Ger. vatar uber Bibun (Ger. Biebon) nefos f&amp;hd Enqubh. father over (O.E. ofor) aoven (O.E. soofon) O.E. nefa few (O.E. leavra) [Skt.] TO GRIMM’S LAW. Among exceptions to Grimm’s law must bo mentioned, (1) Onomatopoeic and imita­ tive words ; (2) borrowed words ; (3) irregular sound-change (id. Sanskrit aham ™ ogam (Gr. iyw) ; ftrid ( = Lrid), Eng. luart. Lot. /era = them (Or. dijp) ; (4) si (*c), at, tp, whoro the k, t, and p are preserved by the ’preceding J,- cl. Lat. scindo, Goth, ikaida, Eng. ihed (hero th comes under (3), having arisen out of an older tc or si); Lat. ilclla, Qofch. slairnd, Eng. tlar; (5) final t is presorvod by a preceding guttural; Lat. octo, Goth, ahtan, Eng. eight (O.E. ahta); Lit. nor (noctis), Eug. night (O.E. nilit); (0) final t is d (instead of (ft) after n ; Lat. centum, Eug. hundred ; of. jiarticloa in -out (Greek), -ant (Lat.), -end, -ana (Old English). VALUE OP GRIMM’S LAW. Without this simple law, there could bo no exact etymological investigation, and con­ sequently no linguistic science. The recognition of this regular permutation at once put m end to all guess-work in comparative philology. It showed us exactly what forma to expect in the kindred tongues; it compelled us to acknowledge that in philology ■ things original f in the latter. And not only are wo able to restore a lost form, but also a more primitive meaning that has long been disused, while the external form of the word has remained intact. Thus the English brook, ■ put up with,’ can only bo compared with Latin fr u o r —fr u g o r ; and wo know that the Old English brucan, the parent of brook, once meant ‘ to eat ’ or ‘ to enjoy.’ By means of this regular interchange of sottndB wo are enabled to seo that the Aryan dialects do not stand to each other in the position of derived dialects, like the Romance languages to Latin, but in the relation of kindred tongues, of which some have been more fortunate than others in preserving relics of more original forms or more primitive meanings. English break, for instance, has suffered less change thnn Sanskrit bhanj. (boo Trans. Philological Society, 1S75-6, Pt. L, p. 7-) I N D E X. a, flattening of, in dance, etc., 43;-' seq.; is tlu&gt; retracing: of a previous a or an, article, 115. historical synthesis, 65-7, 251-4; •able, 40-11. indispensable in comparison of lanabstract, 112. guages, 246. Accent, makes unity of word, 5G ; how Analytical tendency in modem lanproduced, 89; its various place in guages, 120,279; its ground, 280-86. different languages, 95-6. and, 115. Accidental correspondences between Anglo-Saxon language, ancestor of words unrelated, 185, 243-4. English, 24; its relations to the other Achiemenidan monuments, 222. Germanic languages, 210. Acquisition of language, how made, Antiquity of human race, 205. 11-20. apprehend, 112,133. Adelung, referred to, 4. Arbitrariness and conventionality of Adjectives, in Indo-European Innwords, as signs for ideas, 14, 32, 71, gunge,275; English nouns directly 102. convertible into, 282. Armenian language, 192, 224. Adverbs in Indo-European language, Armorican language of Brittany, 190, 275-6. 218. -Eolic dialect of ancient Greek, 221. Articles, origin of, 115, 276. Afghan or Pushto language, 192, 224. Articulate sounds, how produced, 70, again, 116. 87-91; their systematic arrangement alas, 277. and relations, 91; transitions, 92-8. Albanian language, descendant of an- Artificial languages, 50-51; artificial cient Illyrian, 191. terminology, 122. Alemaunic dialect of Old High-Ger- Aryan branch of Indo-European lanman, 163, 211. guage, 192, 201. ally, 29. Aryan, name for Indo-European, 192. alms, 29, 102. ns,'ill, 114. Alphabet, spoken, Btructuro and rein- Asia, languages of, 192, 222-7. tions of, 91; primitive alphabet of Aspirates, or aspirated mutes, 93, 265 Indo-European language, 265; its note. development, 266. Assimilation of consonants, 93-1. also, 111-114. Assimilation of diulocts, 160-01,181 am, 62-3, 116, 135, 267. Association, mental, the only tic bo- Ameriea, the English language in, 161, twocn words and their meanings, !71-4. 14, 71, 128. a"i or a, articlo, 116. attend, 178. 140. Attenuation of the meaning of word* Analogies, extension of prevailing, its and elements of words. 1 1 1 -20. influence in producing the changes Attic dialcat of ancient Greek, 221. of language, 27-8. 82, 85. Augment in Indo-European verbs, 267 Austrian dialect of Old High-Gcnnan, Analogies between linguistic and certain physical sciences, 46-7, 52. 211; Austrian dialectic elements in Analysis, etymological, of words, 65 modem German, 163, bear, 242. of rapid change, 137. become, 108. charity, 102. befall, 113. Chincso language, its ago, 233-4; Beginnings of Indo-European lanmonosyllnhlio character, 257. guage, 250 seq. Church-Slavic language, 214. Bengali language, 224. Civilization, degree of, of Indo-Euro- Beowulf, Anglo-Saxon poem, 210. peon mother-tribe, 207-8. bishop, 244. Classification of languages, by genetic blame, 262. relationship, how effected, 185-6. blast, 262. Classification of conceptions, learned board, 107. „ along with language, 12. boatswain 72. Combination of independent elements body 115.' into words, 55-67; our words uni ver- Bohemian language. 191, 214. sally so made up, 65-7, 251-5; com- Bopp Professor Frans, referred to, 5, bination promotes, and is aided by, 200 245 note. phonetic change, 70, 73-4; accom- Borrowing of foreign words, its range panied by change of meaning, 116; and amount, 185, 197-8; into Engnow of limited range in English, lish vocabulary, 143-7. 14'h **7-8, 282. breakfast 56 comfort, 133. Breton hmguage, 190, 218. Communication, its possibility makes brother 196 tko 11111 ^ 01 a language, 22, lt&gt;7; it Bulgarian language, 191, 214. keeps language uniform, 155-61, Bumouf, M. Eugene, referred to, 5. 183. Community, makes and changes language, 45,123,148 ; preserves unity Cottar, 105-6. language 155; how and within calculate, 130. what hunts it works, 156-8, 161; cun 111. effects of external conditions upon, candid, 127, 133. 169. candidate. 126, 127, 131, 133. Comparative method in modern study Cases, their number, origin, and office of language, 3, 210-48; how to no in Indo-European language, 271-5; applied, 241-6; not a mere comparitheir loss in English, 77; in other son of words, 246-7; its universal languages, 271; replacement, 280-81. reach, 248. Collie languages, obliterated by Latin Comparative philology, 3, 241. in southern Europe, 166, 216-17; by Composition of words—see Combina- Germanic language in England, 169; tion. their classification, age, literatures, concrete, 112. etc., 190, 215-18; their position in Conjugation, forms of, in Indo-Euro- Indo-Europcan family, 201. pean language, 266-9; in its later Coltomania, 216. dialects. 269-70; their loss by pho- Change, linguistic,its kinds, necessity, notic corruption in English, 75-7, and universality, 24-33; forces pro- 86-7ducing it, 35-46, 48-9; consider- Conjugations, irregular and regular, in tions determining it in special cases, English, 79-82.&#160;<a class="footnote-backref" href="#fnref:p328-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-1">
+<p>; phonetic or external change,</p>
+<p>Conjunctions, in Indo-European lan- 42-3; constructive, 55-65, 70, 73-4;</p>
+<p>guage, 270. destructive, 74-98; internal change, Consciousness, different degrees of, in Curtiue, Professor George, referred to, English language, how acquired by its 200. speakers, 10-2 2 ; its differences in Cymric group of Celtic languages, 190, individuals, 16-22; what, in general, 217. it is, 2 2 ; how kept in existence, 23; Cyril, Slavic Bible-version of, 214. its constant change, 24 ; causes and czar, 106. modcsof this change, 25-31, 140-48; examples of the changes which have -d, ending of English preterits, origin brought it into its present state, 55of, 60, 81-2, 117, 235. 65, 70-87, 92-5, 97, 102-34; its dodiiijuerreot&gt;/pc, 39. rivntion and history, 24, 31, 99, 147, dahlia, 140. 169-70; its periods, 210; mixture of Dauish language, 212. Germanic and other elements in it, daughter, 196. S4, 144, 170, 185, 198; its fundal)0ad languages, 149-50. mental structure chiefly Germanic, dealt, 79. 170, 198; position and relations as a dear m e! 277. Germanic language, 187-9, 210-13; Declension, formsof.in Indo-European as an Indo-European language, 189language, 270-74; in its later dia- 200; its analytical character, 279. loots, 274-5 ; their loss by phonetic 282,284; prevailing monosyllabism, corruption, 77-9.— See also Cases. 204-5, 2,9; its dialects, 170-71; Dckhun, languages of, 224. transfer to America, 171-2; British Dialects, their prevalence, 153-4; their and American forms of, 172-4. explanation, 154-02; causes which English Orthography, anomalies of,94. bring about dialectic diversity, 154- English spoken alphabet, structure 5; which restrain it, 155-6, 159; and relations of, 91. which reduce it, 160-61; illustra- Erse, or Scotch Gaelic, language, 190. tions of dialectic divergence and Ethnology, bearing of linguistic soiconvergence, 162-74 ; dialects of once on, 8. English, 170-71; in America, 171-4. Etymology, the foundation of lingutediaioctic grow’th everywhere inovitntic science, 54-5, 238; its uncoi tum­ ble, 174, 181-2; dinleet and language ties, dangers, and ill-repute, 239; convertible terms, 175; erroneous modern improvements of, 240, 244; views respecting dialects, 177-81; is not the whole science, 247. Expression, always incomplete, 20, Gorman language, history of, 16-" 109-11. Germanic languages, 187-9; their eta - eye, 101. sification, age, literatures, etc., 210- 13; permutation of consonants in, father, 179. 97-8 ; verbal conjugation of, 80-82, Finnish language, 191. 269-70. five, 106. Germanic race, its part in history, Flemish language, 211. 231. f o r , 114. g e l, 108. forehead, 56. Gothic language, 213. forget, 113. -graph, 140. Greece, founder of Indo-European forgive, 113. Formative elements, 63-7; derived pre-eminence, 230-31. from words originally independent, Greek language, 100, —a ---. 66.251-5; their production gradual green, 125. and unrellective, 124 ; aided by pho- Grimm, Professor Jacob, referred to, 1, netic corruption, 73- 1 ; accompany-&#160;<a class="footnote-backref" href="#fnref:p332-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-1">
+<p>; lus law of permutation of consoing change of meaning, 117 ; ex ton-</p>
+<p>nauts in Germanic languages, J /-8. eibility of their application, 83-4;</p>
+<p>grow, 115. their distinction as primary and</p>
+<p>Gypsy language, iia. f o r l S h t ^ O 205'</p>
+<p>Habit, the ground.of ability in lan- •/ -jjj</p>
+<p>guage, 1 1 1 , 14/-8, 282. ‘Frankish dialect of Old High-German,</p>
+<p>Hadley, Professor James, referred to, 103 o n.&#160;<a class="footnote-backref" href="#fnref:p334-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-2">
+<p>nole- 211 note. French language, 164-5, 189, 218-19;</p>
+<p>hand, lio. Germanic and Celtic elements in,</p>
+<p>have, 163 169</p>
+<p>head, 107, 116. Fricative sounds, in alphubot, 91.</p>
+<p>Heldcnsagen, Middlo High-Germuu, Frisian language, 211.</p>
+<ol>
+<li>-fid, suffix, 57, 73.</li>
+</ol>
+<p>Heliand, Old Saxon poem, 211. Fusion of dialects into one,</p>
+<p>161;</p>
+<p>help, 30, 81, 82. catifii i del ■t miuing character of re-</p>
+<p>High-German languages, 163-1, too, suit, 108-9.</p>
+<p>210, 2 11- 12. Future in Romanic languages, 118;</p>
+<p>hill, 14. in Anglo-Saxon and English, 119;</p>
+<p>Hindi language, 221. in Indo-European language, 208.</p>
+<p>Hindustani language, 224.</p>
+<p>Historical spelling iu English, 94. Ondholio group of Coltio languages,</p>
+<p>home, 133. 190, 217.</p>
+<p>Homer, poems of, 221.&#160;<a class="footnote-backref" href="#fnref:p334-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-3">
+<p>hone, 195. Gaelic languages, 190, 217. galvanism, 39, 120.</p>
+<p>, Human race, its antiquity, 205. Gaulish languages of Franco, etc., j llumholdt, Wilhelm von, referred to. 216-17- Gender, grammatical, in Indo-F.uro- : Hungarian language, 191. noun languages, 77-8, 273-4; lust in</p>
+<p>Huzvarcsh or Fehlevi language, 2-3. English, 78; in other languages, 276.</p>
+<p>I (pronoun), 101. Gonotic relationship of languages, 186;</p>
+<p>Icolundio language, 203, 212.&#160;<a class="footnote-backref" href="#fnref:p334-3" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="tendency-to-analytical.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 53. TENDENCY TO ANALYTICAL">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+53. TENDENCY TO ANALYTICAL
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

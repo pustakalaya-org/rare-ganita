@@ -1,0 +1,1385 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-242238-text/gender.html">
+<link rel="prev" href="formation-of-the-stem.html">
+<link rel="next" href="declension.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. GENDER - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-gender" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. GENDER
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Comparative Grammar of the Modern Aryan Language of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="formation-of-the-stem.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FORMATION OF THE STEM
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. GENDER
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="gender.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. GENDER
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-gender" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 GENDER
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="declension.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DECLENSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pronoun.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE PRONOUN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-gender" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 GENDER
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-gender">Chapter 2: GENDER<a class="headerlink" href="#chapter-2-gender" title="Permanent link">&para;</a></h1>
+<h2 id="21-gender">2.1 GENDER<a class="headerlink" href="#21-gender" title="Permanent link">&para;</a></h2>
+<p>terminations tliafc are found these are the chief, and, so to speak, radical ones; the others may be regarded as exceptions and deviations, to be explained in their place. In the participial forms which so largely enter into the con­ struction of all verbs, these terminations are unvaryingly used for the respective genders, except in some instances in Marathi, in which the incorporation of the substantive verb into the participle lias, by the operation of euphonic laws, wrought a change in the vowel. Taking then the terminations of the adjective as the central type, it will now be necessary to go through the range of sub­ stantive terminations in order, so as to get at a clear comparison of them all, and to ascertain which are regularly derived from the central type, and which are exceptions, to he accounted for in other ways. § 32 (1). The masculine termination d in H. P. M., and oc­ casionally B. and 0., corresponds to the termination o in S. and G. in a large majority of instances : as</p>
+<p>“ child,” and so in nil; but G. This termination is in S. masculine, without any exceptions; in G., however, some words in o are feminine, in which the o is not the pratyaya, or formative syllabic derived from the Sanskrit -as, Pr. -o, as in the above-mentioned class, but arises from some phonetic corruption of the root-syllable.</p>
+<p>Such are the feminine nouns.<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">1</a></sup><sup id="fnref:p160-2"><a class="footnote-ref" href="#fn:p160-2">2</a></sup> 1 5 2 /</p>
+<p>GEN DER. (a). AVords derived from Skr. nouns in an, like TTST'7, tire nominative of which ends in Skr. in A.</p>
+<p>Such are TT'TT “ king” (»«.), in all; WiUT “ soul” (m.), in all.</p>
+<p>Nouns neuter in Skr. of this form end in the short vowel, as *TW«I. “ name,” H . «=TT^T&gt; m. in all, except M. and G, where it is neuter.</p>
+<p>Trf^TT “ great­ ness,” however, is used as a fern, in H. P. and S., and as both m. and/, in M.</p>
+<p>Q-. has preserved the real gender of the Skr., in which language is masc. (/9). AVords derived from Skr. nouns in cf, making their nominative in rTT-</p>
+<p>Of this form are a great number of Tatsamns denoting the agent, as aRifr, ^TrTT, etc. (7 ). A few words of foreign origin, running through all the languages, and chiefly relating to males, so that they are mas­ culine by natural gender.</p>
+<p>These are mostly Arabic, Persian, or Turkish, hut have been in use in the Indian languages from very early times, and have even undergone some corruptions, as will be seen in the following list: H. «JT*n “master” “ sir,” S3, P. ^T^TT, ^ r« T , 8. *IWT. G. id. H. ^rPTT “ child,” U l , -P. id., S. sn»fr, G. id., M. qT^T- H. &lt;?T*TT “ sage,” L b , P- id., S. T R R , ^ R T F, ctrI. m. ^ itn.</p>
+<p>yfr-snyr, G.</p>
+<p>“ river,” Ij ,j , p. H. ^JTTI "nobles” (pi., also singular), *1^) and 3*TTT3, P. singular, S. ^3*RT3, sing., g . W V R, sing., M. ^JITTW sing.</p>
+<p>“ God,”</p>
+<p>P. id., S. id. and</p>
+<p>H. ^TT1RT “ overseer,” ii ^ b , P</p>
+<p>G- irf-. M. ^It^TT • i ho word ^GTT, tin.ugh really a plural, is constantly used as a singular in modern speech.</p>
+<p>It will have been noticed that</p>
+<p>GENDER.</p>
+<p>J.OO there is a tendency to add a u or v on to many of these words, and so to account, as it were, for their being masculine, by giving them the old masculine termination.</p>
+<p>G. also effects the same by boldly changing the final d into o. (2). The termination i is the typical termination of the femi­ nine in Tadbhavas and Desajas; that is to say, in nouns of the mediaeval and modern kinds, in which, as we have frequently before noticed, a principle of development prevails of a character osscntially different from that wliiun distinguishes the classical Sanskrit or Prakrits.</p>
+<p>In opposition, however, to this generally feminine character of l, a number of nouns are found in all the languages, which, though ending in i, are masculine.</p>
+<p>This class seems to have given some trouble to our grammar-makers, and their difficulty lias been increased by the laxity of practice in some of the languages.</p>
+<p>Especially is this the case in Hindi, where, owing to the leading authors having been men of strong poetic instinct, but of little learning, a tendency has grown up to give to each word the gender indicated by its typical termina­ tion ; and words which, from their origin, ought to be masculine, are sometimes found coupled with feminine adjectives or par­ ticiples.</p>
+<p>This source of error is, however, confined to words which have only grammatical gender; those which are mascu­ line by natural gender, as describing male beings or their occu­ pations, are exempted by their nature from the possibility of being mistaken for feminines. .Masculines in 1 may be divided into the following classes (a). Thoso derived from Sanskrit agents in which iu that language form their nominative in i ; as the modern languages ignore the grammatical fiction of a base, as distinct from the actual nominative, it is from the latter only that they take their forms.</p>
+<p>Instances of this class are the following (see<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">3</a></sup></p>
+<p>GENDER. Ski'. T5}T*r “ lord,” base</p>
+<p>In a11 excePt though in the commoner word which becomes in the modern languages i m n ^ , m . has uftH T ^- Skr. TTT^t “ gardener,” base W r a 'i, ('«•)•</p>
+<p>In a11 hut G. ami M. ?TT3Sl. Skr. TC% “ bird,” base n f ^ , H. VRgt, M. G. P. id., S. W t , B. •qTWt&gt; and in East-B. xn^- Skr.</p>
+<p>“ witness,” base</p>
+<p>«• W f t , and so in all. There are, moreover, in this class many words of uncertain origin, as well as others whose origin is not at all uncertain, though, owing to phonetic changes, it is not so apparent at first</p>
+<p>In come of these words we may attribute the form to a sight, feeling that long i as a masculine was appropriate to names of trades or professions, so that it was added to words for which there existed no prototype in Sanskrit.</p>
+<p>Such are</p>
+<p>“ washerman,” and so in all.</p>
+<p>B. and (). have fpn-</p>
+<p>IX^ “ village accountant,” so in all, but rare in W.</p>
+<p>“ neighbour,” in nil, but more correctly with</p>
+<p>“ shopkeeper,” in all, but s .n fn r r.</p>
+<p>“ a non-resident cultivator,” so in P. B. O.</p>
+<p>The exact form from which v itft is derived is uncertain. should he Skr.</p>
+<p>from VTC “ to wash,” and the vulgar language probably used the word in this sense, t.h ugh in classical Sanskrit the word seems to be used exclusively in the other sense of the root, namely, as “ a runner.”</p>
+<p>qrfV is from xnrfb and that again from Tjfupr, from T 3 in the sense of a “ Bide;” a pdhi cultivator being one who lives, not on the spot, hut in another village, and is thus, as we should put it in collo­ quial English, an “ outsider.”</p>
+<p>ityTrft is a somewhat abnormal compound of the mediaeval period; tho first part WZ is from rPt</p>
+<p>155</p>
+<p>GEN DER. “ a letter or “ writing,” and the second seems to postulate, a form</p>
+<p>“ doer,” perhaps from the root t}TT&lt;|t, rnoro accurately W p c f t , i8 nfTTsrrfu^T.</p>
+<p>f f t ^ f has been by sor-ae de­ rived from the Skr. n fp^ j “ sweetmeat; ” but I believe |t really comes from the Arabic a-» “ provisions,” “ stores;” the ordi­ nary Indian modi is not a sweetmeat-seller, but deahs in grain, and eatables of all sorts. In a subsequent section (§ 35) it will be s’ nown that the majority of these words testify to the existence of a Sanskrit original in by forming their feminines in f;'STV, or in forms derived therefrom. (/3). Nouns derived from Sanskrit substantives in H, with the Denso of a male agent.</p>
+<p>Here the gender is natural, not merely grammatical.</p>
+<p>Common instances are Skr. HTH “ brother,” H.</p>
+<p>so in all, bat P. also</p>
+<p>S. HT3, M. HT^T. 8Ur. W g - grandson,” H. VTtifl. so in It. and O., but M. vnH. I he number of words of this class is not large, nor do they run through all the languages; in fact, as has already been mentioned (Ch. I. § 14), the tendency of is rather towards ti in this class. (y). Words derived from Sanskrit masculines and neuters in by lengthening the final vowel; as Skr.<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">4</a></sup><sup id="fnref:p164-2"><a class="footnote-ref" href="#fn:p164-2">5</a></sup><sup id="fnref:p164-3"><a class="footnote-ref" href="#fn:p164-3">6</a></sup> /S). Derivatives from Sanskrit masculines and neuters in T *. ?*l «n d</p>
+<p>Concerning tke former of these, see examples in</p>
+<p>Of the two latter examples are: Skr. TJ</p>
+<p>“ water” (».), H. Til'll (»!.)&gt; and so in all, but generally TTTtft• In G. and M. it is n. Skr. flpST ‘‘ beloved” (»«.), II. p i (m.), “ lover,” “ husband.” Skr. 5iTfa*T “ a class of Brahmans,” H. Skr.</p>
+<p>“ a Kshattriya,” 'I.</p>
+<p>P. id., S. hinder, this head probably comes the list of obscurely derived words in Siudhi given by Trurnpp at p. 9fi, though, with some three or four exceptions, the origin of these words is not at. present traceable. ( e ) . Words derived from Sanskrit masculine and neuter nouns containing in the penultimate syllable, but in which, the last syllable having fallen away through phonetic changes, the ^ or ^ has become final, the former being lengthened to | • Thus: Skr. ’Epf “ clarified butter” (n.), H. Til (»».), M. tfl ( n . ) but rare, Skr.</p>
+<p>“ life” ( m . and ».), H.</p>
+<p>(m.), and so in ali. So completely, except in the case of professions and trades, has the idea of the feminine character of t taken possession of the popular mind among the modern Aryans, that many words, which ought to be regarded as masculine, are treated as feminine, simply because they now terminate in i;.</p>
+<p>Thus in II. 'JpjtTt "butter” is found with feminine adjectives, though it is pro­ perly masculine, being derived from Skr. wpfltrt («.), and the corresponding word in M., wfaft, is neuter.<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">7</a></sup></p>
+<p>GENDER.</p>
+<p>1 5 7</p>
+<p>“ sale” is treated as feminine, though derived from Skr</p>
+<p>In M. several words which are neuter, of this termination, are written with anuswara as if, because the anuswara, being derived from the final ^ of Sanskrit, seems to the people to be more appropriate to that gender.</p>
+<p>Thus they write TiTuff “'water,” vfTiff “ pearl,” and others.</p>
+<p>It is by the operation of a similar tendency that we in England now treat such words as riches, alms, as plurals, though they are really singulars corrupted from richer,^ itfmesse;1 so also our old sin­ gular pease, from pisum. nas been changed into a plural peas, and a singular pea iormed from it, though the s Das nothing to do with the plural sign, but is a genuine radical part of the word.</p>
+<p>(d). Ihe termination u kiT is masculine, as in the cases of uie oihei long vcIWels, in words derived from Skr. masculines.</p>
+<p>This rule is a gooa guide, in spite of a certain number of exceptions, in all terminations, namely, that the gender of the Sanskrit original is fairly kept in all modern words, and affords a clue to the muny apparent irregularities; as, for instance, in the case of words like vfp etc.</p>
+<p>Inasmuch, therefore, as the termination in Sanskrit is of all three genders, we cannot say that it is either regular or irregular for a word in any of the modern languages to be masculine, feminine, or neuter. must in each case trace the word back to its origin; and we shall, in a largo majority of cases, find the modern word retain­ ing the gender of its parent.</p>
+<p>In Gujarati no distinction is practically made between long and short u ; and even in Marathi Borne contusion exists.</p>
+<p>In Marathi, however, and Sindhi, the long u is generally masculine; in II. and P. words of this ter­ mination are about equally divided between the two genders. No examples of the masculine nouns of this termination need be given.</p>
+<p>The rules for the formation of the stem contained in<sup id="fnref:p166-1"><a class="footnote-ref" href="#fn:p166-1">8</a></sup> the preceding Chapter will serve to guide towards the Sanskrit word from which the modern word is derived, and the gender can thus he easily ascertained. (4). The short vowels are generally elided at the end of a word in Hindi, as well as in P. and Gf., and to a very great extent also in common Marathi.</p>
+<p>It will therefore he more convenient to reserve the consideration of such words till wo come to the section on consonantal endings.</p>
+<p>When the short vowel is not elided, it is frequently lengthened, to enable it to retain its position, and the words in which it pill remains as a short vowel are nil Tatsamas, like Tiffi, fqpq, the gender of which :s identical with that of the Sanskrit. It is only in Sindhi that short vowel terminations are of any account, and our discussion of them is confined to ibis language. Short u “3 is the typical ending of masculines. Short a ^ 1 is the typical ending of feminines. Short i is chiefly feminine. Masculines in 'S are derived from the Prakrit termination o, and represent the class I have called barytones in the last Chapter, thus corresponding to the masculine consonantal end­ ings of other languages.</p>
+<p>Under this head come also nouns derived from Sanskrit masculines and neuters in "3, thus—</p>
+<p>Skr. &lt;S(Tg “ wind” (».),</p>
+<p>“ liquor ” (n.),</p>
+<p>There are also a few words in ■which the final n is derived from (he H of Sanskrit, as quoted in Ch. I. § 14, fqg — ftT3, etc.</p>
+<p>There appear to be no instances , of masculines in a ^1, and very few in J-</p>
+<p>Of (he latter, instances are rnr, from Skr. qfrl<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">9</a></sup><sup id="fnref:p167-2"><a class="footnote-ref" href="#fn:p167-2">10</a></sup></p>
+<p>GENDER.</p>
+<p>259 lslinu;” and as shortenings of t; from as noted above in (2, a) WiffT from i ^ f r ^ “ lion ;”</p>
+<p>for from helper, are familiar examples.</p>
+<p>*n th0 masculine, so also in the feminine termina­ tions, there exists a double system. The termination d, which is typical of the feminine in Sanskrit, is in the modern languages a resultant from o, and typical of the masculine ; yet it is found *9 tile termination of many fern, words, just as l, the modern fem. type, occurs in many masculine words.</p>
+<p>— ' Flnal d is feminine in the seven languages in the follow- 1111? classes of nouns. («). In Tatsamas which are feminine in Sanskrit, such as ■9'3TT “ worship,” fvjrn “ thought,”</p>
+<p>'"tongue” wshtt “ story,” and many more very common words. (/^). In a considerable number of modern Tadbhavas, which, i no ugh changed from the pure Sanskrit form, still retain the distinctive termination, and with it the gender : such as Skr. -giTT “ patience” (/.), II. ft£ttT,</p>
+<p>I’. S. ft^ T . G. *pn&gt; all/. Ski. *jT=n “ pilgrimage” ( /) , H. 3TPTT, I* ^TTflTT, S.</p>
+<p>G. id., also 3TTrlTT. M. 5HCT,a!I/. Skr. wJtlT “ hunger” ( / ) , H. tgVfT, P. TjjfjpBT. Skr. Wt^T “ order” (/.), II.</p>
+<p>P. w f a W . S. okr. f HIT “ murder” (/.), S. ^ tJT- (7). In some words of uncertain origin, hut purely local in typo, as— H. fgfqtCl (/-). “ a small box,” but in nil the rest m. in &lt; J, with a fem. in t. H fdHSett (/)&gt; “ ft bird,” in P. and M. without the 6ual syllable and /.</p>
+<p>( / ) , “ an old woman." In these three very common words the final NT is probably a recent addition, and the words were originally, as they are still in the cognate languages, fp fj-, and ejsV, the i having been shortened, as is usual in Hindi, in consequence of the additional syllable.</p>
+<p>Or we may suppose them to come under § 9 (2), and to have been feminines of the form where the suffix ikd has been softened into iyd, though it would be useless to look for a Sanskrit original for the two first words. The third may, however, w:ll come from a Skr. form ^TcfAl­ ib is remark leads to a consideration of somewhat extended application.</p>
+<p>It may be asked why a, which is in Sanskrit a fem. ending, should in the moderns be so typically and univer­ sally a masc. ending, and similarly why i, which in Skr. is quite as muo-ti p .^iisc. as a tern, encfnrgr, should have in the moderns so almost exclusively attached itself to ithc fem, ? The answer would appear to be found in the extreme prevalence in Pr. of the practice of adding the suffix aka to nouns of all classes. AYe have to begin with the oxytonc nouns in Skr., which become nouns in o and a in the moderns, and to them we must also add the Pr. formatives in aka=ao, of the type ghptakaghorao—ghord ; the union of these two sots of words results in a preponderance of muses, in d-o.</p>
+<p>Now, as the feminine of aka is ikd, and ikd becomes iyd, and more frequently still t, if we suppose that to every one of the words to which Pr. tacked on aka for the masc., it also tacked on ikd for the fem., the pre­ ponderance of i as a fern, ending in the moderns is explained, the more so that we can add to the f from ikd a large class in which already in Sanskrit the masc. in -as forms its fem. in i; such as</p>
+<p>Moreover, the typical ending of the adjectives being d-o for the masc., and i for the fem., it was natural to use an adjective ending in i, with a substantive of a similar termination ; und so it comes to pass that all grammar-writers treat masculines in ' and feminines in d as exceptions, though, few of them attempt to account for their existence.</p>
+<p>GENDER.</p>
+<p>1 6 1</p>
+<p>. Final i is feminine then in all cases except those noted in the last section, and this holds good for all the seven languages. Final u is feminine in words derived from Sanskrit feminines, as H “ earth,”</p>
+<p>daughter-in-law,” H.</p>
+<p>P. WTfT, S.</p>
+<p>etc. In Sindhi, as noted above, the feminine terminations are a and i, and the majority of these words are identical with the feminines in mute a of the other languages, which have been shortened from Skr. feminines in d.</p>
+<p>. In some classes of adjectives, mostly very common and vulgar, u feminine in o i3 found.</p>
+<p>This is very common in Panjabi, and frequently with the suffixes sS, tj^f, or Tpj, where the o may be regarded as a lengthening of the u of the mascu­ line.</p>
+<p>Such are—</p>
+<p>“ (a cow) that thrusts or butts,” masc.</p>
+<p>whore,” from yfjf “ euimus,” also written and fv ft.</p>
+<p>adulteress,” from -ilrj*UT “ to copulate,” masc.</p>
+<p>“ a woraau with projecting’ teeth,” from</p>
+<p>“ tooth,” masc.</p>
+<p>a coquette,” origin uncertain.</p>
+<p>“ an immodest womou” (probably from •) lit, for oHat = Most of the words of this form are words of abuse used by women to ono another, the fair sex iu India being possessed of a remarkably fertile invention in the matter of vituperation. In Mural hi also is often a feminine ending, un in “ woman,” where the o is probably a lengthening of the mascu­ line 'W.</p>
+<p>In Oriya, when addressing women, they always use ■sft- §31. The neuter has less variety of termination than the other genders, uud exists only in Marathi and Gujarati.</p>
+<p>Tho type of the neuter is M. it, G. 3 , but M. also has a noutor in</p>
+<p>VO L. II.</p>
+<p>GENDER. 1 6 2 which, however, is not frequent, and occurs principally in words denoting the young of animals, which have also masc. and fem. forms for the two sexes of the animal; as “ he-goat, ”</p>
+<p>(/.) “ she-goat,”</p>
+<p>(■«.) “ a kid of both sexes.” Both the typical terminations point hack to the ^ of the Skr. neuter, that of G. in '3 , by virtue of the process so often observable in the case of final H, by which that letter resolves itself into its two elements, the labial and nasal, the former of which passes through W into ^3, and the latter into anuswara, and then into anunasika or a simple nasal breathing.</p>
+<p>The Tj of Marathi would seem to be derived from a weakening of the ^3 of % into If. Though the other languages have no neuter for the noun, yet the infinitive, which is a verbal noun, is derived from a Skr. neuter, and in most of the languages retains a neuter form. Hoemle (Journ. As. Soc. Bengal, vol. xlii. p. 66) combats the theory that the neuter form observable in Old-Hindi, and in several dialects of Modern-Hindi, as well as in G. and M., and he might have added in Sindhi also, is derived from the Skr. neuter in ^.</p>
+<p>Thus he will not take Old-H. JfiTviT, dialectic</p>
+<p>, giys?i, from Skr. ^ n j , as he says the process is opposed to certain glottic laws which he appears to have formidated for himself.</p>
+<p>He woidd apparently derive the Ma­ rathi infinitive ^iytn from a Prakrit form</p>
+<p>; and the other infinitives with a labial type, as from a further Prakrit form giTlTT^ ■</p>
+<p>The phonetic changes thus indicated are indeed possible, and quite regular; if we once concede Prakrit forms efi^fejssj and UR^Trpsi, there is no difficulty in deducing from them modern forms it and respectively; but wo want moro evidence as to the said Prakrit forms, and their meaning hardly corresponds with sufficient accuracy. But leaving this question of the infinitive for its proper place, wo may follow Hoernlo in his process of applying the principle gendbr.</p>
+<p>1 6 3 to nouns in general.</p>
+<p>No such general ending in ^ or ■%^ is. of course to he found in Prakrit for neuter nouns of all kinds; hut the author would have us believe that such an ending did exist' in a great many cases, and that its origin is to be found in the favourite suffix ffi, so that we are to postulate in the case of every Marathi neuter in ij a Prakrit form in ^sj, derived from and in the case of every neuter in ^ or a similar from</p>
+<p>\: why Marathi should always select</p>
+<p>, and Gujarati is not explained, and seems in fact unexplainable.</p>
+<p>It is, however, highly probable that we have in this theory an indication of the direction in which we should search for the explanation of such forms if dissatisfied with their derivation from the simple Sanskrit neuter ; and it must be admitted that the author’s illustrations from the forms of the oblique cases of stems in ^ in Marathi are strongly confirmatory of his theory.</p>
+<p>§ 35. A large majority of feminines in all the seven languages are formed from the corresponding masculine nouns, though there are of course many which have an independent origin; as, for instance, words which possess natural gender, in which the female animal has a distinct name from the male one.</p>
+<p>But in names of trades, castes, and the like, the female is generally derived from the male.</p>
+<p>Masculines in 6 G. S., or d II. and the rest, form their femi­ nines in I ; as</p>
+<p>“ boy,”</p>
+<p>S. also shortens final i, as</p>
+<p>This is an extremely common process, based on the typical endings of the two genders, and need not be further illustrated It is extended also to the case of masculines ending in short — &gt; '164</p>
+<p>GENDER. .V X &amp; Z 7 in S,, and with mute a, or in other words, with n consonantal ending, in the other languages.</p>
+<p>Instances are:</p>
+<p>S. tr| “ washerman,”</p>
+<p>t t fi “ washerwoman.”</p>
+<p>S. JFSj? “ he-ass,”</p>
+<p>“ she-ass.”</p>
+<p>“ firmus,”</p>
+<p>vflfT “ firma.”</p>
+<p>t p n ift id.</p>
+<p>“ sugar-cane,”</p>
+<p>P. j p R “ vetch,”</p>
+<p>“ a cowry,”</p>
+<p>“ a small cowry.”</p>
+<p>H. e p ^ “ monkey,”</p>
+<p>“ she-monkey.”</p>
+<p>H. Epf « forest,”</p>
+<p>cjsft “ copse.”</p>
+<p>“ bamboo,”</p>
+<p>srftfV “ flute,” “ reeil.” Although, however, instances are to be foimd, such as those given above, of a feminine in ^ being derived from consonantally ending masculines, yet the practice is not very common, the feminines in l being more generally derived from masculines in 6 and a ; especially is this the case in masculines derived from Skr. by means of the common suffix which, tis has been shown, produces and then '=5t and ^ l , while its feminine is regularly fWF, yielding and then ? , as in</p>
+<p>^Trrr («.) “ horse,”</p>
+<p>v ftfsw, “ mare.” Extremely common, and spread throughout the seven lan­ guages, is the feminine ending whose varied forms are given below, and which is confined to the expression of nationality, caste, occupation, bodily and mental qualities, and other attri­ butes of living, and chiefly human, beings. If has, in the first place, feminines in ^sr, or «ft, derived, from Sanskrit the feminine of masculines in t ( ^ 0 ; thus Skr.<sup id="fnref:p173-1"><a class="footnote-ref" href="#fn:p173-1">11</a></sup></p>
+<p>GENDER. This form it also uses in feminines derived from a masculine in i;, which is thereby shown to represent the Skr.</p>
+<p>vffqf “ washerman,” vfTfqM “ washerwoman ; ”</p>
+<p>*TT*fV “ gardener, and MTfvPTV “ gardener’s wife; ” but the termination is by no means confined to those words which have in Skr. the form ^ terminations which have once become typical, is added to words derived from all sorts of formations • thus TTfaTT “ goldsmith” (Skr. MqitfejTX;),</p>
+<p>“ goldsmith’s wife.”</p>
+<p>“ leather worker ” (Skr. ^MTPO. MfllfTM his wife.</p>
+<p>“ potter ” (Skr.</p>
+<p>WFfTfT* his wife.</p>
+<p>“ tiger ” (Skr. ^TEt),</p>
+<p>“ tigrws.” &lt;HV“ n caste of cultivators,”</p>
+<p>tkfqv} the female of that caste. Through the habitual carelessness of this language in respect of unaccented short vowels, this termination is often sounded merely as MlM. 5J'5m “ a seller of vegetables,”</p>
+<p>SR7T3*! and?jrsrf^»*T “a female seller.”</p>
+<p>“cowherd”(Skr.vfjl|(w(dt), *TW*f and<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">12</a></sup><sup id="fnref:p174-2"><a class="footnote-ref" href="#fn:p174-2">13</a></sup><sup id="fnref:p174-3"><a class="footnote-ref" href="#fn:p174-3">14</a></sup><sup id="fnref:p174-4"><a class="footnote-ref" href="#fn:p174-4">15</a></sup><sup id="fnref:p174-5"><a class="footnote-ref" href="#fn:p174-5">16</a></sup> X^»T .w^t&#36;Q</p>
+<p>GENDER. trade, rather than a woman who practises the trade herself. Thus one oiten hears familiarly</p>
+<p>“ a thief’s wife,” from thief.”</p>
+<p>This does not necessarily imply that the woman is herseli a- thief, but that her husband is.</p>
+<p>The same remark applies to the following: xjfffT “ a Pandit,”</p>
+<p>QflgrlUlft his wife. 31^ “ a teacher,”</p>
+<p>his wife. 3TPJT “ a chief,”</p>
+<p>Trfsj and</p>
+<p>“ a chief’s wife.”</p>
+<p>“ a headman, and MTOTTfyl “ a headman’s wife.” These forms and are from Skr. ^ r , the latter by a common inversion.</p>
+<p>They are even added to words of Persian origin; as</p>
+<p>“ a sweeper,”</p>
+<p>iiffrf</p>
+<p>“ a female sweeper ”</p>
+<p>l,** “ a Mughal,”</p>
+<p>JTJf^rrfv} « a she-Mughal.”</p>
+<p>J .W “ a servant,”</p>
+<p>’SJTW f a “ a female servant.” * Pven in words ending in we have the feminine ending</p>
+<p>“ trader,”</p>
+<p>«ff*!*rn£*T “ a trader’s wife.” The Muhammadan government conferred the title of Khan U 1^ on Ilindus’ in some parts of Bengal, and from this the common people have formed a scarcely pronounceable feminine. Khan throughout India is pronounced with the final « nasalized, as though written t l f , and the feminine is therefore tUf?TTS/T. vnlgo WRm( or which the reader may pronounce at his leisure. Panjabi has also this method of forming the feminine, and chiefly neglects the ^ and uses the termination 5g«f or ■‘ajtn, the former used after a cerebral, the latter after other letters, a practice in which Panjabi reverses the Skr. usage.</p>
+<p>The appli­ cation of this feminine ending has grown to be irrespective V X? .wgjx</p>
+<p>GENDER.</p>
+<p>1 6 7 of the termination of the masculine, as in H.</p>
+<p>This will he seen from the following group of examples:—</p>
+<p>'Efl’sft or</p>
+<p>“ washerman,”</p>
+<p>vffyitl his wife.</p>
+<p>“ a cheat,”</p>
+<p>c p j f t “ leprous man ” (Skr. ip Y ),</p>
+<p>“ leprous woman.”</p>
+<p>“ bad companion” («».),</p>
+<p>Sfifnfr “ angry ” (Skr.</p>
+<p>'KTf^cB^T “ trickster,”</p>
+<p>“ trickstress.” The intelligent and progressive caste of Kayasths, which is so leading a class in Bengal, is very scantily' represented in the Panjab, and the name is somewhat corrupted. cjn ^ or yitTy (»&gt;.),</p>
+<p>^n^yrnwt- m ffa w ift, and tft is used also alternatively with headman,”</p>
+<p>y - r y w h</p>
+<p>Ms " ife- ^tWT«T “ peasant,”</p>
+<p>yiT^T«Ttfft id. ( f ) V W T “ villager” '</p>
+<p>“ village woman.”</p>
+<p>“ menial,”</p>
+<p>y ifllW t id. (/.) ■5^1 “ cheat,”</p>
+<p>{T^IRTT his wife. From the feminine again, by some forgetfulness of its origin, has been formed a masculine '3*IPJT; so deeply seated is the feeling that a feminine in % corresponds to and postulates a masculine in d.</p>
+<p>Precisely' in the same way in Latin the feminine mania, literally “ manned,” from mas, marts, ha3 given rise to a mascu­ line marilus. Persian and Arabic words also undergo the prevailing Indian conversion into feminines. Hence spring the common but curious hybridsangry,” i.r.</p>
+<p>Arabic</p>
+<p>*ac with Ary an TJtjf, fern, executioner,”</p>
+<p>Arabic j f c - fern. 5t'ttT?t!T&gt; his wife.<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">17</a></sup> •WS&gt;' 1 p.Q I08</p>
+<p>GENDER.</p>
+<p>««V3f^TT“ debtor,” Ar. and P .^ L '^ .i fem.</p>
+<p>corrupt Arabic fem. off^n^pf.</p>
+<p>Masculines in shorten the and add Tg for the fem., as</p>
+<p>*T 3 *r r t ;&lt;! wcighman,”</p>
+<p>W S d llU f bis wife.</p>
+<p>When a word of this form ends in anunasika, that is rejected, as</p>
+<p>“ devotee,”</p>
+<p>his wife.</p>
+<p>So also with words ending in as ^fpf^jt “ merchant,” fem. *fTtpq|*(!l,</p>
+<p>“ a merchant’s wife.”</p>
+<p>In P. as .well as in H. this feminine termination implies rather the wife of a man who is described by the masc. word, and not a woman who herself does the thing implied, as in the JI. instance of which does not contain any imputation on the honesty of the lady so styled, but on that of her husband.</p>
+<p>Sindhi affixes this group of terminations to masculines of all sorts; thus it is added in the forms fpf and pit to masculines in short u ; .as a .Tat,”</p>
+<p>S lfjfrl and also SIS^TPlfh “ a Jat’s wife.”</p>
+<p>^ ^ i j “ »Bel"cb,” ^TV^rfirr bis wife.</p>
+<p>“ lion,”</p>
+<p>Cf^fPI “ lioness.”</p>
+<p>lo masculines in o, but less frequently than the fem. in T : as</p>
+<p>“ a drummer,” TpfafPT, sffapft, ptejipft.and pj^It[Pft, bis wife. Trumpp teaches that in the case of masculines in short u, as the liu;tl « is changed to i, before adding the fem. termi­ nation; but if this were the case, we should have a double feminine.</p>
+<p>In the cognate languages, whore the masculine ends m a consonant, we have feminines in T*T, and this leads to the conclusion that the ^ is part of the termination, and should be divided thus: TC + tfpr, not ^ fe + fiTj.</p>
+<p>In the original Skr. of this form we have the masc. base Philipp, und though the final has been dropped in the nom., yet all the other cases retain it, and it must therefore bo regarded as the</p>
+<p>GENDER.</p>
+<p>169 true ancient form, and the feminine sign would bo only ^ ; but the modern languages having got hold of and regarded the whole of it as the feminine termination, have tacked it on to all sorts of masculines.</p>
+<p>The only real instance of a double feminine is in such words as ^JS^TTTjT)', which is doubtless</p>
+<p>A similar confusion of forms gives ^WHffTIT, whore there is U7'Ej, the original or regular fem. of with the ^ changed to a semivowel before the fem. ending Winft, which again has been regarded as in some way connected with and has thus come to bo pronounced as or perhaps ^TTuffr having become by inversion as in the other lan­ guages, Sindlii has clapped on final ^ from a feeling that the word is feminine. In the case of masculines ending in u, this vowel is shortened to u or elided altogether, and the phrase, “ a Hindu female,” may thus be expressed in six different ways; thus fffe fu r; Gujarati has the terminations in considerable variety, as'3TT!J, HIT,</p>
+<p>Tjt and of which TJTTf is peculiar to this lan­ guage.</p>
+<p>Examples are:</p>
+<p>iftvft “ servant,”</p>
+<p>aft^Trj.</p>
+<p>“ female servant.”</p>
+<p>vfrsft “ washerman</p>
+<p>“ washerwoman.”</p>
+<p>Y ldY “ a eertuin caste,”</p>
+<p>Yt3ShI a woman of that caste. Taylor (p. 28) gives also feminine forms TJtqUTT, but these are not noticed by Narmada Shankar.</p>
+<p>They might arise from the final ^ of being shortened to the semivowel; and the form TJTJJ is from<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">18</a></sup><sup id="fnref:p178-2"><a class="footnote-ref" href="#fn:p178-2">19</a></sup></p>
+<p>gender. It appears that in cases where there are two forms of the feminine for the same word, one form is in use in one part of the country, and the other in a different part; but it is not stated which form is used in any specified part. Marathi in particular affects a long vowel in the final syllable of words ending with a consonant; and in the class of words now under consideration it accordingly takes regularly §ttt jn the feminine nominative, but shortens this ^ to ^ or in the oblique cases, because this syllable is no longer final in those cases.</p>
+<p>Thus we haveskilful man,</p>
+<p>“ skilful woman,” “ a good housewife.” W 'tV “ devotee,”</p>
+<p>HT^ttET “ female devotee.” etTVT “ tiger,”</p>
+<p>WT^fiHT “ tigress'.” c p p ft “ peasant,”</p>
+<p>ciiTTjqYpj his wife. Sanskrit feminines in whether they have any corre­ sponding masculine in Marathi or not, are treated by it in the same manner as the above:</p>
+<p>‘jift'TTr “ procuress,”</p>
+<p>Skr.</p>
+<p>ef^TCr “ sister,”</p>
+<p>„ jpfn sfb With regard to 0. and B., as they have no means of indicating gender, so also they do not possess any regular method of forming feminines.</p>
+<p>In modern times a large number of Sanskrit feminine words have been dug up out of dictionaries, and are now used in their Tatsama form ; and there are old Tadbliavas, like tire word for “ sister,” which have not been formed from mas­ culines in any modern language, but have come down ready made from ancient times.</p>
+<p>Of these it is unnecessary to say anything. Nor need we here introduce those words which are names o! female animals, the male of which has a different name ; like</p>
+<p>?rnj “ bull, ’ ^ “ cow.”</p>
+<p>Each of those words aland i on its own basis, and descends from some Skr. word which has no connexion with the masculine. %2— yy y</p>
+<p>171 g e n d e r. § 36. With regard to the gender of that large class of words which, in all hut Sindhi, end in mute a, or in other words in a consonant, I am convinced that it is quite impossible to lay down any law.</p>
+<p>Each word must he traced hack to its Sanskrit or other origin, and the reason for the gender will then he apparent.</p>
+<p>A large number of these words have come to their present shape from rejecting a final a or other feminine ending in Ski (see the remarks in § 11), and it is therefore mere waste of time to attempt to find out any rules founded on the con­ sonant which has thus accidentally become final.</p>
+<p>Stevenson, in his Marathi Grammar, occupies several pages with lists of feminines ending in a consonant, which it would be impossible for the student really to carry in his memory; practice'alone in speaking the language can teach him the gender of these words. It is of little consequence to know the gender in II. or P. the forms of Hindustani spoken all over India, gender is habitu­ ally neglected by all classes, and it is only in the area in which Hindi is the mother-speech that much attention is paid to it, and oven there only by purists or accurate speakers.</p>
+<p>In a great portion of llikur ono hears such phrases as rJHT *TT 'NFHT y “ your mother is com ing;” and in the Parbatia or Nepali dialect, gender is not preserved at all.</p>
+<p>It exists, however, in literature, and its existence cannot therefore bo ignored in Hindi oven; and correspondents in the Marathi country and Gujarat inform me that the threefold gender of those languages is always correctly used, oven by the lowest and most ignorant peasantry— an assertion which I should hesitate to receive in its entirety until confirmed by actual observation. In Marathi gender is distinguished by native grammarians in three ways, and the rules which they lay down are useful os far os they go, though necessarily incomplete, and leaving much that is unclassified. They distinguish gender— (1) by significa­ tion, (2) by form, (3) by both combined.</p>
+<p>Of these three, the second, or that by form, applies only to the termination, and breaks down ‘ as soon as it gets from words ending in a vowTel to those ending in consonants.</p>
+<p>It is a good guide for vowel-endings, and consequently embraces the whole of Sindhi. Marathi it helps us to some few rules for consonantal endings. Thus nouns in §T!T arc of course feminine, as shown in the last section; so also arc those in Tfr=fi and wq.</p>
+<p>It is also asserted that nouns m nt, that is rf preceded by anunasika, are masculine; but there are so many exceptions to this rule as to destroy its value for practical purpose.-;.</p>
+<p>Similarly untrustworthy is the rule that nouns in T, and when forming the last member of a nexus, are neuter; for thereupon follows a long string of such words all masculine. In all the languages the large class of stems in c^, mentioned in § 9 C/3), is chiefly feminine, but contains enough masculines to render it unsafe for a foreigner to treat all such words as feminines in speaking the language. Reduplicated nouns are nearly everywhere feminine; but as many of these have vowel-endings, they come under head (3), which is a very perplexing method indeed, and leads to more confusion than either of the others.</p>
+<p>The only really trust­ worthy rule under this head is that which prescribes the gender of abstract nouns; those in t}«f or pnj being neuter in those languages which have the neuter gender, and masculine in those which have it not.</p>
+<p>■qrrr[ is masculine in allj and tff feminine, as in Sanskrit.</p>
+<p>Under head (1) we are led into a maze of conflicting con­ siderations.</p>
+<p>Leaving out, as sufficiently accounting for them­ selves, words which have natural gender, the artificial gender reminds us of the incoherent old “ Propria quae maribus” of our school-days.</p>
+<p>W inds, mountains, rivers, periods of time, and the like, appear to range themselves under various genders with a most inextricable caprice, and the usual tagrag of exceptions hangs on to the skirts of their army like a mob of unruly camp followers.</p>
+<p>No one perhaps really believes that the speakers</p>
+<p>GENDER. ^flT .VS^y who unconsciously developed their respective languages ever stopped to think what the gender of a word was, or intention­ ally made it masculine because it was a mountain, or feminine because it was a tree or a river.</p>
+<p>The utmost we can admit is that instinctively large coarse strong things were treated as masculine, and their opposites as feminine, while things really or constructively inert were usually spoken of as neuter. It will perhaps be safer to conclude that all words whose gender cannot be ascertained from their present form must be traced back to the older form, where they will generally be found to bo in possession of a termination which at once ex­ plains the reason of their modern gender. Even this rule, however, is not free from exceptions, for there are not wanting words which, though clearly derived from Skr., have changed their gender in the course of ages. Especially is this the case with words denoting the body and its parts, where a sense of tenderness or familiarity seems to have operated to cause them to become feminine, that gender being used to denote small delicate objects. From the same sentiment the Romans turned the names for parts of the body into diminu­ tives, as auricula, ocellus, and the like.</p>
+<p>Instances are— Skr.<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">20</a></sup><sup id="fnref:p182-2"><a class="footnote-ref" href="#fn:p182-2">21</a></sup></p>
+<p>GENDER.</p>
+<p>Skr- ^</p>
+<p>Skr.</p>
+<p>“ poison” (».), H. fT O , TTO (;«.), S. f%7|,</p>
+<p>Skr. ^</p>
+<p>“ entrails” (mostly in pi. ^ T f ^ ) (»•), II. ^ cl^ , ^ Elso with fem. ending pjrlfV and p fa e ft</p>
+<p>Skr. ’KTHT “ root,” “ metal,” “ element” (m. and n.), H. ^Trl (/.) “ semen virile,” S. ^TH (/.), ?. ^Tcl, ^ trf (/.), G. JicT, M. id. (f. and m.). The follow ing are from Sindhi;1 they are all feminine, though the .Sanskrit original, and in some cases the derivatives from it in the cognate languages, which I have added to Trumpp’s list, are either masc. or neuter</p>
+<p>“ offspring,” Skr. W</p>
+<p>(m.), and so in all. S. f p f “ semen,” Skr.</p>
+<p>(m.), H. fspx, ^ “ d r o p i n which sense S. has also fk jfr (/.), M. probnbly because -3 in G. is the regular neuter ending, and the u of this word lias been confounded with it. Trumpp here inserts S. |*P5 (/.) and TOT, which he would derive from ,Skr.</p>
+<p>(&gt;»•), but this is apparently an error; the word should he derived from Skr. PRIGT or pfiTOT “ the day 01 t^10 moou,” which is feminine in Skr., and carries that gender into S. Stack writes it TO-3 . and gives the forms p^PTpfTTrttfTflV, etc., which exist in all the other languages. S. fl^ “ thread,” “ wire,” Skr. ffn (»».), H. ?(Tff (*». and /., hut l think more usually/.). G. M. id. (/.), P. rT f rT (/.), 7 ^ (/.), and<sup id="fnref:p183-1"><a class="footnote-ref" href="#fn:p183-1">22</a></sup></p>
+<p>GENDER. also ^RT (w.) in this sense, and H. ^JT«T, *7*1 ('«■)•</p>
+<p>In Modern-H. the form EJrf is usual, but Chand hasxm *rrc t o “ From the same breast drank milk,” literally (there was) a drinking of milk.— i. 170, 7. S. 5T3 “ sealing-wax,” Skr. STrj “ lac” (m.). S. -|5 “ ringworm,” Skr. ^</p>
+<p>The fem. gender of in M. is probably due to the existence of the Persian j l j “ justice,” which, like all Persian words in in M. is treated as a feminine.</p>
+<p>1*. H ' is however / . also. S. TsJT^ “ potash,” Skr. ^f[T (m.), II. T^TT (m.), M. id. ; in some senses it is ?«., in others/. P.</p>
+<p>and</p>
+<p>“ dirt,” Skr.</p>
+<p>(«.), H. ftof (m. an d/.), M. ^57 (m. a n d /), G. J?35 and</p>
+<p>(m.), P. J735 and however is always/.</p>
+<p>“ assafoetida,” Skr. f^ai (m.), G. f f 31 (/.). Sindhi does not always stand alone in its change of gender, and it will have been noticed that the various languages are capricious in their use of gender as regards these words.</p>
+<p>Most of the instances given are monosyllables, and there is a ten­ dency in all the languages to regard monosyllables, or nouns whoso final a has become mute, as feminines.</p>
+<p>It would seem also that there is a faint and not easily definable tendency to attribute a feminine gender to certain consonants, as la n d rl. This may have arisen from the fact that a majority of words ending in those letters are really by origin feminine. Although the stuff and backbone of these seven languages is pure Indo- .Gcrm inic, yet wo must not ignore or underrate the influence which Arabic vocables have exercised.</p>
+<p>This influence besran m Sindh so early as Muhammad Kasim’s conquest of that</p>
+<p>GENDER. country in the early part of the eighth century.</p>
+<p>Mahmud of Ghaznin’s numerous expeditions extended the knowledge of the • sacred language of the Musulmans to all Western India in the eleventh century; and by the middle of the thirteenth, Arabic words were heard in almost every city and town.</p>
+<p>Our seven languages were then only just growing into their present shape, and Arabic words were thus woven in with their structure as it grew.</p>
+<p>The idea of Hindi or Marathi ever having been -without these words, is a mere dream of Sanskritizing purists.</p>
+<p>In the most obscure corners of rural India these words are heard, and it not unfrequently happens that the old Arabic term is more familiar to the masses than the grand new-fangled Sanskrit word invented by the Pandits.</p>
+<p>Thus the somewhat hybrid word, jurim&amp;na, is used in the sense of “ a fine,” and is understood everywhere, while the newly-coined is not. Now in Arabic the termination CJ' is distinctly feminine; in fact, it is the regular method of making feminines from mascu­ lines: thus, uuMjO, C -^ ),</p>
+<p>UL-qy, and many others of the same kind being feminine, there would doubtless grow up an impression that whenever a word ended in t it was feminine; and as fhe masses know nothing and care nothing about derivation, the use of that gender would extend to all words in t, no matter whether of Aryan or Semitic orgin.</p>
+<p>This final is in Arabic 'often written as h, though still pro­ nounced t : thus we may write eudjJ or both pronounced by Arabs daulat.</p>
+<p>In borrowing these words, the Persians fre­ quently pronounced the final as h : thus we get darjah, eJ iy martabah, and the like.</p>
+<p>From the frequency of these words an impression would, as in the case of t, arise that there was something inherently feminine in final h, and we thus ac­ count for such words as tU f, being feminine.</p>
+<p>In some of the I mguages those words having become, by usage, thoroughly. feminine, have had ono or other of the vowel-endings peculiar to that gender added to thorn, as in S.</p>
+<p>and others.</p>
+<p>With regard to the other changes, which are less easily explainable, we must, I think, have recourse to the argument that the mediaeval Aryans, before entirely doing away with any peculiarity in the structure of the ancient language, began to be careless about its use, just as in the Merovin­ gian period in France, the Latin case-endings were used care­ lessly one for the other, till confusion resulted in their eventual abolition.</p>
+<p>So in the decay of gender, which has evidently taken place in the Indian group; the first step was a care­ less and irregular use of the genders of individual words, by which, it any one word of very common usage were femi­ nine, a whole group of other words of similar sound would be made feminine too, and the same with any familiar mascu­ line word. § 37. That the use of gender has shown signs of becoming less habitual, and gradually dying out, is undeniable.</p>
+<p>While it has died out entirely from II. and 0 ., it is not much regarded in II. and P ., and only two genders remain in S.</p>
+<p>The full range of three genders remains only in M. and G.</p>
+<p>When we cross the frontier into the territory of the Iranian languages, we find no gender at all.</p>
+<p>To ask why this is so, would be to ask a question which is virtually unanswerable.</p>
+<p>The neuter is cer­ tainly a very useless abstraction, and it is not surprising to find it the first to bo thrown aside.</p>
+<p>In the modern Romance lan­ guages this has happened as much qs in all the modern Aryan languages except G. and M., which have no parallel except in Modern High German. In the Indian group, the Prakrits retain all three genders ; but the earliest mediaeval Hindi has only two, the masculine and feminine, and even these two are much con­ fused.</p>
+<p>It can hardly be said that Chand deliberately means to use a neuter, when he claps on an anuswara to a formless nominal stem to eke out. his metre, or uses a word in its original Sanskrit form, as in the lines—</p>
+<p>VOL. II.</p>
+<p>TTst^r fan ^n*? u.^</p>
+<p>“ First (there is) a taking of the -well-adorned Bhujangi,</p>
+<p>Whose name (though) one is taken in many ways.” —i. 5. Here the numerous anuswaras are introduced merely to make the line scan, the metro being U and a nasal is commonly doubled by prefixing anuswara: thus UiN is to bo read as though it were written -y^vlHi and Tfaii as BtjWfff.</p>
+<p>Frequently, too, we find a masculine participle or adjective with a feminine noun.</p>
+<p>Thus, while in one line we have -qq jfnr</p>
+<p>TTrJI ||—where</p>
+<p>“ she became” agrees with T lfafa “ queen” in a previous line—there occurs,,a few lines below, qfBJT fa W</p>
+<p>“ the bride made lamentation,” where the verb is masculine, and in the next line Vpgf “ took,” which is ;lso masculine, refers to the same noun vfi^lT1</p>
+<p>The saipe indifference to gender, even with living beings, exists occasionally throughout the poem, and it may therefore be concluded that at that age, or before it, the strict observance of the three genders of Skr. had ceased to be usual.</p>
+<p>The masculine being the most common of the two genders that remained after the disuse of the neuter, gradually absorbed the feminine in ordinary writing, unless there was any special necessity for the employment of the latter, as, for instance, in the case of living beings.</p>
+<p>While, however, the poets retain tolerably accurately the two principal genders, the people must have grown careless about them at a comparatively early date; for Nepali, whose origin as an inde­ pendent language dates from a.d. 1322, has little or no cogni­ zance of them; and the earliest Bengali and Oriya poets, who wrote in the first part of the fifteenth century, show no traces<sup id="fnref:p187-1"><a class="footnote-ref" href="#fn:p187-1">23</a></sup></p>
+<p>GENDER.</p>
+<p>Ii9 of the feminine as attached to anything but living beings. Grammatical gender had perished in the eastern area of the seven languages, then, by the fourteenth century, leaving only natural gender, and even that but indifferently attended to. It is not surprising that Bengali and Oriya should have lost the distinction of gender earlier than the other languages, see­ ing that they had so little occasion to use it.</p>
+<p>In these two languages the participial forms of the verb, which have in the other languages usurped the place of nearly all the old syn­ thetical tenses, do not exist; and by their absence a great and constantly occurring necessity for the use of gender was taken away.</p>
+<p>Thus in Hindi the verb has only one synthetic or Prakritic tense remaining, namely, the indefinite present, the third person singular of which ends in tr ( = as in “ he does,” and the third plural in tj, as in ^</p>
+<p>“ they do.” All the other tenses are formed by participles : as</p>
+<p>Present</p>
+<p>“ (toes,”</p>
+<p>“ sees.”</p>
+<p>Past</p>
+<p>“ did,”</p>
+<p>“ saw.”</p>
+<p>Future will do,’</p>
+<p>“ will see.” Although the future is not a participle, but formed by adding ■JIT to the indefinite present, yet this 7jx, like the terminations of the present and future, changes its vowel for gender and number, and makes a feminine uft, pi. m. 3r,/. Tfl.</p>
+<p>So that in all three tenses there exists a necessity for remembering the gender, so as to make the verb agree with its subject or object, according to the nature of the construction.</p>
+<p>But in Bengali there is no such custom, thus o. cfiT?-</p>
+<p>II. Aorist</p>
+<p>„ Present</p>
+<p>„ Past</p>
+<p>„ ^fTST.</p>
+<p>„ Future</p>
+<p>°r ow^i- None of these tenses change their form in any way for gender, and there is therefore no need to remember the gender of the subject; the objective construction also is fortunately unknown in those two languages. If to this potent reason for disuse of gender we add the uni­ versal shortening of final long syllables, which led ultimately to their suppression, it will be readily understood that languages, which had no means left of marking gender, should soon cease to be aware of its existence at all, and in this respect should go even further than English.</p>
+<p>While our language retains distinct words for natural gender in the pronoun of the third person, these two do not; € means “ he,” or “ she,” or “ it,” and all the cases of this pronoun are the same throughout, as will be seen more in detail in the Chapter on the Pronouns.</p>
+<p>Seeing how much the existence of distinctions of gender tends to make a language difficult to foreigners, it is not per­ haps a mistake to regret that all the seven languages have not followed the example of these two, and got rid of gender before literature stepped in to arrest their development, and stereotype the forms they at present possess ; and wo may certainly set our faces against the obnoxious pedantry of some modern Ben­ gali writers, who, in resuscitating a Sanskrit adjective, bring back with it the gender which the spoken language has long ago got rid of.</p>
+<p>C H A P T E K I I I. CONTENTS.—} 38. Inflection.— } 39. Preparation of tile Stem in Oriya and Benqai^.— } 40. The same in H indi and Panjabi.— § 41. The same in Gujarati, M arathi, and Sindhi.— } 42. Table showing T erminations of the Stem.— § 43. Formation of thf. Plural in the U niform L anguages. — § 4 4 . Formation of the Plural i n the M ultiform Languages.— § 45. Orioin of the Plural Forms.— § 40. Origin and Analysis of the Singu­ lar Oblique F orms.— } 47. Oblique Forms of the Plural.— } 48. Rem­ nants of the Synthetical System in other Cases.— } 49. Absence of Oblique and Plural Forms from Certain L anguages.— § 50. Internal M odifications of the Stem in M arathi.— §} 51, 52. Quasi-synthetical F orms of some Cases.— } 53. A djectives.— } 64. N umerals.— } 55. Case-affixes.— } 50. T iie Objective.— } 57. Instrumental.— } 58. A blative.— } 59. Genitivb.— J 00. L ocative.— §} 61, 02. Postpositions. § 38. The modem noun in all the seven languages lias the same number of cases as in Sanskrit, nominative, accusative, in­ strumental, dative, ablative, genitive, locative, and vocative. In Sanskrit these eases arc distinguished by changes in termi­ nation, as minis, naram, narena, nardya, nardt, narasya, nare, nara.</p>
+<p>This is the fashion with the old inflectional languagesa cumbrous and somewhat clumsy system, which the human race, in its onward march, has now in many instances discarded for the simpler and more spiritual method of detached particles. In the Indian group, Hindi stands, as usual, prominently for­ ward in this respect; while the opposite pole is represented by Sindhi, the rude and complicated speech of backward and uncivilized desert-tribes. It is false philology to say that to Sindki must be assigned the first place among its sister-tongues, be­ cause it “ has preserved an exuberance of grammatical forms, for which its sisters may well envy it.”</p>
+<p>As well might the active rifleman of to-day, in his tight-fitting easy dress, and with his handy but deadly weapon, envy the warrior of old, staggering along under half a ton of steel armour, and with no better tools than sword and spear! As well might the modern traveller, carried at the rate of thirty miles an hour in a com­ fortable railway carriage, envy the ancient German plunging through the muddy forest-roads in his vast and unwieldy bullock-waggon!</p>
+<p>Nature never works backwards, but ever onwards.</p>
+<p>The granite peaks of the Himalaya are worn by rain into a thousand wrinkles, and their substance is carried by countless rivers down to the plains of India ; should we call the fertile soil of the Gangetic delta the “ degenerate descend­ ant” of those ice-bound peaks?</p>
+<p>Had the languages of India, and its soil, remained to the present day frozen hard in the bonds of a rigid synthetical system, or imbedded in the granite of its hills, they would not now suffice for the daily needs of its active and versatile millions.</p>
+<p>There is no language on earth so widely spoken as English, nor is there any tongue that has so freely and. fully shaken oil' all inflections, genders, cases, tenses, and the rest: yet who shall dare to say that the lan­ guage of Shakespeare and Milton is wanting in poetry; that of Bacon, Locke, and Hamilton in precision and clearness; that of Burke and Macaulay in power or eloquence ?</p>
+<p>I f the words of Sanskrit have in the present day lost many of their consonants and vowels, it is because they had too many to start with ; Ath is a handier word than ashtau, and no one would care to waste his time in saying abhyantare who could express bis meaning just as well by bhitar.</p>
+<p>Let us not be misled by unphilosophical talk.</p>
+<p>The modern languages are not corruptions of tho San­ skrit ; they arc improvements on i t : and those that retain the</p>
+<p>1 8 3 greatest amount of its hntique and elaborate forms are the least advanced of the group. In none of the se,ren languages are the case-endings of Sanskrit preserved.</p>
+<p>The only trace of an inflectional or syn­ thetical system is to he found in certain changes effected in the last syllable of some nouns, to prepare them for taking the de­ tached particles which express the relations of case.</p>
+<p>Strictly speaking, a noun has in none of the seven languages more than four forms : the nominatives singular and plural, and the modi­ fied stem or oblique, or crude, or formative, for both numbers. Of the various names suggested for this latter case, I shall use the commonest, or oblique.</p>
+<p>The crude form of the noun is a term which I shall use when speaking of the oblique employed without particles, to signify vaguely all cases except the nominative. Of course the languages differ very much in this respect, as in all others.</p>
+<p>Oriya and Bengali have only one form for both nomi­ native and oblique in both numbers.</p>
+<p>Hindi lias an oblique form only in one class of nouns, while the rest indulge in a great many variations, whereby they gain nothing in clearness, while they lose much in simplicity and practical usefulness.</p>
+<p>§ 39. To begin with the simplest of the group, Oriya and Bengali.</p>
+<p>Oriya has one form for all possible conditions of its noun.</p>
+<p>The case-particles, though not detached, do not affect the form of the stem.</p>
+<p>Thus, in a noun ending in mute short a, which is as much as to say, ending in a consonant, we have the declension—</p>
+<p>Sing;. N. ghar, “ house,”</p>
+<p>PI. ghar-mdn, “ houses.”</p>
+<p>Ac. ghar-fai, ghur-munanku.</p>
+<p>U. ghar-ar, ghar-mtlnankar.</p>
+<p>L. gliar-e, for ghar-manankare, gtmr-re.</p>
+<p>for kar-re.</p>
+<p>In nouns ending with a vowel the result is the same.</p>
+<p>Thus, 1 8 4 raja, “ king,” gen. raja-r, “ of a king,” Vhore the initial vowel of th's particle lias been sacrificed, but the stem remains un­ touched.</p>
+<p>So in the loc. raja-re.</p>
+<p>The genitive, however, is the only case whose particle begins with a vowel, and consequently the only case in which any hitch can arise.</p>
+<p>Further instances arepati, “ lord,”</p>
+<p>gen. pati-r.</p>
+<p>bahu, “ wife,”</p>
+<p>„ bahu-r.</p>
+<p>swftmi, “ maser,”</p>
+<p>„ sniim-r.</p>
+<p>nat5, “ actress,”</p>
+<p>,, natl-r.</p>
+<p>blifi, “ earth,”</p>
+<p>„ bhft-r. Some pedants profess to teach that words of the type (^rrfnvfj shorten the i in the oblique cases, but this is a mere attempt at aping Sanskrit.</p>
+<p>The popular speech takes no heed of such refinements. Bengali is similar to Oriya in its treatment of the stem, which it subjects to no preparatory change when used with case-affixes, though, as these affixes are different from those in use in Oriya, it is necessary to give examples.</p>
+<p>Thus, in nouns ending in a consonant, we have the following cases in which collision might occur, owing to the particles beginning with a vowel:</p>
+<p>Sing. N. kukkur, “ dog.”</p>
+<p>PI. kukkur-erd.</p>
+<p>(i. kukkur-er, kukkur-er diger.</p>
+<p>L. kukktir-r, or kukkur-rfe. In the plural, however, it is more usual to add a word denot­ ing plurality, as will bo shown horeaftei’, to which the case-particles are affixed. The form of the plural in -era is generally restricted to words descriptive of human beings, as sanidnerd, “ sons.” Words which end in vowels retain the form of the nominative, stem throughout, and avoid collision by eliding the initial vowel X ^ y .wXx</p>
+<p>1 8 5 of the particle, just as in Oriya, though— owing to the very un­ settled character of the language, which has not yet made up its mind which of its varying forms it will regard as the classical, or generally to he adopted—some difference of practice is ob­ servable among good speakers and writers. I follow the guidance of Shamaeharau Sirkar, who, however, like most learned Ben­ galis, leans rather too decidedly to the Sanskrit and high-flown side of his language, though he is practical enough to notice most of the peculiarities of the spoken language.</p>
+<p>Thus—</p>
+<p>Sing. Nom. g'liorft, “ horse,”</p>
+<p>PI. N. ghora-gvzM, etc.</p>
+<p>ghorfi-r.</p>
+<p>ghorh-e.</p>
+<p>— ghorfi-//. Further examples areniti't, “ woman,”</p>
+<p>G. nftrl-r,</p>
+<p>N. PI. nan-rtf.</p>
+<p>pnsu, “ beast,”</p>
+<p>G. pnsu-r,</p>
+<p>L. pasu-fe.</p>
+<p>jnu, “ lac,”</p>
+<p>G. jnu-r.</p>
+<p>Very frequently the plural signs are entirely omitted, and the fact of plurality left to be inferred from the context. Old Bengali, instead of eliding the initial vowel of the ease-particle, collision is avoided by inserting</p>
+<p>This letter is not pronounced, but acts as a fulcrum merely.</p>
+<p>Thus the G. of \~5ft “ lac,” would he written gf"RT, or in its own characters the dot under the indicating that it is to he softly pronounced, and not, as usual, like j.</p>
+<p>For instance, in ICabi Kanban's Ckandi, where the merchant’s wife Khullana is sub­ jected to the ordeal of being burnt in a house built of lac and other inflammable substances, Yishwakarman builds for the<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">24</a></sup> 1 0 0 § 40. Hindi, with which in all important respects agrees Panjabi, comes next in respect of simplicity.</p>
+<p>A ll nouns ending in a-consonant remain unchanged throughout.</p>
+<p>The only class in which any change takes place is that of nouns in a, when derived from Skr. nouns in -as, through the intermediate forms au and o.</p>
+<p>Nouns of this class form their oblique singular and norm pi. in e.</p>
+<p>As Sing. N. %3T “ son,” Obi.</p>
+<p>N. PI. %Z- The oblique pi. is in Old-IIindi ani or an, in Modern-Hindi -on. Thus—</p>
+<p>Sing. N. EfrgT “ horse.”</p>
+<p>N. P1. vfrl-</p>
+<p>Ohl.vft%.</p>
+<p>Obi. To this oblique form are added the case-particles, as ‘•'to a horse,</p>
+<p>“ to horses.”</p>
+<p>Exempted from this rule are those nouns in a derived from Skr. nouns whose nom. is already a ; as TTjIT “ king,” fTqT “ giver:” these do not change in the singular oblique, or nom. p i.; thus they say TWT</p>
+<p>“ to a king,’</p>
+<p>“ givers.”</p>
+<p>The rule is carelessly kept in old writers, and even in the present day among the peasantry one may often hear vftTT efif; moreover, the neglect of the plural is very common, and it is colloquially more usual to employ the singular, as cjfa VTT^T “ twenty horses.” Instances of neglect of the rule in Old-IIimli poets are thesefa ff %Tj Wsff 35f II</p>
+<p>%TT ^Tff “ At that time came somehow Into the tent a snake.”— Chand, i. 210. Where we should expect ^ * * f.</p>
+<p>A similar passage is</p>
+<p>TT5T W ? % t t r r f y ||</p>
+<p>“ The king came into his tent.” — Chand, i. 194. And in the IShaktuuuila occur fiZTTT</p>
+<p>“ iu the cup,” “ of the hoy” (Numdcv.).</p>
+<p>The feminine noun in { undergoes no change in the oblique singular; iu the plural the inflection of plurality is appended to</p>
+<p>1 8 7 the simple unchanged stem, as q yt qY “ to a daughter,” q^Yw *Y “ to daughters.” No other preparation of the stem occurs in. Hindi, which is thus, except in the one instance of nouns in d, as simple as Bengali or Oriya.</p>
+<p>Panjabi retains unchanged all nouns ending in a consonant; those which end in a vowel are treated much as in Hindi.</p>
+<p>Thus—</p>
+<p>N. Sing.</p>
+<p>“ boy.”</p>
+<p>PI. N. ITS.</p>
+<p>Obi.</p>
+<p>Obi. TlflW - So also in words which have anuswara over the final a ; as</p>
+<p>N. Sing. qfcrqif “ trader.”</p>
+<p>N. PI. q fh n j.</p>
+<p>qfrpj.</p>
+<p>obi.</p>
+<p>qfti^ t. Panjabi has no fear of the hiatus, any more than Hindi has, and oven in nouns where the final-d is preceded by a vowel, it makes no effort to prevent collision ; one instance in point is the word last quoted, another is</p>
+<p>“ a trier,” obi. TIW ® ? parakhauc, pi. n. the same, and pi. oblique parakhauidn ! where no less than four vowels follow one another. It would not be inaccurate, however, though unusual, to write thus avoiding the hiatus altogether.</p>
+<p>Still, a few words, ending in ^ and q , change that letter to q before the termination of the oblique plural; but even this is optional, and in a language so split up into dialects as Panjabi, no hard and fast rule can be laid down.</p>
+<p>fxre “ father,” writes the oblique pi. pqt «j “ to fathers;”</p>
+<p>“ crow,” qiiqt *j “ to crows;” *IT^ “ mother,” 3f[qt &lt;j “ to mothers ;” but fqqqft, qT3qt, are also heard in some districts.</p>
+<p>There is nothing more to be said about these two languages at present.</p>
+<p>§ 41. Gujarati is older in form than Hindi, and is in fact little more than an archaic dialect of that language, brought by he CMlukya Pidjputs into the peninsula of Kuthiaivad, and there isohss^fi? lated and cut off from the other Hindi dialects, and thus gradually developed into a separate language, retaining antique forms which have dropped out of use in the parent speech.</p>
+<p>Its grammatical formations are consequently more complicated than those of Hindi, and in respect of the preparation of the stem it exhibits special peculiarities.</p>
+<p>Nouns ending in a consonant (i.e. mute a) in this language have more than one form, but the oblique form is not universally applied.</p>
+<p>In some cases the case-particles are affixed to the direct or nominative form, in others to the oblique; the accusative and dative (which are really only two different branches of one case, the objective) and the genitive affix their case-particles to the direct form ; the instrumental, locative, and ablative use both the direct and oblique forms.</p>
+<p>Thus from “ a god,” there come</p>
+<p>Inst.<sup id="fnref:p197-1"><a class="footnote-ref" href="#fn:p197-1">25</a></sup> j j -w jJ /</p>
+<p>1 8 9 correct to say, that in nouns with a consonantal ending, Gujarati, like its parent Hindi, has no separate form for the oblique, the form in e, which has now crept into use, being, as will be shown presently, an old case-ending, or rather two separate case-endings confused together.</p>
+<p>The plural of nouns of this class is formed by o, as</p>
+<p>“ gods;” to this the ending- in e is added, as</p>
+<p>, but only in the instrumental and locative. Masculine nouns in o, corresponding to H. in a, from Skr. a-stems, have three forms for the singular; the nominative in o, the purely oblique in a, and the instrumental-locative in e, thus—</p>
+<p>1. Sing. Nom.</p>
+<p>day.”</p>
+<p>2. Objective</p>
+<p>3. Instr. and Ij.</p>
+<p>But the instrumental and ablative append their case-endings to both 2 and 3, as</p>
+<p>'sft and</p>
+<p>The genitive uses only 2, as ^TsTRTt ^</p>
+<p>; and the locative, when it takes the case-ending, uses 2 ; when not, it uses 3 : .thus wo have both TT^ToT *Tf and for “ in a day.”</p>
+<p>Strangely, too, the instr. sometimes adds its e to form 2, and appears as &lt;^TfT3TIT. The plural of this form is regularly d, as</p>
+<p>“ days ; ” but' this appears to have been felt too vague, and in modern times an o has been added, which brings the plural of this form into homogeneity with the plural of consonantal nouns; thus it is now spoken ^TvTJT^TT, to which latter forms case-endings are affixed.</p>
+<p>Here, again, the instrumental adds its e to the fuller form, giving a string of vowels, as ddhudaoe, “ by days.”</p>
+<p>Precisely similar in all but the nominative is the corresponding neuter noun in ^3; thus,<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">26</a></sup> X ^ y .190 ending in all other vowels, including o, when it is not derived from Skr. bases in -as, add the &lt;?s and os to the final vowel, without making any phonetic combinations.</p>
+<p>Examples are N. Sing, pati, “ lord,”</p>
+<p>Instr. path,</p>
+<p>N. PI. patio,</p>
+<p>Instr. potion, nadt, “ river,”</p>
+<p>nadle, vasfu, “ thing,”</p>
+<p>„ wwfae,</p>
+<p>„ cosiluo, vastuoe.</p>
+<p>“ wife,”</p>
+<p>„ va/ide, vaMoe, or</p>
+<p>( vahuoe} eA/io, "mortar,”</p>
+<p>„ cMoe,</p>
+<p>„ cA/ioo, cAAoiia.</p>
+<p>The spelling of Gujarati is still very unfixed, and the fulcrum ^ 18 °^ten USC(1&gt; as m Bengali, where vowels come together, and has no effect on the pronunciation, nfal! and are written indifferently. Marathi, which comes next, is in every respect a complicated language, having been unable to work itself free from that maze of forms and terminations which an ancient synthetical ' language always leaves behind it.</p>
+<p>In the matter we are now discussing, its usual ill-luck follows it, and the student is irri­ tated by the variety of the changes he encounters.</p>
+<p>In addition to special forms for the locative and instrumental, it has the regular four forms, the two nominatives and two obliques, and is, moreover, encumbered with three genders.</p>
+<p>The variations in the oblique, which is also the crude form, are divided by grammarians into six classes, a division which will be followed here, though it is not quite free from exception.</p>
+<p>Tlicro is some want of fixity in Marathi in this point, and authors are not quite at one as regards the forms to be used in some nouns. (1). Masculine and neuter nouns ending in mute a, lengthen that vowel in the oblique form of the singular; masculines 1<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">27</a></sup></p>
+<p>191 have the same form for pi. nom. as for sing., while neuters add ij;; tho oblique plural in both cases is form ed by ^fj.</p>
+<p>Thus we have—</p>
+<p>MASCULINE.</p>
+<p>NEUTER. N. Sing. Enq “ father,”</p>
+<p>N. PI. q jq.</p>
+<p>“ house,” Olib</p>
+<p>"=iThT</p>
+<p>Obi.</p>
+<p>^ T q f.</p>
+<p>VTTT</p>
+<p>ETTT- Similar to this class is that of norms in ^ and which lengthen their respective vowels ; all three genders are treated in the same way. N. Sing.</p>
+<p>“ poet,” N. P l.qjfq.</p>
+<p>N. Sing.</p>
+<p>“ honey,” N .P l.m j. Obi.</p>
+<p>?BqT,</p>
+<p>Obi. qpqf. i Obi.</p>
+<p>JTVJ,</p>
+<p>Obi. Tfij. Tlic three short vowels are so far perfectly homogeneous in their treatment.</p>
+<p>. Feminines in short a, such as the words given in § 11, whore the short a has arisen from shortening the long a of a Skr. fem., form their oblique sing, in e, their pi. nom. in a, and pi. oblique in an ; and words of the same class, which have retained their original long a, are formed in the same way. Thus &lt;5Tfrr “ tongue,” and TlTrTT “ mother,” differ only in the nominative singular. N .'S In g .^ f “ tongue,” N.P1. ' ^ jit.</p>
+<p>N.Sing. 3TRn, N.Pl.JrffiT. Obi.</p>
+<p>sftn,</p>
+<p>01)1. g ftot-</p>
+<p>Obi.</p>
+<p>TffiT,</p>
+<p>Obi. jpniT.</p>
+<p>. These same feminines in short a, however, exercise the feminine privilege of not knowing their own minds; for while some take c in the oblique, others take !, and a largo number vacillate between the two.</p>
+<p>N . S ing. ^T[Jl « fire,”</p>
+<p>N . PI.</p>
+<p>obi.</p>
+<p>obi.</p>
+<p>‘!a slice&gt;” has and T*f&#36;WT “ to a slice;” 'tfrg<sup id="fnref:p200-1"><a class="footnote-ref" href="#fn:p200-1">28</a></sup></p>
+<p>. Long vowels follow the same general principle as the short ones; their vowel being already long,, no further change . takes place in the oblique singular.</p>
+<p>The formation of the<sup id="fnref:p201-1"><a class="footnote-ref" href="#fn:p201-1">29</a></sup></p>
+<p>1 9 3 the secondary stem so formed the masculine oblique termination d for masc. and neuter nouns, and the fem. e for fern, nouns. This class, however, is not well fixed, for many masculine words<sup id="fnref:p202-1"><a class="footnote-ref" href="#fn:p202-1">30</a></sup><sup id="fnref:p202-2"><a class="footnote-ref" href="#fn:p202-2">31</a></sup><sup id="fnref:p202-3"><a class="footnote-ref" href="#fn:p202-3">32</a></sup><sup id="fnref:p202-4"><a class="footnote-ref" href="#fn:p202-4">33</a></sup><sup id="fnref:p202-5"><a class="footnote-ref" href="#fn:p202-5">34</a></sup><sup id="fnref:p202-6"><a class="footnote-ref" href="#fn:p202-6">35</a></sup> order to bring it into harmony with that followed in respect ot the other languages.</p>
+<p>Sindhi has, like Gujarati, the locative m e, as %| “ in a country” (Ski-. %sr).</p>
+<p>It has, besides, the<sup id="fnref:p203-1"><a class="footnote-ref" href="#fn:p203-1">36</a></sup><sup id="fnref:p203-2"><a class="footnote-ref" href="#fn:p203-2">37</a></sup><sup id="fnref:p203-3"><a class="footnote-ref" href="#fn:p203-3">38</a></sup><sup id="fnref:p203-4"><a class="footnote-ref" href="#fn:p203-4">39</a></sup><sup id="fnref:p203-5"><a class="footnote-ref" href="#fn:p203-5">40</a></sup></p>
+<p>195</p>
+<p>. Nouns in short a, which is always fem., do not change for the oblique sing.; their oblique pi. is given below.</p>
+<p>N . BING.</p>
+<p>OBL.</p>
+<p>N . P L.</p>
+<p>A &gt;B L.<sup id="fnref:p204-1"><a class="footnote-ref" href="#fn:p204-1">41</a></sup><sup id="fnref:p204-2"><a class="footnote-ref" href="#fn:p204-2">42</a></sup><sup id="fnref:p204-3"><a class="footnote-ref" href="#fn:p204-3">43</a></sup><sup id="fnref:p204-4"><a class="footnote-ref" href="#fn:p204-4">44</a></sup></p>
+<p>STBS. !</p>
+<p>TGRU.</p>
+<p>KINDI.</p>
+<p>PANJABI.</p>
+<p>GUJARATI.</p>
+<p>MABATHI.</p>
+<p>PBM.</p>
+<p>; MASC.</p>
+<p>EEM.</p>
+<p>MASC. FEH.</p>
+<p>MASC.</p>
+<p>NEUT.</p>
+<p>MASC</p>
+<p>Nom. Sing-, j</p>
+<p>Oblique mUte-</p>
+<p>Von, PI..</p>
+<p>owiquePi.</p>
+<p>^ri t;</p>
+<p>MASC.</p>
+<p>FEM.' MASC.</p>
+<p>M A S C.</p>
+<p>TEM.</p>
+<p>MASC.</p>
+<p>N'ETT.</p>
+<p>M ASC.</p>
+<p>FE.M.</p>
+<p>NECT.</p>
+<p>FEM.</p>
+<p>N. SiUg.</p>
+<p>isn Xg?g o. Sing..</p>
+<p>^ T ^ T ^ T ^ T T J ^ T ^ I<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">45</a></sup> ^ V — &lt;jH&gt;8 From this table, which is. designed to show merely the lead­ ing and typical terminations of each language, are purposely left out all rare or exceptional forms, such as the small handful of words ending in o, not derived from a-stems, a few in c and fit, and the like. § 43. Before entering upon the attempt to explain and ac­ count for the manifold variations of the oblique form of the noun, it is necessary first to exhibit the system of forming the plural.</p>
+<p>The terminations of the nominative of the plural have been given along with those of the oblique in the foregoing sections, but nothing has been said in explanation of them. In respect of the plural this group of languages may be di­ vided into two classes: first, those which form their plural always in one unchanging way ; and, secondly, those which have more than one way of forming it.</p>
+<p>In the latter class stand Marathi and Sindhi, in the former all the rest.</p>
+<p>Of the former, or uniform languages, the simplest arc, as usual, Oriya and Bengali.</p>
+<p>Oriya formerly made its plural by adding e, as kuni&amp;r, “ boy,” pi. kumdre.</p>
+<p>This plural is still found in poetry. Thus Dlnkrishna (a .d . 1520) writes of Krishna and Balarama—</p>
+<p>&lt;&#36;^T % fBTT fr^fct II</p>
+<p>“ When the children weep with wailing cry,</p>
+<p>They easily surpass the song of the Kokila.”</p>
+<p>—Rasakallola, iii. 110.</p>
+<p>And againa p n t5*</p>
+<p>%?r f? ^ ii</p>
+<p>“ Giving ear, listen, 0 virtuous men!</p>
+<p>Some days utter the children were bom.”— id. iv. 1. — where kumdre, jane, and dine are the nominatives plural of kumdr, jan, and din respectively.</p>
+<p>This form, however, was ' X^fty .-as^y probably found too indistinct, and was liable to be confounded with the instrumental and locative singular.</p>
+<p>A noun of multi­ tude was therefore adopted; and the word selected was tiTTP “ measure,” a word already in use in isolated expressions, such</p>
+<p>“ daily,” in other languages.</p>
+<p>A distinction is made in the use of this word between animate and inanimate objects; thus they say</p>
+<p>“ ox,” pi.</p>
+<p>PfWF “ neighbour,” p i P fW R T P ; but 5JT«1 “ net,” pi.</p>
+<p>load,” pl. *TtX;PTP.</p>
+<p>The e indicative of the plural is here retained, but tacked on to the plural sign man, only in the case of living beings; it is omitted in the case of inanimate objects.</p>
+<p>The case-particles are affixed to a form JfR ; thus the genitive sign now-a-days often, but erroneously, written Tn^T^X- The Oriya language is absolutely and undeviatingly regular in its way of forming the plural, the method above described is 1he only one in use, and the language does not contain a single exception.</p>
+<p>Bengali has more than one way of expressing the plural, but 1 reckon it among the uniform languages because of the methods in use only one is a true plural; the others are periphrases or compounds of two words, and not, strictly speaking, plurals at all.</p>
+<p>The regular form of the Bengali plural is trpT era; the initial letter of which is elided when it follows a noun ending in a vowel.</p>
+<p>It is not unfrequently elided, even when attached to nouns ending in mute a.</p>
+<p>This form ot the plural is now in practice restricted to rational beings, and even in their case the periphrastic plural has gradually come to be used. amples of tko true plural arc—</p>
+<p>TJPP “ m ail,”</p>
+<p>1*1. n w q y i o r P X P T T.</p>
+<p>P T P P i “ buy,”</p>
+<p>or PT^PfiTr •</p>
+<p>XTOT “ kimr,”</p>
+<p>„ XTHTTTp t O “ woman,”</p>
+<p>» PTftTT.</p>
+<p>Sometimes a form simply in e, as in Oriya, is used for the plural, as</p>
+<p>“ people.”</p>
+<p>This is the genuine old plural, of which era is the modern representative.</p>
+<p>The periphrastic plur. is formed by adding to the singular some word indicative of multitude.</p>
+<p>The words so employed arc the follow ing: vpir “ multitude,”</p>
+<p>“ class,”</p>
+<p>tpqwt, *jcf, “ all,”</p>
+<p>“ whole,” 'ST, 3J5JT, *Tf%T or</p>
+<p>“ number.”</p>
+<p>Of these 7] nr, and perhaps are more commonly used with rational beings, the others with irrational or inanimate things, and familiar.</p>
+<p>Thus they would say, EJRT</p>
+<p>“ horses,”</p>
+<p>vjfhf “ children, brats.”</p>
+<p>W hen these words are used to form the plural, they take the case-particles and endings, leaving the noun quite uninflected, thus—</p>
+<p>N. Sing. tE3;T “ dog,” N. PI. t p p;</p>
+<p>“ dogs.”</p>
+<p>“ ofdogs.”</p>
+<p>“ dogs,” “ to dogs.”</p>
+<p>Iiistr. f f T</p>
+<p>“ by dogs.”</p>
+<p>Abl- •</p>
+<p>^TRl f t T d “ front dogs,” etc.</p>
+<p>And even in words which use the true, and not the peri­ phrastic plural, all cases but the nominative preserve the noun itself from change by inserting</p>
+<p>“ side;” thus—</p>
+<p>N.Whig, %cJcTT “ god,” N.PI.</p>
+<p>“ gods.”</p>
+<p>^RfTTf^RT, of' shortened of gods.”</p>
+<p>Old.</p>
+<p>“ to god,,” etc.</p>
+<p>Lastly, Bengali being in the verb careless of plural forms, it is idiomatic to use simply the singular for the plural, leaving the hearer to understand what is meant by the context. This is especially the ease where a numeral is included in the son-</p>
+<p>- r t f? - r f -grrfe vpra</p>
+<p>"Srq *rt? JJari o Muchi ri did jilti pray anya sakaljdtir anna kh&amp;y, “ 1 lari, and Muehis, those two castes eat the food of almost all the other castes.”</p>
+<p>Here, though the sense is clearly plural, the whole sentence is actually singular, and would literally be rendered, “ Hhri and Muclii, this two caste almost of all other caste the food eats.” An interesting example of this peculiarity may he adduced from Bharat Chandra’s well-known poem, the “ Bid}'a Sundar,’ where he is describing the strange nations collected in the fort of Bardwan (a .d . 1740).</p>
+<p>'sst'rT’sf w in n ftfMSJT? Al^STfiT It-rj "</p>
+<p>^rfsiT</p>
+<p>A f f f t i t l)</p>
+<p>“ In the first fort is the dwelling of the black-coat</p>
+<p>Iugraj, Olandaj, Firingi, Faras,</p>
+<p>Binemar, Eleruau, practises artillery,</p>
+<p>Wanderer various goods brings in ship.” J The whole of these nouns arc, of cofirse, in meaning plural, hut in form singular, agreeing with the singular verbs iare and unai/e.</p>
+<p>Tire passage, like all genuine Bengali, has a largo sprinkling of Persian words, as o j Ud J /, Hindi forms its plural very simply, with its usual practical common sense.</p>
+<p>Nouns with consonantal ending have the nom. ph and sing, alike, as nTRSfi "boy,” none pi.</p>
+<p>“ hoys.” Tho oblique plural is in Old-Hindi formed by ^(f%, which modulates into and</p>
+<p>In the modern language this becomes ^jf.</p>
+<p>Feminines ending in a consonant form the nom. I’’1- in tj, as ^trT “ night,” nom. pi. TRt-</p>
+<p>Nouns ending in « muse., from the Skr. a-stem, make their plural in Tj, and the corresponding fern, in l becomes<sup id="fnref:p210-1"><a class="footnote-ref" href="#fn:p210-1">46</a></sup> X » y ^fKA In Old-Hindi the nom. pi. fern, was Tf, as</p>
+<p>“ book,” nom. pi.</p>
+<p>; this form is still preserved in the participle. These few forms are all that Hindi finds recessary to ex­ press ideas, while Marathi and Sindhi have not had the skill to reduce their working apparatus into one or two plain homo­ geneous classes. Panjabi is also quite uniform and simple in its plural. Nouns ending in a form the nom. pi. in e, all others have the two nominatives identical.</p>
+<p>An exception is made by a small class typified by tffP3 “ mother,” which forms its plural W^T, though jpre would not be wrong for the plural. Gujarati is extremely uniform, simply adding o to the singular of all nouns of every description.</p>
+<p>In nouns ending in o, from the Sanskr. «-stem, this o becomes in the plural nom. a, and this was originally the only plural termination for nouns of this stem.</p>
+<p>But o having become the general type of the plural for all other stems, the popular feeling could not rest content with an anomaly : the plurals in a were not felt to he true plurals so long as they lacked the universal plural sign o, and this was accordingly tacked on; so that we now hear</p>
+<p>“ hoy,” pi.</p>
+<p>; and neuters of this class, which formerly made their plural in now also take an additional WT, as</p>
+<p>“ egg,” nom. pi.</p>
+<p>§ 44. Marathi plurals are multiform, hut need not be given here, as they have already been shown in the last section.</p>
+<p>The plurals of Sindhi, however, which are also multiform, require to be drawn out more in detail.</p>
+<p>Trumpp exhibits seven classes, which are here given. ( Nouns in 3 muse, form N. PI. in 31 as 13 ^ “ a well,” N. PI Mjf (Skr. 3TCf/.</p>
+<p>^fera.</p>
+<p>&lt;3i „ cpsf “ thing,”</p>
+<p>„ ejtffSkr. 3 3 J ).</p>
+<p>(W tj</p>
+<p>-m „ 3T^t “ carpenter,” N. PI. 31 ST</p>
+<p>(Skr.enfo). X g y .-K ^ y</p>
+<p>2 0 3 3. Nouns in</p>
+<p>“ scorpion,” N. PL f%i&gt;(Skr.</p>
+<p>„ f= in “ murder,” N. P L ^ T l^lS kr.</p>
+<p>^3Tor■?5rt „ ^</p>
+<p>“ nostril,” N.Pl. cpi^or c n j.</p>
+<p>{ diMigcd'in™;} „ % * t V servant,” „ t ( f he pp™}</p>
+<p>» * f t ^ “ slave girl,” N. P.</p>
+<p>^ masc. „ merchant,” N. Pl. IjfglS kr.</p>
+<p>^fem.</p>
+<p>“ night,” N.Pl.^Tfa^riSkr.</p>
+<p>Tlf^O- There are a few exceptions, or rather words which preserve a Prakritic method of forming their plural, and these will be noticed in the next section. § 45. Having now given the facts as regards the plural and oblique forms, we may attempt to trace their origin, and the steps by which they arrived at their present condition. doing this we naturally look to the Prakrits, rather than to Sanskrit, because these modern languages are in reality de­ velopments of the Prakrits, or common colloquial speech of ancient India; and although in the matter of phoncsis they have been subjected to influences alien to those which prevailed over the Prakrits, yet in the present instances they are almost strictly Prakritic.</p>
+<p>In fact, these modifications of the stem, to fit it to assume case-particles, are nothing more than relics of the old case-endings of the early Aryan speech, which have been so reduced by use, that what remains of them no longer suffices to indicate the ease-relations clearly, and particles have to be called in for the purpose. A remarkable family likeness runs through all the plurals y i J of the uniform languages, and extends to a certain extent into the multiform languages.</p>
+<p>The difference between the two classes is this, that while the former have selected for use one or two Prakrit forms only, and have applied them to all kinds of stems indifferently, the latter have taken the separate Prakrit form for each stem.</p>
+<p>In this respect these latter are decidedly behind their comrades, and it may be suspected, and indeed partially proved, that Hindi and Gujarati have centuries ago passed through the' stage in which Marathi and Sindhi still remain ; though, from the oft-lamented absence of literary monu­ ments prior to Chand ( a .d . 1200), wo arc unable to trace the steps more than by few and faint indications. The most widely used form of Sanskrit noun is the a-stem; this forms in the nom. plural masc. and fern, ah, neut. uni. The ah of the masc. and fern, is in many of the Prakrit dialects changed into e ; this change rests upon the tendency to break down &amp; into e, already discussed in Vol. I. p. 137.</p>
+<p>In those Prakrit dialects which received most literary cultivation, the Maharashtri and Magadhi, the pi. masc. ends in d ; this ending has been preserved by G. and S. as the plural of masculine nouns in o ; as G. ifR T , nom. pi.</p>
+<p>(modern ppfsrpTf;. S. id. The ending in e has been adopted by H. P., and, in some cases, by M. also; as H. P. ifcn, nom. pi.</p>
+<p>In the case of masculines in d, Marathi has both forms, that in d and that in e.</p>
+<p>Of these two, however, the latter is the regular form, and the former is only found in a few peculiar terms of respect and the like, as cTt=tT “ futher,” nom. pi.</p>
+<p>where we cannot ascribe the word to a Sanskrit ff-stem, but must regard it rather as an onomntopoetie or fanciful formation.</p>
+<p>The reten­ tion of the a in the nom. pi. of B. and 0. is not attributable to the Skr., but is simply duo to the general tendency of those languages to reject all sign of plurality in favour of the peri­<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">47</a></sup> the first of which, e, is the old plural form of nouns ending in mute a ; and the second, rd, by the fact of its being confined to living beings which possess a distinct individuality, as con­ trasted /with inanimate objects, connects itself with the redupli­ cated plural of personal pronouns, as amara “ we,” tomara</p>
+<p>The origin of this form will he searched out in the Chapter on Pronouns.</p>
+<p>It is sufficient in this place to note that this ending, by origin a pronominal one, has passed over to a certain class of nouns, and that it is in this latter usage of modern date, not being found in the oldest literary documents of the language.</p>
+<p>So modern is it, that in the form era we have really a double plural, the old ending iu c having lost its sense of plurality in the popular mind before the rd was added.</p>
+<p>The general preference of the lower kinds of Prakrit, and after them of several of the modern languages, for the form of the rnase. pi.</p>
+<p>in c, rests, in my opinion, on the fact that oven in Skr. this is the regular form for the class of pronbminal adjectives, as</p>
+<p>“ all,” nom. pi.</p>
+<p>It is ad­ mitted that this method of declension represents an older and more genuine form of the a-stem ; and it is in keeping with the general peculiarities of these languages to suppose that they derived their forms from the ancient Aryan language, and left on one side the modifications introduced into classical Sanskrit.</p>
+<p>Next comes the neuter plural, which is of special importance, because it has usurped in many cases the functions of all other plurals.</p>
+<p>Iu Skr. it ends in din', as</p>
+<p>“ wealth,” nom. pi.</p>
+<p>In Prakrit this form becomes ui or din, as vjTtfT?' or VTOfTt1 &lt;cusus addit nasalem,” says Lassen, p. 307, but it seems more likely that the nasal is a relic of the vj of the Skr.</p>
+<p>and it would be more correct to regard the form as the older of the two, and to say of the other form “ usus omittit nasalem.” As early as the scenic Prakrit this form has passed over to the masculine, and we find as pi. of the mane. Old-Uindi, the universal form of the pi. for all genders proservos the Sanskrit form better than Prakrit does, by writing ^rfp ; as Ppfff “ men,” p'T(f% “ words.”</p>
+<p>A t a later stage the final i is rejected, and the form becomes p ip , as</p>
+<p>“ boys.” The language, however, does not feel the need of any sign to distinguish the nom. pi. from the sing.; and this termination, which, as will be pointed out later on, has become fused into one with that of the genitive in W5Tf, has remained in use only in the oblique cases, to which the Middle-Hindi adds an f, making the termination</p>
+<p>Thus in Tulsi Das we have ( a . d. 1050) regularly such plural forms as ppgnTW “ wrestling-places,” pprP “ some, ’</p>
+<p>“ feet.”</p>
+<p>Tbe Middle-Hindi poets use all three forms side by side; thus in the same page one sees ppiTjfp “ devotees,”</p>
+<p>“ youths,” and VJTP “ houses.” Only in the fem. of words with a consonantal ending is the Prakrit form in use. Thus from ^SJT=jr with anuswara we get the Old-Hindi form in am, as TTfT “ nights,” from which conics the modem form Tbe masculines of this form do not change in the plural, and the retention of this ending for the fcm. is probably due 'to a desire to mark the difference of gender.</p>
+<p>Although the ending PflT is, as we have seen, neuter, yet Hindi has lost the neuter: and this ending had even in Prakrit got loose from the neuter, and was used for all genders, so that its application to the fcm. in Hindi is not surprising.</p>
+<p>Marathi is more exact in using p , which is contracted from W p , as a neuter, thus preserving the original gender.</p>
+<p>This jj is used for the nom. pi. of neuters of the consonantal noun, as well as those which end in ^ and which harden the final vowel of the stem iito the corresponding semivowel before this termination, as</p>
+<p>“ pearl,” pi. jffp j; 7(1% “ ship,” pi. cflW or cTITSf.</p>
+<p>In the case of neuters of the d-.stem, which already in the singular end in p, the plural does not shorten the Pr. PHP into p . but, rejecting the first vowel, makes the p long, and writes p , as"uR3o “ plantain,” pi. The same process takes place in Panjabi after feminine in long</p>
+<p>“ calamity,” pi.</p>
+<p>or PPT&#36;%j.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0205.jpg" alt="Page 205 of the scan: a picture, a plate or a page with little text." loading="lazy" width="830" height="515">
+<figcaption><strong>Scan page 205.</strong> Page 205 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 160–215 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Comparative_Grammar_of_the_Modern_Aryan_Langu.../nid=242238">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p160-1">
+<p>leech,”</p>
+<p>Sin . 3f&lt;#faiT (/•)•</p>
+<p>G. efr “ mortar,”&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-2">
+<p>- V t “ lizard,”</p>
+<p>(/•) (Mt for a ft f). The number of these words is not large, nor are they in them­ selves important. The termination in a exists throughout the whole seven languages, including G. and S., in certain words : these are—&#160;<a class="footnote-backref" href="#fnref:p160-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>also the list in [Skt.] 18): Skr. SW Y" elephant,M base l i f t , a. o&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>curds” (n.), H.</p>
+<p>(to.), M. and G. id. but n., H. wwf (/.). Skr. Tff?f “ lord” (m.), II. TJcft (to.), but oftener XJff.</p>
+<p>«l) q(?t “ sister’s husband " (to.), II. Skr. Skr.&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-2">
+<p>carpenter” (to.), H. * * f;, O. U. M. id ., but G. S. which is ai independent formation, from the modern verb “ to cut.” 1&#160;<a class="footnote-backref" href="#fnref:p164-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-3">
+<p>The origin of the termination viit i will bo discussed under the Verb, to which. proporip belongs. So, also, li. 1&#160;<a class="footnote-backref" href="#fnref:p164-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>The Sotifl are one of the highest clans or gr traa among the MaiLhil Brahmans The il .'jatf of Darbhungu belong to this yotru.&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-1">
+<p>The translators of our English Bible knew better when they wrolo ' an alinr." (Acta iii. S), though they use “ riches" ns a {Aural, “ Your riches a re corrupted." &gt; from Skr.&#160;<a class="footnote-backref" href="#fnref:p166-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>the planet Jupiter 1&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-2">
+<p>Thin is Tnimpp’s derivation (Sindhi Gr, p. 33).</p>
+<p>I am disposed to derive the word regularly from Skr. Huf, Pr.&#160;<a class="footnote-backref" href="#fnref:p167-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-1">
+<p>clepliunt,” H.</p>
+<p>Skr fern.</p>
+<p>II. flfEPT.</p>
+<p>or fEpft.&#160;<a class="footnote-backref" href="#fnref:p173-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-1">
+<p>cowherd’s</p>
+<p>wife.” 3*1 “ cheat” (Skr. Mpj),</p>
+<p>3*I«1 and&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-2">
+<p>female cheat,” or&#160;<a class="footnote-backref" href="#fnref:p174-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-3">
+<p>a thag’s wife.”&#160;<a class="footnote-backref" href="#fnref:p174-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-4">
+<p>sinner,'</p>
+<p>peccatrix.”&#160;<a class="footnote-backref" href="#fnref:p174-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-5">
+<p>washerman, ”</p>
+<p>his wife. W * t “ carpenter,”</p>
+<p>his wife. In this latter word there has been contraction from =TJ?7T. Regular derivatives from the Sanskrit are the words indicative of conditions peculiar to females</p>
+<p>Skr. arfHETV “ pregnant,” H. JTtfjpM al“l *ITH*T- So also a feminine in</p>
+<p>, MpT, or mV, may he made out of all -orts of masculines, to indicate the wife of a man of any class or&#160;<a class="footnote-backref" href="#fnref:p174-5" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>artificer,”</p>
+<p>P e r s i a n f c m.</p>
+<p>his wife.&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>Pr. '=&#36;TTuff, through the H. in­ version dl^*T. Gujarati retains the Prakrit form of the nasal TIT. Trrfjjrsfr “ trader,”</p>
+<p>^inqvur. ^nfT^Tjjrnj', Trrftnaftr.&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-2">
+<p>‘ n M aratha,” ■3TTVI “ tiger,”</p>
+<p>^T^TIJ. v n ft “ master,”</p>
+<p>^TlfV^TT^.&#160;<a class="footnote-backref" href="#fnref:p178-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-1">
+<p>body” (m.), H.</p>
+<p>(/.), P. and O. also</p>
+<p>(/.), but In M. it is nurse., and S.</p>
+<p>(/.), where the fem. ? has been added. Skr. IftlVT "oa th ” (;«.), II.</p>
+<p>(/.), so also is the late Tadbhava TfCpif; M. HTT1VJ is m. and f . when meaning- “ an ordeal,” but m. when meaning* “ a curse.”</p>
+<p>Skr. Tfff* “ eye” («.), H. ^</p>
+<p>(/■). where the retention of the final &lt;J[ has probably led to the word being considered as fem.</p>
+<p>Chand uses Skr.&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-2">
+<p>sickness” (&gt;«.), II.</p>
+<p>(m.) “ mucous excrement,” M.</p>
+<p>In G. it is/., buk takes a fern, cudiug [Skt.] so nlso in M. wt*Y (/)■&#160;<a class="footnote-backref" href="#fnref:p182-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-1">
+<p>catgut.”</p>
+<p>Iu all it hns frequently the sense of the string of a musical instrument, as a lute, etc. S. T O “ woman’s milk” (/.), from Skr. *TO (ot.) “ breast.”</p>
+<p>S. has</p>
+<p>frumpp, Siiulbi Grom. p. 89 et, seqq. Only such words have boon taken from the list as show a change of gender from Sanskrit to Sindhi.&#160;<a class="footnote-backref" href="#fnref:p183-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-1">
+<p>Though we may hero argue that wc have an instance of the objective construction, though the subject is not, as it should be with that construction, in the instrumental. It will, however, bo soon from Chapter III. [Skt.] 57, that the early und medimYtil poets regularly omit the instrumental iu the objective construction.&#160;<a class="footnote-backref" href="#fnref:p187-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-1">
+<p>purpose— C^IOr? ’STtTl</p>
+<p>&lt;TffY fWlGT? jau’er</p>
+<p>ara,</p>
+<p>juu’or pup, jau’or kapti{. Beams of lac, rafters of lac, doors of lac.&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-1">
+<p>The oblique form is the same as the nom .; but there is also an oblique in. e, as</p>
+<p>of which more will be said in a subse­ quent section ; this form alone is used as an instrumental and a locative; but both, these cases ordinarily take case-particles to define their meaning more sharply; in which case we sometimes find the direct, and sometimes the oblique stem used; thus, abl.</p>
+<p>and</p>
+<p>imtr.</p>
+<p>It will be pointed out in us proper place that Gujarati is fond of heaping up pleona case-particles, this is ono instance:</p>
+<p>already bearing the meaning “ by a god,” the form</p>
+<p>sff is pleonastic, but is utilized to express a slightly different shade of meaning.</p>
+<p>The result in Gujarati is a striking proof of the essontial unity of all the languages in the group, the termination e running through them all in a singularly homogeneous way. It would be strictly&#160;<a class="footnote-backref" href="#fnref:p197-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>a fuce,” pi.</p>
+<p>where the anuswara alone differentiates it from the lease. ; the modern form with o, however, drops the anuswara, and is thus identical with the muse., as iu iTttfllTPsil'.</p>
+<p>Nouns&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>Kb distinction is ordinarily mode in G. between long and short i or u. In fuct the ordinary current baud baa not distinct characters for the two pounds.&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-1">
+<p>offence,” [Skt.] unci plural is multiform, and will be discussed in a separate section; the oblique plural, like that of class 1, only differs from the singular by the addition of anuswara in nouns ending in a : in other cases anuswara is added to the form of the nom. plural, Which is a recrudescence of the vowel of the singular into its semivowel, effected by the addition of a. N.Sing. cJT^T“ father,” Obi. cn^T. N.I’l.'3'l^T, O b l.^ R f. sirft “ cart,” „ * rrff, „ ?ib3TT, „ *rrsjt. (“ mother-) in-law,” )&#160;<a class="footnote-backref" href="#fnref:p200-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-1">
+<p>woman,”</p>
+<p>WPbt.</p>
+<p>This may bo considered the typical method o f treating nouns ending in a long vowel, but there are yet two other processes.</p>
+<p>. A few words ending in t3T and tg masc. and neut., and all diminutives in</p>
+<p>and</p>
+<p>have a way of their own.</p>
+<p>They reject the labial vowel, and form the oblique sing, in d, pi. un. Masculines have the same form for both nominatives, neuters having the invariable neuter pi. in Tj. N-Sin?. j “ turner,” ) 0W'^ ^ T T , N .P l .g r ^ ^ , O b l . ^ ? m.</p>
+<p>r lf “ pony,”</p>
+<p>cfg -</p>
+<p>rfg t-</p>
+<p>. Lastly, as if purposely to complicate their language, the Marathas have a totally different method of treating nouns of all three genders ending in long vowels, as well as tkoso neuters which end in an anuswara.</p>
+<p>The proec-BS hero adopted is the hardening of the final vowel into its semivowel—art in this case having no semivowel of its own, takes ’Sf—and affixing to in it may optionally form their oblique as in class 4, and the feminines as in classes 2 and 3. • Thus&#160;<a class="footnote-backref" href="#fnref:p201-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-1">
+<p>a scorpion,” m., may in the dative form be</p>
+<p>The fem.</p>
+<p>may either make as above ^TRyfT, or under this rule ^IT^T^vtT •</p>
+<p>Tliere are even some -words which are spoken in three ways: thus&#160;<a class="footnote-backref" href="#fnref:p202-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-2">
+<p>grandson,” m., •TTHyTT, ^TcU^T, and *fT&lt;!TRT.&#160;<a class="footnote-backref" href="#fnref:p202-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-3">
+<p>tear,” W*TT, Types of this class are the following:</p>
+<p>[Skt.]</p>
+<p>N . PL.</p>
+<p>[Skt.]</p>
+<p>SerreTT-rather-ln-law,”</p>
+<p>T O ( i l,</p>
+<p>H Tfl'c,</p>
+<p>1,11-&#160;<a class="footnote-backref" href="#fnref:p202-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-4">
+<p>t H “ »on-iii-lmv,”</p>
+<p>3tf^T,</p>
+<p>311^,</p>
+<p>3TfW -</p>
+<p>»?T3S^ " gardener,”</p>
+<p>JTTaG^T,</p>
+<p>H135V,</p>
+<p>»TI3S*rf.</p>
+<p>[Skt.]</p>
+<p>S13eeJT,</p>
+<p>3I36^t.</p>
+<p>T O “ brother” (m.),</p>
+<p>MT^T&gt;</p>
+<p>*IT3i.</p>
+<p>3?T=ft- Exoeptional is Tfft “ woman,” making Obi.</p>
+<p>; N. PI. f^^T, Obi. fta*rr.</p>
+<p>T ho ubovc are all tlu1 forms in use in Murathi, and in this last class it must be noted that polysyllabic nouns</p>
+<p>do not join the v arising therefrom to the preceding con­ sonant, but keep a short a between ; thus,&#160;<a class="footnote-backref" href="#fnref:p202-4" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-5">
+<p>ship,” cITTWT^n. not fTT^T^tT; uho that monosyllaliles in //, not only change that vo1' i. l in</p>
+<p>but^still retain the vowel, though shortened, as h&#160;<a class="footnote-backref" href="#fnref:p202-5" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-6">
+<p>iloed!e,” Wo now pass on to Sindhi, in which language we have the good fortune of being able to avail ourselves of thp inestimable labours of that sound scholar, l)r. Trumpp, whose grammar of Sindhi is the only grammar of any of our seven languages which has as yet been written on correct philological principles. In the following abstract I work entirely from l)r. Trumpp's materials, though I have altered his arrangement slightly in</p>
+<p>v o l . ir. usual four forms, to wit, the two nominatives and two obliques, ‘ as in Marathi. (1). The consonantal ending or mute ci of the other lan­ guages is represented in Sindhi by u for the masc., and a or i Nouns in u have the following scheme of forms: for the fern. N. Sing.&#160;<a class="footnote-backref" href="#fnref:p202-6" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-1">
+<p>slave.”</p>
+<p>N. PI.</p>
+<p>0bi-</p>
+<p>0bi- ^ret,</p>
+<p>^rofsf.</p>
+<p>'Where the final u is preceded by a, the semivowel is inserted to prevent hiatus; it is also inserted after q jf, and optional!v after other vowels, except i or i. T"3 “ woed,” 0(&gt;J. T q.</p>
+<p>[Skt.] '3 “ demon,”</p>
+<p>O [Skt.] q. ^ f d “ dish,”</p>
+<p>Vjlq</p>
+<p>mound,”</p>
+<p>,, ftjgqj.</p>
+<p>n q f q j q “ wind,” „</p>
+<p>q T;tlur [Skt.] j q f qm eadow ,” Nouns which end in short u, derived from other sources than the Skr. a-stem, remain unaltered in the oblique singular, and in the oblique plural either follow the nom. plur. or sing.</p>
+<p>The words of this class arc chiefly, if not entirely, the old words of relationship, which in the formation of the plural follow the Prakrit system.</p>
+<p>V. TL.</p>
+<p>N * 8INO*</p>
+<p>[Skt.]</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p203-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-2">
+<p>father,”</p>
+<p>fq q.</p>
+<p>firJT,</p>
+<p>[Skt.] or f q ^ f q. *TT3“ brother,”</p>
+<p>[Skt.]</p>
+<p>HHlf-d or W ^ rfiT. ^ T “ sister,”</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p203-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-3">
+<p>5TOori*tpK,</p>
+<p>ip q fq or 5jnjqfq. In the feminines in u the vowel is shortened in the oblique plural, ub—</p>
+<p>N. Sing.&#160;<a class="footnote-backref" href="#fnref:p203-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-4">
+<p>niothcr-in-law ”</p>
+<p>N. PI. q q</p>
+<p>obi. « q f q.&#160;<a class="footnote-backref" href="#fnref:p203-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-5">
+<p>f^J “Bghtning,”</p>
+<p>„ fqq,</p>
+<p>„ fq-qfq. ^TW “ beam,” or ^TWt, orcfTWfn. ?ra “ wish,” TTq, W i nr It^tT. orgy^T- And the same holds good of nouns in "Il0rt i, both masc. and •fem., the only peculiarity being that,ljasc- nouns use f^e older and longer form in ^fq o.Y&amp;Iaslvely, as&#160;<a class="footnote-backref" href="#fnref:p203-5" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-1">
+<p>lion, obi. pi.</p>
+<p>. The termination o, corresponding to the a of Hindi and the other languages, modulates into e for the oblique singular, and &amp;n, hi, or ni for the plural; thus— N. S. jpsft “ head,” Obi. Tra, N. I'l. JfyjT. Obi. JTT!ri, [Skt.] When this final o is preceded by a or a, it inserts v, to prevent hiatus, but not when preceded by other vowels.</p>
+<p>(■1). The other long vowels may be grouped together, as below: ssn N.sing vnriyr, obi.-^rnrr.</p>
+<p>n .p i. m pyr^i. ob i.'^ n y i^ fti-&#160;<a class="footnote-backref" href="#fnref:p204-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-2">
+<p>command,”</p>
+<p>HT^rl,</p>
+<p>„ Hpft.&#160;<a class="footnote-backref" href="#fnref:p204-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-3">
+<p>gardener,”</p>
+<p>&lt;T 3 f a.</p>
+<p>irnj,</p>
+<p>„ m w s.</p>
+<p>^rart.ctc.&#160;<a class="footnote-backref" href="#fnref:p204-3" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-4">
+<p>crocodile,”</p>
+<p>When the anuswara precedes the final vowel, it is retained in the oblique forms also.</p>
+<p>[Skt.] 42. The following table exhibits the whole of the typical terminations of the nominal stem iu all the languages except Bengali and Oriya; these two languages having no change of llie stem need not be included: N. Sing. O. Sing. M. F. N. 13^ft T3IT T ^T [Skt.] N. Sing. O. Sing. . j ■ N. PI. 0. PI. . . . i 3TVf njn( ^rNft i r f. W V t ^ r N t ’SJT N. Sing. . I O. Sing.. T&amp;V*’t ttT Tart T^T&gt;etc- T^T.etc. Sing. . -3i O. Sing.. Wl *S ^ ^T?rt s [Skt.] W . c t c.&#160;<a class="footnote-backref" href="#fnref:p204-4" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>Hero are omitted, for want of space, the numerous variations of the plural form which have been given in the previous section, where the reader can turn to find them.&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p210-1">
+<p>Thus—</p>
+<p>*T53iT"boy,”</p>
+<p>N.P1.</p>
+<p>Old. N T ^ f.</p>
+<p>^ 5 f i t “ girl,”</p>
+<p>„ ^TgcfiWf-</p>
+<p>Theso nations arc ourselves ami our European neighbours, who were known thou,</p>
+<p>to the Bengalis by their French names, the French being in these days the rciobt important of the foreign settlers.</p>
+<p>Thus, Ingraj is “ Anglais,” or English; Dlatiduj, “ Hollandais,” Dutch; Firingi are the Portuguese, and Fards, “ Framjais;” Binemar is u corniplion of Denmark, and Elemau arc “ Allomands,” or Germans.&#160;<a class="footnote-backref" href="#fnref:p210-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>phrastic construction with [Skt.] or *TT«T, already described. The special Bengali plural in erd divides itself into two parts&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="formation-of-the-stem.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. FORMATION OF THE STEM">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. FORMATION OF THE STEM
+</div>
+</div>
+</a>
+<a href="declension.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. DECLENSION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. DECLENSION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

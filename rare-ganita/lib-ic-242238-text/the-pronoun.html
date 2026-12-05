@@ -1,0 +1,1007 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-242238-text/the-pronoun.html">
+<link rel="prev" href="declension.html">
+<link rel="next" href="../lib-ic-242765-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. THE PRONOUN - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-the-pronoun" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. THE PRONOUN
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Comparative Grammar of the Modern Aryan Language of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="formation-of-the-stem.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FORMATION OF THE STEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gender.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. GENDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="declension.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DECLENSION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. THE PRONOUN
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-pronoun.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. THE PRONOUN
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-the-pronoun" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 THE PRONOUN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-the-pronoun" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 THE PRONOUN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-the-pronoun">Chapter 4: THE PRONOUN<a class="headerlink" href="#chapter-4-the-pronoun" title="Permanent link">&para;</a></h1>
+<h2 id="41-the-pronoun">4.1 THE PRONOUN<a class="headerlink" href="#41-the-pronoun" title="Permanent link">&para;</a></h2>
+<p>Pr. FT? &gt; 7?T1 and Hf? (Lassen, p. 482).</p>
+<p>Thus—</p>
+<p>M flt H tTTff</p>
+<p>“ (He) of whom there is no body,</p>
+<p>Him how can one seize?”—i. 161.</p>
+<p>W fHTS?</p>
+<p>r»ra f^Tvft ^ difftSI I! “ (Him) whoso arms are thunderbolts, who crushes the hosts of foes, Of h im the glory Chand speaks.” —i. 46. Here the u in tdsu is a mere metrical tag.</p>
+<p>Even in Chand’s time, however, this word was used as an adjective, and instances will be given under the section treating of the demonstrative pronouns.</p>
+<p>Bengali lias in this third person, as in the other two persons, seen fit to have a finer term than the simple ordinary , and for this purpose it takes which is really the oblique plural corresponding to the oblique plurals of the other languages—-IT. ftpsr, P. fTprt and fd'fT , S. dTH, M. c9f ; ull of which come from the Pr. genitive cHUT with the long a shortened into a and still further into i.</p>
+<p>Bengali having made ftpfq into a nominative singular, has struck out a new form trj%T for the oblique, differing only from the ordinary oblique &lt;Tr^T by the insertion of anun&amp;sikn in the first syllable.</p>
+<p>Oriya, on the con­ trary, has for the nom. plural no organic form, but adds to the angular its modem plural sign *nif , making</p>
+<p>; for the oblique it uses either an organic form d T ^ X , dt^X or XbflTddiXa genitive of the modern fashion.</p>
+<p>§ 08. The demonstrative pronoun falls into two divisions,— that which indicates a person or thing either present or near at hand, and that which indicates a person or thing absent or at u X%y .H'^x distance. ‘ Tlie former in all Aryan languages has the type the latter ^ or 3.</p>
+<p>Thus in English, “ this” and “ these” have the palatal vowel, as contrasted with “ that” and “ those, which have the guttural and labial vowels.</p>
+<p>It would be foreign to our present purpose to make any remarks on the evidences of the universal distribution of these two types throughout the range of the Tndo-Germanic fam ily; but it may be observed that it is not confined to that family, but is found more or less in all the languages now classed as Turanian; and if we are to admit the fundamental unity of these two groups, this uniformity in so elementary and radical a part of speech is highly significant. Thus in all the Dravidian languages i is the near, and a the far demonstrative, while u holds a middle place between the two, as in Tamil idu, “ hoc,” adu, “ id ;’ Telugu idi and a d t Cuunrcse idu, adu; Malayalam it a, aiad</p>
+<p>So also—</p>
+<p>Tamil ivan “ hie,” avail “ illc,”</p>
+<p>ival “ lttec,” ava} “ ilia.”</p>
+<p>Telugu, intlu “ hie,” vandu “ ill*-,”</p>
+<p>idi “ lioec,”</p>
+<p>adi “ ilia." To return to our own special subject.</p>
+<p>The seven languages exhibit the following range of forms:—</p>
+<p>I. Near Demonstrative—“ this.”</p>
+<p>NOW. SING.</p>
+<p>OBL. SING.</p>
+<p>NOM. TL.</p>
+<p>OB&amp;. PL. Hindi</p>
+<p>N f 7*T l’anjahi Simlhi</p>
+<p>TN, f?N f t . I fw fa- Gujarati ^ (T[)</p>
+<p>%i^rr Marathi</p>
+<p>"gn, ^TT Orb a</p>
+<p>T[. Tlf?.</p>
+<p>T?T. W</p>
+<p>T ft , tu t- Bengali ^</p>
+<p>X W - 1<sup id="fnref:p326-1"><a class="footnote-ref" href="#fn:p326-1">1</a></sup></p>
+<p>THE PEONOTJN.</p>
+<p>II. Far Demonstrative—“ that.”</p>
+<p>NOM. SING.</p>
+<p>OBL. SING.</p>
+<p>NOM. PL.</p>
+<p>OBL. PL.</p>
+<p>Hindi</p>
+<p>Panjabi W f</p>
+<p>^3*TT,</p>
+<p>Sindhi</p>
+<p>3?, i t</p>
+<p>Gujarati T f Marathi deest. Oriva deest.</p>
+<p>Bengali Marathi and Oriya' use the correlative, which is also the pro­ noun of the third person, M. it.- 0. 5j, instead of the far demonstrative. In Sanskrit, the primitive type ^ is overlaid by accretions, which render it somewhat difficult to identify (Bopp, § 360). The form which this pronoun has assumed in classical Sanskrit is sgsj m., T i /., T7 n. and in Vcdic Sanskrit there is a form yFT neuter, which, however, is used merely as an emphatic particle. Scenic Prakrit has nom.</p>
+<p>»•&gt; and an oblique base TjR, also ^tt (Lassen, p. 326; Weber’s Hala, p. 55). The ordinary Apabhransa of the plays has tjt?, and in the songs in the fourth act of the Yikramorvasi are found loe. pi.</p>
+<p>(Skr. Tin); % “ of her” (Skr. m^T); “ and excessive is her affection;” TpW, abl. sing, “ than it” (Skr. nnirf?0» un(l other similar forms.</p>
+<p>But it is perhaps useless to seek for the origin of the modern forms in any written works.</p>
+<p>They have their origin in all probability in a muoh lower stratum of popular speech than ever found its way into writing before the time of Chand, whoso forms may therefore in this, as in so many other instances, be taken as the furthest point to which researches can at present be pushed back. The types of the demonstrative in the Prithiraj Rasan are the following:—</p>
+<p>N. Sing, obi.</p>
+<p>^iff mfa.</p>
+<p>Emphatic</p>
+<p>N- PI. besides variations caused by the metrical necessities of the poem, and having no value as organic forms.</p>
+<p>*fffa T ? T*T*m f a f f II<sup id="fnref:p328-1"><a class="footnote-ref" href="#fn:p328-1">2</a></sup><sup id="fnref:p328-2"><a class="footnote-ref" href="#fn:p328-2">3</a></sup><sup id="fnref:p328-3"><a class="footnote-ref" href="#fn:p328-3">4</a></sup><sup id="fnref:p328-4"><a class="footnote-ref" href="#fn:p328-4">5</a></sup><sup id="fnref:p328-5"><a class="footnote-ref" href="#fn:p328-5">6</a></sup> show the ordinary oblique of the noun, produced by a general fusion of all the oblique cases of the old inflectional system; while the plural oblique in arises from the Skr. genitive Pr. "StPTj.</p>
+<p>Sindhi, however, has its singular oblique in vf, and thus differs from all the other languages.</p>
+<p>This seems to derive its origin from the Apabhransa forms of the singular oblique TTT and mentioned above.</p>
+<p>In practice, no distinction is observed between these two forms of the demonstrative and that of the third person, the demon­ stratives having to a great extent usurped the place of the latter, and being freely used to signify “ he.”</p>
+<p>lo trace the steps by which the various languages have arrived at each of the slight modifications of the general type by which they are distinguished, is a task impossible in the present stage of the inquiry.</p>
+<p>Much might, doubtless, be accounted for by the phonetic tendencies of each language, but this would not be sufficient to explain the whole.</p>
+<p>In the absence of a continuous chain of literary monuments which could bo trusted to reflect faithfully the actually current speech of their respective periods, it is beyond the power of any scholar, however laborious, to work out all the steps of the problem.</p>
+<p>Experience has taught us that in India literature is never a faithful reflector of popular speech; and all that can now be done is to point out that one uniform typo underlies the whole range of forms in the whole seven languages, and that this type can bo traced back to the earliest stage of Aryan speech; while, at the same time, nothing rnoro than the general type, the two leading ideas of i for the near, « and u for the far, demonstrative, can be with certainty identified. § fi9. The relative pronoun meaning he or she who,” “ that which,” and requiring a correlative or answering word in the second cla-sc of the sentence, is indicated in Sanskrit</p>
+<p>THE PRONOUN.</p>
+<p>3 2 1 by the type ,ej, which in Prakrit, followed by the modem languages, becomes gf.</p>
+<p>Tbe scheme in the seven languages is this:—</p>
+<p>N OM . SIN G.</p>
+<p>O BL. SIN G.</p>
+<p>N OM . P L.</p>
+<p>O B L. P L. Hindi tjft f-STO fSTM- Panjabi *fr f r o .f w f</p>
+<p>1%*ri. f5p?i. Sindlii Oujnrati i ib ft.</p>
+<p>55TT. Marathi Oriyit</p>
+<p>Spj, it</p>
+<p>STTfT</p>
+<p>%rTR</p>
+<p>Wtff- Bengali % sfp?T- Tlindi has also i t "d, Fr. sft ^RT, which is, like TJTM, produced by the incorporation of tj«t: . From this source, also, springs O. 5i"3, in Uld-Oriya sometimes written iyg?. where the guttural nasal tg: is the first step hr the weakening of ttf to anunasika. The relative portion of this compound word takes in 0., as it docs also wkon uncompounded in 0. 11. and G., the Magadhi nom. sing, form i , which makes it identical in form with the nom. pi.</p>
+<p>The oblique forms in all the languages are from the genitive sing. Skr.</p>
+<p>Pr. spfff, with weakening of the vowel, and Skr. gen. pi.</p>
+<p>(instead of the classical Skr. ifa f, which has not been preserved), Pr. srTTjf.</p>
+<p>Olid-JIindi has its oblique singular falf?, which is more modern in type than the Modom-Jl. f^lM; this latter, Lor ever, was probably in use con­ temporaneously with f5jf?, as wo have in Ohund forms and WTfb</p>
+<p>The ]&gt;lural in Chand takes an emphatic addition, and is f5I^: hut this seems to be restricted to the instrumental. Bengali takes this plural in the shape of fScftf, and makes it into an honorific, singular nominative.</p>
+<p>voi.. ii. 122</p>
+<p>THE PUONOtJN.</p>
+<p>§ 70. The correlative is based on the Skr.</p>
+<p>and is the same as the pronoun of the third person mentioned in § 67.</p>
+<p>Many of the forms were given in that section, and all the others may be made on the model of '5ft by substituting ff for 51.</p>
+<p>Nothing further need be said about it, as it is precisely homogeneous to the relative.</p>
+<p>Occasionally an emphatic form of these two pronouns is used formed in H. by adding fft or</p>
+<p>5r?nft, but in Sindhi only ^ is added.</p>
+<p>It will be observed that, of all the languages, S. and M. alone treat these two pronouns as pure adjectives, and give them the distinctions of gender.</p>
+<p>in., 5HT /•&gt; but in pi. only % for both genders.</p>
+<p>M., with its customary redundance of forms, lias all three genders for the nominatives of both numbers, but in the oblique singular only m. and /., and in the oblique plural only one form for all three genders.</p>
+<p>§ 71. The interrogative pronoun is just as uniform as all the others: the only difference is, that forms which, though they exist in the other pronouns, are in them kept rather in the back­ ground, here come to the fore, and displace in common speech the forms which correspond to those more frequently used in the others.</p>
+<p>Thus, in the relative and correlative, 5ft and are in Hindi the commoner, 5ft»t and cTT-T the rarer forms; but in the interrogative, Sfifsf is the ordinary form in modern use, while &lt;iY is archaic, poetic and dialectic.</p>
+<p>The neuter, also, lias a form of its own, whose origin ascends to a different Sanskrit word from qfif</p>
+<p>The type of the interrogative is everywhere US, just as ^ is o f the relative</p>
+<p>The table of forms is given, because, although, exactly corresponding to that of the relative, yet the exhibition of the whole set helps the eye to make the comparison, and brings out more clearly the symmetry of the pronominal'forms, which is a striking and beautiful feature of this group of languages.</p>
+<p>THE PRONOUX.</p>
+<p>3 2 3</p>
+<p>N OM . SIN G.</p>
+<p>O BL. SIN G.</p>
+<p>NOM . P L.</p>
+<p>OBL. P L. Hindi f?!Rr Panjabi c^TTf fiM , f i f i l W fap!T,fW i*ft. Kimlhi</p>
+<p>SfitjT n.</p>
+<p>i f f qif^.</p>
+<p>^P5TC»- Marathi i f t r r i f t i iP u t - Ojiya</p>
+<p>M iiff liTfTqfiT^T-- Benpnii Sindhi has i f f only in the neuter; its plural nom. is not used; and in commoner use both in Sindhi and Panjabi is the formS.</p>
+<p>w .,% f /., P .'ifS T »»., «%/., ohl.*if% , which is from Skr. i f f if, Pr.</p>
+<p>and later which in ' S. merely drops the f ; while in P. the T + ? have been moulded into and then again split into f - f ^.</p>
+<p>Old-Hindi preserves the symmetry by using nom. i t . obi. f f i f f , asi t tifw i s f f ^nraft ii</p>
+<p>“ Who (ara I), from what race sprang?” — i. 147. Here, again, comes iu the Skr. gen.</p>
+<p>Pr. 3iWT, us in the relative.</p>
+<p>Gujarati has singularly introduced a hiatus, writing 3 iit instead of i t ; this seems to have arisen from a form afift, which will lx- explained hereafter.</p>
+<p>The forme with It«T: added are here more widely used than iu the other pronouns, perhaps because of the somewhat greater emphasis involved in asking i question.</p>
+<p>In all languages “ who?” more often stands alone, almost like an interjection, than any other pronoun, and thus the Pr. Tjiif, which has sunk into an enclitic, would bo more frequently used with the interrogative. The neuter stands alone in all hut a few exceptional instances, and is as follows: 3 2 4</p>
+<p>THE PRONOUN. Old-H. 3vgT. oblique «(if%. Modern-H. q^X, obi. cfrxl and fgpj; and the same in the plural.</p>
+<p>fapST, old. ZfiTO, ^X f - S. efitir.</p>
+<p>obi. 313TT, W T , pi- the same, but obi. cSUXf, with the usual auunasika of plurals. O, gjTIJ, lu Balasore fgpj (Jcisu). B. fa , fa%. The. origin of all these forms is to bo sought for in the Skr. fa . an old neuter.</p>
+<p>B. fa ff, H. fa u , P. SfiTO, refer back to the genitive, which in Pr. is sometimes also</p>
+<p>IT. gjj|x is apparently a conflation of the oblique forms g.</p>
+<p>ahl. efif, loe. efifa, and the ordinary modern form, from supplying the hiatus of a form.eRW by ^ instead of f , as in Gujarati. Prakrit has also an oblique grr^X, whence Sindhi % ft by soften­ ing of &amp; to e; from its retaining the &amp; in the first syllabic the Hindi oblique afifa exhibits a form which postulates a Prakrit</p>
+<p>Gujarati has an unique interrogative ift m., u., the only approach to which in the rest of the group is S. ^x. used only as u neuter.</p>
+<p>ans Taylor (p. 73) refers us back to ike acknowledged alliance between xtx and in the leading Aryan languages, as in Skr. ’?I*X, Greek kwov.</p>
+<p>But it is important to observe that these greater phonetic laws work only in the sphere oi the larger groups of the Indo-European . family: within the limits of any one particular group, their working, if it exists ut all, is very feeble and restricted.</p>
+<p>It is beyond a doubt that Sanskrit exhibits words containing "jj which arc weaker forms of an older word with rp, the stronger form of which has been pr. sorvsd by the cognate languages.</p>
+<p>But when oneo the parent lungnugo of tin Indian group hap preserved and stereotyped a form in qt, it ii not found that its descendants modify this g;</p>
+<p>325 t h e p r o n o u n. into</p>
+<p>; an initial i?; stands firm for the most part, at least a change from it into 7/ would be of too radical and wide a nature for the modern Indian languages, which do not deal in those vast organic changes which .vere at work in the infancy of the world.</p>
+<p>W e must rather look for the origin of this form by the light of changes of such a m ture as are prevalent within the restricted limits of our group, instead of hunting up all possible modifications in every country ana age to winch the Aryan speech has penetrated.</p>
+<p>I f we can with difficulty find a smu - dubious instance of the change from g; to ■q, so frequent in Sanskrit, among its descendants, we should hardly be justified in going further back still to search for a change, which is in point of time prior to Sapskrit itself. The origin of iff is to be found in the earlier form cjfsi, a neuter signifying “ what,” from which have been constructed a masculine and feminine cirifV and which are also used as an indefinite pronoun, and, as will he seen presently, the only form in use for the oblique plural of the indefinite is This form would lead us back to Pr. qrrf^tfr, Skr.</p>
+<p>from which, as we have seen above, Sindhi and Panjabi draw their becomes in n. % n , and in Old-Hindi interrogative. the forms are and qfflT, the latter produced by elision of the short i.</p>
+<p>With this last-named form our Old-Gujarati identical, for is not in this language necessarily the palatal sibilant, hut rather the distinction between it and ;q having been obliterated, and only one sibilant sound remaining, the letter used to oxpros i that sound is sometimes</p>
+<p>, and sometimes '91, according to the habit or caprice of the scribe; so that we might hero also compare the oblique in M. qiiTT or instead of treating it as troma Skr. gen. tjptg, Pr.</p>
+<p>which would not account for (be final long d.</p>
+<p>Sindhi is probably also of like origin, g&gt; being often interchanged with in all the modern languages; or cfjnT might also have lost the a of its fir.-t syllable, and become ujT. v bonce the transition to qrj is in accordance with the usual law, It is more probable, however, that both in S. and Gf. there has been loss of initial g;, as it is not in harmony with the general phonetic laws of this group to suppose the creation of xf from d i+ d at so late a date as we must assume, to bring it posterior in point of time to the tenth-century</p>
+<p>It may here also be noticed in passing that the derivation of the forms gird, WTd, etc., from ofiT 3Jd, sft r d . suggested by Taylor, is erroneous.</p>
+<p>Thee forms are written in the earlier and drsd, where the labial vowel and semivowel are indicative of the gj of py;.</p>
+<p>The compound phrase ztff "Hhl is not a conjecture, but is constantly found in Prakrit (Lassen, § 32).</p>
+<p>§ 72. The indefinite pronoun deviates from the homogeneous type of the other pronouns, and this deviation is explained by lts origin.</p>
+<p>The forms may be given first, and analyzed after­ wards.</p>
+<p>The typical letter is g;, as in the interrogative; and the neuter, as in that pronoun, stands apart from the masculine and feminine.</p>
+<p>Tho word now given means “ any one.”</p>
+<p>8ING-</p>
+<p>OBL. siN-a.</p>
+<p>NOM. rj„</p>
+<p>OBL. rt. 8indM Panjabi f a f f , fdW t Gujarati ^ Marathi dfafL</p>
+<p>^htdlT, dnEfT Wtirfr gftrpf, Bengali diTfT i hose forms arise from the compound Skr. gftsfq (=st djftj); * * ®MsIitio i,;1I'tide ^Tdin Prakrit slides into composition with the pronoun, uud is written in one word tfitfa, from which, by</p>
+<p>327 t h e p r o n o u n. elision of the cf, come the II. P. S. and Gr. forms.</p>
+<p>S. often, however, rejects the final t&gt; which is lengthened in the other languages to preserve it, and because it is emphatic.</p>
+<p>M. has merely added the emphatic particle with sf lengthened to t; and the f frequently dropped, to the modem form of the interrogative, so that we have a compound ot three parts, qff -f</p>
+<p>-f f jj.</p>
+<p>In Oriya, the final Syllable ft? appears to be shortened from the demonstrative</p>
+<p>; so that heie, also, there is a triple compound 5? +</p>
+<p>4- tt, literally “ who forsooth is he i and P&gt;. iffif are allied, and simply add f f , which may either be the emphatic particle of Skr., or more probably the ^ was inserted to prevent hiatus after dropping the ^ of Ufifq (for ^ r f^.</p>
+<p>Old-Hindi has and oblique cfilfT, where the q or q of qqfg has softened to the labial vowel, and the final short 1 has been dropped, as is usual in Hindi.</p>
+<p>The oblique forms fqiffT or fibril show the oblique of the interrogative with the whose origin has been forgotten, so that it, is regarded as a mere emphatic particle.</p>
+<p>Marathi sfiKfT arises apparently from the fact that &amp; is regarded as the general typo of the oblique, and has been added without reflection.</p>
+<p>In ordinary current speech it is customary to add T£cfi “ one” to this pronoun, so that they say tjcfifqT “ of some on e;” and the same practice pre­ vails in the nom. pi. of H .; thus ip* or sfcip* some “ aliqui, aliquas.”</p>
+<p>The Oriya qnrftfy is a curious iustanco of how these forms arise: qipfTT is the genitive of the interrogative, and by adding the emphatic ^ or to it we get which should be used as a genitive only, so that the oblique would</p>
+<p>; but the genitive form bus been extended to all the ea es, and they now say affllfTfc «J&gt; “ to some one,” ^TfTft; ST'S “ from some one,” and “o on.</p>
+<p>The plurals of this pronoun are seldom used in most of the languages, and in 15. and 0. there are uo plurals at all, the singular doing duty for them.</p>
+<p>THE PRONOUN. The neuter form “ something” is expressed as follows: 01(1-11.</p>
+<p>Modern-H. gUf.; oblique, Old-II. cfil^ Mod.-Il. fg^T, but the oblique form is rarely used colloquially.</p>
+<p>, rarely if ever inflected. S. f t , not inflected at all. m. griff j o. fffie { R- fg ® J II. P. 0. and B. have a common origin from the Skr. fdifgg, tli ■ final ff of which is dropped in Prakrit fgif%f.</p>
+<p>The arehuic and poetical If. gr^ seems to point back to a form in which the enclitic; f f had been affixed to a neuter gig, instead of fg&gt;, thus making grf^fg; from gieg, the u has leapt backward into the first syllable, making the modern Hicf'</p>
+<p>The change from vj to tp is hardly to be accounted for by absorption of the anuswara, and must remain unexplained.</p>
+<p>The three western languages, S. G. and M., do not seem to have any connexion with fg itfg ; but the last two use oblique forms of the mas­ culine indefinite, and the first merely a lengthened form of f f with loss of the anuswara. &#36; 73. The reciprocal or reflexive pronoun “ self” is in most of the languages a derivative of the Skr. gn&lt;BT “ soul, -nil.” As a substantive it means “ self,” and as an adjective “ own.” The former is it. w r , p. w&gt;t, s. g-rm, g. ^sgg, m. wgwr, o. ggg, gngur. 'I ho principle of phonetic change which lies at the root of these modem forms was indicated in Vol. I. p. 330.</p>
+<p>The process began in Prakrit, as we have gp*lT&gt; gngr, aide b) ,-i«U</p>
+<p>329</p>
+<p>THE PRONOUN. with ^ tIT, etc.</p>
+<p>This latter foim has not been adopted by the moderns.</p>
+<p>Hindi, followed by P. and G., uses the simple nominative, rejecting one of the two consonants, and lengthening the pre­ ceding vowel in accordance with the regular practice in the treatment of the nexus.</p>
+<p>B., as in yfsf, ^fsj, f%f%, etc,, has made for itself a nom. singular out of a plural form.</p>
+<p>The other languages retain a final PT or »t, which rests on the Pr. form ^pacfTW (Tar. v. 45), which, by his next following sutra Vararuchi extends to all other Sanskrit nouns in H , as 'CJcpT = ^^TlTtr. etc.</p>
+<p>Sindhi adheres most closely to the Prakrit, merely reject­ ing the first syllable; but the other languages, while they retain the initial lengthen it to '=5TT. and shorten the second syllable. I am disposed to think that this alteration of quantity is only apparent, and that the forms ^pq«rf, etc., are really derived from the oblique cases of the Pr. singular, as instrumental</p>
+<p>«i|t, gen. ^icqrjft.</p>
+<p>It is observable in the modem Romance languages that where the type of the oblique differs from that of the nom., the modem language adopts the former for all cases; thus wo see in Italian monte, where the Latin nom. is mons, and the t occurs only in the oblique cases.</p>
+<p>The latter being used five times to the one of the nominative, naturally acquires (ho predominance in the vulgar usage. W*? is declined with the usual case-affixes cjjq, sjft, etc., iu nindi, when used a an honorific substitute for (lie pronoun of the second person, so also in F. and the other languages ; but it has a special genitive used adjectivally and with* a possessive sense, meaning “ my, thy, his own,” according to the person in which it is used.</p>
+<p>This therefore becomes almost a separate pronoun, and has the following forms sin g .,o b i.i&gt; l.(rn ro ’&lt;ntl?II,ctci). v. ^ n w r-</p>
+<p>3ft, etc.</p>
+<p>G. ^ T W f, “Tift'.. °Tj, etc.</p>
+<p>M. Wd-TT, °T#t, °5f, etc.</p>
+<p>O- W W (rare, f5p5n‘ is usual).</p>
+<p>These forms are derived from the Prakrit genitive, which is WIWT, and the endings for gender and case seem to have been necessitated bj the use of the word as an adjective.</p>
+<p>Hindi goes a step further, and uses the oblique form, just as though it were the regular oblique of an adjective using zfiY, or more frequently qpjq</p>
+<p>= seipsum; sgqrj "jj and 'qq q q r may also he heard in conversation, as in the phrases qjqq ”ij qy</p>
+<p>“ he thought thus in himself,” W qq tn (qrrq fsrqy “ he took the business on himself,” q?qqy % TTCW? qpct “ take counsel with your own (friends).” These forms, though common in the eastern Hindi area, might perhaps be set down as un­ grammatical by authorities on the language, these gentry being apt to be capricious and fastidious, and prone to brand as wrong any phrases which they do not use themselves.</p>
+<p>There is also a curious word ^ q q allied to this stem, and used in H. P. and 0. always with the affix of the locative, as H. ^Imf( H, 0.</p>
+<p>“ among our-, your-, them-selves,” as</p>
+<p>&lt;B q'reT “ divide it among yourselves.”</p>
+<p>No origin for this form can bo found in any of the Prakrits, nor can the form itself bo considered us a locative apart from the case-affix.</p>
+<p>It is the. case-affix which contains the locative idea, and when we remember that « is from q ’ty “ in the midst,” we ■shall see that the complement of the idea involved in the whole phrase is a genitive “ in the midst o f selves.” I therefore hazard the conjecture that this form is like fgjq, and the vest, a genitive irregularly formed from a vulgar Prakrit ^STqqy, which would postulate a Skr. -qtyjTy.</p>
+<p>Now though no suoh form exists, or ever did exist, yet we have seen in the case of (lie )oun, that (heviaied inflections of the numerous Sanskrit’</p>
+<p>331 t h e p r o x o u n. nominal liases have all been rejected, and the declension of the fl-stem taken by the moderns as the type of all nouns; it would not therefore be at all out of keeping with analogy, but rather much in keeping with it, for the modern languages to have in this instance also taken no heed of the peculiar forms of the declension of vjjjgjjp, but to have treated it like an ordinary noun of the «-stem, and made a genitive in rvr, as in all the parallel cases.</p>
+<p>In my own mind there is not tae shadow of a doubt that this is really -what has happened, and this form may be set down as one more illustration of the admitted fact that a type in common use is often extended to all classes, superseding entirely the minor types, and securing simplicity and uniformity in the place of a multitude of divergent forms.</p>
+<p>§ 74. Although the pronouns, other than personal, above enumerated, are all, to a certain extent, adjectival, yet in several of the languages they have lost those variations tor gender which mark th6 true adjective ; II. Wt, for instance, is used both with masc. and fern, nouns, only in M. and S. are they treated as adjectives with separate gender forms.</p>
+<p>There are, however, certain pronouns which are adjectival in all the languages, and exhibit in tlicir initial letters the types of all tho above classes.</p>
+<p>They express quantity and quality, con­ sidered demonstratively, interrogatively, relatively, and so on. As n type of them, the interrogative is here given, the whole ; i iee being exhibited in full in a future section.<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">7</a></sup><sup id="fnref:p340-2"><a class="footnote-ref" href="#fn:p340-2">8</a></sup> .V.V0/</p>
+<p>Marathi f^H ^T, fai diHT, o ^ ; o^j.</p>
+<p>Marwari f W t j ° f t t , ° W f.</p>
+<p>0. and B. having lost all gender, do not inflect the adjective; they use the following: 0. dfff “ how much,” 11. &lt;&#36;,!•</p>
+<p>The former series, that indicating quantity, is based upon Skr. failprT (&gt;».), far-sfat (./!), fa W f («.), which in Pr. becomes difaldt (Var. iv. 2o), also difyf.</p>
+<p>The older Hindi form is % fn, which is an immediate descendant of the Pr. form.</p>
+<p>Thus Chandam mt fad Tit; ii Mil</p>
+<p>^nr?r ii IIow many men and Bajarsliis have there been, (and) gods and demons of you?” —i. 102.</p>
+<p>The addition of the affix *fT in Bengali indicates affirmation, and the affix seems to have been at first distinct; thus in Old- Benguli ?n regularly follows cnTT (koto), as in Bidyapati</p>
+<p>3irT «IT Mrfa rjef f a f f f fa &lt;ffa ‘‘ With how much labour, how many wonders has fate-brought to thee! ”</p>
+<p>— Pad. 1362.</p>
+<p>^ifT *fT MfIM ''did sfT Hfafa ffH fa ff HT ripfiTf II</p>
+<p>Jiow much labour, how much soever thou coverest it, 1ho snowy mountain will not be hidden.”—Pad. ib. In fact, in the eastern area and in Orissa vf arid vyp are not negatives only, hut affirmatives also, the sense depending on the sentence or on the tone of the voice; thus in Oriya</p>
+<p>Ml STTcfi fa d HT fa fa</p>
+<p>“ Will you go to my house? Yes, I will go.” ■stT is probably iu II. a diminutive (§ 24), and with this agree the S. and the Marwari fadTT, whore fa is also u diminutive ending, us is also the Wt of ff.</p>
+<p>and sc&gt; perhaps is cRT of the Marathi.</p>
+<p>This cE is a common addition</p>
+<p>THE FKOHOUN.</p>
+<p>3 3 3 to the pronouns of this series; thus we often hear in eastern</p>
+<p>. and in H. ftfiTfpR; it is, I think, erroneous to con­ nect this ^i, as some grammarians do, with traj, supposing tJcfi to be used as uhqs, mas, in Spanish, in the sense of “ some."’ The p appears to be the sign of the nom. pi., and does not belong to the affix, which latter consists simply of cR, a longer form of which is rii, and a longer still ofifx, from which Xi or qpp is. made by omitting the X-</p>
+<p>Both forms occur with the pronoun giHT in one passage of CL.ndt i 5?</p>
+<p>“ Of whom there is no hod}-, him how can one seize?”'—i. 161. And f a f f</p>
+<p>«t f a t i fu f f</p>
+<p>“ Whcro sight docs not pierce, there how can one sec?” —ib.</p>
+<p>and sfj% qjfx literally mean “ what kind (of work) having done,” and thus, too, fcfiRfsfi would mean fsRH 5*fx “ bow many (works) having done.”</p>
+<p>In the form</p>
+<p>“ some,” however, the latter element may be admitted to be uni, and it is often written as two words, especially in modern Urdu u X l The group %FH. etc., comes from Pr.'gifxHT, Skr. qftgyi, as has been already stated. I’, and S., /non suo, change ff into X, ranking and shortened f?Rf, to which S. adds the diminutive ending</p>
+<p>G. hficft appears to arise from the substitution of 0 for It, which is characteristic of the Rajput dialects of Hindi, from which G. sprung.1</p>
+<p>There is another series meaning “ how great” in some of the languages, which arises from a composition of the l’ r. «prr (Skr. ^sr) or x r r “ groat,”</p>
+<p>This is S .ljfjt ; 1“. %gT,<sup id="fnref:p342-1"><a class="footnote-ref" href="#fn:p342-1">9</a></sup> rt&gt;"3 ; Ct.</p>
+<p>; M. ^i^rTT; 0. "efi% (indeclinable).</p>
+<p>Thus Dinakrishna—</p>
+<p>'§ ft T</p>
+<p>*ft3ST II</p>
+<p>*n j zfK ~-n u%1a5T ii fa &lt;3 ^rnj mtst t W% Tin ii</p>
+<p>*pra cft'^%%</p>
+<p>“ Thou, drunk Avith the Avine of love, forgetting</p>
+<p>Art, thy waist how slight (it is).</p>
+<p>"What, knowest thou not how small it (is),</p>
+<p>Thy tAvin breasts how heavy?” — Rasakallol. iii. 43. Hindi does not possess this form, saying instead fatHT ^3T and the like.</p>
+<p>Sindhi here, also, uses a diminutive ■farft meaning “ how small ? ” a form which is not in use in the other languages. The whole of these series will he seen in their correspondence with the adverbs, the generic types running through the Avholo with admirable regularity.</p>
+<p>a 75. Sindhi allies itself to Persian and Pushtu by a practice foreign to its sister tongues of suffixing pronominal bigns to nouns, pronouns, and verbs, a complicated and difficult system, from which the other languages are fortunately free.</p>
+<p>These suffixes are, according to Trumpp (p. 225)—</p>
+<p>SIKO.</p>
+<p>'3? or</p>
+<p>3. f*J fa o rV ». Into the intricate changes rendered necessary by the addition of these suffixes in the terminating vowels of nouns, etc., it is not necessary here to e nter.</p>
+<p>fa is undoubtedly the Pr. gen. I}, and is still sounded me in Pushtu, hut m in Persian; ^ from Pr. ^ by elision of 7J, so also the third person fa from %.</p>
+<p>335 t h e p r o n o u n. the plural, or j j , which appears to he used only with pro­ nouns, is by Trumpp referred to the Pr. form</p>
+<p>(rather ^ I ) &gt; which, however, hardly accounts for the anunasika: a more probable origin would bo from VJffTTrr. reduced to lift , and thus to f t and f t ; the second person ^ recalls Pr. f t . and the third person f f from ^urTtlf, a Pr. gen. pi. of the base which we have already seen is substituted for that of the near demonstrative used as a third person. The general rule for the method of adding these suffixes appears to be that the noun undergoes merely euphonic changes of its final vowel, but not constructive changes, and the discus­ sion of them pertains rather to the study of the individual lan­ guage than to that of comparative grammar. The Old-Hindi and Bengali, and to a certain extent also modern colloquial Oriya, exhibit the beginnings of a tendency to this system, which, happily for those who had to speak the languages, did not. get beyond the first stage, namely, using the crude form of the personal pronouns, as in Chand’s f t ftflf “ mv father,’ ' f t “ thy foot,” and in Mod.-Oriya f t ^TT "m y house.”</p>
+<p>It wanted but the shortening of the vowel and the change of position to load us with forms like</p>
+<p>, fijrftj, and the rest. § 76. Not only do the substantive and adjective pronouns run in perfectly analogous series, each distinguished by the typical initial consonant or vowel, but a long string of adverbs also follows this analogy.</p>
+<p>A t the risk of a little repetition, it will probably be as well to group together, so that the eye can take them all in at a glance, the whole of these concurrent forms, in a series of tables. The Near D emonstrative—type f kJA _J HINDI.</p>
+<p>PANJABI.</p>
+<p>SIND III.</p>
+<p>GUJARATI.</p>
+<p>MARATHI.</p>
+<p>ORIYA.</p>
+<p>BENGALI.<sup id="fnref:p345-1"><a class="footnote-ref" href="#fn:p345-1">10</a></sup><sup id="fnref:p345-2"><a class="footnote-ref" href="#fn:p345-2">11</a></sup><sup id="fnref:p345-3"><a class="footnote-ref" href="#fn:p345-3">12</a></sup><sup id="fnref:p345-4"><a class="footnote-ref" href="#fn:p345-4">13</a></sup><sup id="fnref:p345-5"><a class="footnote-ref" href="#fn:p345-5">14</a></sup><sup id="fnref:p345-6"><a class="footnote-ref" href="#fn:p345-6">15</a></sup><sup id="fnref:p345-7"><a class="footnote-ref" href="#fn:p345-7">16</a></sup><sup id="fnref:p345-8"><a class="footnote-ref" href="#fn:p345-8">17</a></sup><sup id="fnref:p345-9"><a class="footnote-ref" href="#fn:p345-9">18</a></sup><sup id="fnref:p345-10"><a class="footnote-ref" href="#fn:p345-10">19</a></sup><sup id="fnref:p345-11"><a class="footnote-ref" href="#fn:p345-11">20</a></sup><sup id="fnref:p345-12"><a class="footnote-ref" href="#fn:p345-12">21</a></sup><sup id="fnref:p345-13"><a class="footnote-ref" href="#fn:p345-13">22</a></sup></p>
+<p>I I I . T he R elative— type «j.</p>
+<p>O V JA B A T I. i</p>
+<p>H IN D I.</p>
+<p>P A N JA B I.</p>
+<p>StN D H I.</p>
+<p>M ARATH I.</p>
+<p>O R IT A.</p>
+<p>BE N G A LI. Pronoun,“ whoever”<sup id="fnref:p346-1"><a class="footnote-ref" href="#fn:p346-1">23</a></sup><sup id="fnref:p346-2"><a class="footnote-ref" href="#fn:p346-2">24</a></sup><sup id="fnref:p346-3"><a class="footnote-ref" href="#fn:p346-3">25</a></sup><sup id="fnref:p346-4"><a class="footnote-ref" href="#fn:p346-4">26</a></sup><sup id="fnref:p346-5"><a class="footnote-ref" href="#fn:p346-5">27</a></sup><sup id="fnref:p346-6"><a class="footnote-ref" href="#fn:p346-6">28</a></sup><sup id="fnref:p346-7"><a class="footnote-ref" href="#fn:p346-7">29</a></sup><sup id="fnref:p346-8"><a class="footnote-ref" href="#fn:p346-8">30</a></sup><sup id="fnref:p346-9"><a class="footnote-ref" href="#fn:p346-9">31</a></sup><sup id="fnref:p346-10"><a class="footnote-ref" href="#fn:p346-10">32</a></sup><sup id="fnref:p346-11"><a class="footnote-ref" href="#fn:p346-11">33</a></sup><sup id="fnref:p346-12"><a class="footnote-ref" href="#fn:p346-12">34</a></sup><sup id="fnref:p346-13"><a class="footnote-ref" href="#fn:p346-13">35</a></sup><sup id="fnref:p346-14"><a class="footnote-ref" href="#fn:p346-14">36</a></sup></p>
+<p>Y . T he I nterrogative— type ^</p>
+<p>HINI)I.</p>
+<p>PAXJADI.</p>
+<p>SIN-T3BI.</p>
+<p>I GUJARATI.</p>
+<p>MARATHI.</p>
+<p>0R1YA.</p>
+<p>BENGALI. Pronoun, “ who.-</p>
+<p>3ft*T 3TTO</p>
+<p>“ of what kind?” I 3RTT</p>
+<p>3TST</p>
+<p>“ how much?”</p>
+<p>. fVrPTT fa fH T tarf^T tso</p>
+<p>"how big?”.</p>
+<p>deeit deest Adverb, “ when?”.</p>
+<p>^ f ^ f t</p>
+<p>“ where?”</p>
+<p>. ' qi?T</p>
+<p>. 3iT?T</p>
+<p>^ T 3 . ^VST.</p>
+<p>"whither?”</p>
+<p>deest</p>
+<p>QQO</p>
+<p>THE I’ UONOL'N.</p>
+<p>OOJ The reader will sec by casting his eyes down any one oi the columns how perfectly symmetrical all the languages are; how H. has VTfT, qpff, W t . fllf, W E and W W fW K , fdiMT; Marathi TT^T, ijgT- W L W t ; and the same in all the other languages. The adverbs will bo explained in their proper place, and all the pronouns have been commented on above. The forms in use are often numerous, especially in Sindhi; thus the demonstratives and ^ are pronounced and '3V in Lar, or the coast district .of Sindh.</p>
+<p>In Gujarati the adverb of time appears a s % ^,</p>
+<p>3TRb successive stages of shortening; and many other trilling dialectic variations occur; but in the above tables only one, and that the central or typical form, has been recorded, except in eases where two forms appear to be used with equal frequency, in which case both are given.</p>
+<p>Much of this re­ dundance of form is doubtless due to the absence hitherto of any settled standard of spoiling in all the languages.</p>
+<p>Native scholars have unfortunately set themselves to improve their mother-tongue by the resuscitation of Sanskrit words, instead of striving to fix the orthography of the words really in use among their contemporaries; and from this misdirected energy of theirs it has too often resulted that the language presents a disjointed heterogeneous aspect, certain parts of it, as the nouns and the nominal part of compound verbs, being highly refined classical Sanskrit; while other parts, as the inflectional and connecting particles, are rude in form and unsettled in orthography.</p>
+<p>This unfortunate practice, moreover, has misled such European scholars as have taken a cursory glance at the subject into supposing that the modern languages are far more closely allied to Sanskrit than they really are ; and Bengali, which, from its phonos is and organic structure, is proved to be a very poor and rustic patois, lias bad so many “ purpurei panni” sewn on to it, that it has been regarded as the eldest daughter of Sanskrit, which lias preaeryed, with greater fidelity than its sisters, l.ie family typo. 1y &gt; 3 4 0 t h e p k o n o e n. It is in truth one of the youngest grand-daughters; and an examination of its essential features shows that it has wandered further from the original forms than any of the allied speeches.</p>
+<p>77. Besides the pronouns which have been arranged in classes above, there are certain miscellaneous pronouns which it is difficult to classify exactly under any of the heads which have preceded.</p>
+<p>Such is S.</p>
+<p>‘Till,” which is declined throughout, so is G.</p>
+<p>while in the other languages it is indeclinable, as II. TR, P. SRI, 0. 3FPJ, B.</p>
+<p>Traces remain of this pronoun having been inflected in Old-II. «% , which seems to be a re­ production of Skr. *5f.</p>
+<p>S. has also an emphatic form “ every one,” also compounds and</p>
+<p>_ ^ e se two latter are treated as compounds in S., but their equivalents are written as two distinct words in the'other languages.</p>
+<p>In S. it is necessary to regard them as compounds, because TW being capable of inflection, if it were, written as a separate word it would have to be inflected also.</p>
+<p>Unique, as far as I have been able to ascertain, is the curious S. adjectival pronoun meaning “ every,” which seems to have come from Skr. *Tc3, originally of course meaning “ mortal, but subsequently shading off into the meaning of liumdn beings in general, just as Latin homo has become French on, or as in German man has lost its distinctive meaning, and now implies merely “ they,” “ people in general,” and the like.</p>
+<p>would become and by further softening, aided by the fondness of Sind hi for the i-sound, it would successively bo &lt; T yt and ftTgql</p>
+<p>The ^ is merely the emphatic increment, as is shown by the fact of the inflection taking place in the syllable which precedes it as it does in also, thus:</p>
+<p>(W ti<sup id="fnref:p349-1"><a class="footnote-ref" href="#fn:p349-1">37</a></sup></p>
+<p>341 t h e p r o n o u n.</p>
+<p>Obi. sing. masc.</p>
+<p>Obi. sing. fern.</p>
+<p>(* r o i;</p>
+<p>’em i -</p>
+<p>(fs t f % t or I'srfq f</p>
+<p>(*fM V ( - ffW R + t)-</p>
+<p>Obi. pi. com. The ablative plural shows the form of the synthetic abl. in ■^li, with the emphatic f; added, thus ^rf^T^rify</p>
+<p>Only the obi. sing. fem. seems to show some divergence.</p>
+<p>The feminine of an adjective in o generally ends in i, and its formative or oblique in ia, as W t “ dry” (m.),</p>
+<p>(/.), obi. fem.</p>
+<p>What appears to have happened is, that the type of the oblique ia lias been added to the irregular feminine in a, and the emphatic l altogether omitted. In SlS-raY a double inflection occurs; thus fem. srSRiT, where ■fW *8 fem. of tffl, and qfiT fem. of erT ; but in the declension no further change takes place in the termination of the first number ot the compound, which remains throughout. Although is in the languages where it occurs indeclinable, yet II. P. and G. have a declinable adjective from which takes the form m. WTTWT, /■ El&lt;t, obi. Ptftr, and like S. means “ the whole.”</p>
+<p>P. declines in the oblique, as *m?rf, f t ; the latter is an instrumental, but is used us an oblique with the objective affix c(T^ in the first line of Bhai Mihr Singh’s “ Punjab da Eoshan Kissa.” 1<sup id="fnref:p350-1"><a class="footnote-ref" href="#fn:p350-1">38</a></sup> liiis is in Old-H.</p>
+<p>and sometimes ^J«J7 which betrays its origin from the Skr. preposition</p>
+<p>In P.</p>
+<p>mean? “ other,” and it is declined in the oblique pi. ?ftri “ others,” and</p>
+<p>It lias also an indeclinable form ptyyf, which is analogous to and lias the genitive case-ending irregularly tacked on to it.</p>
+<p>In such forms as ^H«IT and irregular vj has been inserted between the stem and the termination.</p>
+<p>This is probably due to the tenacity with which all pronouns retain archaic forms; the nom. pi. of the old declension would have been TUtfvT, f t r f a , and in adding the plural oblique (i.e. Prakrit gen. pi. ^ t j) ending, which is T?(f, it has been forgotten that the of VWfa is an inflection, and a new plural base has thus been formed, to which the oblique has been added.</p>
+<p>The same process has operated in where the «Jof has similarly been incorporated into the stem.</p>
+<p>In all languages of the Indo-European family such eccentricities are found in the pronoun, and had their origin at that stage of the progress of language when the old synthetical forms were breaking down and becoming confused, and before altogether disappearing, were being used in a way which would have broken the heart of Cicero to hear.</p>
+<p>Precisely similar to such forms as ?W*rr is the French “ lours;” the Latin genitive masc. illorum becomes “ leur” = “ their,” and like the modern Indian genitives, has become an adjective, and, as such, has been supplied with the plural sign s, which comes from os, the .termination of the Latin accusative, so that “ lours” would be translated back into illorumos! just as trjjvff contains the elements of Skr. TrqTfur + ^IRt. So also Italians, forgetting that loro—illorum is already a genitive, prefix to it the genitive preposition, and say di loro—" of them,” as also da loro;“ from them, and con loro, “ with them,” as if a Itoman should have said de illorum, dc ah illorum, cum illorum.</p>
+<p>Thus language plays sad tricks with ancient forms, whose meaning has ceased t,u be felt or understood.</p>
+<p>Not less eccentrically Hindi sajs</p>
+<p>343 IflvjC— y y /</p>
+<p>THE p r o n o u n. WTO's? “ among themselves,” as if there had existed a Sanskrit phrase</p>
+<p>VfW-</p>
+<p>Priscian in the one. country, and Panini in the other, had, fortunately for their peace of mind, passed away before such processes were invented.</p>
+<p>Panjabi uses a genitive ease-affix with -3ITTO- and makes</p>
+<p>TT, and an objective if, also an ablative 'SAW H-</p>
+<p>When a formwhether derived from a nominative or from an oblique formin Prakrit had once established itself in the mini of the hornybanded Panjabi peasant, be, knowing nothing about direct or oblique forms, treated it as a stem, and added the usual enseendings to it.</p>
+<p>So true is it that man is not the master of language, but merely the instrument by which the processes of speech develope themselves according to natural laws.</p>
+<p>Man in fact makes nothing; nature makes, and man merely places materials in such a position that the forces of nature can work on them.</p>
+<p>Man collects the wood, applies the fire, and sets the pot on it; but the forces of nature thus brought together boil the water in the pot.</p>
+<p>So man utters sounds by means of bis vocal organs, but nature controls the form which his utterances shall take; and man unconsciously works out great and deepreaching developments of speech far beyond his cognizance or comprehension. Compound pronouns are in common use, hut they present no remarkable features. The laws of their composition may be studied in the grammars of the several dialects, but do not come within the scope of a work which deals with structure only, because structurally they have nothing to be explained beyond what has already been stated when treating of them separately. Gujarati has two pronouns peculiar to itself.</p>
+<p>One is pi. “ self or selves,” obi. rffcU, the origin of which is by Taylor (p. 73) correctly referred to the Ski', rqrb; the ^ of ^ being hardened to tj and the dropped, the visarga becomes and the ablative affix fttj, having lost its special signification, has been applied to all the cases of the pronoun.</p>
+<p>Tho word seems 344 the pkoxouk. to have been formed in two halves, as it were:</p>
+<p>becoming separately tjft and ijf, and the affix ri^ becoming separately Tlie word when first compounded must have been used ad­ verbially, “ by themselves” or “ of itself;” and then, through the common custom of forgetfulness of its origin, the compound has been treated as a nom. pi., and regularly inflected. regular form is still in use, but as a distributive, and with the full form TfrTT added' to it ; thus tJTcT trTrTR ap£fT “ they went each to his own house,” literally, “ they his own, their own, house went.”</p>
+<p>The other pronoun is a remote demonstrative “ that,” which is also written</p>
+<p>The origin of this word is un­ certain.</p>
+<p>means “ first,” but I think this is a different word from Huff. After c the Gujaratis often insert in speaking an inorganic t?, so that the two words come to be alike. own idea is that W t is shortened from TpJWjf, and that again from a secondary formation from tjT “ distant,” just as in Panjabi we have ‘3T^T “ on this side,” rprufT “ on that side” (of a river, road, etc.), so that would literally mean “ yonder,” just as in the colloquial English of rural counties we hear “ yond’ man,” or “ yon man,” for “ that man,” German jcner= “ that.” § 78. The language of the Gipsies in various countries of Europe, though its vocabulary is a medley of words taken from the languages of all the lands in which this strange race has sojourned, is purely Aryan in its structure; and Modern-Aryan too, being in many respects quite as far removed from the old synthetical system as any of the seven languages now under discussion.</p>
+<p>In respect of the pronouns, other than personal, it preserves the traces of its origin very clearly.</p>
+<p>Thus we have the interrogative kon “ who?” hlyu “ what?” with its oblique kas, also hath, pi. oblique kalin, and the indeclinable ka “ which.” In addition to this, they have a more definite interrogative bat'd, 1 xx? .wvsyx</p>
+<p>THE PHOXOtiX.</p>
+<p>040 which in sound and meaning is almost identical with G. =fXT • It is singular that they have also the unique (so far as the Indian languages go) G. -5ft, Gipsy so, from which comes an ablative sostar, which, when pronounced with the accent on the first syllable sostar, means “ why?” but with the accent on the last syllable sostar, “ because,” literally “ from what,”</p>
+<p>From this again comes a further interrogative savo “ qualis?</p>
+<p>parallel to kavi5.</p>
+<p>The Kashmiri, with which the language of the Gipsies is most generally in accord, her''1 diverges from it, and the connexion is closer with Gujarati than with any other of the languages.</p>
+<p>Kashmiri has tEpj and for “ who?” or .“ what?” oblique kas as in Gipsy, but here, as far as the meagre informa­ tion accessible enlightens us, the resemblance stops, and Kashmiri runs into its usual similarity with Panjabi. The reflexive pronoun “ self” is represented by forms derived from the stem -gjnj, as masc. po, fcm. pi, obi. pe. An older form, which Paspati (p. 71) says is rare in the present day, is pinro m., pinri f,, pinro obi.</p>
+<p>Here we see Whirr with the loss of its initial a and the old genitive affix ro, n, rc, shortened from lcoro. With this agrees the possessive of the two first personal pro­ nouns minro, -ri, -rc, "mine ; ” tinro-, ri-, re, “ thifte;” and plurals strikingly Indian amaro, -ri, -re, “ our;” tumaro, -ri, -rc, “ your.” But the language still possesses the simple genitives mo, to, as in H. B. 0. rff, jfr, though it differs from II. in treating them as possessive^, and consequently as adjectives, and inflects them tor gender and case mo m., mi f., me obi.; so also to, ti, te, I11 addition to the reflexive po, pi, pc, it has also</p>
+<p>“ each other. Demonstratives arc aka and avaka “ this,” oka, ovoka, “ that,” akavka and o/covka “ this here,” “ that there,” which do not ally themselves very closely to the corresponding words in any of the Indian languages.</p>
+<p>Peculiar also are kadava m., kaden/d f.; kaduld noun pi. in., kadale f., “ this,” and odova “ this.” Perhaps we are here to suppose the operation of some influence other than Indian.</p>
+<p>Hie demonstratives ffZ'r?. and oka form sets of parallel pro­ nominal adverbs, just as do the demonstrative types of the Indian group.</p>
+<p>Thus we have akatd okoti “ hero and there,” akatar, okotar, “ hence,” “ thence.”</p>
+<p>The latter of these correspends in the manner of its formation to the Panjabi, winch expresses “ hence” and “ thence” by adding the ablative of the old synthetic system under the form % to the words for “ here” and “ there” respectively, as</p>
+<p>“ here,”</p>
+<p>“ from here,” “ hence,</p>
+<p>“ there,” v3&lt;ejff “ thence.”</p>
+<p>In like manner, far is the sign of the Gipsy ablative. Thus too M-. has</p>
+<p>“ hither,” and- the ablatival form</p>
+<p>“ hence,” so also and “ thither” and “ thence;” and the same method runs through all the languages, for which reason the words expressive of “ motion from” have not been given in the lists above exhibited, as they are merely the ablatives of the words expressive of “ rest at.” The only-two authorities for the Gipsy, namely Paspati and Miklosich, which am procurable here, do not give a full series of pronouns and pronominal adverbs; and it may be conjectured that, in the rude speech of this people, they are not all to be found-</p>
+<p>Those noted, however, are in striking conformity with our Indian group. § 79. In concluding, amidst constant interruptions, this volume on the Noun and Pronoun, I have a few further remarks to make of a general character.</p>
+<p>Attention has already been directed in several parts of this volume to the varying nature of the seven languages in point of simplicity ; but the geographical aspect of this question remains to be noticed.</p>
+<p>The most complicated of the seven languages are Marathi and Sindhi, and, as far ns we know anything of it, Kashmiri.</p>
+<p>I f Gujarati and Panjabi were as complicated as these three, then wc might establish a regular gradation from east to west; for the Oriya and Bengali, the most eastern members of the group, are distinguished by</p>
+<p>THE PRONOUN.</p>
+<p>347 extreme simplicity; while the Hindi, the central language in position, is central also in this respect, being less simple than B. and 0., less complicated than M. and S. It will bo remembered that, in the First Volume Hindi was noted as central in respect to its phonesis, leaning neither to the peculiarities of the extreme eastern dialects, such as a fondness for long vowels and the ?(-sound, nor to those of the western dialects, a predilection foi short vowels and the (-sound.</p>
+<p>As regards the structure of the noun, the homogeneity of the western group is dis­ turbed by P. and G.</p>
+<p>The former, with its structure only slightly less simple than Hindi, lies between the intricate bindhi and the no. less intricate Kashmiri; while the latter also, only a little more full than nindi, intrudes between Sindhi and Marathi.</p>
+<p>The comparatively simple structure of Panjabi, as compared with its neighbours to the north and south, is probably to be ascribed to the tact that the Panjab has been for numerous centuries the battle-ground of India, over whose plains have passed and fought Greek, Persian, Arab, Turkish, and Indian armies; from all, except perhaps the first, of whom the language has imbibed words and ideas, and has been led to reject much of its former complicated structure. Since the establishment of the Musulinan on the throne of Delhi, ii, has been constantly ruled from the .Hindi ifrea, and so strong has been, and still is, the influence of Hindi, that the wonder is that anything should ho left ot a distinctly dialectic character.</p>
+<p>As it is, in the towns and more civilized portion of the country, Panjabi is fast dis ­ appearing, and will in all probability disappear entirely at no distant date. Tho simplicity of Gujarati has been frequently explained in these pages by a reference to the fact that it is a dialect of Hindi, separated at an early, but not precisely assignable date, from the parent language, and thus retaining a certain amount of archaism. § 80. With regard to the two eastern languages, much remains for future research to make plain.</p>
+<p>In Orissa the traces of a large non-Aryan element in the population are patent to the most superficial observer, and the sumo may be said of Bengal; but unfortunately neither of these provinces has as yet been examined, either as to their language or ethnology, as thoroughly as could be desired,</p>
+<p>Ifhc Europeans resident in India are all busy men; no one of us comes here except to work, and as a rule to work very hard. The machinery of Government becomes more complex, and makes greater demands upon the time of members of the administration every year ; so that those whoso previous training would best qualify them for the task of investigation have as a rule the least leisure for it.</p>
+<p>It is not possible for scholars in Europe to conduct minute inquiries, because the materials they possess refer rather 10 ancient than modern India; and it is necessary that one should live in the country itself, and in daily com­ munication with its people, in order fully to breatho 111 ■ spirit of their customs and institutions, and so to get an insight into the nature of them, such ns may indicate the most promising line of inquiry to follow.</p>
+<p>There arc more materials for Orissa than for Bengal* because the former province was more isolated, more homogeneous, more" bound up in itself, more a nation in short than Bengal for many centuries; and the records of the great idol-temple at Puri, together with others which arc probably still to bo found in various boles and corners of this meat conservative of Indian provinces, will, when they can be­ got at and examined, probably yield a rich harvest of facts io the labourer in ibo department of history and philology.<sup id="fnref:p357-1"><a class="footnote-ref" href="#fn:p357-1">39</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0347.jpg" alt="Page 347 of the scan: a picture, a plate or a page with little text." loading="lazy" width="830" height="515">
+<figcaption><strong>Scan page 347.</strong> Page 347 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0358.jpg" alt="Page 358 of the scan: a picture, a plate or a page with little text." loading="lazy" width="515" height="830">
+<figcaption><strong>Scan page 358.</strong> Page 358 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 325–358 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Comparative_Grammar_of_the_Modern_Aryan_Langu.../nid=242238">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p326-1">
+<p>Caldwell, BraTidiau Comp. Or., p. 833 : Cumpbull, Tilugu Or., p. 77.&#160;<a class="footnote-backref" href="#fnref:p326-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-1">
+<p>To me this scripture is clear.” —iii. 28, 2. Roth the uom. pi. of the far and the emphatic singular of the near demonstrative arc shown in the lines—■ '</p>
+<p>*rq qipfr</p>
+<p>efif [Skt.]&#160;<a class="footnote-backref" href="#fnref:p328-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-2">
+<p>They ply their swords, he catching them in his mouth bites them."'</p>
+<p>—i. 2u-q 6.</p>
+<p>fa fa qiT^</p>
+<p>vo+t&#160;<a class="footnote-backref" href="#fnref:p328-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-3">
+<p>For what cause have you taken up this religion?”— i. 1 [Skt.] C.</p>
+<p>tgrftf [Skt.] Wt fWT qiT5i [Skt.]&#160;<a class="footnote-backref" href="#fnref:p328-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-4">
+<p>To complete this is a work firmly resolved On.”__i. 87. 6. Shortened to</p>
+<p>and oblique in sense;</p>
+<p>Tfa fa fa&#160;<a class="footnote-backref" href="#fnref:p328-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-5">
+<p>In this faslion Anal uttered (his) epeech.” __i. 155.</p>
+<p>The ordinary modern form of the obliq to, hr in If.</p>
+<p>like the oblique of all these pronouns, appears q&gt; loaq l);tck cjcat ]x to the Ski-, gen</p>
+<p>p r. w r , and the f(rms ^</p>
+<p>^ x. etu^ with the older forms in fa , til »ftfa, efrfa, n f f , ^ T fj, ^&#160;<a class="footnote-backref" href="#fnref:p328-5" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-1">
+<p>How much?” quantus?&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-2">
+<p>‘ Oi what kind?” quali*?</p>
+<p>Hindi</p>
+<p>faitrrnr,</p>
+<p>Pmijubi ftfiTm,</p>
+<p>Sind hi</p>
+<p>Gijjnrati&#160;<a class="footnote-backref" href="#fnref:p340-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-1">
+<p>I)r. lUihler’8 welcome announcem- at of his diseo,very at Josahner of th&lt;’ Ytkraw'i/kt^churita ... or rkromclo of the Chulukyus, hrnda us to hope that wo shall now have some trustworthy data as to this interesting race, Mil liable for the curly history of Gujarati.&#160;<a class="footnote-backref" href="#fnref:p342-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-1">
+<p>Pronoun, “ this1’</p>
+<p>g f , f g g</p>
+<p>t - f t&#160;<a class="footnote-backref" href="#fnref:p345-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-2">
+<p>of this kind ” • j w i</p>
+<p>x s i - ^ n</p>
+<p>? jif T</p>
+<p>; t iu m&#160;<a class="footnote-backref" href="#fnref:p345-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-3">
+<p>this much ”</p>
+<p>TH^rr&#160;<a class="footnote-backref" href="#fnref:p345-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-4">
+<p>this big”</p>
+<p>dee,it</p>
+<p>TJ^IT</p>
+<p>Tprft</p>
+<p>TJg37</p>
+<p>deest Adverb of time, “ now”</p>
+<p>tspsf</p>
+<p>3TTST</p>
+<p>fT [Skt.] etc.</p>
+<p>THi^</p>
+<p>place, “ here’</p>
+<p>^ f , ^ f t</p>
+<p>TJ3T</p>
+<p>W P T</p>
+<p>motion, “ hither”</p>
+<p>gVIT</p>
+<p>deest</p>
+<p>manner, "thus” j ^f, ^</p>
+<p>T he F ar Demonstrative— type u. Pronoun, “ that”</p>
+<p>deest</p>
+<p>deest&#160;<a class="footnote-backref" href="#fnref:p345-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-5">
+<p>g ft&#160;<a class="footnote-backref" href="#fnref:p345-5" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-6">
+<p>of that kind”.</p>
+<p>; deest</p>
+<p>g iig t</p>
+<p>deest&#160;<a class="footnote-backref" href="#fnref:p345-6" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-7">
+<p>that much”</p>
+<p>g g g i</p>
+<p>gH^T</p>
+<p>^ Y fa f t&#160;<a class="footnote-backref" href="#fnref:p345-7" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-8">
+<p>that big”</p>
+<p>deest1</p>
+<p>deest Adverb, “ then”</p>
+<p>j deest&#160;<a class="footnote-backref" href="#fnref:p345-8" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-9">
+<p>there”</p>
+<p>g ift</p>
+<p>^ tff</p>
+<p>deest</p>
+<p>gjpsITg&#160;<a class="footnote-backref" href="#fnref:p345-9" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-10">
+<p>thither”</p>
+<p>g g T;</p>
+<p>deest</p>
+<p>deest&#160;<a class="footnote-backref" href="#fnref:p345-10" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-11">
+<p>thus”</p>
+<p>deest&#160;<a class="footnote-backref" href="#fnref:p345-11" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-12">
+<p>1 in place- il;t I--. d {* dee.'. ' are e i marked becan. «.* the languages under which they occur use forms belonging to some other series; tii'i.&#160;<a class="footnote-backref" href="#fnref:p345-12" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-13">
+<p>in i:,</p>
+<p>II. u-v.s the form ri^T beiuncring to the eorrelati- e K*ries, and has not the form ^ c j , which we should expect in the far demo ratra five.&#160;<a class="footnote-backref" href="#fnref:p345-13" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-1">
+<p>of whatsoever kind” [Skt.]</p>
+<p>ffjJfT</p>
+<p>fW # T&#160;<a class="footnote-backref" href="#fnref:p346-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-2">
+<p>how much soever” f5m?!T i fsiF R I&#160;<a class="footnote-backref" href="#fnref:p346-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-3">
+<p>how big soever” j</p>
+<p>deest</p>
+<p>in?T</p>
+<p>^'TYT</p>
+<p>. deest Aciverb, “ whenever”</p>
+<p>S j f f f f&#160;<a class="footnote-backref" href="#fnref:p346-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-4">
+<p>wherever”</p>
+<p>. j 5! iff</p>
+<p>f^rfcT</p>
+<p>^ rtfi&#160;<a class="footnote-backref" href="#fnref:p346-4" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-5">
+<p>m , fgi^&#160;<a class="footnote-backref" href="#fnref:p346-5" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-6">
+<p>withersoever” . ! foTYff</p>
+<p>deest</p>
+<p>deeSt&#160;<a class="footnote-backref" href="#fnref:p346-6" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-7">
+<p>howsoever”.</p>
+<p>otfv</p>
+<p>5p3</p>
+<p>5JT^J</p>
+<p>5JIJ</p>
+<p>51*1*1</p>
+<p>[Skt.] The Correlative—type</p>
+<p>(also used as demonstrative.) Pronoun, “ that”.</p>
+<p>*ft, fft&#160;<a class="footnote-backref" href="#fnref:p346-7" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-8">
+<p>of that kind”,</p>
+<p>flfeR1</p>
+<p>kJ?T</p>
+<p>j fH ^ T&#160;<a class="footnote-backref" href="#fnref:p346-8" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-9">
+<p>so much”</p>
+<p>frtrl^T1 j</p>
+<p>filrisn</p>
+<p>fffa V t&#160;<a class="footnote-backref" href="#fnref:p346-9" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-10">
+<p>so big” . ..</p>
+<p>deest</p>
+<p>I ^"fT</p>
+<p>deest Adverb, “ then”.</p>
+<p>ri3T</p>
+<p>r if s f f&#160;<a class="footnote-backref" href="#fnref:p346-10" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-11">
+<p>there”.</p>
+<p>rTWf</p>
+<p>I fa fa</p>
+<p>T5T&#160;<a class="footnote-backref" href="#fnref:p346-11" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-12">
+<p>thither”.</p>
+<p>fH x tf</p>
+<p>deest</p>
+<p>^ fN * T</p>
+<p>f f r f e&#160;<a class="footnote-backref" href="#fnref:p346-12" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-13">
+<p>in that way”</p>
+<p>J WT</p>
+<p>7T3'</p>
+<p>tPN&#160;<a class="footnote-backref" href="#fnref:p346-13" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-14">
+<p>Karely used, and never.</p>
+<p>pt it ••■</p>
+<p>wliith has the relutivo in its protasis. f^ ^ tT&#160;<a class="footnote-backref" href="#fnref:p346-14" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p349-1">
+<p>Nom. sing. dims.</p>
+<p>Nom.smb.fe. P’TT ?iK m l; ^ f f r i fsw f w t f Y 11&#160;<a class="footnote-backref" href="#fnref:p349-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p350-1">
+<p>The true God who 1ms spread out his power for all.” Similarly Panjabi makes a declinable word out of the in­ declinable H. T(TT “ other,” also used as a conjunction “ and.” \: This work was written for me by Hie author, and is in the purest Panjahi ot Giijrat, a town in the most fertile portion of the Punjab, near the banks of tiio Chennb. The MS. is in my possession, and bus neer been edited or printed.&#160;<a class="footnote-backref" href="#fnref:p350-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p357-1">
+<p>END [Skt.] II. •ti.Mi s h t u h j.ni■ b*»;u i uiN’ ip. i , ut.i.nonu.&#160;<a class="footnote-backref" href="#fnref:p357-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="declension.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. DECLENSION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. DECLENSION
+</div>
+</div>
+</a>
+<a href="../lib-ic-242765-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

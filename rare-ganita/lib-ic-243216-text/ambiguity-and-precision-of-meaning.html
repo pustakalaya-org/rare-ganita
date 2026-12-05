@@ -1,0 +1,783 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-243216-text/ambiguity-and-precision-of-meaning.html">
+<link rel="prev" href="processes-of-names-giving.html">
+<link rel="next" href="attenuation-of-the.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>22. AMBIGUITY AND PRECISION OF MEANING - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#221-ambiguity-and-precision-of-meaning" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+22. AMBIGUITY AND PRECISION OF MEANING
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Language and Its Study (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-study-of-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE STUDY OF LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="linguistic-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LINGUISTIC SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="value-of-linguistic-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. VALUE OF LINGUISTIC SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="method-of-treatment.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. METHOD OF TREATMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="our-mother-tongue.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. OUR MOTHER-TONGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="peculiarities-of-meaning.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PECULIARITIES OF MEANING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="changes-in-the-english-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHANGES IN THE ENGLISH LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-force-produces-language-and-made.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. WHAT FORCE PRODUCES LANGUAGE AND MADE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="language-and-made.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LANGUAGE AND MADE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="analogies-between-linguistic-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ANALOGIES BETWEEN LINGUISTIC SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="why-linguistic-science-has-been.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. WHY LINGUISTIC SCIENCE HAS BEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-independent-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. FROM INDEPENDENT WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="all-formative-elements.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ALL FORMATIVE ELEMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="valuable-action-of-phonetic-corruption.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. VALUABLE ACTION OF PHONETIC CORRUPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="one-mode-of-formal-distinction.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ONE MODE OF FORMAL DISTINCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obliteration-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. OBLITERATION OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-sounds-into-one-another.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OF SOUNDS INTO ONE ANOTHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="phonetic-change-in-part-unexplainable.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. PHONETIC CHANGE IN PART UNEXPLAINABLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="grimm-s-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. GRIMM'S LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="changes-of-significant.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHANGES OF SIGNIFICANT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="processes-of-names-giving.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. PROCESSES OF NAMES-GIVING
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+22. AMBIGUITY AND PRECISION OF MEANING
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ambiguity-and-precision-of-meaning.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+22. AMBIGUITY AND PRECISION OF MEANING
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#221-ambiguity-and-precision-of-meaning" class="md-nav__link">
+<span class="md-ellipsis">
+22.1 AMBIGUITY AND PRECISION OF MEANING
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="attenuation-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. ATTENUATION OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="variety-of-derivatives.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. VARIETY OF DERIVATIVES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="degrees-of-consciousness-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. DEGREES OF CONSCIOUSNESS IN THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="processes-of-word-making.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. PROCESSES OF WORD-MAKING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="external-circumstances.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. EXTERNAL CIRCUMSTANCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="and-its-causes.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. AND ITS CAUSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rate-of-linguistic-decay.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. RATE OF LINGUISTIC DECAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rate-of-linguistic-change.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. RATE OF LINGUISTIC CHANGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-growth-of-dialects.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE GROWTH OF DIALECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="assimilation-of-dialects.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. ASSIMILATION OF DIALECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-the-german-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. HISTORY OF THE GERMAN LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-latin-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE LATIN LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. HISTORY OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="correspondences-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. CORRESPONDENCES IN THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="its-original-home-unknown.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. ITS ORIGINAL HOME UNKNOWN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="germanic-branch.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. GERMANIC BRANCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-linguamic-group.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THE LINGUAMIC GROUP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="romanic-or-italic-branch.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ROMANIC OR ITALIC BRANCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-greek-branch.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE GREEK BRANCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sanskrit-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE SANSKRIT LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="importance-of-indo-european-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. IMPORTANCE OF INDO-EUROPEAN LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-indo-european-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. OF INDO-EUROPEAN LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-comparative-method.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. THE COMPARATIVE METHOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="modern-etymology.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. MODERN ETYMOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="misapprehension-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. MISAPPREHENSION OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="linguistic-comparison-universal.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. LINGUISTIC COMPARISON UNIVERSAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="are-the-known-roots.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. ARE THE KNOWN ROOTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="roots-the-germs.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. ROOTS THE GERMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="development-of-speech.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. DEVELOPMENT OF SPEECH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="development-of-particles.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. DEVELOPMENT OF PARTICLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tendency-to-analytical.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. TENDENCY TO ANALYTICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#221-ambiguity-and-precision-of-meaning" class="md-nav__link">
+<span class="md-ellipsis">
+22.1 AMBIGUITY AND PRECISION OF MEANING
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-22-ambiguity-and-precision-of-meaning">Chapter 22: AMBIGUITY AND PRECISION OF MEANING<a class="headerlink" href="#chapter-22-ambiguity-and-precision-of-meaning" title="Permanent link">&para;</a></h1>
+<h2 id="221-ambiguity-and-precision-of-meaning">22.1 AMBIGUITY AND PRECISION OF MEANING<a class="headerlink" href="#221-ambiguity-and-precision-of-meaning" title="Permanent link">&para;</a></h2>
+<p>second being not less arbitrary Ilian that which applied the same term— coming, as it does, from sequor, * I follow’, and so signifying only ‘ the ono next following ’— to designate the ordinal which succeeded the first, rather than any other of the series. But it is needless to multiply illustrations of this point • every one knows that it is the usual and normal character of a word to bear a variety, more or less considerable, of mean­ ings and applications, which often diverge so widely, and • re connected so loosely, that the lexicographer’s art is severely taxed to trace out the tie that runs through them, and exhibit them in their natural order of development.</p>
+<p>Hardly a term that wo employ is not partially ambiguous, covering, not a point, but a somewhat extended and irregular territory of significance ; so that, in understanding what is said to us, we have to select, under the guidance of the context, or general requirement of the sense, the particular meaning intended. To repeat a simile already once made use of, each word is, as it were, a stroke of the pencil in an outline sketch ; the e n s e m b l e is necessary to the correct interpretation of each. The art of clear speaking or writing consists in so making up the picture that the right meaning is surely suggested for each part, and directly suggested, without requiring any conscious process of deliberation and choice.</p>
+<p>The general ambiguity of speech is contended against and sought to be overcome in the technical vocabulary of every art and science: in chemistry, for instance, in mineralogyj in botany, by the observation of minor differences, even back to the ultimate atomic constitution of things, and by the multiplication and nice distinction of terms, the classes under which common speech groups together the objects of common life are broken up, and each substance and quality is noted by a name which designates it, and it alone.</p>
+<p>Mental philosophy attempts the same thing with regard to the processes and cognitions of the mind; but since, in matters of subjective apprehension, it is im­ practicable to bring the meaning of words to a definite and unmistakable test, the difficulty of distinctly denominating one’s ideas, of defining terms, amounts to an impossibility : no two schools of metaphysics, no two teachers even, agree precisely in their phraseology; nor can anyone’s doctrine upon recondite points bo fully understood save by those who have studied longest and most thoroughly the entirety of his sys­ tem— nor always even by them.</p>
+<p>As the significant changes of language thus bring the same word to the office of designating things widely different, so they also bring different words to the office of designating the same or nearly the same thing.</p>
+<p>Tims the resources of ex­ pression are enriched in another way, by the production of synonyms, names partly accordant, partly otherwise, dis­ tinguishing different shades and aspects of the same gener­ al idea. I will refer to but a single instance. The feeling of shrinking anticipation of imminent danger, in its most gener­ al manifestation, is calledjfeflT; but for various degrees and manifestations of fear we have also the names fright, terror, dread, alarm, apprehension,-panic, tremor, timidity, fearfulness, and perhaps others.</p>
+<p>Each of these has its own relations and associations; there is hardly a case where any one of them is employed that one or other of the rest might not be put in its place; and yet, there are also situations where only one of them is the best term to use— though the selection can only be made, or appreciated when made, by those who are nicest in their treatment of language, and though no one who does not possess unusual acuteness and critical judgment can duly describe and illustrate the special significance of each term.</p>
+<p>W e are not to suppose, however, that our synonymy covers all the distinctions, in this or in any other case, that might be drawn, and drawn advantageously.</p>
+<p>On learning another language, we may find in its vocabulary a richer store of expressions for the varieties of this emotiou, or a notation of certain forms of it which we do not heed. Hardly any word in one tongue precisely fills the domain appropriated to the word most nearly corresponding with it in another, so that the former may be invariably translated by the latter.</p>
+<p>The same territory of significance is differ­ ently parcelled out in different tongues among the designa­ tions which occupy i t ; nor is it ever completely covered by them all.</p>
+<p>The varying shades of fear are practically in­ finite, depending on differences of constitutional impressibiiitv to such a feeling, on differences of character and habit which would make it lead to different action.</p>
+<p>Hence the impossibility that one should ever apprehend with absolute truth what another, even with the nicest use of language, endeavours to communicate to him. This incapacity of speech to reveal all that the mind contains meets us at every point. The soul of each man is a mystery which no other mail can fathom: the most perfect system of signs, the most richly developed language, leads only to a partial comprehension, a mutual intelligence whose degree of completeness de­ pends upon the nature of the subject treated, and the ac ­ quaintance of the hearer with the mental and moral character of the speaker.</p>
+<p>It not infrequently happens that a variation of phonetic form comes in to aid the variation of significant content of a word.</p>
+<p>That minute portion of time of which sixty make an hour we call minute (min-it).</p>
+<p>O f and o f are but differ­ ent English forms of the same Anglo-Saxon word, the latter retaining the full significance of the ancient preposition, the former having acquired a greatly attenuated and extended sense.</p>
+<p>Can is a variety of ken, ‘ to know,’ and means etymologically ‘ to know how; ’ the language-makers had observed that “ knowledge is power ” long before it occurred to Lord Bacon to make the remark.</p>
+<p>Worked and wrought, owned, owed, and ought, are identical in all their constituent elements, however differently understood and employed by</p>
+<p>A yet iuore notable diversity, both of form and mean­ ing, has been established between also and as.</p>
+<p>Gentle, gen­ feel, and gentile all go back to the Latin gentilis, which means simply ‘ pertaining to a gens or race.’</p>
+<p>So with legal, loyal, and leal, so with fragile eaxi. frail, wAh secure and sure — of which the former come more directly from the Latin, the other from the corrupted French forms.</p>
+<p>So, too, with manoeuvre and manure, corps and corpse, think and thank, and a host of other words which might readily be adduced.</p>
+<p>Among the examples already given, not a few have illus­ trated the transfer of a word from a physical to a spiritual significance.</p>
+<p>This method of change is one of such pro­ minent importance in the development of language that it x^ fe^ u ircs at our hands a more special treatment.</p>
+<p>By it has been generated the whole body of our intellectual, moral, and abstract vocabulary; every word and phrase of which this is composed, if we are able to trace its history back to the beginning, can be shown to have signified originally something concrete and apprehensible by the senses: its present use is the result of a figurative transfer, founded on the recognition of an analogy between a physical and a mental act or product.</p>
+<p>Let us look, for example, at a few of the terms which we have just been using.</p>
+<p>Abstract is ‘ drawn oft’, dragged aw ay;’ concrete is ‘ grown together, compacted,’ into something substantial, as we say ; that is, something that ‘ stands beneath,’ constitutes a foundation. Spirit is ‘ breath.’</p>
+<p>Intellect comes from a verb signifying ‘ to gather or select among, to choose between.’</p>
+<p>A p p r e h e n d signifies literally ‘ to lay hold of,’ and we still use it in that sense, as when wo say that the officer apprehends the felon; but we much more often apply it to the laying hold, the seizing or catching, of something set before our minds to be received; and we even speak of an apprehended calamity, as if our anticipations reached out and laid hold upon that which ha9 not yet come, and may never come, upon us. Sympathy is good Greek for ‘ companionship in suffering ; ’ but if we say that two wounded men on neighbouring pallets sympathize, we refer, not to their physical distress, but to that unselfish emotional pain with which every noble heart, forgetting so far its own griefs, is touched at the sight of another’s.</p>
+<p>To possess is ‘ to sit by, to beset ’ (like the Ger­ man equivalent, besitzen).</p>
+<p>W hen we employ the phrase “ I propose to discuss an important subject,” of what a medley of metaphors should we be guilty, if we had not forgotten the etymological meaning of the terms we use !</p>
+<p>To propose is ‘ to set in front ’ of us ; to discuss is ‘ to shake to pieces ; ’ a subject is a thing ‘ thrown under, something brought under our notice; important means ‘ carrying within ’— that is, having a content, not empty or valueless.</p>
+<p>This subject admits of easiest and most abundant illustra­ tion from the Latin side of our language, because so large a share of our abstract phraseology comes to us from Latin</p>
+<p>; yet our Germanic words are full of the same kind oi meaning.</p>
+<p>One of our commonest intellectual terms, understand, is also one presenting an exceptionally bold and difficult figure : as if to ‘ stand beneath ’ (or perhaps, accord­ ing to the older meaning of under, to ‘ stand in the midst o f’) a thing were to take such a position of advantage with regard to it that it could not help disclosing to us its secrets Forget is the opposite of get, and means to ‘ fail to r*et ’ having gotten, to lose again from possession.</p>
+<p>In this latter sense the language seizes upon it, but arbitrarily restricts its application to a mental possession, and makes the compound signify * to lose from memory ’ only.</p>
+<p>I get my lesson, and forget it again ; but the fortune I had once gotten I have by no means forgotten, when an unlucky venture has made it slip from mv hands.</p>
+<p>Forgive has had a somewhat similar history.</p>
+<p>It signifies primarily to * give up.’</p>
+<p>I forgive a debt (in phrase now antiquated) when I magnanimously yield it up to him by whom it is due, waiving my claim against him on account of it: I forgive an offence when in like manner I voluntarily release the offender from obliga­ tion to make amends, from liability to penalty, for it.</p>
+<p>It is only by what was originally a blunder of construction that we now talk of forgiving the offender, as well as the offence — a blunder like that which we have made in the treatment of moro than one other word : for instance, in please and like ■ we said “ if you please," “ if you like," i. e. ‘ if it please you » ‘ if it like you,’ until we forgot that the you was object of the verb used impersonally, and, apprehending it as subject began to say also “ if I please,” “ if they like and again* in reproach, which means strictly to ‘ approach again,’ to bring up anew before a person what he V'ould fain forget, and, until its etymology was forgotten, took for direct object the offence, and for indirect the offender; as, “ I reproached to my friend his fault.”</p>
+<p>Befall is ‘ fall upon ;’ but, if some unlucky person is crushed under the ruins of his dwelling, we speak, not of the house, but only of the acci­ dent, as having befallen him.</p>
+<p>Right is ‘ straight, direct;’ wrong is ‘ wrung, twisted; ’ queer is ‘ crosswise ’— and so on through the whole list of words of the same kind. ^ ^ ^ T l i e r e is a large and important class of words, the history of whose development of meaning illustrates, not so much an elimination of the physical element, a transfer from a sensible to an intellectual use, as au effacement of signmcanee, a lading-out of distinctive colour, a withdrawal of sub­</p>
+<p><em>Scan pages 131–135 of the <a href="https://www.indianculture.gov.in/rare-books/title=Language_and_Its_Study,_With_Especial_Reference.../nid=243216">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="processes-of-names-giving.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 21. PROCESSES OF NAMES-GIVING">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+21. PROCESSES OF NAMES-GIVING
+</div>
+</div>
+</a>
+<a href="attenuation-of-the.html" class="md-footer__link md-footer__link--next" aria-label="Next: 23. ATTENUATION OF THE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+23. ATTENUATION OF THE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
