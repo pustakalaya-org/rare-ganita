@@ -1,0 +1,631 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-the-jataka-text/sama-jataka.html">
+<link rel="prev" href="no-539.html">
+<link rel="next" href="no-541.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. Sama-Jataka. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-sama-jataka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. Sama-Jataka.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Jataka VI (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jataka-or-stories-of-the-buddhas.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Jataka Or Stories Of The Buddha’s
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-maha-ummagga-jataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Maha-Ummagga-Jataka
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-538.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. No. 538.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-539.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. No. 539.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. Sama-Jataka.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="sama-jataka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. Sama-Jataka.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-sama-jataka" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Sama-Jataka.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="no-541.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. No. 541
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-542.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. No. 542.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-543.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. No. 543.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-544.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. No. 544.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-545.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. No. 545.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-546.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. No. 546.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-547.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. No. 547.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-sama-jataka" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Sama-Jataka.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-sama-jataka">Chapter 4: Sama-Jataka.<a class="headerlink" href="#chapter-4-sama-jataka" title="Permanent link">&para;</a></h1>
+<h2 id="41-sama-jataka">4.1 Sama-Jataka.<a class="headerlink" href="#41-sama-jataka" title="Permanent link">&para;</a></h2>
+<p>Booh X X II.</p>
+<p>SAMA-JATAKA.</p>
+<p>II ho, as I filled,” etc. This story the Master told at Jetavana, about a certain priest wh° supported his mother. They say that there was a wealthy merchant a t ’ 't'uttlu, who was worth eighteen crores ; and he had a son who was very dear and winning to las father and mother. One day the youth went upon the terrace of the house, and opened a window and looked down on the street; and when he saw the great crowd going to Jetavana with perfumes and garlands in their hands to lieai' the law preached, [6!)] he exclaimed that he would go too. So having ordered perfumes and garlands to be brought, he went to the monastery, and having dis­ tributed dresses, medicines, drinks, etc. to the assembly and honoured the Blessed One with perfumes and garlands, ho sat down on one side. After hearing the law, and perceiving the evil consequences of desire and the blessings arising from adopting the religious life, when the assembly broke up he asked the Blessed One lor ordination, but he was told that the Tath&amp;gatas do not ordain anyone who lias not obtained the permission of his parents; so he went away, and lived a week without food, and having at last obtained his parents’ consent, he returned and begged for ordination. The Master sent a priest who ordained him : and after he was ordained he obtained great honour and gain; he won the favour of his teachers and preceptors, and having received full orders he mastered the law in live years.</p>
+<p>Then lie thought to himself, “ I live here distracted,—it is not suitable for me, ’ and he became anxious to reach the goal of mystic insight; so ing obtained instruction in meditation from his teacher, he departed to a tier village and dwelt in the forest, and there having entered a course of ual insight, he tailed, however much lie laboured and strove for twelve years, tin any special idea, liis parents also, as time went on, became poor, for</p>
+<p>,-e who hired their land or carried on merchandise for them, finding out that. .ueie was no son or brother in the family to enforce the payment, seined Tth.it they could lay their hands upon and ran away as they pleased, and the servant.-, and labourers in the house seized the gold and coin and made off therewith, so that, at the end the two were reduced to an evil plight and had not even an ewer toi poiuing water; and at last they sold their dwelling, and finding themselves homeless, and in extreme misery, they wandered begging for alms, clothed in rags and carrying potsherds m their hands. Now at that time a Brother came from .Jetavana to the son’s place of abode; he performed the duties of hospitality and, ns he sat quietly, he first asked whence he was come; and learning that lm was come horn Jetavana he asked after the health of the Teacher'and the principal dimples and then asked for news of his parents, “ Tell me, Sir. about the welfare of such and such a merchant’s family inSavatthi.” “ O f lend, don’t ask for news of that family." “ Why not, Sir ?’• “ They say that there was one son hi that family, but he has become an ascetic under the law, and since lie left, the world that family has gone to ruin ; and he present time the two old people are reduced to a most lamentable state a oeg f,,r njnis » when he heard the other’s wrords he could not remain mono von hut began to wool &gt; with his eyes full of tears, and when the other asked him why he wept, • O ,-sir,” he replied “ they are my own father and mother, l air their son.” “ 0 friend, thy father and mother have come to ruin through thee,—do thou go and take care of them.” “For twelve years,” he thought to himself,have laboured and striven but never been able to attain the path or the fruit: t m u s t be incompetent: what have I to do with the ascetic life ? 1 will bec'|&gt;'e jl miwoholder and wall support uiv parents and give away my wealth, air</p>
+<p>111 ’ v'cntmii1 ■ 1 “ome dest'-ned for</p>
+<p>She still continued to follow him even after this speech; but she could not persuade the king to turn back, and the people followed hei. Now there was a forest not far off and the Great Being saw a dark tract of trees.</p>
+<p>He was wishing to make the queen turn back, and he saw some mufija grass near the road; so lie cut a stalk of it, and said to her, “ See, Slvall, this stalk cannot be joined again, so our intercourse can never be joined again’', and he repeated this half stanza; “ Like to a mufija reed full-grown, live on, 0 SivalT, alone.'</p>
+<p>’When she heard him, she said, “ I am henceforth to have no intercourse with King Mahajanaka” ; and being unable to control her grief, she beat her breast with both hands and fell senseless [68] on the road. The Bodhisatta, perceiv­ ing that she was unconscious, plunged into the wood, carefully obliterating his footsteps.</p>
+<p>His ministers came and sprinkled her body with water and rubbed her hands and feet, and at last she recovered consciousness.</p>
+<p>She asked, “ Where is the king?”</p>
+<p>“ Do you not know 1 ” they said.</p>
+<p>“ Search for him,” she cried.</p>
+<p>But though they ran hither and thither they saw him not.</p>
+<p>So she made a great lamentation, and after erecting a tope where he had stood, she offered worship with flowers and perfumes, and returned. The Bodhisatta entered into the region of Himavat, and in the course of seven days he perfected the Faculties and the Attainments, and he returned no more to the land of men.</p>
+<p>The queen also erected topes on the spots where he had conversed with the arrow-maker, and with the girl, and where he had eaten the meat, and where he had conversed with Miga and with Nftrada, and offered worship with flowers and perfumes; then, surrounded by the army, she entered Mithila and had her coronation performed in the mango-garden, and made him enter with i. army into the city.</p>
+<p>But she herself, having adopted the ascetic life ot a rishi, dwelt in that garden and practised the preparatory rites for producing mystic meditation until at last she attained absorption and became destined to birth in the Brahma world.</p>
+<p>The Master, his lesson ended, said, “ This is not the first time that the TathfUrata performed the grea t Renunciation ; lie performed it also formerly. saying he identified the Birth : “ At that time the sea-goddess was Uppalavappa Naradft was Sariputta, Migaima was Moggallfuia, the girl was the princess Khoina, the maker of arras Ananda, Slvali was the mother of Babula, I'rincc Dlghftvu was R&amp;bula, t, parents were the members of the royal family, and I myself was the king Mabijjanaka.” heaven.” So having determined he gave up his abode in the forest to the elder, and the next day departed and by successive stages, readied the monastery at the back of Jetavana which is not far from Savatthi. There he found two roads, one. leading to Jetavana, the other to Savatthi. As he stood there, he thought, “Shall I see my parents first or the Buddha?” Then he said to himself, “In old days I saw my parents for a long time, from henceforth I shall rarely have the chance &gt;.-f seeing the Buddha; I will see the perfectly Enlightened One to-day and hear the law, and then to-morrow morning I will see my parents.” So he left the road to Savatthi and in the evening arrived at Jetavana. Now that very day at daybreak, the Master, as he looked upon the world, had seen the potentialities of this young man, and when he came to visit him he praised the virtues of parents in the Mfitiposaka-sutta1. As lie stood at the end of the assembly of elders and listened, he thought, “ If I become a householder 1 can supportvmy parents ; but the Master also says, ‘ A son who has become an ascetic can be helpful ’; I went away before without seeing the Master, and I failed in such an imperfect ordination ; 1 will now support my parents while still remaining an ascetic without becoming a householder.” .So he took his ticketand his ticket-food and gruel, and felt as if he had committed a sin deserving expulsion after a solitary abode of twelve years in the forest. In the morning he went to Savatthi and ho thought to himself, “ Shall I first get the gruel or see my parents?” He reflected that it would not bo right to visit them in their poverty empty-handed ; so he first got the gruel and then went to the door of their old house. When he saw them sitting by the opposite wall after having gone their round for the alms given in broth, he stood not far from them in a sudden burst of sorrow with.his eyes full of tears. They saw him but knew him not; then his mother, thinking that it was someone standing for alms, said to him, “ We have nothing tit to h&lt;&gt; given to you, be pleased to pass on.” When he heard her, he repressed the grief which filled his heart and remained still standing as before with his eyes Tull of tears, ^nd when he was addressed a second and a third time he Still continued standing. At last the father said to thd"mother, “ Go to him.: can this ho thy son'2!” She rose and went to him and, recognising him, fell.at his feet and lamented, and the father also joined his lamentations, and there was a loud outburst of sorrow. To see his parents he could not control himself, but hurst into tears; then, after yielding to his feelings, he'said, “ Do not grieve, I will [71] support you”; so having comforted them and made them drink some gruel, ana sit down on one side, he went again and begged for some food and gave it to them, and then went and asked for alms for himself, and having finished his meal, took up his abode at a short distance off. From that day forward he watched over his parents in this manner; he gave them all the alms he received for himself, even those at the fortnightly distributions, and he went on separate expeditions for his own alms, and ate them ; and whatever fofld he received as provision for the rainy season ho gave to them, while ho took their worn-out garments and dyed thony with the doors fast closed and used them himself: * but the days were few when he gained alms and there were many when he failed to win anything, and his inner and outer clothing became very rough. As he watched over his parents he gradually grew very pale and thin and his friends and intimates said to him, “ Your complexion used to he bright, but now you have become very pale,—has some illness come upon you?” He replied, “ No illness has come upon me, but a hindrance has befallen me,” and he told them the history. “Sir,” they replied, “the Master does not allow us to waste the offerings of the faithful, you do an unlawful act in giving to laymen the offerings of the faithful.” When be heard this he shrank ashamed.</p>
+<p>But not satisfied with this they went and told it to the Master, saying, “ So and so, Sir, has wasted the offerings of the faithful and used them to feed laymen.” The Master sent for the young man of family and said to him, " Is A f*'11® y°u, an ascetic, take the<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">1</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">2</a></sup> offerings Of the faithful and support laymen with them?” He confessed that it was true. Then the Master, wishing to praise what he had done and to declare an old action of his own, said, “When you support laymen whom do you support?'’ “ My parents,” he answered. Then the Master, wishing to encourage him still more said, “ Well done, well done” three times; “ You are in a path which 1 have traversed before you: I in old time, while going the round for alms, supported my parents.” The ascetic was encouraged thereby. At the request of the Brethren the Master, to make known his former actions, told them a legend of the olden time.</p>
+<p>Once on a time, not far from Benares on the near bank of the river, there was a village of hunters, and another village on the further side; five hundred families dwelt in each.</p>
+<p>Now two hunter chiefs dwelt in the two villages who were fast friends ; and they had made a compact in their youth, that if one of them had a daughter and the other a son, they would wed the pair together.</p>
+<p>In course of time [72] a son was born to the chief in the near village and a daughter to the one in the further; the name Dukulaka was given to the first as he was taken up when he was born in a wrapping of fine cloth', while the second was named Parika. because she was born on the further side of the river.</p>
+<p>They were both fail’ to look at and of a complexion like gold ; and though they were born in a village of hunters they never injured any living creature.</p>
+<p>When he was sixteen years old his parents said to Dukulaka, “ 0 son, we will bring you a bride” ; but he, a pure being newly come from the Brahma world, dosed both his ears, saying, “ I do not want to dwell in a house, do not mention such a thing” ; and though they spoke three times to the same effect, he shewed no inclination for it.</p>
+<p>Parika also, when her parents said to her, “ Our friend’s son is handsome and with a complexion like gold, we are going to give you to him,” made the same answer and closed her ears, for she too had come from the Brahma world.</p>
+<p>Dukulaka privately sent her a message, “ If you wish to live as a wife with her husband, go into some other family, for I have no wish for such a thing,” and she too sent a similar message to him.</p>
+<p>But however unwilling they were, the parents would celebrate the marriage. But both of them lived apart like the Archangel Brahman, without descending into the ocean of carnal passion.</p>
+<p>Dukulaka never killed fish or deer, he never even sold fish which was brought to him.</p>
+<p>At last his parents said to him, “ Though you are born iu a family of hunters you do not like to dwell in a house, nor kill any living creature; what wall you</p>
+<p>“ If you will give me leave,” he replied, “ I will become an ascetic this very day.”</p>
+<p>They gave them both leave at &lt;&gt;• c.</p>
+<p>Having bid them farewell, they went out along the shore of t1</p>
+<p>Ganges and entered the Himavat region, where the river Migasammata flow's down from the mountain and enters the Ganges ; then, leaving the Ganges, they went up</p>
+<p>1 dnkiUa. along the Migasammata.</p>
+<p>Now at that moment Sakha's palace grew hot. Sakka, having ascertained the reason, commanded Vissakamma, “ O Vissakamma, two great beings have left the world and entered Hiiriavat, we must find an abode for them,—go and build them [73] a hut of leaves and provide all the necessaries of an ascetic’s life a quarter of a mile from the river Migasammata and come back hither.” So he went and prepared everything as it is described in the Mugapakkha Birth1, and returned to his own home, after having driven away all beasts that caused unpleasant noises, and having made a footpath near.</p>
+<p>They saw the footpath and followed it to the hermitage. When Dukulaka went into the hermitage and saw all the necessaries for an ascetic’s life, he exclaimed, “ This is a gift to us from Sakka ” ; so having taken off his outer garment and put on a robe of red bark and thrown a black antelope-hide over his shoulder and twisted his hair in a knot, and assumed the garb of an anchorite, and having also given ordination to Parika, he took up his abode there with her, exercising all the feelings of benevolence which belong to the world of sensual pleasure3. Through the influence of their benevolent feelings all the birds and beasts felt only kindly feelings towards each other,—not one of them did harm to any other. Pari brings water and food, sweeps the hermitage, and does all that has to be done, and both collect various kinds of fruits and eat them, and then they enter their, respective huts of leaves and live there fulfilling the rules of the ascetic life. Sakka ministers to their wants. One day he foresaw that a danger threatened them, “ They will lose their sight,” so he went to Dukfilakaj and having sat on one side, after saluting him, he said, “ Sir, I foresee a danger which threatens you,—you must have a son to take care of you : follow the way of the world.”</p>
+<p>“ 0 Sakka, why dost thou mention such a thing ?</p>
+<p>Even when we lived in a house we shrank in disgust from all carnal intercourse; can we practise it now when we have come into the forest and are living au anchorite life here 1 ” “ Well, if you will not do as I say,—then at the proper season touch Part’s navel with your hand. .This he promised to do; and Sakka, after saluting him, returned to his own abode.</p>
+<p>The Great Being told the matter to Pari, and at the proper time he touched her navel with his hand. Then the Bodhisatta descended from the heavenly world and entered her womb and was conceived there.</p>
+<p>[74], At the end of the tenth month she bore a son of golden hue, and they called his name accordingly Suvannaaama. .(Now the Kinnari nymphs in another mountain had nursed Pari.)</p>
+<p>The parents washed the babe and laid it down in the hilt of leaves and went out to collect different sorts of fruit.</p>
+<p>While they were gone the Kiunaras took the child and washed it in their eaves,<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">3</a></sup> and, going up to the top of the mountain, they adorned it with various flowers, and made the sectarial marks with yellow orpiment, red arsenic, and other paints, and then brought it back to its bed in the hut; and when Pari came home she gave the child suck.</p>
+<p>They cherished him as !u; giew up year after year, and when he was about sixteen they used to leave him in the hut and go out to collect forest roots and fruits.</p>
+<p>The Bodhisatta considered, “Some danger will one day happen”; he used to watch the path by which they went.</p>
+<p>One day they were returning home at evening time after collecting roots and fruits, and not far from the hermitage a great cloud rose up.</p>
+<p>They took shelter in the roots of a tree and stood on an ant-hill; and in this ant-hill a snake lived. Now water dropped from their bodies, which carried the smell of sweat to the snakes nostrils, and, being angry, it puffed out its breath and smote them as they stood there, and they both were struck blind and neither could see the other.</p>
+<p>Dukulaka called out to Pari, “ My eyes are gone, I cannot see you”; and she too made the same complaint. “ We have no life left,” they said, and they wandered about, lamenting and unable to find the path.</p>
+<p>“ What former sin can we have committed?” they thought.</p>
+<p>Now in former times they had been born in a doctor’s family, and the doctor had treated a rich man for a disease of his eyes, but the patient had given him no fee; and being angry he had said to his wife, “ What shall we do?” She, being also angry, had said, “ We do not want his money; make some preparation and call it a medicine and blind one of his eyes with it.</p>
+<p>He agreed and acted on hoi advice, and for this sin the two eyes of botj) of them now became blind.</p>
+<p>Then the Great Being reflected, “ On other days [75] ray parents have always returned at this hour, I know not what has happened to them, I will go and meet them ” ; so he went to meet them and made a sound.</p>
+<p>They recognised the sound, and making an answering noise they said, in their affection for the boy, “ O Sama, there is a danger here, do not come near.” So he held out to them a long pole and told them to lay hold of the end of it, and they, seizing hold of it, came up to him.</p>
+<p>Then he said to them, “ How have you lost your sight?” “ When it rained we took shelter in the roots of a tree and stood on an ant-hill, and that made us blind.”</p>
+<p>W hen he heard it, he knew what had happened. “ There must have been a snake there, and in his anger he emitted a poisonous breath ” ; and as he looked at them he wept and also laughed.</p>
+<p>Then they asked him why he wept and also laughed.</p>
+<p>“ I wept because your sight is gone while you are still young, but T laughed to think that I shall now take care of you ; do not grieve, I will take care of you.”</p>
+<p>So he led them back to the hermitage and he tied ropes in all directions, to distinguish the day and the night apartments, the cloisters, and all the different rooms; and from that day forwards he made them keep within, while he himself collected the forest roots and fruits, and in the morning swept them apartments, ami fetched water from the Migasammatii river, and prepared their food and the water for washing and brushes for their teeth, and gave them all sorts of sweet fruits, and after they had washed their mouths he ate his own meal. After eating his meal he saluted his parents and surrounded by a troop of deep went into the forest to gather fruit.</p>
+<p>Having gathered fruit with a band of Kinnaras in the mountain he returned at evening time, and having taken water in a pot and heated it, he let them bathe and wash their feet as they chose, then he brought a potsherd full of hot coals and steamed their limbs, and gave them all sorts of fruits when they were seated, and at the end ate his own meal and put by what was left.</p>
+<p>In this way he took care of lvis parents.</p>
+<p>Now at that time a king named Piliyakkha reigned in Benares. in his great desire for venison had entrusted the kingdom to his mother, and armed with the five kinds of weapons had come into the region of Himavat, and while there had gone on killing deer and eating their flesh, [7(3] till he came to the river Migasammata, and at last reached the spot where Siiraa used to come and draw water.</p>
+<p>Seeing there the footsteps of deer he erected his shelter with boughs of the colour of gems, and taking his bow and fitting a poisoned arrow on the string he lay there in ambush. In the evening the Great Being having collected his fruits and put them in the hermitage made his salutation to his. parents, and saying, “ I will bathe and go and fetch some water,” took his pot, and surrounded by his train of deer, singled out two, deer from the herd surrounding, and putting the jar on their backs, leading them with his hand, went to the bathing-place. The king in his shelter saw him coming, and said to himself, “ All the time that I have been wandering here I have never seen a man before ; is be a god or a naga? Now if I go up and ask him, he will fly up into heaven if he. is a god, and he will sink into the earth if he is a naga.</p>
+<p>But I shall not always live here in Himavat, and one day I shall go back to Benares, and my ministers will ask me whether I have not seen some new marvel in the course, of my rambles in Himavat.</p>
+<p>If 1 tell them that I have seen such and such a creature, and they proceed to ask me what its name was, they will blame me if f have to answer that l do not know ) so 1 will wound it and disable it, and then ask it. ’</p>
+<p>In the meantime the animals went down first and drank the water and came up from the bathing-place; and then the Bodhisatta went slowly down into the water like a great elder who was perfectly versed in the rules, and, being intent on obtaining absolute calm, put on his bark garment and threw his deer-skin on one shoulder and, lifting up his water-jar, filled it and set it on his left shoulder. this moment the king, seeing that it was the time to shoot, lot fly a poisoned arrow and wounded the Great .Being in the right side, and tin' arrow went out at the left side.</p>
+<p>The troop of deer, seeing that he was wounded, fled in terror, but Suvannasanw, although wounded, balanced the water-jar as well as he could, and, recovering his recollection, slowly went up out of the water.</p>
+<p>He dug out the sand and heaped it on one side and, placing his head in the direction of his parents’ hut, [77] he laid himself down like a golden image on the sand which was in colour like a silver plate.</p>
+<p>Then recalling his memory he considered all the circumstances; “ T have no enemies in this district of Himavat, and I have no enmity against anyone.”</p>
+<p>As he said these words, blood poured out ot his mouth and, without seeing the king, he addressed this stanza to him:</p>
+<p>“ Who, as I filled my water-jar, has from his ambush wounded me,—</p>
+<p>Brahman or Khattiya, Vessa,—who can my unknown assailant be?”</p>
+<p>Then he added another stanza to shew the worthlessness of his flesh as food “ Thou canst not take my flesh for food, thou canst not turn to use my skin; Why couldst thou think me worth thine aim; what was the gain thou thought’st to win ! ”</p>
+<p>And again another asking him his name, Ac. “ Who art thou, say,—whose son art thou ? and what name shall I call thee by ? Why dost thou lie in ambush there? Answer my questions truthfully.”</p>
+<p>When the king heard this, he thought to himself, “ Though he has fallen wounded by my poisoned arrow, yet he neither reviles me nor blames me ; he speaks to me gently as if soothing my heart,—I will go up to him” ; so he went and stood near him, saying “ I of the Kii.sis am the lord, King Piliyakklia named ; and here, Leaving my throne for greed of flesh, I roam to hunt the forest deer. Skilled in the archer’s craft am I, stout is my heart nor given to change; No Naga can escape my shaft if once he comes within my range.”</p>
+<p>Thus praising his own merits, he proceeded to ask the other his name and family: “ But who art thou?</p>
+<p>Whose son art thou?</p>
+<p>How art thou called?</p>
+<p>Tby name make known; Thy father’s name and family,—tell me thy father’s and thine own.” The Great Being reflected, “ If I told him that 1 belonged to the gods or the Kinnaras, or that I was a Khattiya or of similar race, lie would believe me; but one must only speak the truth,” so he said “ They called me Sania while I lived,—an outcast hunter’s son am I; But here stretched out upon the ground in woful plight thou see’st me lie. Pierced by that poisoned shaft of thine, I helpless lie like any deer, The victim of thy fatal skill, bathed in my blood 1 wallow here. Thy shaft has pierced my body through, 1 vomit blood with every breath.— Yet, faint and weak, I ask thee still, why from thy ambush seek my death ? Thou canst not take my flesh for food, thou canst not turn to use my skin; Why could’st thou think me worth thy aim ; what was the gain thou thought’st to win ? ”</p>
+<p>When the king heard this, he did not tell the real truth, but made up a false story and said “ A deer had come within my range, I thought that it my prize would be, But seeing thee it fled in fright,—I had no angry thought for thee.”</p>
+<p>[79] Then the Great Being replied, “ What say’st thou, 0 king? all this Hiinavat there is not a deer which Hies when he sees me ” “ Since ray first years of thought began, as far as memory reaches back, No quiet deer or beast of prey has fled in fear to cross my track. Since I first donned my dress of bark and left behind my childish days No quiet deer or beast of prey has Hed to see me cross their ways. Nay, the grim goblins are my friends, who roam with me this forest’s shade,— Why should this deer then, as you say, at seeing me have fled afraid ? ”</p>
+<p>When the king heard him, he thought to himself, “ I have wounded this innocent being and told a lie,—I will now confess the truth.’</p>
+<p>So he said: “ Sarna, no deer beheld thee there, why should I tell a needless lie 1 I was o’ercome by wrath and greed and shot that arrow,—it was I.</p>
+<p>Then he thought again, “Suvannasama cannot be dwelling alone in this forest, his relations no doubt live here; I will ask him about them. he uttered a stanza “Whence didst thou come this morning, friend,—who bade thee take thy water-jar And fill it from the river’s bank and bear the burden back so far ?</p>
+<p>[80] When he heard this, he felt a great pang and uttered a stanza, as the blood poured from his mouth “ My parents live in yonder wood, blind and dependent on my care,</p>
+<p>For their sakes to the river’s bank I came to till my water-jar. ’</p>
+<p>Then he went on, bewailing their condition “ Their life is but a flickering spark their food at most a week’s supply,— Without this water which I bring blind, weak, and helpless they will die. I reck not of the pain of death, that is the common fate of all; Ne’er more to soe my father’s face—’tis this which doth my heart appal Long, long, a sad and weary time my mother there will nurse her woe, At midnight and at early morn her tears will like a river flow3. Long, long, a sad and weary time my father there will nurse his woe, At midnight and at early morn his tears will like a river flow. They will go wandering through the wood and of their tarrying son complain, Expecting still to hear my step or feel my soothing touch—in vain. This thought is as a second shaft which pierces deeper than before,<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">4</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">5</a></sup><sup id="fnref:p53-3"><a class="footnote-ref" href="#fn:p53-3">6</a></sup></p>
+<p>[81] The king, on hearing his lamentation, thought to himself, “This man has been fostering his parents in his excessive piety and devotion to duty, and even now amidst all his pain he only thinks of them,—I have done evil to such a holy being,—how can I comfort him ?</p>
+<p>When. I find my Self in hell what good will my kingdom do me?</p>
+<p>1 will watch over his father and mother as he watched over them ; thus his death will be counteracted to them."</p>
+<p>Then he uttered his resolution in the following stanzas “ O Sama of auspicious face, let not despair thy soul oppress, Lo I myself will wait upon thy parents in their lone distress. I am well practised with the bow,—my promise is a surety good,- ril be a substitute for thee and nurse thy parents in the wood. I’ll search for leavings of the deer, and roots and fruits to meet their need; I’ll wait myself upon them both, their household slave in very deed. Which is the forest where they are? Tell me, 0 Sama, for I vow I will protect and foster them as thou thyself hast done till now.”</p>
+<p>The Great Being replied, “ It is well, O king, then do thou foster them,’’ so he pointed out the road to him “ Where my head lies there runs a path two hundred bow lengths through the trees, ’Twill lead thee to my parents’ hut,—go, nurse them there if so thou please.”</p>
+<p>[82] Having thus shewn the path and borne the great pain patiently in his love for his parents, he folded his hands respectfully, and made his last request that he would take care of them “ Honour to thee. O Kasi king, as thus thou goest upon thy way; Helpless my parents arc and blind,—0 guard and nurse them both, 1 pray. Honour to thee, O Kasi king,—I fold my hands respectfully, Bear to my parents in my name tlu- message I have given to thee.”</p>
+<p>The king accepted the trust, and the Great Being, having thus delivered his final message, became unconscious.</p>
+<p>Explaining this, the Master said: “ When Sanaa of auspicious face thus to the king these words iiad said, Faint with the poison of the shaft lie lay unconscious as if dead.”</p>
+<p>Up to this point when he uttered his words he had spoken as one out of breath; but here his speech was interrupted, as his form, heart, thoughts, and vital powers Were successively affected by the violence of the poison.1, his mouth and his eyes closed, his hands and feet became stiffened, and his whole body was wet with blood.</p>
+<p>The king exclaimed, “ Till just this moment lie was talking to me, what has suddenly stopped his inhaling and exbaling his breath ?</p>
+<p>These functions have now ceased, his body lias become stiff, surely Sama is now dead ” ; and being unable to control his sorrow, he smote his head with his bauds and bewailed in a loud voice.<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">7</a></sup></p>
+<p>Here the Master, to make the matter clearer, spoke these stanzas: “ Bitterly did the king lament, ‘ I knew not until this befell</p>
+<p>That I should e’er grow old or die,—I know it now, alas! too well.</p>
+<p>All men are mortal, now I see; for even Sanrn had to die,</p>
+<p>Who gave good counsel to the last, yea in his dying agony; [83] Hell is my sure and certain doom,—that murdered sgint lies speechless there •</p>
+<p>In every village all I meet will with one voice my guilt declare.</p>
+<p>But iii this lone unpeopled wood who will there be to know my name ?</p>
+<p>Here in this desert solitude who will remind me of my shame?’”</p>
+<p>xNow at this time a daughter of the gods, named Bahusodarl, who dwelt in the Gandhamadana mountain and who had been a mother to the Great Being in his seventh existence before this one, was continually thinking of him with a mother’s affection ; but on that clay in the enjoyment of her divine bliss she did not remember him as usual; and her friends only said that she had gone to the assembly of the gods [and so remained silent]. Suddenly thinking of him at the very moment when he became unconscious, she said to herself, “ What has become of my son?” and then she saw that King Piliyakkha had wminded him with a poisoned arrow on the bank of the Migasammata and that he was lying on a sandbank, while the king was loudly lamenting.</p>
+<p>“ If I do not go to him, my son Suvannasama will perish there and the king’s heart will break, and Sfima’s parents will die of hunger and thirst.</p>
+<p>But if I go there, the king will carry the jar of water and go to his parents, and after hearing their words, [84] will take them to their son, and I and they will make .a solemn asseveration which shall overpower the poison in Sauia’s body, and my son shall then regain his life and his parents their sight, and the king, after hearing Sama’s instruction, will go and distribute great gifts of charity and become destined for heaven; so I will go there at once.” Bo she went, and standing unseen in the sky, by the bank of the river Migasammata, she discoursed with the king.</p>
+<p>Here the Master, to make the matter clearer, spoke these stanzas: “ The goddess, hidden out of sight upon the Gandhamadan mount, L ttered these verses in his ears, by pity moved on his account; ‘ A wicked action hast thou done,— heavy the guilt which rests on thee; Barents and son all innocent, thy single shaft hath skin the three; Come, T will tell thee how to find a refuge from thy guilt and rest • Nurse the blind pair in yonder wood, so shall thy sinful soul be blest.’”</p>
+<p>When he heard her words, he believed what she said, that if he went and supported the father and mother, he would attain to heaven; so he made a resolve, “ What have I to do with a kingdom ?</p>
+<p>I will go and devote myself to nursing them.”</p>
+<p>After an outburst of weeping lie conquered his sorrow, and thinking that Sama was indeed dead, he paid homage to his body with all kinds of flowers and sprinkled it with water, and thrice went round it, turning his right side towards it, and made his obeisance at the four several points.</p>
+<p>Then he took the jar which had been consecrated by him, he turned his face to the south and went on Ins way with a heavy heal’t.</p>
+<p>Here the Master added this verse of explanation: “ After a burst of bitter tears, lamenting for the hapless youth, The king took up the water-jar and turned his face towards the south.</p>
+<p>[85] Strong as he was by nature, the king took up the water-jar and resolutely forced his way to the hermitage and at last reached the door of wise Dukula’s hut.</p>
+<p>The wise man, seated inside, heard the sound of approaching footsteps, and, as he pondered doubtfully, he uttered these two lines: “ Whose are these footsteps which I hear? someone approaches by this way; Tis not the sound of Sitma’s steps,■—who art thou, tell me, fc&gt;u, pi ay.</p>
+<p>When the king heard him, lie thought to himself, “ If 1 tell him that I have killed his son and do not reveal my royal character, they will he angry and speak roughly to me, and then my anger will be roused against them and I shall do them some outrage, and this would be sinful; but there is no one who does not feel afraid when he hears that it is a king, I will therefore make myself known to them so he placed the jar in the enclosure where the Water-jar should be put, and standing in the doorway of the hut, exclaimed “ I of the Kasis am the lord, King Piliyakklia named; and here, Leaving my throne for greed of flesh, I roam to hunt the forest deer. Skilled in the archer’s craft am I, stout is my heart nor given to change; No Naga can escape my shaft if once he comes within my range.</p>
+<p>The wise man gave him a friendly greeting, and replied1 “ Welcome, O king, a happy chance directed thee this way: Mighty thou art and glorious : what errand brings thee, pray f The tindook and the piyal leaves, and kasumfirt sweet, Though few and little, take the best we have, 0 king, and eat. And this cool water from a cave high hidden on a hill, 0 mighty monarch, take of it, drink if it be thy will.</p>
+<p>[86] When the king heard his welcome he thought to himself, “ It would not be right to address him at once with the bare statement that I have just killed his son; I will begin to talk with him as if I knew nothing about it and then tell him ” ; so he said to him “ How can a blind man roam the woods? These fruits,—who brought them He must have had good eyes y-wis, who gathered such a varied store.”</p>
+<p>The old man repeated two stanzas to shew the king that he and his wife did not gather the fruit, but that their son had brought it to them</p>
+<p>. Repeating the four stanzas given in Vol. iv. p. 270, Vol. v. p. 171. “ Sam a our son is young in years, not very tall but fair to the eye, The long black hair that crowns his head curls like a dog’s tail1 naturally. lie brought the fruit, and then went off, hastening to fill our water-jar; He will be back here presently,—the way to the river is not far.”</p>
+<p>The king replied “ Sama, that duteous son of yours, whom you describe so fair’, so good,— I have slain him : those black curls of his are lying yonder, drenched in blood.”</p>
+<p>Parika s hut of leaves was close by, and as she sat there she heard the king s voice, and went out anxious to learn what had happened, [87] and, having gone near Dukiila by the aid of a rope, she exclaimed: ‘Hell me, Dukiila, who is this who says that Sama has been slain? ‘ Our Sama slain,’—such evil news seem to have cleft my heart in twain. Like a young tender pepul shoot torn by the blast from off the tree,— Our Sama slain,—to hear such news my heart is pierced with agony.”</p>
+<p>The old man gave her words of counsel: “ It is the king of Kasi land,—his cruel bow ha,s slain, I wot, Our Sama by the river’s bank, but let us pause and curse him not.”</p>
+<p>Parika replied: “ Our darling son, our life’s sole stay, longed for and waited for so long,— How shall my heart contain its wrath against the man who did this wrong?”</p>
+<p>The old man exclaimed “ A darling son, our life’s sole stay, longed for and waited for so long! Out all the wise forbid our wrath against the doer of the wrong.”</p>
+<p>Then they both uttered their laments, beating their breasts and praising the Bodhisatta’s virtues.</p>
+<p>Then the king tried to comfort them: “ Weep not, I pray you, overmuch, for your loved Sama’s hapless fate; Lo I will wait upon you both,"—mourn not as wholly desolate; I am well practised with the bow, my promise is a surety good, Lo I will wait upon you both and nurse you in this lonely wood. PH search for leavings of the deer, and roots and fruits for all your need; Lo L will wait upon you both, your household slave in very deed.”</p>
+<p>They remonstrated with him “ This is not right, G king of men, this would be utterly unmeet; Thou art our lord and rightful king: here we pay homage to thy feet.” When the king heard this he was glad.</p>
+<p>“ A wonderful thing,” he thought, “ they do not utter one harsh word against me who have committed such a sin, they only receive me kindly ” ; and he uttered this stanza<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">8</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">9</a></sup></p>
+<p>They respectfully raised their hands and made their petition, “ We have no need of any act of service from thee, but guide ns, holding out the end of a staff, and show us our Sam a,” and they uttered this couplet of stanzas “ Glory to thee, 0 Kasi-king who art thy realm’s prosperity, Take us and lead us to the spot where Sama, our loved son, doth he. There fallen prostrate at his feet, touching his face, eyes, every limb, We will await the approach of death, patient so long as near to him.</p>
+<p>[89] While they were thus speaking, the sun set.</p>
+<p>Then the king thought, “ If I take them there now, their hearts will break at the sight; and if three persons thus die through me I shall certainly he down in hell, __therefore I will not let them go thither” ; so he said these stanzas “ A region full of beasts of prey, as though the world’s extremest bound,— ’Tis there where Sama lies, as if the moon had fallen on the ground. A region full of beasts of prey, as though the world’s extremest bound,— Wh there where Sama lies, as if the sun had fallen on the ground. At the world’s furthest end he lies, covered with dust and stained with blood; Stay rather in your cottage here nor tempt the dangers of the wood.</p>
+<p>They answered in this stanza to shew their fearlessness: “ Let the wild creatures do their worst,—by thousands, millions, let them swarm, We have no fear of beasts of prey, they cannot do us aught of harm.</p>
+<p>So the king, being unable to stop them, took them by the hand and led them there.</p>
+<p>When he had brought them near, he said to them, “ This is your son.” Then his father clasped his head to his bosom and his mother his feet, and they sat down and lamented.</p>
+<p>The Master, to make the matter clear, spoke these stanzas' “ (Covered with dust and pierced to th’ heart, beholding thus their Sama lie Prostrate as if a sun or moon had fallen earthward from the sky, The parents lifted up their arms, lamenting with a bitter cry. ‘0 Sama, ait thou fast asleep? art angry? or are we forgot? Or say, has something vexed thy mind, that thou best still and answerest not ( Who will now dress our matted locks and wipe the dirt and dust away, When Sama is no longer here, the i&gt;oor blind couple’s only stay? •Who now will sweep the floor for us, or bring us water, hot or cold? Who fetch us forest roots and fruits, as we sit helpless, blind, and old. 1 If I follow the schol. who seems to connect bhujn with bkunjati. But could the words mean “ beating our faces, arms and eyes’’ ? Sumh, tumbh mean 1 to strike. ’g m ‘to hurt.’ [The rendering in the text is clearly right; ‘his’ not ‘our’: but there is nothing to give a clue to the sense of lafoumbhamdna except the scholiast’s note ‘ vattenta.’l<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">10</a></sup></p>
+<p>[91] After long lamentation the mother smote her bosom with her hand, and considering her sorrow carefully, she said to herself, “ This is all mere grief for my son,—he has swooned through the violence of the poison, 1 will perform a solemn asseveration of truth to take the poison from him ”; so she performed an act of truth and repeated the following stanzas “ If it be true that in old days Sama lived always virtuously, Then may this poison in his veins lose its fell force and harmless be. If in old days he spoke the truth and nursed his parents night and day, Then may this poison in his veins be overpowei’ed and ebb away. Whatever merit we have gained in former days, his sire and I, May it o’erpower the poison’s strength and may our darling son not die1 *.”</p>
+<p>[92] When his mother had thus made the solemn asseveration, Sama turned as he lay there. Then his father also made his solemn asseveration in the same words; and while he was still speaking, Sama turned round and lay on the other side5.</p>
+<p>Then the goddess made her solemn asseveration.</p>
+<p>The Master in explanation uttered these stanzas: “ The goddess hidden out of sight upon the Gandhamfidan mount Performed a solemn act of truth, by pity moved on Sama’s count; ‘Here in this Gandhamaclan mount long have I passed my life alone, I n ■ forest depths where every tree beareth a perfume of its own, And none of earth’s inhabitants is dearer to my inmost heart,— As this is true so from his veins may all the poison’s power depart.’ While thus in turn by pity moved they all their solemn witness bore, Lo in their sight up Sama sprang, young, fair, and vigorous as before.”</p>
+<p>Thus the Great Being’s recovery from his wound, the restoration of both his parents’ sight, and the appearance of dawn,—[93] all these four marvels were produced in the hermitage at the same moment by the goddess’s supernatural power. The father and mother were beyond measure delighted to find that they had regained their sight and that Sama was restored to health.</p>
+<p>Then Sama uttered these stanzas: “ I am your Sama, safe and well,’-—see me before you and rejoice: Dry up your team and weep no more, but greet mo with a happy voice. Welcome to thee too, mighty king, may fortune wait on thy commands; Thou art our monarch: let ns know what thou desirest at 'our hands. Tindukas, piyals, madhukas, our choicest fruits we bring our guest,— Fruits sweet as honey to the taste,—eat’ whatsoe’er may please thee best. Here is cold water, gracious lord, brought from the oaves in yonder hill, The mountain-stream best quenches thirst,-—if thou art thirsty, drink thy fill3 *.”</p>
+<p>The king also beholding this miracle exclaimed: “ I am bewildered and amazed, which way to turn I cannot tell,</p>
+<p>An hour ago I saw thee dead,—who now stand here alive and well! ’<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">11</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">12</a></sup></p>
+<p>Sama thought to himself, “ This king looked upon me as dead, I will explain to him my being alive ” ; so he said “A man possessed of all his powers, with not one thought or feeling fled, Because a swoon has stopped their play, that living man they think is dead.”</p>
+<p>Then being desirous to lead the king into the real meaning of the whole matter, he added two stanzas to teach him the Law: [94] “ Those mortals who obey the Law and nurse their parents in distress, The gods observe their piety and come to heal their sicknesses. Those mortals who obey the Law and nurse their parents in distress, The gods in this world praise their deed and in the next with heaven them bless.”</p>
+<p>The king, on hearing this, thought to himself, “ This is a wonderful miracle : even the gods heal him who cherishes his parents when he falls into sickness; this Sama is exceeding glorious ” ; then he said</p>
+<p>“ I am bewildered more and more, which way to turn I cannot see,</p>
+<p>Sama, to thee I fly for help, Sama, do thou my refuge be.”</p>
+<p>Then the Great Being said, “ O king, if thou wishest to reach the world of the gods and enjoy divine happiness there, thou must practise these ten duties,” and he uttered these stanzas concerning them “ Towards thy parents first of all fulfil thy duty, warrior king; Duty fulfilled in this life here to heaven hereafter thee shall bring1. Towards thy children and thy wife, fulfil thy duty, warrior king; Duty fulfilled in this life here to heaven hereafter thee shall bring. Duty to friends and ministers, thy soldiers with their different aims, To townships and to villages, thy realm with all its subject swarms, To ascetics, Brahman holy men. duty to birds and beasts, 0 king, Duty fulfilled in this life'here to heaven hereafter thee shall bring. Duty fulfilled brings happiness,—yea Indra, Brahma, all their host, By following duty won their bliss: duty pursue at any cost.”</p>
+<p>[95] The Great Being, having thus declared to him the ten duties of a king, gave him some still further instruction, and taught him the five precepts. The king accepted the teaching-with bended head, and, having reverentially taken his leave, went to Benares, and, after giving many gifts and per­ forming many other virtuous actions, passed away with his court to swell the host of heaven. The Bodhisatta also, with his parents, having attained the supernatural faculties and the various degrees of ecstatic meditation, went to the Brahma world. After the lesson, the Master said, “ 0 Brethren, it is an immemorial custom with the wise to support their parents.” He then declared the truths (after which the Brother attained to the Fruit of the First Path) and identified the Birth: “At that time the king was Ananda, the goddess was Uppalavanna, Sakka was Anuruddha, the father was Kassapa, the mother was BhaddakapilanI, and Suvannasanm was I myself.”<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">13</a></sup></p>
+<p>Ho. 541</p>
+<p><em>Scan pages 45–60 of the <a href="https://archive.org/details/the-jataka">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p47-1">
+<p>Query Briilrnmna-sainyutta, ii. 1).&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>[Reading kho for ho. Prof. Cowell, omitting (jaccha, translates: ‘Who is this who is as ft son of your own ? ’]&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>[No. 530 in Westergaard’s Catalogue, but no such title occurs in our collection. ViBsakamma however performs this duty in other Births : see iv. 303, v. 98 (trans.).J</p>
+<p>- Ak opposed to the Brahmaloka.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>That I, alas! lie dying here, fated to see their face no more.” i i The Schol. explains u«a as ‘food,’- I have taken it as = ushma. [Tins is also given as an alternative by the Scholiast. This word however occurs in Pali as «m* or Keumfi.j&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>[This stanza is twice said.]&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-3">
+<p>Lit. they will only grow dry as a river does.&#160;<a class="footnote-backref" href="#fnref:p53-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>Should we not read upattitulihavangu iVc..&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Ye foresters, proclaim the right, this welcome is time piety;</p>
+<p>Thou art a father from henceforth, and thou a mother unto me.”&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>Cf. Hifcop, n. 136. “ Even whilst being raised to honour, a bad man invariably reverts to His natural habit; as a dog’s tail, after all the expedients of sudorifics and unguents, remains curled.” I read sunagga-.&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>I have omitted some of these stanzas, as they are fuU of repetitions.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>[Here eight stanzas have been compressed into three.] - [The prose narrative is often repeated in verse, as it iR heie. Such repetitions have generally been omitted.]&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>l^ee ft^ove’ P-</p>
+<p>4-55&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>[Soo Vo), v. p. 123 (text), Mahftvagga, t. 281.]&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="no-539.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. No. 539.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. No. 539.
+</div>
+</div>
+</a>
+<a href="no-541.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. No. 541">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. No. 541
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

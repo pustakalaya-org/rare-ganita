@@ -1,0 +1,741 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-studiesinsaiva00pilluoft-text/the-nature-of-the-jiva.html">
+<link rel="prev" href="the-saiva-religion.html">
+<link rel="next" href="sri-parvatam.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>22. THE NATURE OF THE JIVA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#221-the-nature-of-the-jiva" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+22. THE NATURE OF THE JIVA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Studies in Saiva-siddhanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studies-in-saiva-siddhanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+STUDIES IN SAIVA-SIDDHANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publisher-s-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHER'S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="flower-and-fragrance.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FLOWER AND FRAGRANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unmai-vilakkam.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. UNMAI VILAKKAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-house-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE HOUSE OF GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-another-side.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. AN ANOTHER SIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tattvas-and-beyond.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE TATTVAS AND BEYOND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-the-divine-personality.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE NATURE OF THE DIVINE PERSONALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vowels-and-consonants.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VOWELS AND CONSONANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god-and-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. GOD AND THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-gems.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE TWO GEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-aspects-of-the-god-head.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SOME ASPECTS OF THE GOD-HEAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ashtamuhurtam.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ASHTAMUHURTAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-upanishat-text.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. AN UPANISHAT TEXT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-svetasvataka-upanishat.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE SVETASVATAKA UPANISHAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-chapter-from-the-kural.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. A CHAPTER FROM THE KURAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-analogies-in-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE ANALOGIES IN THE GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-union-of-indian-philosophies.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE UNION OF INDIAN PHILOSOPHIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tree-of-knowledge-of-good-and-evil.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. TREE OF KNOWLEDGE OF GOOD AND EVIL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-four-paths.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE FOUR PATHS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-personality-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE PERSONALITY OF GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advaita-according-to-the-saiva-siddhanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ADVAITA ACCORDING TO THE SAIVA SIDDHANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-saiva-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SAIVA RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+22. THE NATURE OF THE JIVA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-nature-of-the-jiva.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+22. THE NATURE OF THE JIVA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#221-the-nature-of-the-jiva" class="md-nav__link">
+<span class="md-ellipsis">
+22.1 THE NATURE OF THE JIVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="sri-parvatam.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. SRI PARVATAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="saivaism-in-its-relation-to-other-systems.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. SAIVAISM IN ITS RELATION TO OTHER SYSTEMS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#221-the-nature-of-the-jiva" class="md-nav__link">
+<span class="md-ellipsis">
+22.1 THE NATURE OF THE JIVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-22-the-nature-of-the-jiva">Chapter 22: THE NATURE OF THE JIVA<a class="headerlink" href="#chapter-22-the-nature-of-the-jiva" title="Permanent link">&para;</a></h1>
+<h2 id="221-the-nature-of-the-jiva">22.1 THE NATURE OF THE JIVA<a class="headerlink" href="#221-the-nature-of-the-jiva" title="Permanent link">&para;</a></h2>
+<p>THE NATUKE OF THE JIVA.</p>
+<p>The subject on which I propose to address you this evening is the nature of the Jiva, but coming as I do at the fagend of the day, with the atmosphere at the burning point, 1 do not wish to inflict on you a long speech. The importance of the question admits of no doubt; and at any rate, this should engage our first attention before we attempt to solve problems as to the existence and the nature of God which are beyond our cogni tion in a sense. And as I will show, the subject is so Import ant that when we had solved the riddle about man himself, we would have solved the riddle about the universe. The subject is treated under Sutra III of Sivajnanabodham, and in that masterly treatise of St. Arul Nandi Sivachariyar, in all its pros and cons, but 1 will confine myself to the true position of the Siddhafltins as regards the nature of the Soul. There are two characteristics of it elaborated in our system. The first is called &lt;£&gt;}g] &lt;3ig} *%&gt;&amp;&gt;&amp;&gt; by St. Meykandan, and is paraphrased as LLTrQ^rrsarvy upfi&lt;&lt;xr ^pcar ^iu&amp;)urr'li iB/bpso by St. Tayumanavar, which all mean that the soul becomes one with whatever it is attached to or associated with. That is to say, whatever its own nature or individuality may be, when it becomes united to another, it loses its own characteristics and individuality and partakes, of the nature of the thing united to, and completely merges itself in the other. As illustrated in the proverb, "Youth and white paper take all impressions", the human mind is a tabula Rasa in which are imbedded the impressions which are received from out-side. Children catch the manners, habits and the peculiarities of their parents. Their very voice is imitated. Pupils copy many of the peculiarities of their teachers also. A Madras Tamilian settling in Tinnevely<sup id="fnref:p348-1"><a class="footnote-ref" href="#fn:p348-1">1</a></sup></p>
+<p>THE NATURE OF THE JWA. 317 would readily copy the very intonation in speech of the people around him. The principle of this is stated by St. Tiruvalluvaralso in the oft -quoted verse. " " The waters' virtue changes with the soil over which they flow, so man's mind changes with the company he keeps." The water falling from heaven is colourless and tasteless, but as it touches the earth, it becomes sweet or brackish, dirty/ or discoloured, according to the nature of the soil, losing there by its individuality and purity. So does a man become good or bad according to the association he forms. The law of association is stated in the words ' we become like what we study or are closely associated with.' In Biology the working out of this law is fully illustrated.* Darwin instances how<sup id="fnref:p349-1"><a class="footnote-ref" href="#fn:p349-1">2</a></sup> 3*8 THE NATURE OF THE J1VA. persons ever associated with pigs, get piggy faces, and with horses, horsey faces. In the case of a husband and a wile when they have been perfectly loving, it has been found to effect a complete assimilation of their features. They might have started life with perfectly distinct facial features, yet their souls become one through love, and through the power of the soul, their bodies are also become one. The writer of the book Spiritual law in the natural world (Purdy Publishing Company, Chicago.) observes " all who have made a study of the cause of all things have become so at one with it as to have causing power, for it is an invariable rule that we become like what we study or are closely associated with. We become so-like people with whom we live constantly that chameleon. It does not change colour from fright. When left in con finement, it rarely changes colour. But as it runs about, it changes ^colour according to the colour of the surface over which it runs. As it runs over the bare soil, if the colour of the soil be red, it will become red ; if black it will become black. As it runs over the brown trunk of a tree, it changes into brown ; and when it reaches the green leafage, it changes into green. In the case of birds, their colour is determined from the colour of the soil &amp;c., wherein they build their nests. It is to protect them selves from birds of prey. In the case of lions, their grey colour is due to their habitat, In the African wilds, where there is little or no vegetation, these lions generally find their lair amidst small pieces of gray rocks, and while they stand beside these pieces of rock, the hunter could hardly distinguish them from the pieces of rock. Artists in their pictures even produce this effect. With regard to tigers which usually haunt thick forest glades, their black and yellow stripes are the. result of their environ ment. These stripes imitate the alternate light and shade which falls slantingly through the leafage and the animal becomes indistinguishable thereby. If one observes closely the leaves of the orange tree, he would find things there which imitate closely the excreta of birds, black with a white tip. These are really live caterpillars which seek their mimicry to escape even the keen eyes of the birds that feed on them. There a.e flowers especially those of orchids which resemble butterflies (I have seen in the conservatories at Ooty and Peradeniya gardens orchid lowers resembling butterflies) and doves and pigeons. (See for a treatment of the protective resemblances or mimicry in insects, Chapters VI &amp; VII in Romance of the Insect world by L. M. Badenoch).</p>
+<p>THE NATURE OF THE JlVA. 319 often the expression of the face and sound of voice grow similar, and even the features grow alike. Sometimes a child will look more like its nurse than its mother ?." This causing power of the mind or as Professor Kunte calls it, the potential power of the man is its &lt;&#36;/&amp; ^^ ^&#36;pp®x®nir&gt;, and lies at the root of all Upasanas and sanctification, and it explains also how we got at our bondage. If we were perfect, pure and free, how is it, we became imperfect, impure and bound ? To say that we did not become so, would be against all experience and common sense. To meet the question by saying that we do not know, would be begging the question and would be illogical. Have we evidence that the perfect became the imperfect ? How do we know then ? Aptavachanam and Sruti would be the last resort of philosophers of this school. Siddhantins could quote text for text from the Sruti also to show that man is not God, and the few texts that, alone can be counted in favour of the other school would be found explained below. The Theory of the soul herein set forth would be found to explain how man got bound and impotent. The soul, different from the body, five senses etc., identified itself with the body, five senses &amp;c., and on this mistaken identity, its actions flowed. He cared for the body. He did whatever gave pleasure to the body and the five senses, and avoided what gave him pain. In seeking these transitory pleasures of the body, Jie ibrgot his duties to others and to God, and he committed sins, Karma, good and bad. Desire — Tanha Trishna — possessed his soul and man is dragged down,* as by force constrained.<sup id="fnref:p351-1"><a class="footnote-ref" href="#fn:p351-1">3</a></sup><sup id="fnref:p351-2"><a class="footnote-ref" href="#fn:p351-2">4</a></sup> 320 THE NATURE OF THE J1VA.</p>
+<p>This desire gives rise to births innumerable. St. Tiruvalluvar sums up them in the two verses.</p>
+<p>il) Q&lt;&#36;L-&lt;sQ&amp;(£liJ3</p>
+<p>When desire, aversion and error's name are lost, then the disease shall cease.*</p>
+<p>" The wise declare through all the days, to every living thing,</p>
+<p>That ceaseless round of birth from seed of strong desire doth spring."</p>
+<p>This siruuj) is desire of pleasurable things (to the. senses) and Q&lt;su@&amp;fl is aversion to the things that do not give pleasure and LDUJssu* is error as defined in the first verse of the same chapter.</p>
+<p>QJfbotojDU QurrQ^Q strew gyem (T?JLD</p>
+<p>LDIT&lt;&lt;oGff)U L&#36;/DUL."</p>
+<p>" Men desire that as a thing when it is not. From this delusion does birth arise," This LDLU&amp;&amp;LO, LO^GH- error or delu sion is the Anava or Ahankara or Avidya and we have elsewhere shown also its real nature. This delusion consists in not mistaking a thing to be existing when it is not, but in mistaking one thing for another. When no shell is really seen, a man fancies he sees silver, this will be delusion of ,pne sort. W7hen what he sees before him is really a shell, and he fancies it to be a silver, this will be another kind of delusion. When there is no world, no body, and he fancies this to be his all, his whole soul, this will belong to the first category. When there is a world and a body, and he identifies his soul with this body and world, this belongs to the second category. The first kind of delusion is what is called Mityavadam. The second theory is the true theory of Avidya as set forfth by<sup id="fnref:p352-1"><a class="footnote-ref" href="#fn:p352-1">5</a></sup></p>
+<p>THE NATURE OF THE J1VA. 321 St. TiruvaHuvar and accepted by Advaita Siddhantins. In this theory, there is no necessity to call anything Mitya or unreal, but we show how by mistaking one for the other which it is not, the error is started, and how all other things flow therefrom. This error or ignorance will not receive play but for the power of the mind above set forth.</p>
+<p>If a man does not possess this power of identifying himself with whatever he is united to, then, he could not mistake his body for his soul. Readers of Dr Bain's masterly treatise on Mind and body would notice how he shows that mind though not exactly the same as the brain and body, though there is a correspondence and concomitance of both mental* and bodily phenomena along the whole line, can in its objective condition become thoroughly identified with and lost in the body or brain centres. The mind is lost in the body, and yet without the mind, there could be no object. This power of mind in becoming one with the united object is also spoken of as its power of losing self. It loses its self, soul, and becomes the body. It loses its self and becomes God.</p>
+<p>And this brings us to the question how by this power whereby he degrades himself to the very depths of the brute, he can rise to the very height of God-hood. This power of man becomes therefore a dement and a merit at the same time.</p>
+<p>In considering this aspect of the case, it has to be noted that almost every religion, theistic or atheistic, prescribes certain code of religious and moral duties for attaining salvation and betterment, but no religion attempts to prove how the following of this or that religious practice elevates one. How Sadhana Chatushtayam, Guru-upadgsam, Tapas and Yoga can free one from sins and Avidya, is not explained. Tbfjk is, however, explained in the older y6ga and sankhya treatises and is elaborated in the Siddhanta Sastras. Both these older schools admitted the essential individuality of man and had to explain the real nature of jiva, so as to lay down the 322 THE NATURE OF THE jIVA. steps by which men can ascend up. They form, thus, the essen tial foundation for Vedanta and Siddhanta. Without this founda tion, the higher schools cannot be explained. To dissociate Vedaflta from Y6ga would be to build on sand. As I have else where explained, Vedanta strictly so called, and as distinguished from Siddharita, is really the Yoga marga (the words Upanishat and Y6ga being synonymous) and Siddhanta is jfiana marga. However as I said, both the Y6gins and Sarikhyans define man by this power of identifying oneself with the associated object, becoming Sarupya ; and their classical simile * is that of crystal and hibiscus flower, about which more anon. In regard to the process of sanctification, the power by which man came down has to be reversed. Man identified himself wi'ch the body and became bound. This should cease. But how is he to cut himself from the eternal association with the body and the world from this pasa, as cucumber is severed from its vine ? He became low because he became associated with low things. Let him associate with high things and he can become high, f He1 became mortal because he associated himself with mortal and transitory things like the body &amp;c. Let him become one by the same power with the immortal, the amrita. § By associating with the body, he loved the<sup id="fnref:p354-1"><a class="footnote-ref" href="#fn:p354-1">6</a></sup><sup id="fnref:p354-2"><a class="footnote-ref" href="#fn:p354-2">7</a></sup></p>
+<p>THE NATURE OF THE JlVA. 323 bodily pleasures. Let him cut asunder this desire and avers ion, love and hate, like and dislike, then will he lose this birth. But is it possible for him to cut off this desire by merely desiring the desirelessness ? Some philosophers opine that this is possible, but they speak without their book. Here it is, that the second characteristic of man which we spoke of before is brought into play, namely, u/bg»sQ&amp;(n9-®srfl &#36;6)6u&lt;7«Du&gt;f not being able to exist without a support. It must support itself by clinging to the body and the world or to the Lord. Jf it must give up the world, it must cling to the Lord, if there is no God, the soul must go back to the world and again resume its round of births. It is a noteworthy feature of all systems which do not postulate the existence of a soul that they do not postulate God either. It will be seen how subtly Gautama Buddha avoids the question of the existence of the soul. This was so, inasmuch as he denied the existence of God. His followers followed the system to its logical con-- elusion, and denied the existence of the soul or at any rate postulated its utter annihilation. What existed after? Nirvana nothing, however much some scholars might try to prove to the contra^. The one exception was the Nirisvara Sankhyan who thought he denied God, the author of the universe, yet affirmed the separate existence of a soul. However as I said, the soul must exist in the world or in the Lord and all the religious and moral practices are prescribed for bringing about the clinging to the Lord, after the soul frees itself from the attachment to the world.* This latter attachment is by itself the means whereby he can effect his severance from the old attachment.</p>
+<p>(Kural 350.)<sup id="fnref:p355-1"><a class="footnote-ref" href="#fn:p355-1">8</a></sup> 324 THE NATURE OF THE J1VA.</p>
+<p>"Desire the desire of Him who is desireless.</p>
+<p>Desire His desire so as desire may leave thee.</p>
+<p>. 359.</p>
+<p>" The true * support ' who knows — rejects ' supports ' he sought before —</p>
+<p>Sorrow that clings and all destroys, shall cling to him on more."</p>
+<p>The commentator explains that the " &#36;&lt;£&amp;&amp;u&gt;" required for getting rid of the old desire for the world are the Ashtangay6ga. The author had set forth in the preceding three verses Sravana, Manana or Dhyana, and Bhavana (u/raySsw) as he calls it, as the three means of effecting freedom and union with God, and St. TiruvaJJuvar describes God by the terms Q#uQun®&amp;r (Good being), &amp;-®rm§) (The existent), QiDtLuQun @eir (True being). And the commentator's explanation of the world is also note worthy, and he brings out the reason for the Bhavana.</p>
+<p>Qtuiresr</p>
+<p>'tT(Tjj</p>
+<p>GTGOGVIT OUSLDIB&amp;LL^IS Jp6uf)uffjfe&#36;€Brt air 51)^^7 iSlpuLSl/b (osgjftjn'iu umsu'^sffr Q&#36;(£)@jb y&amp;rQaj uirsSppev Qajeabr^Lo." (Kural note 358.)</p>
+<p>It is called Q^Qua^&amp;r (Good being), because it is eternal having no birth and no death ; it is pure on account of its subtle nature and nothing can taint it by attachment ; and yet it is the first cause that pervading all, yet remains one, without change. Hence, God is called QLDiuuQun^&amp;r and ^&amp;ren^&gt;, True Being and Existent. To see it, is the Bhavana to becomeyme with it, so that Avidya may be lost. As it is held as true by followers of all the different Agamas, that the soul when leaving the body at death* is re-born as that which it was thinking upon,</p>
+<p>THE NATURE OF THE jlVA. 325 those who desired Moksha, should place their Bhavana on the Highest Truth, so that the Bhavana which is the cause of birth may be lost. This power of becoming one with the other is really great and lies at the root of all. Tapas or Upasana or Bhavana is set forth by our author in two other places. In the chapter (xxvn) on 'Tapas,' he has this verse (5).</p>
+<p>i&amp; Q &amp; LU ^ SV IT p Q&lt;fLLJ^&lt;SLt u(Sib. (Kural 265.)</p>
+<p>" That what they wish may, as they. wish, be won,</p>
+<p>, By men on earth are works of painful ' penance ' done."</p>
+<p>Jn chapter (LXVII) on ' Power of Action,' we have this verse er&lt;sasr603Huj QfSUGGOf&amp;stsfliuniS] Q&amp;LLJ^U QtsuessTessfliurriT</p>
+<p>&#36;&lt;53Br6BsfliU 31TSU Quf&lt;SGT. (ibid. 666.)</p>
+<p>" Whtever we think, ev'n as they think, men may obtain,</p>
+<p>If those who think can steadfastness of will retain."</p>
+<p>I now go back to the point where I started from, namely, that by the very nature of this other characteristic of the soul, the necessity for a supreme Lord is manifest. I always use a simile to illustrate as what would happen if there were no God. At fairs and festivals, a greasy pole with a hook at the top and a prize tied to it is one of the attractions. Of hundreds who attempt, rarely one gets to the top and takes the prize. Even he who had climbed to the top could not have retained his hold there for long, if there had not been the hook or upgisQ&amp;rrti to hold by; crtherwise he would have slipped down by the pole again.*</p>
+<p>So if a religion or philosophy, however dignified it may be, offers us no God, there can be no real salvation nor nirvana nor freedom from births. After the mighty efforts made to • purify and perfect oneself by desirelessness etc., he must sink back into the abyss of birth and death, again and again, must try and climb the greasy pole. To them, Isvara and men are<sup id="fnref:p357-1"><a class="footnote-ref" href="#fn:p357-1">9</a></sup> 326 THE NATURE OF THE JiVA. ever evolving and evolving, gaining experience ever and anon and the oft-repeated words of the Upanishat, "There is no return, There is no return " have no meaning. These people though they might speak of a God, could not really mean God in the proper conception of the word. The ignorance of these two characteristics of the soul lies at the difficulty of both agnostics and idealists. In union with the body, the soul has become one with the body and its individuality is lost and it could not be discovered by any amount of physical and anatomical analysis. In union with God, it has become one with God and no trace of its individuality could be found there. So both declare there is no soul, and the latter declare that the soul we were cognizant of was God Himself. To them, of course, all talk of anubhava and svanubhava will be unmeaning also. To the Buddhist and Idealist, there is simply the tearing asunder of PaSa, and lo and behold ! there is nirvana and annihilation to the one, and God regains its own self to the other. But in either case, there is nothing to prevent that which arose from nothing or from God, from arising again and undergoing the never-ending round of samsara. To the latter, the only possible explanation for this evolution of God into man would be that furnished by Dr. Paul Deussen — necessity connected with the doctrine of Samsara. This would eventu ally strike at the root of all necessity for bettering ourselves and weaken, at any rate, the moral and religious sanction. If, after all our effort to better ourselves, we should sink back again, why all this bother — Guru-upad£§am and tapas etc. ? Our glory is in God and we delight in His glory. He is our Redeemer and the fruit of redemption. But for our enjoyment in Him, there is no need for redemption at all. Our final' consummation is in Him. As the Chhandogya Upanishat puts it, " He who sees, perceives and understands this, loves God, delights in God, revels in God, rejoices in God, He becomes svaraj ; He is Lord and master in all the worlds."</p>
+<p>I will now proceed to show how this conception of the soul as herein set forth affects our view of Dvaita, Advaita and</p>
+<p>THE NATURE OF THE J1VA. 327 ViSishtadvaita. I have dwelt at length on this question on " Advaita according to the Saiva Siddhanta" (pp. 244-272 ante). The question is, is the soul different from God or one with Him ? If different, what is the meaning of those Mahavakya texts, Ahambrahmasmi etc. ? The word Advaita, as 1 have shown, does not mean one, does not deny the existence of the other entities, but it simply denies the separability of the two, ananya or anyonasti. It postulates a peculiar relation between the two, that, though different, they can become one. How is this possi ble ?J3t. Meykandan suggests the puzzle; if they are two, they cannot become one ; if one, there can be no Svanubhogam. How is this puzzle to be solved ? The question is only possible when we bear in' mind this peculiar characteristic of the soul we have been considering. Though the soul and God are different, yet inasmuch as the soul becomes one with whatever it is attached to, losing its individuality and consciousness of self, so the soul when in union with God becomes one with It. This one is the God but not the soul. The subject is illustrated with the similes of mind and body, the vowel and the consonant.</p>
+<p>"It is a natural union when the vowel unites with the conso nant as one " is the N annul sutram (204). The word one has been used to describe this union of the vowel with the con sonant. They are distinct and yet inseparable. No consonant can b«: thought of without the vowel. This is the meaning of the famous Hridaya sloka in Tiruva9again.</p>
+<p>Q&amp;cbrgu cg/ewusufTtLj QpiLizg] QptLfcgj</p>
+<p>"When the soul loses its various sheaths— body, senses, intelli gence and consciousness of self (rsnevr Q^tl®) — then, what stands, forth as the Lord of the Heaven of Peace is the one Supreme but not the soul." I quote here our learned Sivajiianayogi from his Dravida Bhdshya where he puts the whole question so pithily. 328 THE NATURE OF THE J1VA.</p>
+<p>" If you ask, what then is the meaning of the word 'Advaitam* ? 1 will show how Saiva Siddhantins explain it. On hearing the great texts called Mahavakya Tatvamasi etc., which are used in the three persons, we see that these sentences speak of 1 that' as one substance and ' thou' as another and enquire how one can become the other. The answer is given to remove the doubt by stating how one can become the other and what relation subsists between the two and the word advaitam is used to explain the relation." St. Umapati Sivacharya queries, "are there not objects in this world which become dark in darkness ( and light in light?" (Tiruvarutpayan 11. 3.) And the answer usually returned is, these are the eye, the mirror, the crystal and the Akasam. The eye loses its power of seeing in darkness and recovers it in light. The others become dark or light as darkness or light surrounds it. They are not lost in either case, but their individuality is lost and merged in one thing or the other. To these we may add also water, clear as crystal. But the classic simile 1 have stated in the beginning is the crystal or the mirror. This is brought out in Sankhya sutra fvi. 28) and yoga sutra (i. 4).* Now let us inquire into the nature of the crys tal or the mirror or the glass. There is before you, a picture of our late Sovereign Lord and King-Emperor (Blessed be his name)<sup id="fnref:p360-1"><a class="footnote-ref" href="#fn:p360-1">10</a></sup><sup id="fnref:p360-2"><a class="footnote-ref" href="#fn:p360-2">11</a></sup><sup id="fnref:p360-3"><a class="footnote-ref" href="#fn:p360-3">12</a></sup><sup id="fnref:p360-4"><a class="footnote-ref" href="#fn:p360-4">13</a></sup><sup id="fnref:p360-5"><a class="footnote-ref" href="#fn:p360-5">14</a></sup><sup id="fnref:p360-6"><a class="footnote-ref" href="#fn:p360-6">15</a></sup></p>
+<p>THE NATURE OF THE JIVA. 329 EDWARD VII. As you see it, you fail to see the glass that covers the picture. An ignorant rustic who had never seen</p>
+<p>" From meditating (abhidyanat) on him, from joining (yojanat) Him, from becoming one with Him (tatbhavat), there is further cessation of all<sup id="fnref:p361-1"><a class="footnote-ref" href="#fn:p361-1">16</a></sup><sup id="fnref:p361-2"><a class="footnote-ref" href="#fn:p361-2">17</a></sup><sup id="fnref:p361-3"><a class="footnote-ref" href="#fn:p361-3">18</a></sup><sup id="fnref:p361-4"><a class="footnote-ref" href="#fn:p361-4">19</a></sup> 330 THE NATURE OF THE J1VA. glass before or a picture framed in glass would positively deny that any glass-plate was there. But with all his denial born of his own direct perception (Svanubhuti), we know he is wrong. Why is it so ? Because the glass once brought into conjunction with the many-coloured picture has lost its form, has lost itself so to speak; lost its individuality but not its substance. Remove the picture, you can see it by itself. But bring it into strong sun-light ; even then, you cannot see the glass but a strong blaze of light will dazzle your eyes.* So, the nature of a crystal or a mirror is, it becorqes one with the form of whatever comes in contact with it, losing its own form. When covered with colour or dirt, it is indistin guishable from either the colour or the dirt. When flooded by light, it is indistinguishable from the light. Take the crystal by itself. It is pure and in a sense luminous, but its purity and luminosity do not prevent its being covered by dirt and becom ing dark in darkness. This is its defect. And this purity and luminosity have to be distinguished from the purity and luminosity of the blazing sun and its light. Take a very large-sized pure diamond, the so-called brilliant, t Is this brilliance its own ? If so, you must find it shining in utter darkness. But you will not be able to find it in darkness ; it will be utterly lost. This brilliance is not its own, and it is derived from the sun-light or the lamp-light. This is the differ ence between man and God. We are the crystals and He is the light reflected in the crystal. How well is this brought out by St. Appar in his phrase llQ&lt;3uemu&lt;sffliEiS&lt;^r Q-LLujslgp G^n-^GWCSW", 11 0 thou light imbedded in the white crystal ! " How well does Tennyson grasp the situation when he says "we are but broken lights of thee! " Nay, not exactly so. " We are only shining<sup id="fnref:p362-1"><a class="footnote-ref" href="#fn:p362-1">20</a></sup></p>
+<p>THE NATURE OF THE JIVA. 33! from borrowed light from thee." Whatever good is in man is all derived from God's light. In our Kevala condition, we are like the diamond buried in dirt and darkness. When brought to light, it is still covered by dirt and the more and more we cleanse it by turning it on the diamond cutter's lathe, the more and more we let light into it. This is our Sakala condition, where we are able to exercise our will and intelligence with the grace of the Lord. When the whole diamond is polished and rounded, the full blaze of light will shine on it, and the diamond wjll be lost in the brilliance. This is the Suddha or Moksha condition. Bhanda results when this dirt covers it, and Moksha, when the dirt is removed. Nay, the latter condition is not the mere removal of dirt alone. There is the flooding of light — Anubhuti, Sivanubhuti or Svanubhogam. Would anybody appreciate a polished diamond if it will not reflect the light. See how well St. Arunagiri puts it</p>
+<p>QujtT</p>
+<p>"O! Thou lover of the well adorned Devasena,</p>
+<p>O Muruga! with Thy kindly grace,</p>
+<p>The chains of desire are sundered in twain,</p>
+<p>And lo ! that unspeakable joy was born."</p>
+<p>And consider the divine words of St. Tiruraular.</p>
+<p>ILj 6S) ffQ &amp; LU ILJ<sup id="fnref:p363-1"><a class="footnote-ref" href="#fn:p363-1">21</a></sup><sup id="fnref:p363-2"><a class="footnote-ref" href="#fn:p363-2">22</a></sup> 332 THE NATURE OF THE JIVA. wife, a father his children, and so on? Is it because of these things themselves that we love them and ought to love them? When we do, our bharjdam is assured ; we begin to gather precious stones, lovely objects and beautiful women all round us and strive hard to gather more and more. But when we recog nize that it is not for these that we love them but for the Lord imbedded in them fQaabrijaftcrfter ^-iLujsipp Q&amp;n&#36;uj&lt;tesr) who gives them their life and light and love, then will our thoughts be turned away from them, be fixed in the Light Adorable, and our Moksha will be realized.* It has also to ,be noted how this attachment of dirt to the crystal or the man is not one that goes to its core. If so, this dirt or defect could never be removed. It is not that man is by nature unintelli gent and impure, and he grows more intelligent and better by education and evolution. But all the purit}^ and perfection, all his powers are in him to the full : only they are veiled and covered by dirt, and once the veil is removed, he regains himself and sees his true form (Atma DarSan) just for a moment when he feels in his Vibhutitvam (expanded nature) he is all that, and then merges himself in the Feet of the Lord. This distinction is important, as this marks the fundamental difference between Indian Philosophy and Western philosophy. This is why the Western philosophy of Evolution has been found to fail. The superstructure is all right but the founda tion is all wrong. According to the theory of evolution, ( everything, every power of man is acquired by evolution, adaptation and survival of the fittest. But according to us,<sup id="fnref:p364-1"><a class="footnote-ref" href="#fn:p364-1">23</a></sup><sup id="fnref:p364-2"><a class="footnote-ref" href="#fn:p364-2">24</a></sup><sup id="fnref:p364-3"><a class="footnote-ref" href="#fn:p364-3">25</a></sup><sup id="fnref:p364-4"><a class="footnote-ref" href="#fn:p364-4">26</a></sup></p>
+<p>THE NATURE OF THE JIVA. 333 everything is there — all his powers of Ichcha, Kriya and Jnana. He is also Satchidananda, but the powers are veiled and all the Panchakritya and evolutionary powers are required to rid him of his veils. And when this veil is removed, his original form is attained.* Here again another caution is required to be borne in mind.</p>
+<p>The soul no doubt regains its full powers of Ichcha, Kriya and Jnana and becomes Satchidananda. But these have to be distinguished from those of the Supreme. And here it is *where the Upanishat and other writings speak of the Freed soul and its greatness, the passages there are misunderstood, and identity of soul with God is sought to be made out. No doubt the identity of God and soul has been reached, and no doubt what is perceived in the freed soul is not the soul itself but the full Light of the Lord and the soul itself becomes merged in the overpowering Sivanubhoga, on account of the characteristic of the soul we have all along been considering. There is joy inseparable to the soul no doubt, but it is not con scious of such joy. It sees then without seeing ; it hears then without hearing ; it smells there without smelling ; it tastes there without tasting: it thinks there without thinking. Once its consciousness enters into its feeling, there will be<sup id="fnref:p365-1"><a class="footnote-ref" href="#fn:p365-1">27</a></sup><sup id="fnref:p365-2"><a class="footnote-ref" href="#fn:p365-2">28</a></sup><sup id="fnref:p365-3"><a class="footnote-ref" href="#fn:p365-3">29</a></sup><sup id="fnref:p365-4"><a class="footnote-ref" href="#fn:p365-4">30</a></sup> 334 THE NATURE OF THE JIVA.</p>
+<p>These phrases therefore Q&amp;&amp;rng] (?«LlL_6v, Gi5ir&amp;&amp;irg/</p>
+<p>Lun^/ i8&#36;erj00t (hearing without hearing etc,,) have reference to what is called ^LLt^p^e^^^^ (non-objective knowledge). Our ordinary knowledge involves the dual conception of object and subject. In this ^il^/Do/oar/f^o) there is no duality, the distinction between object and subject, Jnathru but Jfteya is lost, and there is knowledge or pleasure alone but no consci ousness. And it is not possible either to know God as we know an object (^LL^Sta/), for as the Upanishat puts it and all our Advaita Siddhantins declare: "How should he know him by whom he knows all this ? How should he know the knower ? " (Brhad Upanishat II, iv. 13).</p>
+<p>" Thou couldst not see the (true) seer of sight, thou couldst not hear the (true) hearer of hearing, nor perceive the perceiver of perception, nor know the knower of knowledge. This is thy God (Atma) who is within all." (Brihad Up. IIIi, v. 2).* there that of a man embracing his wife, is a favourite one with all mystics. Says Uyyavanda Deva in Tintvund-iyar, 33.</p>
+<p>(oUffl60rULDfTlLllw(a&lt;£</p>
+<p>Turn lower pleasure into one supreme,</p>
+<p>Then was the consummation reached,</p>
+<p>Then will maya sprout no more.<sup id="fnref:p366-1"><a class="footnote-ref" href="#fn:p366-1">31</a></sup></p>
+<p>THE NATURE OF THE JIVA. 335</p>
+<p>" As God is ananya with the soul, as He resides within the soul and as He, from within, enables you to know all that you know ; and in Him there is no distinction of I and mine, He cannot be perceived by the soul's own intelligence."</p>
+<p>It only remains for me to point out how this doctrine of the nature of Jlva or PaSu should commend itself to all intelligent minds. At any rate we are able to quote below the authority of the late Professor Henry Drummond who is said to have revolutionised Christian thought during the last forty years. His remarkable address entitled " The changed Life " is based on the famous text from St. Paul.</p>
+<p>11 W,e all, with face unveiled, reflecting as a mirror the glory of the Lord, are transformed into the same image from Glory to glory even as from the Lord the spirit " is a veritable varthikam on the ^g) &lt;gjgi ^P™ of St. Meykandan.</p>
+<p>He paraphrases the sentence as follows : " We all reflecting as a mirror the character of Christ are transformed into the same image from character to character — from a poor character to a better one, from a better one to one a little better still, from that to one still more complete, until by slow degrees the perfect image is obtained. Here the solution of the is prescribed for the higher enjoyment also, as in the mantra before us. There too you have to hush up all your senses and thinking and conscious ness, and then you become overpowered with the Bliss of the Lord alone.<sup id="fnref:p367-1"><a class="footnote-ref" href="#fn:p367-1">32</a></sup><sup id="fnref:p367-2"><a class="footnote-ref" href="#fn:p367-2">33</a></sup><sup id="fnref:p367-3"><a class="footnote-ref" href="#fn:p367-3">34</a></sup><sup id="fnref:p367-4"><a class="footnote-ref" href="#fn:p367-4">35</a></sup> 336 THE NATURE OF THE JIVA. problem of sanctification is comprised into a sentence, reflect the character of Christ, and you will become like Christ," or as you will say, reflect the image of God in yourself, and you will become Godlike or God.</p>
+<p>But how is the poor character to be made better and better or the reflecting image clearer and clearer ? It is, by cleansing the mirror (soul) freer and freer from dirt and bringing it more and more in line with the effulgent light, that this can be effected ; and when the mirror is absolutely perfect and nearest the light shines the brightest, and&lt;-so overpowers the mirror that the mirror is lost to view, and the glory and the light of the Lord are felt. For, observes the learned Professor truly, " What you are conscious of, if the result be a true one, is also the glory of the Lord. In looking at a mirror one does not see the mirror or think of it, but only of what it reflects. For a mirror never calls atten tion to itself — except when there are flaws in it". These flaws are the colours of the Siddhantin who compares them to the maya or the body. In union with the body, it is the body alone that is cognised, and not the mirror-like soul. In union with God, the glory and light alone are perceived and not the mirror-like soul either ! And the Professor declares, " All men are mirrors — that is the first law on which this formula of sanctification or corruption is based. One of the aptest descriptions of a human being is that he is a mirror," and we must begoujreaders to go through the whole pamphlet to note how beauti fully he draws out this parallel.</p>
+<p>He notes the second principle which governs this process, namely, the law of assimilation or identification. " The law of assimilation is the second and by far the most impressive truth which underlies the formula of sanctification — the truth that men are not only mirrors, but that these mirrors, *oO far from being mere reflectors of the reflecting thing they see/ transfer into their own inmost substance and hold in perma nent preservation the thing that they reflect. No one can</p>
+<p>THE NATURE OF THE J1VA. 337 know how the soul can hold these things. No one knows how the miracle is done. No phenomenon in nature, no process in chemistry, no chapter in Necromancy can even help us to begin to understand this amazing operation. For think of it, the past is not only focussed there in a man's soul, it is there. How could it be reflected from there if it were not there ? All things he has ever seen, known, felt, believed of the sorrounding world, are now within him, have become part of him, in part are him— he has been changed into thgir image."</p>
+<p>- Following the language of Professor Henry Drummond, the formula of sanctification would read as follows.</p>
+<p>" I see God, I reflect God, I become God-like, Godly, I am God." I close with only one quotation from St. Arunandi Sivachariyar which sums up the whole teaching.</p>
+<p>" Say, ' I am not the world and am separate from it.' Say 'also, f 1 am not the unknowable Supreme One.' Then as He is ananya with you, melt in love in all humility, and practise soham (I am He) ; and He will appear as yourself, and your mala will all cease, and you will become pure, just as the poison is removed by Garudadhyana. So it is the old Vedas teach us to practise this mantra ' Aham Brahmasmi '."</p>
+<p>PRAISE BE TO MEYKANDA DEVA.</p>
+<p><em>Scan pages 348–369 of the <a href="https://archive.org/details/studiesinsaiva00pilluoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p348-1">
+<p>A paper read before the Saiva Samayaohivriddhi Sabha, Palameetta, 1910.&#160;<a class="footnote-backref" href="#fnref:p348-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p349-1">
+<p>As analogous to this, I might instance the case of mimicry in plants and animals. Mostly for purposes of protection, insects and birds and animals assume the colour of their environment. Worms and insects feed ing on green plants would assume the colour of the leaves or the wood of the plants and even assume the shape of leaf-stalks and twigs. The stick ca.er- pillars, the larvae of several species of moths, stand perpendicularly on twigs, and are indistinguishable from the short twigs in the same branch. In the case of the stick-insects which popularly are called 'praying insects or spectres' (Mantidce) which being unable to move about, assume the size and shape of leaves, birds, and flowers, dried twigs, stalks of grass, accord ing to the respective habitat, so as to deceive and catch their prey which consist of butterflies and other insects &amp;c., which hop about these plants. I have seen specimens of walking-leaf insects, one resembling the leaves, stalks of the Vagai tree, one resembling exactly a stalk of ariali grass, the Resemblance extending even to the dried ends of the blades of grass. These are called ^IseoL-uy,^ or LDGnipui^&amp;'&amp;i by the Tamils.</p>
+<p>As a plant changes colour from green to yellow, even so these in sects change their colour. The most remarkable case is that of the&#160;<a class="footnote-backref" href="#fnref:p349-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-1">
+<p>Cf. Glta III 36, 37, 38, where the classical simile of crystal and colour is also brought out to explain the subject. " But dragged on by what, does a man commit sin reluctantly indeed, O Varshneya, by force constrained ? "&#160;<a class="footnote-backref" href="#fnref:p351-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-2">
+<p>The beloved Lord said : It is desire, begotten by the rajas energy all consuming, all polluting. Know thou this our foe here on earth,"</p>
+<p>"As a flame is enveloped by smoke, or a mirror by dust,, as an embryo is wrapped by the womb, so this (man) is enveloped by it."&#160;<a class="footnote-backref" href="#fnref:p351-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-1">
+<p>The commentator observes that Sanskritists note faults as five, Avidya, Ahankara, Desire, Aversion, and Attachment. This is stated in Yoga sutras n, 3.&#160;<a class="footnote-backref" href="#fnref:p352-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-1">
+<p>See Yoga sutras i — 4 1 and commentary thereon, Sankhya sutras VI 27, 28.</p>
+<p>I Rudra is called Amrita in Rig Veda (I. 43. 9)&#160;<a class="footnote-backref" href="#fnref:p354-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-2">
+<p>Whatever beings are thine, Amrita (Rudra) in the highest place of the law on its summit, O Soma, cherish them, remember them who honour thee."</p>
+<p>[Skt.] Cf . Glta "They who with mind fixed on me, ever harmonised worship me with faith supreme endowed, these, in my opinion, are best in yoga." (xii. 2.) " Renouncing and subduing the sense, regarding everything equally, (g^f^SRsrQ«.'«rui^ in the welfare of all rejoicing, these also come unto me." (xii. 4.) " Those verily who renouncing all actions in me and intent on jpe, worship meditating on Me, with whole hearted yoga," (xii. 6.) " These I speedily lift up from the ocean of death and existence, O Partha, their minds being fixed on me." (xii. 7.) " Place thy mind in me, in me let thy reason enter ; then without doubt Ihou shalt abide in me hereafter," (xii. 8.)&#160;<a class="footnote-backref" href="#fnref:p354-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-1">
+<p>We know how difficult it is to give up some of our habits and often one is advised to take to some other habit less serious to cure one self of the old habit. People take to chewing tobacco or^smoking to get rid of the habit of snuffing. I know a doctor who advised one to take to opium to cure hiaiielf of the vice of drunkenness,&#160;<a class="footnote-backref" href="#fnref:p355-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p357-1">
+<p>, * I might instance the Upanishat caterpillar which, by its power of mimicry (&lt;yg} ^ g/ ^^^) concealing itself effectively in one leaf, catches hold of another before it gives up the other leaf to which it has been clinging already.&#160;<a class="footnote-backref" href="#fnref:p357-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-1">
+<p>I bring together here all the texts bearing on the subject.&#160;<a class="footnote-backref" href="#fnref:p360-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-2">
+<p>Now a man is like this or that according as he behaves and so will he be. A man of good acts will become good, a man of bad habits bad. He becomes pure by pure deeds, and bad by bad deeds.&#160;<a class="footnote-backref" href="#fnref:p360-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-3">
+<p>As is his desire, so is his will ; and as is his will, so is his deed. Whatever deeds he does, that will he reap.&#160;<a class="footnote-backref" href="#fnref:p360-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-4">
+<p>To whatever object man's own mind is attached, to that he goes strenuously with his deed. e&#160;<a class="footnote-backref" href="#fnref:p360-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-5">
+<p>He who desires the Atman, being Brahman, he goes to Brahman.' That atman is indeed Brahman (Bvihad. Up. iv. 5, 6).&#160;<a class="footnote-backref" href="#fnref:p360-5" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-6">
+<p>As a metal disk (mirror) tarnished by dust shines bright again after it has been cleansed, so is the one incarnate person satisfied atid freed from grief, after he has seen the real nature of himself.</p>
+<p>"And when by the real nature of himself, he sees, as by a lamp, the real nature of the Brahman, then having known the unborn eternal God, who transcends all tattvas, he is freed from all pasa" (Sveta. Up. 11. 14, 15). maya in the end." (Sveta. Up. I. TO).&#160;<a class="footnote-backref" href="#fnref:p360-6" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-1">
+<p>A person becomes like those with whom he dwells and like those whom he reverences, and like to what he wishes to be." (Mahabharata. Santi Parva ccc. 32)&#160;<a class="footnote-backref" href="#fnref:p361-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-2">
+<p>As a flame is enveloped by smoke, as a mirror by dust, as an embryo is wrapped by the womb, so this (soul) is enveloped by it (desire)." (Gita HI., 38.) "Though it (soul) be unassociated, still there is a tinging (reflectionally) through non-discrimination, for there is not a real tinge in that which is. unassociated (with tincture or anything else), still there is, as it were a tinge; hence the tinge is treated as simply a reflection, by those who discriminate the tinge from the soul which it delusively seems to belong to.</p>
+<p>"As in the case with the Hibiscus and the crystal, there is not a tinge but a fancy there is such." (Sar.khya aphorisms vi. 27, 28, Garbe's transla tion.)&#160;<a class="footnote-backref" href="#fnref:p361-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-3">
+<p>In the case of one the transformations of whose mind have been annihilated, there is entire identity with and complete absorption in, the cogniser, the cognition and the cognised, as in the case of a clear gem (crystal)." (Yoga slltras i. 41),</p>
+<p>G?&lt;aN£/&lt;5OT7/r/5jjj QutrujQun [Skt.]</p>
+<p>QiDUJLjQun [Skt.] CtofSGULLlTLD QsUgl'.&#160;<a class="footnote-backref" href="#fnref:p361-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-4">
+<p>" The soul which after reflecting that the knowledge derived from the senses is only material, like the colours reflected on a mirror, and that these colour-like sensations are different from itself, and after perceiving false knowledge as false understands the Truth, will become the servant of God Who is different from Asat." (4 Meykar,dan. VIll. 3. a.)&#160;<a class="footnote-backref" href="#fnref:p361-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p362-1">
+<p>As you drive about in the road between n and 12 forenoon, if you look at one of the Municipal lanterns, you will realize this.</p>
+<p>f The facets of the cut-diamond act as a prism and so refract the different colours of the sun's rays. Crystal water has the same power and 1. have seen the water refracting the difierent colours in the famous spring at the Mahanatmi (Nandiyal, in Kurnool District,),&#160;<a class="footnote-backref" href="#fnref:p362-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p363-1">
+<p>O Ye fools ! who speak of the unspeakable,</p>
+<p>Can ye find the limits of the limitless one?</p>
+<p>When as waveless sea, ye attain clearness of mind,&#160;<a class="footnote-backref" href="#fnref:p363-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p363-2">
+<p>Then will the Lord with braided hair appear bright."</p>
+<p>Why do we desire the purity of the crystal and the clearness of water ? Why do we love all that is loveable in nature ? Why do we love one another ? Why .does a husband love his&#160;<a class="footnote-backref" href="#fnref:p363-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-1">
+<p>Few understand that this is the real meaning of the famous passage in the Bvihadaranyaka Upanishat II (iv. 5),&#160;<a class="footnote-backref" href="#fnref:p364-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-2">
+<p>Verily, a husband is not dear that you may love the husband ; but that you may love God. the husband is dear.</p>
+<p>"Verily, a wife is not dear that you may love the wife ; but that jou may love God, therefore a wife is dear. &lt;:&#160;<a class="footnote-backref" href="#fnref:p364-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-3">
+<p>Verily, sons are not dear, that you may love the sons ; but that you may love God, therefore sons are dear.&#160;<a class="footnote-backref" href="#fnref:p364-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-4">
+<p>Verily, wealth is not dear that you may love wealth ; but that you may love God, therefore wealth is dear." duality, and the Bliss will be lost : f&#160;<a class="footnote-backref" href="#fnref:p364-4" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-1">
+<p>This will explain the phenomena of Kajidasa, Kamban and Shakes-&#160;<a class="footnote-backref" href="#fnref:p365-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-2">
+<p>peSre breaking out into song and poetry, and not the theory of evolution.</p>
+<p>f This then is the meaning of the famous passage in Bnhad. Up. iv.&#160;<a class="footnote-backref" href="#fnref:p365-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-3">
+<p>23. "And when there he does not see, yet he is seeing, though he does not see. For sight is inseparable from the seer, because it cannot perish. But there is then no second, nothing else different from him that he could see." Professor Max Muller takes this avasta as sushupti, and he does not think that there is a condition transcending all the Avasthas — Turiyam and jTuriyatitam. The statement in this Mantra that he sees, is made so&#160;<a class="footnote-backref" href="#fnref:p365-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-4">
+<p>as to remove any misconception that may arise in the statement in mantra 21, when he is said to know nothing that is without, nothing that is within. This would end in sunyam, but not so. There is enjoyment, feeling, and seeing but without seeing i.e., without consciousness. The figure given&#160;<a class="footnote-backref" href="#fnref:p365-4" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p366-1">
+<p>See how well the philosophy of this is brought out in Sutra v;, 8, by St Arunaridi : —</p>
+<p>&lt;siJ(GS)&lt;5&lt;svn eviu)</p>
+<p>The principle involved is this. In the lower pleasure also, the high est pleasure is reached when in the enjoyment thereof, all his senses and consciousness are hushed and there is bare enjoyment alone. Our flindu writers thus explain the case of idiocy, imbecility and viciousness of children of healthy and highly intelligent and pious parents. Their minds were not at one, so their characteristics were not transmitted to the off spring. This happens also injhe case of drunken parents. The same mode&#160;<a class="footnote-backref" href="#fnref:p366-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p367-1">
+<p>quote below Mantra 21 also.&#160;<a class="footnote-backref" href="#fnref:p367-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p367-2">
+<p>This indeed is his (true) form, free from desires, free from evil, free from fear. Now as a man when embraced by a beloved wife knows nothing that is without, nothing that is within; thus this person when embraced by the intelligent God knows nothing that is without, knows&#160;<a class="footnote-backref" href="#fnref:p367-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p367-3">
+<p>nothing within. This indeed is his form in which his wishes are fulfilled in which God is his wish and in which no wish is left, free from sorrow "</p>
+<p>The subject is treated in Tamil Literature under Agapporul, and Timkfovaiyav of St. Manikkava^agar is the highest expression of the&#160;<a class="footnote-backref" href="#fnref:p367-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p367-4">
+<p>Higher feelings. Read in this connection also St. Tayumanavar's Revel in Bliss (translated into beautiful English by the Hon'ble Mr. P. Arunachalam of Colombo in Vol. i. page 145. The Siddhanta Dipika, which brings out every one of the points discussed in this paper,&#160;<a class="footnote-backref" href="#fnref:p367-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-saiva-religion.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 21. THE SAIVA RELIGION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+21. THE SAIVA RELIGION
+</div>
+</div>
+</a>
+<a href="sri-parvatam.html" class="md-footer__link md-footer__link--next" aria-label="Next: 23. SRI PARVATAM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+23. SRI PARVATAM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
