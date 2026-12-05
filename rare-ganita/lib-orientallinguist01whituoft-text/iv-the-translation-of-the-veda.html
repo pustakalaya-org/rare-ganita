@@ -1,0 +1,964 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-orientallinguist01whituoft-text/iv-the-translation-of-the-veda.html">
+<link rel="prev" href="iii-muller-s-history-of-vedic-literature.html">
+<link rel="next" href="v-muller-s-rig-veda-translation.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. IV. THE TRANSLATION OF THE VEDA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-iv-the-translation-of-the-veda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. IV. THE TRANSLATION OF THE VEDA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Oriental and linguistic studies (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oriental-and-linguistic-studies.html" class="md-nav__link">
+<span class="md-ellipsis">
+ORIENTAL AND LINGUISTIC STUDIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. I. THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-the-vedic-doctrine-of-a-future-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. II. THE VEDIC DOCTRINE OF A FUTURE LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-muller-s-history-of-vedic-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. III. MULLER'S HISTORY OF VEDIC LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. IV. THE TRANSLATION OF THE VEDA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="iv-the-translation-of-the-veda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. IV. THE TRANSLATION OF THE VEDA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-iv-the-translation-of-the-veda" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 IV. THE TRANSLATION OF THE VEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="v-muller-s-rig-veda-translation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. V. MULLER'S RIG-VEDA TRANSLATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-the-avesta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI. THE AVESTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-indo-european-philology-and-ethnology.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VII. INDO-EUROPEAN PHILOLOGY AND ETHNOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-muller-s-lectures-on-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. VIII. MULLER'S LECTURES ON LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-on-the-present-state-of-the-question-as-to-the-origin-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. IX. ON THE PRESENT STATE OF THE QUESTION AS TO THE ORIGIN OF LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-dr-bleek-and-the-simious-theory-of-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. X. DR. BLEEK AND THE SIMIOUS THEORY OF LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi-schleicher-and-the-physical-theory-of-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. XI. SCHLEICHER AND THE PHYSICAL THEORY OF LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xii-steinthal-and-the-psychological-theory-of-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. XII. STEINTHAL AND THE PSYCHOLOGICAL THEORY OF LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiii-language-and-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. XIII. LANGUAGE AND EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-iv-the-translation-of-the-veda" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 IV. THE TRANSLATION OF THE VEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-iv-the-translation-of-the-veda">Chapter 4: IV. THE TRANSLATION OF THE VEDA<a class="headerlink" href="#chapter-4-iv-the-translation-of-the-veda" title="Permanent link">&para;</a></h1>
+<h2 id="41-iv-the-translation-of-the-veda">4.1 IV. THE TRANSLATION OF THE VEDA<a class="headerlink" href="#41-iv-the-translation-of-the-veda" title="Permanent link">&para;</a></h2>
+<p>it may seem in many respects to us its place origin separated from us by half circumference the globe, its time by more than half the distance back to the currently accepted birth-year of man, its doctrines by an equal part of the course of human progress from morality and atheism to a true this savage religion attributes which bring book, nevertheless, has it within</p>
+<p>For is a historical circle of our nearer interests. record belonging to our own division of the human race and being such, its very remoteness it an added gives</p>
+<p>It is far from us in the direction claim to our attention.</p>
+<p>Ueber gelehrte Tradition im Alterthume, besonders in Indien, etc. Learned</p>
+<p>Read on</p>
+<p>Tradition</p>
+<p>India.</p>
+<p>the 28th</p>
+<p>Antiquity, especially the Meeting of Orientalists before by Pro- September, 1865,</p>
+<p>Heidelberg, fessor R. Roth; and published in the Journal of the German Oriental Society. Leipzig, 1867.</p>
+<p>Vol. xxi. pp. 1-9.] 2. On the Interpretation of the Veda.</p>
+<p>By J. Muir, Esq.</p>
+<p>[From the Journal</p>
+<p>Society of Great Britain and Ireland. of the Royal Asiatic</p>
+<p>1866.</p>
+<p>London, Vol.</p>
+<p>ii. pp. 303-402.] 3. The Hymns of the</p>
+<p>Gaupdyanas and the Legend of King Asamdti. Professor Max Miiller.</p>
+<p>[From the same, pp. 426-479.]<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">1</a></sup> from which we ourselves have come</p>
+<p>; it tells of conditions through which our ancestors passed, and of which other oldest existing docuis denied us.</p>
+<p>It is the knowledge ment composed by any Indo-European people, older than scriptures, many centuries older than the the Zoroastrian of Homer, and unapproached even by the chants tradi-</p>
+<p>This chronotions of the other branches of the family. logical antiquity would, no doubt, be of little account, if of language not supported by a corresponding antiquity</p>
+<p>The idiom of and content.</p>
+<p>But is thus supported. the Veda that altered least representative primeval tongue from which are descended the dialects the way</p>
+<p>Europe and Asia, of the leading races all from the shores of the Atlantic to those of the Bay</p>
+<p>And while the scene action of the Veda is Bengal. laid in India, the conditions and manners depicted in it are, nevertheless, of a character which seems almost more than our</p>
+<p>Indian.</p>
+<p>that all Indo-European</p>
+<p>Nearly apprehension constitutes the peculiarity of Hindu institugods, Brahma, Vishnu, and tions triad great iva, the doctrine of transmigration, the system of castes, subtle pantheistic philosophy and gross the mixture</p>
+<p>The there.</p>
+<p>wanting nature-worship, superstition the transparent mythology, the simple social relations of the Vedic period in India, cast hardly less light upon the religion and society among the primitive beginnings of nations of Europe than upon the Brahmanic constitution</p>
+<p>At the same time, the of the later days of Hindustan. Veda contains the actual germs, as yet undeveloped, of the whole Brahmanic system, which can be understood only as they and its relations to them are comprehended. Whether, then, we apply ourselves to the study of Indian or of Indo-European antiquity, this book is our equally indispensable guide and aid.</p>
+<p>' knowledge,' originally des-</p>
+<p>The term Veda, literally ignates the whole immense mass of the earlier religious and metrical</p>
+<p>India, representing literature, prosaic, several distinct and diverse periods of belief and culture.</p>
+<p>divisions have been forth, and character Its set their and relations explained, in a previous paper it is only necessary, therefore, to repeat in brief summary the statements there made.</p>
+<p>four bodies composed</p>
+<p>' Veda entitled</p>
+<p>Rig-Veda, works, respectively</p>
+<p>' Veda Hymns,' the Sdma- Veda, of Chants,' the Yajur-</p>
+<p>4 Veda of</p>
+<p>Sacrificial Formulas,' and the Brahma- Veda, Veda, 'Veda of Incantations'</p>
+<p>last being more usually styled Atharva- Veda, from the half-mythic race of the Atharvans, with whom it is brought into some kind</p>
+<p>Of each of these bodies a single artificial connection. work, containing matter chiefly poetic, forms the original rest has become attached by nucleus, to which all the</p>
+<p>And the collection of hymns gradual accretion.</p>
+<p>constituting the Rig-Veda proper, in this narrower sense, so far outranks the others in importance as to be, in our view, almost by itself the VEDA.</p>
+<p>It contains the earliest sacred poetry of the Hindus, produced at a time when they had to be Hindus having but as yet hardly begun</p>
+<p>; when, lately entered the peninsula at its northwestern frontier, they were pressing forward through the Penjab to take the wider and richer valleys of central Hinpossession of the principal scene of their later</p>
+<p>Its dustan, history. hymns are the prayers and praises with which that people in whom addressed the gods believed</p>
+<p>; they reflect, then, in the first instance, and with most fullness, its religthese, more ious creed and</p>
+<p>; but along with institutions fragmentarily, its whole mode unconsciously and less</p>
+<p>They were long handed down with of thought and life. scrupulous care in the families of the priesthood, regarded with reverence and profoundly studied by generations to whom their language and doctrines were becoming ever tell when or more strange until at length, no one can<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">2</a></sup> where, they were committed to writing, and iiave reached our hands in a state of complete and accurate preservawhich one marvels of of the tion constitutes literary history, and accompanied with a mass of auxiliary literature, critical and exegetical, which is hardly less marvelous.</p>
+<p>The other three collections have, in a less degree, been regarded with the same reverence, and subjected to a like</p>
+<p>But while the Rig-Veda was evidently put treatment. together for the purpose of gathering and preserving the inherited treasure of ancient song, the next two, at least,</p>
+<p>The Sama and Yajur have in view more special ends. Vedas are the liturgies or prayer-books of two classes of of those passages, selected out of the priests, composed mass of traditional matter, which were adapted to the needs of practical worship, as organized at a period far of the hymns to that hence subsequent origin their contents are, in much the greater part, repetitions of</p>
+<p>The Atharvan, finally, though the Rig-Veda. those not liturgical, but a free historical collection like the first, is of a much later date and spirit, illustrating the transition from the simple faith of the early time to the superstition on the one hand, and the sublimated and attenon the other, which uated characterize philosophizing the more modern religious development of India. By the Veda, therefore, as the object of interpretative labor to the present generation of scholars, we mean the Rig-Veda hymns, along with such parts of the other col-</p>
+<p>The lections as are akin to these in character.</p>
+<p>difficulty of their interpretation lies in the obscurity both of their</p>
+<p>The Vedic dialect is notably diction and their content. unlike the classical Sanskrit, differing from it in the retention of a variety of grammatical forms which it has lost from use, and also, more especially, in the possession of a vocabulary to no peculiar, containing not small extent only scattered words, but whole bodies of roots and de-</p>
+<p>The rivatives, which find no place in the latter idiom.</p>
+<p>and the ways condition difference sentiment, thinking and acting, is even wider than that of speech,</p>
+<p>We have here, between the one period and the other. in short, one of that class of cases with which the student of ancient history is so often called upon to deal a half-known antiquity, recorded in an imperfectly understood full comprehension of both he has into dialect work his way as best he can, making the word explain thing, and thing the word, gaining by degrees deeper knowledge and clearer views, until the whole lies in its grand features and details distinct before essential his mind.</p>
+<p>a thorough until course, understanding of the Vedic antiquity shall be reached, no satisfactory translation of the Veda will be possible</p>
+<p>; the latter must be the sign and fruit of the former. For penetrating to the sense these ancient records we have abundant means, both direct and indirect, in the</p>
+<p>The whole aclater language and antiquities of India.</p>
+<p>sacred is, to certain their literature extent, cessory</p>
+<p>The numerous and voluminous Brdhmanas comment.</p>
+<p>the hymnregarded by the Hindus as continuations and literature like this are being inspired itself, divinities and ceremonies to filled with discussions of the which the hymns relate, with legends bearing upon their subject and occasion, with explanations of the allusions they contain, even with interpretations of their words and</p>
+<p>The</p>
+<p>Sutras, or bodies also sacrificial rules, phrases. cast light upon their meaning from the method of their</p>
+<p>The Prdtigdkliyas, and ceremonial other application. treatises of a grammatical character, are not destitute of exegetical as well as critical value.</p>
+<p>single work, of</p>
+<p>4 Exgreat, though unknown antiquity, the Nirukta, or takes for</p>
+<p>Yaska, its express object position,'</p>
+<p>difficult parts of the Vedic phraseology. interpretation of All these are in their nature.</p>
+<p>fragmentary partial But about five hundred years ago, in a region of southern India where occurred the most important renaissance Hindu learning and after their overwhelming religion overthrow by the Moslems, there was produced a series of giant commentaries, which follow the sacred texts line by line and word by word, setting clearly forth every item</p>
+<p>; and it is as accompanied by these comtheir contents mentaries, which, in the eyes of the modern Hindu, are their sufficient and authoritative exposition, that the texts have been placed in our hands. It was a matter of course, then, that European scholars, when they began their studies upon the hymns, should</p>
+<p>; and by this aid, take the commentaries their guides as no one pretends to deny, they won a much more rapid insight into the general contents of the texts before them</p>
+<p>More than could have been attained in any other way. recently, however, has arisen a lively discussion as to the absolute value of the commentaries, the age and source of give, and the degree the information they authority which ought to be ascribed to them.</p>
+<p>There are those who maintain, in theory, that the traditional explanation given by the Indian exegetes goes back to the period of production of the hymns themselves, or at least to a time when the latter were fully and familiarly comprehended and that paramount value, therefore, possesses, should be, in the main, strictly followed by us</p>
+<p>; and that, if we would fain understand the Veda, we have only to sit at the feet of Sayana, Mahidhara, and their compeers of the fourteenth century, and what we desire is attained. We possess a translation of the Rig-Veda made upon this it is by Horace Hayman Wilson first half theory of it was published before his death, and Professor Cowell is now editing the rest from his manuscript.</p>
+<p>Much the larger number of European scholars, however, have been of</p>
+<p>Their views are a different opinion. fully set forth in the first three of the papers which form the subject of this article, and we will proceed to consider them as there presented.</p>
+<p>After remarkable essay on</p>
+<p>Vedas</p>
+<p>Colebrooke's (published in 1805) had failed to sow fertile seed in the minds of his contemporaries and followers, and Rosen's isolated enterprise of the publication of the Rig-Veda had been broken off almost in its inception by his untimely it was Professor Roth of Tubingen who, death (in 1837), more than any other person, initiated the present era of little work entitled " Contributions Vedic study, by his to the Literature and History of the Veda " {Zur Litteratur und Greschichte des Weda), of which the first portion was presented to the German Oriental Society in 1845, and which was published in the next year.</p>
+<p>His opinions upon the point now under discussion have always been held and stated, and is generally decidedly clearly looked upon as the leading advocate of an independent</p>
+<p>He has most fully expressed himself in interpretation. its behalf in the Preface to the great Sanskrit Lexicon, of which he and Bohtlingk are the joint editors</p>
+<p>; and his principles have been best illustrated his exegetical contributions to that Lexicon, in its explanation of Vedic words and</p>
+<p>Vedic</p>
+<p>His present discussion passages.</p>
+<p>offers a summary view of the considerations brief paper which have his mind, in the themselves suggested course of his long-continued occupation with the subject.</p>
+<p>He first points out the difficulties which beset the unall works coming down to us from former derstanding of remote, and times, whether near or necessity laid upon us of seeking intermediate aids, which shall lead us back step by step to a knowledge of the conditions under which those works were produced.</p>
+<p>Every ancient literature of any extent and importance, especially every sacred literature, offers such aid, in the form of glossaries, com-</p>
+<p>But in every known mentaries, and other kindred works. case, these aids, resting upon the basis of a learned tradihave been found certain and, insufficient, tion, and which for reasons are this extent, misleading and nature therefore grounded case, formation unavoidable.</p>
+<p>Investigation, inquiry, an exegetical tradition, do not begin until the texts with which they deal have taken on a character of obscurity,</p>
+<p>Not are no longer directly only, now, does intelligible. the Hindu traditional literature constitute no exception to the general rule, but it is even a striking illustration of</p>
+<p>The circumstances under which it was rule.</p>
+<p>pro-</p>
+<p>The great duced would lead us to expect to find it thus. Vedic commentaries came into being after a time of genof Hindu eral decay learning, under the patronage extraction, and among a people a king of barbarian</p>
+<p>For their construction had been non-Sanskritic speech. gathered, we may admit, all of Brahmanic learning that</p>
+<p>; but the learned Pandits who resorted to was attainable the court of Vijayanagara could bring nothing with them</p>
+<p>; and in order to show which they did not already possess that they were the representatives authoritative all the way to the Vedic times, it tradition going back would be necessary to prove that such a tradition could and exist at that time in India did the proof being derived either from the known histoiy of Hindu literature and else from internal evidences conreligion,</p>
+<p>The commentaries former tained themselves. mode of proof has never been seriously attempted it has rather been assumed that, since the Hindus believe in the commentaries, we must do the same. authority This assumption involves a complete misapprehension as to where the burden of proof probabilities are lies on the side of the skeptics, and can only be overborne by</p>
+<p>; and when we come to look for such evidirect evidence question, we find them, on the in the works dence contrary, filled with the plainest indications of their true</p>
+<p>A genuine tradition sets itself to give informaorigin.</p>
+<p>reached by other means which tion could not . explains things, relations, connected passages, rather than</p>
+<p>The more primitive it is, single words and petty details.</p>
+<p>The it wear a will less scientific scientific aspect.</p>
+<p>other hand, begins with words, and exposition, on from them tries to arrive at the comprehension of things</p>
+<p>Hindu more is the character this latter general.</p>
+<p>is grammatical and comment, through and through.</p>
+<p>the school and the pedant in smacking of etymological, conceits, unevery part.</p>
+<p>inconsistencies,</p>
+<p>Artificialities, certainties, abound in it.</p>
+<p>It walks with no assured step difficult passages it gives without scruple a variety of different admissible explanations, leaving the reader take his own choice among them.</p>
+<p>It exhibits, in short, no trace of genuine traditional insight. Nor can the comment even claim to found itself upon of accumulated learning notably richer than a treasure</p>
+<p>It rarely cites a work which we is within our reach. have not in our own hands, or may not hope to have its references to those which we do possess and espewhich we have</p>
+<p>Yaska's</p>
+<p>Nirukta, already cially are so very frequent and full as to show that, spoken so far as ancient authorities are concerned, these were its main dependence. When, now, we come to examine the oldest authorities themselves, we find them of the same to be character.</p>
+<p>less than Sayana, endeavors to penetrate by Yaska, not etymological inquiry into the meaning of the passages he</p>
+<p>; he cites the varying views of his predecessors, is treating among whom there was a euhemeristic school, and also a nihilistic, denying that the Veda had any intelligible and</p>
+<p>From this and other attainable like evisignificance.</p>
+<p>tradition which dence that appears clearly alleged to lie back of the commentators is only a tradition of the earlier attempt of investigators of their own class. There has been, it is true, a long succession of practised</p>
+<p>; yet the succession began not in immediate and exegetes authoritative knowledge, but in erudite inquiry, resting upon the same basis which underlies our own namely, of the Sanskrit language, and of the instituknowledge tions and beliefs of the later periods in Indian history. These are the</p>
+<p>Professor Roth's thoughts leading concise but comprehensive</p>
+<p>Though bearing priessay. marily upon the Vedic controversy, they were intended also to have an application to the similar question now under debate as to the interpretation of the Avesta. The next paper is by the eminent English scholar, Dr.</p>
+<p>of Edinburgh, best known to Muir the general reading public by his valuable series of volumes entitled " Original Sanskrit Texts on the</p>
+<p>Origin and History and their People</p>
+<p>India,</p>
+<p>Institutions,"</p>
+<p>Religion which are gathered copious and authentic materials for in Hindu antiquity, with various points study</p>
+<p>The paper, full translations and explanatory remarks.</p>
+<p>Professor Roth, comes though published before that order of composition and presentation to it in the after the learned body before which it was read.</p>
+<p>It takes up at much the same theme not limiting greater length, and but statement itself results, principles establishing the one and deriving the other by means of a full array of evidence extracted from the works whose</p>
+<p>Dr. Muir's whole value is the subject of controversy.</p>
+<p>is characterized by the most unexceptionable exposition fairness and courtesy, by wide reading and industry and by and statement clearness research, logical method.</p>
+<p>contribution to the discussion of very and those who, high value, especially interesting</p>
+<p>Vedic to have themselves unversed require study, things placed before their eyes in the light of an abunas an argument appears to dant</p>
+<p>Its force illustration.</p>
+<p>; we see us, we must acknowledge, not overwhelming how those who maintain the paramount authority of the can meet commentators set aside its its reasonings conclusions. Dr. Muir begins with quoting at some length the exboth pressed views controversy parties Wilson and upon the one</p>
+<p>Goldstiicker</p>
+<p>Roth, side,</p>
+<p>He then proceeds Benfey, and Miiller upon the other. to inquire what signs are discoverable in the Indian literature of a tradition respecting the meaning of the Veda handed down continuously from the earliest times.</p>
+<p>Such signs ought to be found, if anywhere, in the Brahmanas, standing next in antiquity to the class of writings</p>
+<p>But hymns, and held sacred, like the latter themselves.</p>
+<p>Brahspirit of the best authorities agree that the the older hymns by a manas is separated from that of more modern from wider gulf than litreligious the grand breach of continuity erature that lies pre-</p>
+<p>These works, fact, concern themselves here. cisely to a very limited extent with casting light upon only success, when they attempt their predecessors, and their task, is not such as to lead us greatly to regret their and usual deliberate reticence</p>
+<p>; their misapprehensions perversions of their text, their ready invention of tasteless and absurd real legends explain allusions, fancied, which it contains, their often atrocious etymologies, are clear evidence that the spirit of the later time, which has always cared infinitely more about the letter was than about</p>
+<p>Veda, meaning already dominant in the Hindu</p>
+<p>Where, now, shall priesthood. the primitive and unbroken tradition have begun, if is unknown to the authors of the Brahmanas ?</p>
+<p>But even the task of collecting and sifting the exegetic material, is, which these contain, is yet to be such as treatises done by us</p>
+<p>; the commentators do not found themselves it is only occasionally referred to by them. upon</p>
+<p>Next, Dr. Muir takes up the Nirukta of Yaska, our earliest extant specimen of native exegesis, the beginning of that series of works which at last found its culmination</p>
+<p>He briefly describes its character in the commentaries. and content, and extracts from it some of those curious discussions and accounts of schools of Vedic interpretation which we</p>
+<p>From have above alluded.</p>
+<p>this point onward, the great bulk of his paper is taken up with the quotation and discussion of an extended series of Vedic passages, along with their interpretation as given in the Nirukta and in Sayana's commentary</p>
+<p>; in the course are made abundantly which to appear arbiloose, trary, and blundering method often of these carelessly of an immemorial and authorialleged representatives with tative themselves their inconsistencies tradition, and with one another, their dependence upon grammatical and etymologic science for whatever light they cast texts, and their these upon foisting upon frequent texts of the ideas and beliefs belonging to a later time. To follow him into the details of the discussion is not, of course, in our power here.</p>
+<p>His main conclusion is, that " there is no unusual or difficult word or obscure text in the hymns in regard to which the authority of the Indian scholiast should be received as final, [or his interpretation it be supported by probability, by the accepted,] unless</p>
+<p>; " and that</p>
+<p>" it follows, context, or by parallel passages corollary, that no translation of the Rigas a necessary Veda which is based exclusively on Sayana's commentary can possibly be satisfactory." This being established, he at once proceeds to point out that the labors of the commentators have by no means been that, on the contrary, they have useless " been of the utmost service in facilitating and accelerat-</p>
+<p>" that they have of the Veda ing the comprehension led us by a short cut to much knowledge which would else have cost long and</p>
+<p>; and that painful investigation they are worthy of being constantly consulted by European who with the same difficulties grappling this we which they attempt to solve.</p>
+<p>In all fully agree with him</p>
+<p>; but we agree not less heartily when he goes on all, we derive from them yet further to state that', after which we should not sooner or later little nothing</p>
+<p>How should the case have found out without their aid.</p>
+<p>was</p>
+<p>Their otherwise ?</p>
+<p>basis interpretation, shown from Professor Roth's paper, is not different from</p>
+<p>We know the Sanskrit language, as they did our own. we have in our hands the for comprehending materials the Hindu institutions, even as these were comprehended</p>
+<p>In both departments, indeed, we may readby them. ily acknowledge that they had in some respects the adbut in other respects we have not of us less vantage</p>
+<p>We can hardly hope to clearly the advantage of them. make ourselves so familiarly and vernacularly acquainted with their classic idiom as were the Brahmans who were trained in it from boyhood, and had given the undivided labors of years to the task of mastering the intricacies of its grammar in their own text-books</p>
+<p>; nevertheless, for the dialects, we command the a comparison of purposes Sanskrit far more thoroughly than they.</p>
+<p>All the methods and appliances of comparative grammar are at our disposal, and we can bring to the task an enlightened penetration, and a coolness and justness of judgment, to which neither the Hindus nor any other ancient people could make yet more too, and especially, the pretense. creeds and ceremonies of Brahmanic India were intimately known to them in a thousand particulars which are obscure this, again, is more than compensated by the</p>
+<p>; but to us prepossession with which their minds were filled in favor of those very institutions, and by their disposition to see in the antiquities of their country more of themselves and</p>
+<p>The historic their belongings than really existed there. faculty was too thoroughly wanting in the Hindu mind for Hindu scholars to be trustworthy students of the past. If they had owned the disposition and the power to reconstruct the fabric of ancient days, the Sanskrit literature would not be, as it is, without a vestige of a chronology, and with only a mass of paltry fables in place of history.</p>
+<p>are therefore, that help opinion, fully</p>
+<p>We shall not the commentaries was dispensable to finally know the Veda than we more appreciably should know if such works had never been compiled. is even doubtful whether we should not already by this as much as we time have known without them fact know</p>
+<p>; whether the facilities they offered us at the start are not more than counterbalanced by the concentration upon them of labor which might have been given to the and by which they have texts themselves, delay</p>
+<p>Thus, when in the publication wrought latter. Miiller's magnificent quarto edition of the Rig-Veda and its commentary, commenced under of the auspices East India Company and continued under those of the British government, was first taken in hand, about 1847, a few months would have been amply sufficient for laying</p>
+<p>As it is, after twenty-before the world the whole text. five years, little more than two-thirds has yet been placed</p>
+<p>The students of the in our hands by Professor</p>
+<p>Miiller. Veda long waited with despairing hope, while the work, with this heavy clog upon it, was wearily dragging its slow length through the press</p>
+<p>; until at last other scholars undertook to come to their relief, and give them access to</p>
+<p>; and now it is Aufrecht who material they needed is the true editor of the Veda, while</p>
+<p>Miiller has to content himself with the secondary honor of being the editor</p>
+<p>He who has made much use of the commenof Sayana. tary has had ample opportunity to observe that it accompanies and aids his investigations admirably, so long as</p>
+<p>; but the moment a serious he has perfectly plain sailing difficulty arises, he is left to his own resources</p>
+<p>; his helper is either more at a loss than himself, or offers him counsel which is impertinent and worthless.</p>
+<p>The paper by Professor Miiller, the third in our series, is a highly important contribution to the controversy we are carefully avoids controreviewing, although versial form, and is toned throughout as if the questions upon which it bears had never been made the theme of animated dispute.</p>
+<p>Its author has issued within the year a complete version prospectus</p>
+<p>Rig-Veda, long had in hand, and has now which he has gotten</p>
+<p>(it is understood that the for nearly ready publication</p>
+<p>\: and first volume is on the of leaving the press)</p>
+<p>point which here, apropos acknowledgment simple wishes to give of kindness of a friend in furnishing him new manuscript for his other great work material it occurs to him (the editing of Sayana's commentary), the way advance, a kind of sample offer, which his translation is to be executed.</p>
+<p>selects for the purpose a series of four hymns out of the tenth and</p>
+<p>These, by the Hindu tradilast book of the Rig- Veda. tion, are connected together, as having of a arisen out single historical occurrence, which the traditionists relate story in its several and</p>
+<p>Miiller first reports the in full.</p>
+<p>for the most part, also, not a little discordant versions</p>
+<p>A king has discarded each giving the text of version.</p>
+<p>priests, Subandhu and his former three his officiating brothers, and has taken two new ones in their place.</p>
+<p>The holy men thus supplanted have used incantations against latter's new friends king, to which the life of have retorted with still more charms with powerful such life of one of the as to destroy the indeed, effect,</p>
+<p>Hereupon the beaten party compose and sing offenders. the four hymns in question, for the purpose calling the spirit of their brother back to life</p>
+<p>; and they succeed</p>
+<p>These are the endeavor.</p>
+<p>their essential features as given by the commentators</p>
+<p>; and every the legend, one must perforce acknowledge that it wears an aspect<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">3</a></sup> of wonderful verisimilitude, if reported by a faithful and immemorial tradition, perhaps from the very lips of the man and witched world out strangely</p>
+<p>Miiller then goes on to translate witched into it again the hymns in strict conformity with their interpretation by Sayana, as made to fit the</p>
+<p>But, having thus story. done all that could be required of a translator of the one other, and commences school, he passes over to the criti-</p>
+<p>He points out some cising his own work.</p>
+<p>of the more flagrant cases in which S&amp;yana's version militates against grammar and good sense, and distorts the plain purport</p>
+<p>He analyzes the legend, chases it up from of the text. one authority to another, and shows how it has become transformed from the simple shape it wore in the oldest record to that which we have given above how all grew up by successive accretions, with the help of blundering interpretations of words and phrases occurring in</p>
+<p>The names of the king, his two text.</p>
+<p>his people, new priests, and their despatched and revived adversary, appear to him to be fabricated out of epithets which in fact have the whole other</p>
+<p>Moreover, meanings.</p>
+<p>quite story has as little adaptedness to the real content of the hymns as it has possible accordance with sober fact it is</p>
+<p>Finally, we receive a new neither vero nor ben trovato.</p>
+<p>of verses, made in independversion of the whole series commentator ence disconnectedness their pointed out, and it is made to appear that the hymns are part, out of fragments having heterotogether, in put geneous scope and intent.</p>
+<p>these three papers we have the case of the anti-comment party drawn out in fullness, and all desirable from view</p>
+<p>Professor Roth illustrated every point considerations which apply in all stating general cases of the traditional interpretation ancient texts; Dr. Muir illustrating those principles by the fullest and most detailed examination of the particular interpreters whose authority is called in question</p>
+<p>; Professor</p>
+<p>Miiller exemplifying, upon a connected portion of the Veda, the two modes of interpretation, and contrasting their results. Now let us see what is urged on the other side.</p>
+<p>The first scholar who criticised unfavorably the rising school of Vedic interpretation in Europe, and attempted discredit upon results, was</p>
+<p>Professor H. H.</p>
+<p>cast its</p>
+<p>He had been educated Wilson, of Oxford and London. as a Sanskritist in India, and had won a highly honorable name by his labors upon the later Sanskrit literature literature in which conceits and labored obscuartificial insignificant part, and comrity unfortunately play no mentaries are often absolutely essential to the progress of</p>
+<p>; where works are in a form intended student cast for learned exposition, and an author sometimes adds to his own enigmatically terse text a written exposition which its meaning shall render accessible to others.</p>
+<p>Study of the Veda was not taken up in Europe until Wilson was already an old man, with his views and habits of mind fixed</p>
+<p>His patronage and influence were very by long custom. freely given to the new branch of research into Hindu antiquity, and were essential aid its progress ill become any would</p>
+<p>Vedic scholar speak dispara-</p>
+<p>But his merits are so great and gingly of his services. universally acknowledged, in so many departments, that his friends can well afford to his weaknesses plainly see</p>
+<p>He was never in real sympathy with the pointed out. spirit of the scholars he had assisted</p>
+<p>; he distrusted their methods of independent inquiry, and rejected the confor him to</p>
+<p>It was clusions they arrived too late make himself a Vedic their sense, even if he scholar had understood the requirements of Vedic scholarship as</p>
+<p>The commentaries were the spectacles through they did. which his disposition and training led him to look at those ancient texts, and he persistently credited and defended</p>
+<p>To what an extreme he their carried his sufficiency.</p>
+<p>later and conditions belonging transfer</p>
+<p>Hindu literature to the early and artificial periods of the hymns is shown most clearly spontaneous epoch by a highly curious passage (too long for quotation here) in the Preface to the second volume of his translation of</p>
+<p>He there seriously [Sayana's version of] the Rig-Veda. lays it down as an acceptable doctrine, that only a tradition established by the authors of the hymns themselves, and handed down from their times to the present, could give us the intent of their epithets and elliptical phrases; that if a Vedic poet spoke, for example, of " the crooked," or " the broad and golden," he uttered a riddle to which he alone could furnish the clew as if such expressions must not have their ground and find their explanation in their own inherent significance and applicability, and in the habits current speech, associations,</p>
+<p>It were quite as sensible to maintain that, when period of " the deep," or " the briny," an English poet speaks he must needs establish a tradition, lest after generations should have no means of knowing what noun had to be</p>
+<p>; that Longfellow and Tennyson or, to put it supplied when more</p>
+<p>Emerson and</p>
+<p>Browning they strongly, turn off a verse, whisper esoteric meaning in the ears its select number disciples, by whose of a pious care it shall be set plainly before the apprehension of our de-</p>
+<p>Even Wilson, howscendants a thousand years hence. ever, as Dr. Muir has abundantly pointed out, was not slavishly obsequious to the commentators in practice</p>
+<p>The instances are by no means rare of his as in theory. calling attention to the unsatisfactory character</p>
+<p>Sayana's explanations of particular words or phrases, to his inconsistency with himself or his discordance with other ideas that to his forcing upon his text commentators,</p>
+<p>; and if he are the acknowledged growth of a later time to what had been a younger man, there is no telling lengths of unbelief these heretical beginnings might have led him.</p>
+<p>Since the death of Wilson, his mantle rests upon the shoulders of Dr. Theodor Goldstiicker, Professor of Sanskrit in University</p>
+<p>College, London, author of the fourth paper whose title we have set at the head of this article. The paper was intended as a direct reply to the one by</p>
+<p>We have Dr. Muir which we have already considered.</p>
+<p>it is true, at present, only an abstract of it in our hands, but, on the one hand, this abstract is very full and well digested, bearing every mark of having been drawn up and author himself, presenting with by the doubtless trustworthy correctness the main points of his argument and, on the other hand, having waited in vain for more article in its comthan a year for the appearance of the pleteness, and knowing by experience that its author is forced by to much himself circumstances find apt his works than he or longer delays in the publication of anticipated, we feel that we need others had not refrain from bringing the shape as an it wears, authentic document, into the discussion. 1 In considering, then, the argument of</p>
+<p>Professor Goldstiicker, we have in more than one first to notice that, title which he has prefixed to it important respect,</p>
+<p>He styles it " On the Veda of the Hindus is ill chosen.</p>
+<p>' the German and the Veda of</p>
+<p>Herein</p>
+<p>School.'</p>
+<p>The question is not volved an evident petitio principii.</p>
+<p>the Veda the German school between</p>
+<p>(or however else we may choose to and one hand, call the Veda</p>
+<p>The Veda of the Hindus on the other.</p>
+<p>what the proper sense, is both parties</p>
+<p>Hindus, alike trying to comprehend</p>
+<p>; and whether its comare shall be most surely arrived at through the prehension</p>
+<p>Hindu methods modern of modern scholarship, point which we are endeavoring to European,<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">4</a></sup></p>
+<p>It would be only a similar assumption of the determine.</p>
+<p>its argument " The Veda of the other party entitle the Veda of the Hindu Schools." Hindus</p>
+<p>Proversus he would have should fessor</p>
+<p>Goldstiicker, fair,</p>
+<p>" The Veda the Hindu his theme, acknowledged Schools, and the Veda of the European School</p>
+<p>\: which is the true Veda ? " Again, what we have here called the European school, as representing the established methods of modern Euroarchaeology and</p>
+<p>Professor</p>
+<p>Goldstiicker pean philology,</p>
+<p>German knows school,"</p>
+<p>always throughout into quotation marks, and the words putting claiming</p>
+<p>We have looked that he borrows them from Dr. Muir.</p>
+<p>with considerable through the latter's paper, however, care, for the express purpose of discovering this title, and have failed to find that he employs it in a single instance. We would not venture to deny that it may lie hidden there, in some obscure corner that has escaped our search, or that Dr. Muir may have it drop in the oral comlet it, as on the munication paper, while excluding his</p>
+<p>But whole from paper objectionable, printed.</p>
+<p>justification of the way in constitute no even this could</p>
+<p>He em-</p>
+<p>Goldstiicker makes use of which</p>
+<p>Professor dwells upon it three four reiterates phasizes if there lay in the words themtimes in a paragraph, as selves some views potent argument against say, we are uninformed person would</p>
+<p>Any opposing. confident, that he was making an unworthy appeal English prejudice against foreign men and foreign ways there can be no question that, whether by his intention excite, and array or not, his language directly tends his own side, whatever of such prejudice may exist upon among his hearers and readers. We are not at all willing to credit that, being himself a German domiciled in England, he can have done anything consciously to " foul his</p>
+<p>; but we might own nest,"</p>
+<p>fairly have as the saying is expected him to take more pains to avoid whatever could</p>
+<p>Nor are we ready to effect that way. j)ossibly have an believe that any one whose suffrage he would value liable to be swerved from a correct judgment by national</p>
+<p>That exist in the English there should prepossession. mind a certain leaven of foreigners who jealousy of have done so much more than the English to illustrate the language, history, and antiquities of their own Eastwould but must ern only natural empire, acknowledged, to their honor, that in general they have it, and have shown a liberal readiness risen superior to to receive both instruction and teachers from abroad list, mainly of Germans (but including witness the long</p>
+<p>Fitz-Edward Hall), who have even one American, Dr. filled and are</p>
+<p>Indian study in English filling chairs of</p>
+<p>During the past fifty years the institutions of learning. whole world has been following the lead of Germany in all departments of philological science, glad and proud to</p>
+<p>There is no more a " German school " do so.</p>
+<p>in Vedic study than there</p>
+<p>In both is in comparative philology. alike, Germans made the effective beginning, and have the work</p>
+<p>; but, in both done the greater part of alike, the school has become European, and fast becoming</p>
+<p>Not to speak</p>
+<p>Goldstiicker himuniversal.</p>
+<p>of Professor self as the main, if not the sole, champion of the opposing party, an insurmountable obstacle in the way of any such restriction as he would fain imply in the name " German school "</p>
+<p>is to be found in the person of Dr.</p>
+<p>Muir, the most eminent of the Vedic scholars of English birth</p>
+<p>; and if he would look into other parts of the learned world, he might discover others of the same character.</p>
+<p>But our author, while professing to borrow from Dr. Muir title which the the invidious latter does not use, and of which the relative position of the two is the most at the same time at the pains to effective refutation, is fact, no " German school " at show that there is, in very all, in the sense in which his opponent understands the or would have understood it, if he had emexpression it appears</p>
+<p>In so doing, he misapprehends, as ployed it.</p>
+<p>The point at to us, the whole scope of the controversy.</p>
+<p>not, whether Roth and Benfey and Muir and issue Miiller have rendered any given Vedic passage in precise another, nor even whether any one accordance with one of them has rendered it correctly, but whether they shall be allowed to translate it if they can, or leave it untransregard to what if they must, without lated obsequious</p>
+<p>Shall we be to be Sayana may affirm its meaning.</p>
+<p>or may we do our utmost content to translate</p>
+<p>Sayana, upon the Veda itself, using Sayana as a means to the significance, but only as one among comprehension of its many, and one whose value in any particular case is to be judged and determined by</p>
+<p>This is the ourselves? question with regard to which Professor Goldstiicker stands side, and his " German school "</p>
+<p>one that upon say, all the other Vedic scholars of note in the world</p>
+<p>Roth and that other.</p>
+<p>Pie upon asserts</p>
+<p>Benfey different " schools " because their methods of belong details) and their course, in interpretation (meaning, of</p>
+<p>But in this sense every individual interpretations differ.</p>
+<p>or modern, Hindu or. European, constischolar, ancient tutes an independent " school."</p>
+<p>Weber, he says again, must not be counted in the same school with the others, to contradicting himself, he has because, being addicted different from theirs as to the once expressed an opinion of a break in Hindu</p>
+<p>This seems to existence tradition.</p>
+<p>than better</p>
+<p>Miiller little</p>
+<p>Lastly, entirely trifling.</p>
+<p>lately " disagrees with them all ; he has distinctly the whole clared his opinion, three fourths that, Rig-Veda had understood by been</p>
+<p>Sayana, correctly whereas regarding the remaining fourth, he would often</p>
+<p>But not be able to offer an his own."</p>
+<p>interpretation of whose name been mentioned other scholar has every doubtless be able to say nearly the same would thing, varying only as regards the exact proportion of the text which, in his view, Sayana has shown himself capable of</p>
+<p>To compare the Veda and Sayana together, interpreting. and note that the has comprehended the easier latter it, while of the rest no small part is so difficult parts of that we do not understand it much, if at all, better than different thing from taking him for he, is a marvelously</p>
+<p>How our guide and</p>
+<p>Miiller deals authority.</p>
+<p>actually sufficiently shown above with the commentary has been he speaks of it always with great gentleness, as befits the</p>
+<p>; but, when it comes to translating, editor of Sayana to do not even Roth or Benfey could pursue a more independent course than he.</p>
+<p>In his regard for the repute of his close upon the predecessors, he comes Indian verge misstating his own position toward them, and has, perhaps, fairly exposed it to the risk of being misunderstood by others who should pay more to his words attention</p>
+<p>Thus, in his paper now under discussion, than his deeds.</p>
+<p>is " no necessity he says (p. 452)</p>
+<p>for going that there beyond Sayana's interpretation, whenever that interpretation satisfies both the rules of grammar and the requirements of common sense."</p>
+<p>Of course not</p>
+<p>\: but this implies the setting up of grammar and common sense, according to our judgment of them, as authorities by which Sayana that we may see whether to be order tried, in his should be accepted is to say, the that interpretation putting him into no better position than that to which of " the he would be relegated even by the extremists German school."</p>
+<p>is quite in vain then for Professor</p>
+<p>Goldstiicker to the Hindu his advocacy claim</p>
+<p>Miiller's support commentators.</p>
+<p>since the not see, in fact, that, death of Wilson, he can reckon any one but himself upon his own solitary and side alone, constitutes, " anti-German school."</p>
+<p>Cowell, the lately elected Professor</p>
+<p>Sanskrit</p>
+<p>Cambridge, has, true, or two which have seemed dropped expression</p>
+<p>; but we are some to betray an inclination to like views it would be doing great injustice to this convinced that and scholar, considering thoroughness, enterprise, testified by freedom various his publications, spirit to imagine that, when once fairly entered upon the task of Vedic interpretation, he would long remain in bondage</p>
+<p>And</p>
+<p>Indian other scholar to guides.</p>
+<p>certainly whose utterances the learned world is accustomed to pay attention can be rallied by our author under his banner. But we may go farther, and assert that he is in great danger of being deserted by himself, his only partisan. Dr. Muir, whose acuteness and research almost nothing bearing upon the subject of controversy escapes, directs our attention to quite a number of instances in which the</p>
+<p>Goldstiicker's Sanskrit Dictionary that has fragment of thus far appeared</p>
+<p>S&amp;yana's interpretations, rejects pronounces them artificial and forced exhibiting, as Dr.</p>
+<p>"a certain heretical tendency, Muir phrases which may, perhaps, as</p>
+<p>Dictionary advances, become by more and into pronounced developed are once allowed to swerve one's feet heterodoxy." from narrow track orthodoxy, exegetical see upon what firm ground they</p>
+<p>\: they difficult to rest slide away even the broad road are liable into "German"</p>
+<p>rationalism. The a new form controversy, then, assumes virtually narrowed down question, whether Proto the fessor Goldstiicker alone is to be regarded as qualified to decide when and how far the authority of the commentary is to be set aside, or whether others may also have need to be not their does opinions respecting pointed out that, with the liberty judgment, private there comes also a heavy burden of responsibility.</p>
+<p>Every scholar who puts himself forward as an interpreter must be held to a strict account, and judged according to the and sense his good acuteness, displayed learning,</p>
+<p>There doubtless (it may not be are those, renderings. unfair to refer, as an example, to M. Langlois, author of</p>
+<p>Rig-Veda</p>
+<p>French), who version complete come so poorly fitted to the work of translation that they followed the comment even worse than if they had</p>
+<p>Ignorant presumption may show itself in step by step.</p>
+<p>less than comfortable indolence of the one direction, not spirit and bigoted submission to authority in the other;</p>
+<p>at the truth in the end is to yet the only way to arrive permit and encourage freedom of independent interpreta-</p>
+<p>Nothing is gained to Professor Goldstiicker's cause tion. by casting in the face of the other party the discordance of each one's version with that of his comrades all that is fully foreseen and provided for in their system</p>
+<p>; there is not one among them who distinctly to point out fails would that contheir conjecture antagonists must, for a long time temptuously style it, guess-work to come, play in our considerable part attempts translation, as it demonstrably has done in those of the Hindus will in some parts never be at-</p>
+<p>; that certainty tained, and come others will only as result of</p>
+<p>The analogy of the Homeric successive approximations. and Biblical studies has been repeatedly appealed to by</p>
+<p>; and Vedic scholars have been content way of illustration of the solution offered last anticipate difficulty them by their theme at an interval after the last pasof the Greek poet or of the Hebrew narrators and sage shall have ceased to be the subject of controprophets more extended than that which not least versy, separates the beginnings of Sanskrit philology from those of, Greek and Hebrew</p>
+<p>This may seem to some exegesis.</p>
+<p>; yet few, we hope, a not altogether encouraging prospect will be inclined to escape from it by subjection to the infallible authority of a Hindu commentator.</p>
+<p>Let us now look a little at the specific replies made by the champion of the commentators to the allegations of</p>
+<p>He justly</p>
+<p>" the most their opponents.</p>
+<p>characterizes important argument of Mr. Muir against the value of the native commentaries " the exhibition of the alternative one, two, three, or even more given by explanations them in numberless instances for the same word or pas-</p>
+<p>What this argument prove? sage.</p>
+<p>alleged course, that there was in existence in India no authoritradition, coming down from the tative period and with hymns their themselves, teaching certainty true meaning, which must have been one, and not many; but that the later Hindus were reduced to erudite methexegesis, to etymologic inference, and, when that ods of</p>
+<p>; and that they applied these failed them, to conjecture methods with a degree of success depending, in different cases, on the difficulty of the problem in hand, and the learning and acuteness which they brought to soluits often giving interpretation, but sometion the right and times unable also wrong, very frequently which two more themselves suggested satisfy versions was the true one.</p>
+<p>Professor Goldstiicker would fain set aside this argument by pleading that the alternative explanations may represent the views of different</p>
+<p>Vedic in India in the schools</p>
+<p>; nay, study leaping of a line from a possibility an almost space single</p>
+<p>" be so asserts that they " must probably certainty, he</p>
+<p>A most unfortunate reply accounted for.</p>
+<p>; for it involves a full admission of the truth of the very argument against which is a matter of indifference brought. Dr. Muir and his side whether the discordant versions reported by Yaska and Sayana be the products of their own unassisted ingenuity, or whether each had a separate paternity, and was backed by a whole school of commentators, or a dozen schools</p>
+<p>; in either case their presentation of the conclusive against the existence equally claimed authoritative tradition, and the trustworthiness of the reporting commentator as a guide for us to follow. He who of Hindu learning as to the is curious history</p>
+<p>; he who may pay what heed he pleases to them strives simply to know what the Veda means can only look at so many guesses, among which them with curiosity, as some one may possibly point the way to his own.</p>
+<p>After the admission here made, we see not what ground Pro-</p>
+<p>Goldstiicker any longer has to stand upon in his fessor contest with " the German school."</p>
+<p>Again, he states Roth's principles of interpretation to " consist</p>
+<p>4 from a of Vedic words in deriving the sense diction or all cognate in juxtaposition passages</p>
+<p>; " and he in which such words might occur contents to point out "that the determining once proceeds at</p>
+<p>Vedic which, cognateness passages diction, means anything, means their grammatical cognateness, was one of the most difficult problems of Vedic philology, a problem which, so far from having been solved, had as yet not even been propounded</p>
+<p>; and that it was begging, if a writer founded an interpretatherefore, the question, tion of words on that which, at present at least, was an</p>
+<p>We must confess that, much as we unsolved difficulty." have pondered light and this passage, setting it in every contemplating it from every point of view, it remains to</p>
+<p>We have no distinct us, as at first, totally unintelligible. idea of what our author is driving at.</p>
+<p>Any answer on our part, therefore, must necessarily be waived until the paper shall make clear his his complete publication meaning, and enable us to see what is this awful question of the " determination of the grammatical cognateness of as have been his Vedic passages," which even he, deep studies in the Veda, has as yet ventured only reverently to recognize, but not to propound.</p>
+<p>Meanwhile, however, we cannot but think that the simple comparison of parallel passages (though a very different thing, no doubt, still be made a useful means from other) may</p>
+<p>It has been applied, arriving at their respective intent.</p>
+<p>far as we are aware, with a very tolerable degree of every language on earth except the in nearly success, languages new well known and and Vedic old,</p>
+<p>; it is the principal method by which we elicit the obscure meaning of a difficult expression in a German, a Greek, or a Sanskrit author, of a phrase in Egyptian hieroglyphics or</p>
+<p>; and until Professor Goldstiicker, in Assyrian cuneiform or some one else, shall show good cause why it should be excluded from the treatment of the Vedic dialect of the Sanskrit, we suspect that great difficulty will be found in preventing incautious scholars from resorting to it, under the deluding influence of so much fancied authority. But</p>
+<p>Goldstiicker goes on to show,</p>
+<p>Professor further " that a method like that laid down by Professor Roth could be scientific only on the assumption that all called the Vedic hymns belonged to the same period of time, and the same author,"</p>
+<p>whereas is admitted that they actually cover different periods, more or less distant</p>
+<p>" Classical philologers, he said, would from one another.</p>
+<p>which, without so much to scorn a method as a laugh settled grammatical basis "</p>
+<p>that is, we presume, without having previously propounded and determined the questhe grammatical tion its cognateness passages " would pompously propose to derive the unknown sense of Greek or Latin words from a juxtaposition of passages authors, and distant different belonging epochs</p>
+<p>We heartily join with our Greek or Latin literature."</p>
+<p>of the contemauthor in deprecating introduction</p>
+<p>He who should plated proposal with any pompousness.</p>
+<p>airs on give himself the score attempt bringing forward a suggestion so essentially obvious and commonplace would deserve at least to be broadly smiled at. the risibles of classical philologers are so easily provoked, subjects, we hardly know whether most to and on such regret that we do not form a member hilarious a body, or to rejoice that our ordinary proceedings are not Hable to an accompaniment of jeers from our associates for, although we never heard of their settling their grammatical basis in any such way as our author appears to contemplate, we feel confident that the classicists are all the time doing what he pronounces fit matter for scornful</p>
+<p>There is not a Grecian among them all who, laughter. instead of resorting to a modern Greek professor, or even an Alexandrian critic, to get upon authority the meaning of an obscure word in Homer, for instance, would not search through the whole Greek literature, and even, if his knowledge extended so far, through the vocabularies of other tongues akin to the Greek, for possible light to be cast upon it.</p>
+<p>Professor Goldstiicker seems inclined to assume that no word which has any variety of meanings, or which has had a history of development of meaning, can have its history drawn its meanings determined or out by the comparison of parallel passages that is to it in the whole sphere say, by studying use.</p>
+<p>its method would were this applicability indeed be reduced well-nigh to nullity, for there are few words in any language that have a narrowly restricted and</p>
+<p>But surely not persistent individuality. The if he have material enough, practised philologist, knows how to mark out and set in order the whole territory of significance covered by the word he is studying and it is only the practised and scientific philologist who can do this, though the word belong to his own vernacu-</p>
+<p>Our author's plea would be more effective, lar speech. if, on the one hand, there had been any disposition on the part of European scholars to slight the element variety and growth of signification in Vedic words, or, on part of Hindu disposition on the other hand, any clearly to recognize and duly allow for scholars The fact we</p>
+<p>If any to be just the other way.</p>
+<p>believe Hindu exegete, grammarian, or lexicographer has sucscheme ceeded out drawing acceptable of any Sanskrit word, according to their true meanings least, have been never internal connection, we,</p>
+<p>; nor do we discern in the in with it fortunate as to fall the Veda any of Hindu discordance interpretations such schemes.</p>
+<p>are warned, traces indeed, by</p>
+<p>Goldstiicker, that " words may have Professor different meanings in different passages, and the merely individual impression derived by a scholar from the context of what his mind a of such a constitute might justification variation is far too unsafe a criterion to be made the basis for narrowing the meaning of words."</p>
+<p>This sounds very yet, after all, the variation has its limits, and somewell body must be allowed to decide in a given case whether discordance of meaning be fairly an alleged world-wide attributable to historical development or to the ignorance</p>
+<p>No scholar possessand arbitrariness of the interpreter.</p>
+<p>of mind can help criticising the ing any independence authorities upon whom he is asked to rely ; and when the student of the Veda finds the commentators explaining a word or phrase as meaning, in one and the same passage at random from Dr.</p>
+<p>take a few almost instances Muir's pages), either 'having the lightning for a weapon'</p>
+<p>' taken with the hand</p>
+<p>' supporter of creatures,' either</p>
+<p>' having rays,' either</p>
+<p>' with full neck</p>
+<p>' to be praised</p>
+<p>' having cattle</p>
+<p>' perceiving what is either by many,'</p>
+<p>' thy</p>
+<p>' thy riches are most gladdening minute,' either either 'persons who are kinsmen are most destructive,' sacrificing around'</p>
+<p>'birds which are around,'</p>
+<p>flying</p>
+<p>' a buck yoked in front,' and when he</p>
+<p>' swift either further finds a like diversity of meanings ascribed to the passages, we submit same word or phrase different that he cannot long hesitate to which class of causes he is to ascribe both the one and the other. At the end, Professor Goldstiicker promises that the sequel of his paper shall show, by a detailed discussion of</p>
+<p>German that school,"</p>
+<p>proceedings scholars who compose it cannot be "considered as having all contributed to, or even facilitated, the solution of difficult and doubtful points of Vedic exegesis." really This is a very bold and comprehensive promise, and the it which learned world or, at least, that part is interested in the study of Indian antiquity will be apt to look pretty sharply to see how it</p>
+<p>Since we fulfilled. have shown that the " school "</p>
+<p>comprises all the known Vedic students except Goldstiicker himself, and that even he is not wholly at variance with them as regards the one principle which unites them as a school, the question at</p>
+<p>(as already hinted) becomes issue personal virtually</p>
+<p>" Is there a scholar in the world, one, wearing this form</p>
+<p>Professor Goldstiicker, who of judging save is capable when to be are</p>
+<p>Sayana's accepted interpretations authoritative, and when they may be set aside and super-</p>
+<p>We hardly think that he would shrink from seded ? "</p>
+<p>at the beginning as well as the end it thus putting paper, he appears court than to shun a his rather personal contest, reproaching Dr. Muir with failing to add proof of the untrustworthiness of Yaska to his intended and Sayana further proof that their opponents were any</p>
+<p>" even if their labors</p>
+<p>; " for," he says, better than they were worthless, it might at least be possible that those of 'the German</p>
+<p>Nor more worthless."</p>
+<p>school' were still would the assumption involved in such a formulation of the question as we have proposed be perceptibly greater exhibited by the same scholar a dozen years than that ago, when, being himself quite unknown as a Sanskritist to the world at large (he had not at that time, so far as are aware, published any</p>
+<p>Sanskrit contributions to literature excepting prospectuses, including one of a rival</p>
+<p>1 he boldly condemned, as worse than worthdictionary),<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">5</a></sup> less, the edited by the</p>
+<p>Lexicon,</p>
+<p>Petersburg great veteran scholars Bohtlingk and Roth, and contributed to of Germany, and by many of</p>
+<p>Sanskritists leading it already published should be suggested that the part of the work begun anew. canceled, and</p>
+<p>Since then, deed, he has shown his powers in a variety of ways</p>
+<p>; and no one, we believe, will be now found to question his immense learning, his minute accuracy, and the sincerity and</p>
+<p>These his convictions.</p>
+<p>are intensity qualities which, if combined with a due share of sound sense and critical judgment, cannot but give a high value to whatshall bring forth in the- way ever he of animadversion upon the results of Vedic scholars, and may yet establish to be ranked among their number for we claim his cannot allow that mere denunciation of one's fellows and worship of Hindu predecessors make one a Vedic scholar. We trust that this will be the case, and that his criticisms</p>
+<p>But will prove a to Vedic solid contribution exegesis. we can already say, with a confidence amounting to cerit be so, it will be because he adopts and tainty, that, carries out the method of those to whom he opposes himself in a better manner than they themselves have done because he shows good and sufficient reason for regarding their interpretations as less acceptable than others which may be proposed cases, than those of even, in certain</p>
+<p>And though he may thus the commentators themselves. rehabilitate some part of Sayana's work, he cannot reinstate Sayana in the place of paramount authority which has been claimed for him</p>
+<p>; to attempt it is to fight against the whole spirit of modern philology, of modern inquiry this has broken the yoke of too in every department; many an to submit asserted authority blindly to itself</p>
+<p>The so-called " the lead of Hindu guides.</p>
+<p>principles<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">6</a></sup></p>
+<p>of the well-established and tested methods Vedic studies</p>
+<p>; when they are abandoned, of modern research critical men will also be ready to go back to a belief in the fables of Livy respecting the early history of Rome, or in those of chroniclers respecting the settlement</p>
+<p>Anglo-Saxon of England by Brut and his Trojans.</p>
+<p>Professor Goldas we can perceive, attacks have far stiicker's not,</p>
+<p>He may go on now shaken them in a single particular. to point out discordances between the interpretations of the different representatives of the school discordances, perhaps, even approaching in degree to those of the versions which Sayana sets side by side, comfortably leaving to his readers the responsibility of judging and choosing among them this will not help the argument but will not even result in putting the modern and the ancient</p>
+<p>Only he who (or in one category together. interpreters for him)</p>
+<p>forward friends thrust himself his shall assert his own results to be an authoritative guide, and infallible and final, can be looked upon as occupying a kindred position with that of Sayana, and as needing, like him, to have his claims proved unfounded and set aside.</p>
+<p>of the Veda is due Nearly all our valuable knowledge to the labors of " the German school."</p>
+<p>Even Colebrooke, vast as was his learning and acute his insight, beholding native these ancient records through eyes scholars, was far from appreciating their significance, and</p>
+<p>" On the Vedas " with a his famous closed disessay</p>
+<p>; and they remained for more couragement to their study</p>
+<p>The than a generation longer mere literary curiosities. results drawn from them by German scholars have already won a universal value</p>
+<p>; they have passed into the possesits knowledge sion of the world, as an essential part of and conception of ancient times.</p>
+<p>If the study is to continue to flourish, and to complete its important work, it must be true to the same methods which it has thus far successfully pursued.</p>
+<p><em>Scan pages 114–146 of the <a href="https://archive.org/details/orientallinguist01whituoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p114-1">
+<p>German School." 4. On the Veda of the Hindus and the</p>
+<p>Veda of the [Read on the 7th of January, 1867, before the Royal</p>
+<p>Asiatic</p>
+<p>Society of Great Britain and Ireland, by Professor Th.</p>
+<p>Goldstiicker, and reported in abstract in the London Examiner for February 2, 1867.]&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>See above, p. 5 seq.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>See the next essay in this volume (p. 133 seq.)&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>In fact, the</p>
+<p>recent lamented death of</p>
+<p>Professor Goldstiicker (March 1872) leaves us without any other fuller and more authoritative statement of his views upon the points here in question.&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-1">
+<p>This is not quite accurate; a version (anonymous) of a Hindu drama, the&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>the German school "</p>
+<p>consist solely in the application to Prabodha-Chandrodaya, 'Rise of the Moon of Intellect,' made by him, had appeared in 1842, at Konigsberg.&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="iii-muller-s-history-of-vedic-literature.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. III. MULLER&#39;S HISTORY OF VEDIC LITERATURE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. III. MULLER'S HISTORY OF VEDIC LITERATURE
+</div>
+</div>
+</a>
+<a href="v-muller-s-rig-veda-translation.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. V. MULLER&#39;S RIG-VEDA TRANSLATION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. V. MULLER'S RIG-VEDA TRANSLATION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
