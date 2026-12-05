@@ -1,0 +1,1062 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ahistoricalview00bentgoog-text/part-i-the-ancient-astronomy-of-the-hindus.html">
+<link rel="prev" href="table-of-contents.html">
+<link rel="next" href="part-ii-the-modern-astronomy-of-the-hindus.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. PART I. THE ANCIENT ASTRONOMY OF THE HINDUS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-part-i-the-ancient-astronomy-of-the-hindus" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. PART I. THE ANCIENT ASTRONOMY OF THE HINDUS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A historical view of the Hindu astronomy, from the earliest dawn of science in India to the present time (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. PART I. THE ANCIENT ASTRONOMY OF THE HINDUS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-i-the-ancient-astronomy-of-the-hindus.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. PART I. THE ANCIENT ASTRONOMY OF THE HINDUS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-part-i-the-ancient-astronomy-of-the-hindus" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PART I. THE ANCIENT ASTRONOMY OF THE HINDUS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-the-modern-astronomy-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART II. THE MODERN ASTRONOMY OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-part-i-the-ancient-astronomy-of-the-hindus" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PART I. THE ANCIENT ASTRONOMY OF THE HINDUS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-part-i-the-ancient-astronomy-of-the-hindus">Chapter 1: PART I. THE ANCIENT ASTRONOMY OF THE HINDUS<a class="headerlink" href="#chapter-1-part-i-the-ancient-astronomy-of-the-hindus" title="Permanent link">&para;</a></h1>
+<h2 id="11-part-i-the-ancient-astronomy-of-the-hindus">1.1 PART I. THE ANCIENT ASTRONOMY OF THE HINDUS<a class="headerlink" href="#11-part-i-the-ancient-astronomy-of-the-hindus" title="Permanent link">&para;</a></h2>
+<p>PART I.</p>
+<p>THE HINDUS.</p>
+<p>SECTION L</p>
+<p>FROM 1425 TO 961 B.C. The early part of the Hindu Astronomy involved in great obacnrity — The Lunar Mansions the most ancient part of the Hindu Astronomy — The time they were formed determined from Astronomical Data— Second epoch m the Hindu Astronomy — Many improvements made — The Solar Months formed, and named, on Astronomical principles — Tropical Lunar Mansions introduced — The Seasons i^the Year marked, and fixed to the Tropical Revohiions of the Sun — AU explained by a Plate, and the time demonstrated — Birth of the Goddess Burga, or the year, with the month Aswina. The early part of Astronomy among the Hindus, like that of all other nations, is involved in great obscurity. We can find no certain trace who the persons were that first began the science, nor the m^ans employed by them for effecting their grand purpose ; we are therefore obliged to pass over these as objects unattainable, and begin firom the earliest known facts that offer themselves to our attention or investigation. The most ancient part of the Hindu Astronomy, without doubt, is the formation of the Lunar Mansions ; for, without a division of the heavens of some sort, or some fixed points to refer to, no observations on the positions of the Colures, or heavenly bodies, could be recorded with any degi'ee of accuracy. History, and the poets, are perfectly silent a^ to the names of the first Astronomers, or the king in whose reign the science first began. All that we are informed is, that in the first part (quarter) of the Treta Yuga; the daughters of Daksha were bom, and that of these he gave twenty-seven to the Moon — that is to say, laying aside all allegory and poetic language, the twenty-seven Lunar Asterisms were formed in the first part of the Treta Yuga. The Treta Yuga began in the year 1528 B.C. and lasted about 627 years, the fourth part of which is 156f years; therefore the Lunar Asterisms must have been formed between the years 1528 and 1371 B.C. which might be considered as sufficiently near the truth. But as we have other means to approximate still nearer, it is proper we should notice them here. It appears, that at the time of forming the Lunar Mansions, one of them, " Yisakha^' received its name from the equinoxial Colure cutting it in the middle, and thereby bisecting it, or dividing it into two equal sections, or branches; whence the name Vtsakha. The observation here alluded to is mentioned in the Veda, and other books, and by which the positions of the Colures were as follows : — The vernal equinoxial point was in the beginning of Kritika. The summer solstice in 10° of Aslesha. The autumnal equinox in the middle of Radha, thence called Visakha. And the winter solstice in 3° 20' of Dhanisht'ha. —</p>
+<p>See Plate L</p>
+<p>Now, in order to ascertain the time when this observation was made, we must find the precession from the position of some of the fixed stars at the time. Thus the longitude of Cor Leonis in the Lunai* Mansion Magha is always 9°. The vernal equinoxial point was found by the observation to be in the beginning of Kfitika ; and from the beginning of Kritika to the beginning of Magha is seven Lunar Mansions of 13° 20' each, and therefore equal to . . . 93° 20' Add longitude of Cor Leonis in Magha 9 0 Their sum is the longitude of Cor Leonis from Aries . . . . . 102 20 Longitude of Cor Leonis in A.D. 1750, was 146 21 Difference is the precession . . . 44 1 or, the quantity by which the equinoxes fell back in respect of the fixed stars since the time of the observation. Now to find the number of years corresponding to this precession, it must be observed, that as we go back into antiquity, the rate of precession diminishes about 2 27 for every century. If we assume that the observation was made 1450 B.C. then liiodnrso^ieoo . f^^^^ which subtracting 1450, we get A.D. 150 for the middle point. Now in the first century of the Christian era, the precession was r 23' 6" 4, to which if we add 2 27, we get 1° 23' 8" 67 for the mean precession; that is to say, the precession that corresponds to the second century of the Christian era, in which the middle point is found. Therefore, as T 23' 8" 65 is to 100 years, so 44° 1' to 3176 years, from which subtracting 1750, we get 1426 B.C. for the time of the observation, -and the formation of the Lunar Mansions, which sufficiently corroborates what is stated in the Kdlika Purana. If this, however, should not be deemed sufficient for determining the time of the formation of the Lunar Mansions, we have other observations to mention that will be found to be still more accurate, as they can be depended on to the very year; and these are of the planets. From the union of the daughters of Daksha with the Moon, the ancient Astronomers feigned the birth of four of the planets; that is to say. Mercury from Rohini; hence he is called Rohineya, after his mother. Magkd brought forth the beautiful planet Venus ; hence one of the names of that planet is Maghabhu. The Lunar Mansion Ashad'ha brought forth the martial planet Mars, who was thence called Ashad'habhava; and Purvaphalguni brought forth Jupiter, the largest of all the planets,, and the tutor of the gods : hence he is called Purvaphalgumbhava ; the Moon, the father, being present at the birth of each. The observations here alluded to are supposed to have been occultations of the planets by the Moon, in the respective Lunar Mansions from which they are named* : they refer us to the year 1424-5 B.C. and therefore corroborating the result of the observation on the Colures. See Plate I. The planet Mercury and the Moon in Rohini, 17th AprU, 1424 B. C.; The planet Jupiter and the Moon in P. Phalgum, 23d April, 1424; The planet Mars and the Moon in P. Ashad'ha, 19th August, 1424; The planet Venus and the Moon in Magha, 19th August, 1425; all within the space of about sixteen months : and<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">1</a></sup> there is no other year, either before that period or since, in which they were so placed or situated. Saturn is not mentioned among these births, probably from his being situated out of the Moon*s course; but was feigned to have been bom afterwards from the shadow of the Earth, at the time of churning the ocean, or the war between the gods and the giants, which will be noticed in its proper place. It appears, that at first the number of Lunar Mansions was twenty-eight of 12° 51' 3-7ths each; but that number being found probably inconvenient in practice, on account of the fraction, they were reduced to twenty-seven of 13° 20' each. The first Lunar Asterism in the division of twenty-eight was called Mulu ; that is to say, the root, or origin. In the division of twenty-seven, the first Lunar Asterism was called JyesMkd ; that is to say, the eldest, or first) and consequently of the same import as the former. They both began from the same fixed point in the heavens, which was reckoned 2° 25', or thereabouts, short of Antares. The following are the Lunai- Asterisms in their order, as exhibited in Plate I.</p>
+<p>Division of 28 Mansions. Division of 27 Mansions.<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">2</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">3</a></sup><sup id="fnref:p50-3"><a class="footnote-ref" href="#fn:p50-3">4</a></sup><sup id="fnref:p50-4"><a class="footnote-ref" href="#fn:p50-4">5</a></sup><sup id="fnref:p50-5"><a class="footnote-ref" href="#fn:p50-5">6</a></sup><sup id="fnref:p50-6"><a class="footnote-ref" href="#fn:p50-6">7</a></sup><sup id="fnref:p50-7"><a class="footnote-ref" href="#fn:p50-7">8</a></sup><sup id="fnref:p50-8"><a class="footnote-ref" href="#fn:p50-8">9</a></sup><sup id="fnref:p50-9"><a class="footnote-ref" href="#fn:p50-9">10</a></sup><sup id="fnref:p50-10"><a class="footnote-ref" href="#fn:p50-10">11</a></sup><sup id="fnref:p50-11"><a class="footnote-ref" href="#fn:p50-11">12</a></sup><sup id="fnref:p50-12"><a class="footnote-ref" href="#fn:p50-12">13</a></sup><sup id="fnref:p50-13"><a class="footnote-ref" href="#fn:p50-13">14</a></sup><sup id="fnref:p50-14"><a class="footnote-ref" href="#fn:p50-14">15</a></sup><sup id="fnref:p50-15"><a class="footnote-ref" href="#fn:p50-15">16</a></sup><sup id="fnref:p50-16"><a class="footnote-ref" href="#fn:p50-16">17</a></sup><sup id="fnref:p50-17"><a class="footnote-ref" href="#fn:p50-17">18</a></sup><sup id="fnref:p50-18"><a class="footnote-ref" href="#fn:p50-18">19</a></sup><sup id="fnref:p50-19"><a class="footnote-ref" href="#fn:p50-19">20</a></sup><sup id="fnref:p50-20"><a class="footnote-ref" href="#fn:p50-20">21</a></sup><sup id="fnref:p50-21"><a class="footnote-ref" href="#fn:p50-21">22</a></sup><sup id="fnref:p50-22"><a class="footnote-ref" href="#fn:p50-22">23</a></sup><sup id="fnref:p50-23"><a class="footnote-ref" href="#fn:p50-23">24</a></sup><sup id="fnref:p50-24"><a class="footnote-ref" href="#fn:p50-24">25</a></sup><sup id="fnref:p50-25"><a class="footnote-ref" href="#fn:p50-25">26</a></sup><sup id="fnref:p50-26"><a class="footnote-ref" href="#fn:p50-26">27</a></sup><sup id="fnref:p50-27"><a class="footnote-ref" href="#fn:p50-27">28</a></sup><sup id="fnref:p50-28"><a class="footnote-ref" href="#fn:p50-28">29</a></sup><sup id="fnref:p50-29"><a class="footnote-ref" href="#fn:p50-29">30</a></sup><sup id="fnref:p50-30"><a class="footnote-ref" href="#fn:p50-30">31</a></sup><sup id="fnref:p50-31"><a class="footnote-ref" href="#fn:p50-31">32</a></sup><sup id="fnref:p50-32"><a class="footnote-ref" href="#fn:p50-32">33</a></sup><sup id="fnref:p50-33"><a class="footnote-ref" href="#fn:p50-33">34</a></sup><sup id="fnref:p50-34"><a class="footnote-ref" href="#fn:p50-34">35</a></sup><sup id="fnref:p50-35"><a class="footnote-ref" href="#fn:p50-35">36</a></sup><sup id="fnref:p50-36"><a class="footnote-ref" href="#fn:p50-36">37</a></sup><sup id="fnref:p50-37"><a class="footnote-ref" href="#fn:p50-37">38</a></sup><sup id="fnref:p50-38"><a class="footnote-ref" href="#fn:p50-38">39</a></sup><sup id="fnref:p50-39"><a class="footnote-ref" href="#fn:p50-39">40</a></sup><sup id="fnref:p50-40"><a class="footnote-ref" href="#fn:p50-40">41</a></sup><sup id="fnref:p50-41"><a class="footnote-ref" href="#fn:p50-41">42</a></sup><sup id="fnref:p50-42"><a class="footnote-ref" href="#fn:p50-42">43</a></sup><sup id="fnref:p50-43"><a class="footnote-ref" href="#fn:p50-43">44</a></sup><sup id="fnref:p50-44"><a class="footnote-ref" href="#fn:p50-44">45</a></sup><sup id="fnref:p50-45"><a class="footnote-ref" href="#fn:p50-45">46</a></sup><sup id="fnref:p50-46"><a class="footnote-ref" href="#fn:p50-46">47</a></sup><sup id="fnref:p50-47"><a class="footnote-ref" href="#fn:p50-47">48</a></sup><sup id="fnref:p50-48"><a class="footnote-ref" href="#fn:p50-48">49</a></sup><sup id="fnref:p50-49"><a class="footnote-ref" href="#fn:p50-49">50</a></sup><sup id="fnref:p50-50"><a class="footnote-ref" href="#fn:p50-50">51</a></sup> The next observations we meet with on record, bring us down to the winter solstice in the year 1181 B.C. when the sun and moon were in conjunction, and the Hindu Astronomers found that the Colures had fallen back 3° 20' from their positions at the first obsei-vation : that is to say, the summer solstice was found in the middle of the Lunar Asterism Aslesha; the autumnal equinox in 3' 20" of Visakha; the winter solstice in the beginning oiSravisht'ha; and the vernal equinox in 10° of Bharani. — See Plate II. At this epoch, the Hhidu Astronomy began to assume a more regular form — many improvements were made — the solar months were formed, and received their names — another set of Lunar Mansions was introduced, depending on the tropical revolution of the sun, corresponding in name and number with those of the zodiac, or fixed stars, and the six seasons of the year established on unalterable principles; which, with the months, depended also on the tropical revolution of the sun : — all of which are explained by the Plate, which shows their positions, as they then stood in respect of the fixed stars. The outer circle contains the zodiacal Lunar Asterism, beginning with Sravisht'ka, as the first in the arrangement at that period, and numbered from 1 to 27. The next, the tropical Lunar Mansions, or those depending on the sun's revolutions in the tropics, coinciding with the astral ones at the time, and also numbered firom 1 to 27. The next circle contains the twelve months of the year in their order, beginning with Mdgha, at the winter solstice. Next to these are the six seasons of the year, of two months each, and the first of which, Sisira, begins at the winter solstice. The innermost circle of all represents the Serpent, which is the poetic emblem of both the year and the ecliptic. The head and tail meet at the winter solstice; and its middle corresponds with the middle oiAslesha, which, in the tropical Lunar Mansioni^, was always the middle of the year, so long as it continued to be- reckoned as commencing at the winter solstice. The following are the names of the Lunar Asterisms in their order, as numerically expressed in Plate IL</p>
+<p>19 Ckiira, 1 SraoMfha,</p>
+<p>10 Bmgaiiras,</p>
+<p>20 Swdti,</p>
+<p>11 Ardra, 2 SaiabUtU,</p>
+<p>12 PunarvasM,</p>
+<p>21 VUdkka, 3 Pmva Blwdrofoda,</p>
+<p>13 Pushya,</p>
+<p>22 Anurddka, 4 UttaraBhadrapada,</p>
+<p>14 AOstka, 5 BevaH,</p>
+<p>23 JyeslWlui,</p>
+<p>16 Magka, 6 Adwim,</p>
+<p>24 Nmii,</p>
+<p>16 P. Pkalgum, 7 Bharam,</p>
+<p>25 P. A»hadha, 8 KrUika,</p>
+<p>IT U.Phalgwa,</p>
+<p>26 U.Ashad^hd, 9 Bokim,</p>
+<p>18 Hoiia,</p>
+<p>27 ^ravand. The names of the moveable or tropical Lunar Mansions, always beginning from the winter solstice, are the same with the fixed or Astral Mansions ; and therefore may sometimes cause an ambiguity, to be explained only by the nature of the subject. Thus when it is said, tiiat the summer solstice is always in the middle of Aslesha, we know immediately that the tropical or moveable Aslesha is meant; just in the same manner as, if it was said that the summer solstice is always in the beginning of Cancer, we should know that the sign Cancer was meant, and not the constellation Cancer; because the solstices and Colures do not remain always in the same points with respect to the fixed stars.</p>
+<p>It now remains to be explained, the principle on which the months were formed and named, and the time to which they refer. I have already observed, that the Lunar Mansions were fabled by the Hindu poets to have been married to the Moon, and that the first offspring of that poetic union were four of the planets. In like manner, the Hindu poets feign, that the twelve months sprung from the same union, each month deriving its name, in the form of a patronymic, from the Lunar Mansions in which the Moon was supposed to be full at the time. Let us therefore, in the case before us, apply this principle. At the above epoch, 1181 B. C. the sun and moon were in conjunction at the winter solstice; and as the month began when the sun entered the signs, the first month therefore began at the winter solstice. Now to find the name of that month, the the moon would be full at about 141 days after the winter solstice, and would then be in the opposite part of the heavens to the sun. The sun would have advanced in 141 days about 14^i, and therefore would have entered the second Lunar Asterism, Satabhisha; a line drawn from the point in which the sun is llius situated, through the centre, would fall into the Lunar Asterism Maghd, in which the moon was fiill, on the opposite side; and consequently, on the principle stated, the solar month was from thence called Maghtty in the form of a patronymic. At the next full, the moon would be in Uttara Phalguni^ and the solar month from thence called Phalguna; ?jdA on this principle all the months of the year were named;<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">52</a></sup> On the principle above stated, though the moon has been introduced by way of explanation, it is not at all necessary. All that is requisite to be understood is, that a line drawn from some part of the Lunar Mansion, through the centre, jnust fall into some part of that. month to which it gives name, otherwise it does not answer the condition requisite. Hence, it is very easy tp demonstrate the utmost possible antiquity of the time, when the months were, or could be, so named: for, there are certain limits beyond which the line cannot be drawn; and these are the termination of the Lunar Mansion, and the conmiencement of the solar month which determines the time; because, it points out the commencement of the solar month in respect of the fixed stars at the tune. Thus, at the time of the above observations, the summer solstitial point was found in the middle of the Lunar Asterism Aslesha, and the solar month JSravam then began; for, in the ancient Astrpnomy of the Hindus, that month always began at the summer i?olstice. Now the month Sravana derives its name from the Lunar Asterism Sravana (the 27th), then in the opposite part of the heavens. (See the plate.) Let, therefore, a line be drawn from the solstitial point, or commencement of the month, cutting the centre, and it will fall into the very end of the Lunar Asterism Sravana, from which it derives its name Sfravana; which line is, therefore, at its utmost limit, as it cannot go ferther without falling into a Mansion of a very different name. This position of the line, therefore, proves that the months received their names at the time of the above observations, and not before. For, if we wish to make it more ancient, let the solstitial point be supposed more advanced in respect of the fixed stars, say one, two, or three degrees, as at a, then a line drawn from the solstitial point, or commencement of the month SravanUy suppose at a, as in the dotted line^ cutting the centre, cannot fell into any part of the Lunar Asterism &amp;r(wand, from which it derives its name, but into Sravisht'ha (the 1st). Therefore, the name which it possesses, could never be given to it till the solstitial point, and commencement of the month, actually coincided with the middle of the Lunar Asterism ili/e^A5 (the 14th), being the same witii the observation which refers us to the year 1181 B.C.; and this is the utmost antiquity of the formation and naming of the Hindu months, from which a very useful inference may be drawn, which is, that no Hindu writer, or book, that mentions the names of the Hindu months, can possibly be older than this period, let its pretensions to antiquity be ever so-^eat. BesidB the observations on the positions of the Colures, there were others at the same time* Mercury was found at the winter solstice above mentioned, to be in and near the beginning of the Lunar Asterism /^^mA^A5; hence he is cdMQASravisht'hqjay that is, bom of the Lunar Asterism SravisMha. This is, therefore, his second birth. The commentator on the Astronomy of the Rigveda, also states that the plainet Jupiter was in the first quarter of the Lunar Asterism Dhanisht'ha, that is, Sravisht'ha. Modem European tables make his place, €is seen from the eartii, more advanced by IS""; whence it appears that the position stated by the commentator was not from actual observation, but the eflSect of a computation made backwards, from about the 45th year of the Christian era, with the mean annual motion of Jupiter V 0° 21' 9^ 9, which quantity Was employed before Ifeit time in settliftg the four ages hereafter mentioiied in their proper place. This quantity is greater by 38^ 2, than our modem European tables make the mean annual motion of Jupiter; so that, if we divide 13^ by 38*, 2, we get the 1225th year after 1181 B.C. or the year A. D. 45; from which point of ^me, the cofiftputation, being made backwards, would place Jupiter in 3° 20 of DhankUha, at the winter solstice 1181 B.C. The astronomers of this period, after having farmed and named the Hindu months, as above mentioned, framed a cycle of five years for civil amd religious, purposes, in which cycle they reckoned^ Savan days, or degrees . . . 1800 Mean solar days .... 1830 Lunardays, or7tMi^(of30toaLusAtion) 1860 Luimr skleral days .... 2010 The number of Lunati&lt;ms» therefore, ^^ ^2 The year, '-? . . . • . 366 days The Lunation, ig^. . . 29^ 12"^ 23"^- 13«- And the diffearence between the shortest and longest day was one hour and thirty-sis: minutes, which serves to point out the latitude of the place.</p>
+<p>It is extremely probable that the above-mentioned observations were made in the time of Parasurama, who, it is said, was a great encourager of astronomy. He lived upwards of 200 years before Rama, whose time will be shown in the i»xt Section. If we take the data given by Dr.. Buchanan, m his Journey to Malayala, whdT^n he states, that they r^koned by cycles of 1000 years from Parasurama, and that of the thcai current cycle,, 976 years were expired in September 1800, there must be elapsed from Ae epoch of Paraiurama to A. D. 1800, 2976 years ; from which taking 1800^ we have 1176 B. C. for the epoch of that prince, which ^differs but five years from the time of the above observation. The years of the epoch of ParaSurama are reckoned as beginning with the sign Virgo^ or rather with the month Aswina, which was afterwards changed by the Chaldeans and Egyptians into the sign Virgo, at the time the constellations were formed ; which will be noticed in its proper place. Some persons, perhaps, would think there was an error in commencing^ the year with the month Aswina, seeing that at the time of the observations, only five years before the epoch of Parasurama, the year began at the winter solstice with the month Magha. This is true; but it must be recollected, that the month oi Magha was not the only month with which the year could commence : — any month commencing^ at the same moment the sun entered a Lunar Aste-- rism, oTy in other words, when the month and Lunar Mansion began together, such month might begin the year. At the time of the above observations, there were three months, each of which began with a Lunar Mansion. Thus, the month Magha began with the Lunar Asterism Sravisht'ha: the month Jyaisiha began vsdth MHgasiras; and Aktvina began with the Lunar Asterism Chitra, as may be seen by the Plate ; and therefore the year might begin with either of them. The Lunar Mansions that begin with the months are called wives of the Sun, though they had already been all maiTied to the Moon. The commencement of the year with the month Aswina, of all others, was the most celebrated: Durga, the year, personified in a female form, and goddess of nature, was then feigned to spring into existence. In the year 1181 iB.C. the first of Aswina coincided with the , ninth day of the moon; and on that day her festival was celebrated with the utmost pomp and grandeur. In the year 945 B.C^ some further observations were made, by which they determined, that in 247 years and one month, the solstices fell back 3° 20' in respect of the fixed stars. In consequence of these observations, they threw back the epoch of the commencement of the year yntixAiwina, in 1 181, to the year 1 192 B. C, in which year the commencement of Ahuina fell on the sixth day of the moon ; and the festival of Durga was ever after made to conmience with the sixth lunar day of Aswina, and to continue down to the ninth inclusive, by which means both epochs were included. Thus I have shown both the origin and antiquity of the grand festival of Durga, which of all others is the most ancient and the most superb. This goddess, properly speaking, signifies the year : she is therefore the goddess of nature; she is the consort of Siva (the personification of time in the male form); she is the same as the Juno of the Greeks and RomanSy and the Isis of the Egyptians; she is Ceres, t^roserpine, and in fact the same as all the god-<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">53</a></sup> 14 THE AJJCI|:NT ASTKaNOMY</p>
+<p>SECTION IL</p>
+<p>FROM 961 TO 698 B. C. Rama — time of his birth determined from Astronomical Data — Date of the RdmayoMa determined ^-Churning of the Oceany or War between the Gods^ and the Giants, description of it — Time qf it determined from Astronomical and other Data — Bhrth (^/'Satarn — The month Kartika made the commencement qf the year — The rate of precession determined — A Lwiisolar period discovered f on which were founded the changes to take place in the commencement qf the year — A Table qf eight periods of the same, and the year qf their respective commencement, Sfc, In the last Section I gave the epoch of Paraiurama^ 1 176 B. C. I shall now proceed to that of Rama, the son of Dasaratha, and who is believed, or feigned by the modern HmduSy to have been one of the incarnations of the Deity. The epoch of this prince is^ considered the most faoious in Hindu history, and perhaps deservedly so; for in his time, and that of his father, astroncHny is said to have been cultivated with n^uch attention; and it is suj^posed that the astronomical tables for calculating the places of the planets, were fi^amed by means of the observations then made. It is, therefore, highly important that we should determine the time accurately, which fortunately we are enabled to do from astronomical data. According to the Rdnidyana called Valmika^s, five of the planets were in their houses of exaltation, as the astrologers term it, at the birth of Rama : that is to say, the sun was in Aries ^, the moon in Cancer, Venus in Pisces*, Jupiter in Cancer', Mars in Capricorn*, and Saturn in Libra*, on the 9th lunar day of Chaitra. The positions of the planets here given, I strongly suspect, are the result of modem computation, and not from actual observation: for the signs of the ecliptk, at least by these names, were totally unknown in the time of Rama; and were not introduced into India, I believe, until the second or third century of the Christian era. However, be this as it may, the situations assigned to the planets, whether from computation or otherwise, point out to us, that Rama was bom on the 6th of April, 961 B.C.; at which time they were in the following positions</p>
+<p>Bj Lalande's Tables. Bj the Rdmayana.</p>
+<p>Snn OS 60 11' 23'^</p>
+<p>In^rtet.</p>
+<p>Moon S 12 13 54 Cancer.</p>
+<p>Venus</p>
+<p>11 1 0 0 Pisce*.</p>
+<p>Mars 10 2 47 0 Capricorn*</p>
+<p>Jnpiter 4 6 24 13 Cancer,</p>
+<p>Satam ..•,^... 6 8 27 0 Libra. In which Jupiter is only 6° 24' 13 beyond the limits and Mars 2° 47'. When Rama attained the age of manhood, his father Dasaratha, in consequence of certain positions of the planets, approaching to a conjunction, supposed to portend evil, wished to share the govern* ment with him. Dasaratha says : " My star, O Rama, is crowded with portentous planets ; the sun. Mars, and the moon's ascending node" {Rahu &amp;c. Raniayanaj B. i. s. 3. v. 16. — " To-day the moon rose in Punarvasu : the Astronomers announce her entering Pwhyd to-iriorrow: be thou installed in Pmhya'' V. 19. — ** The sun's ingress into Pmhj/a being now come, the Lagna of Karkata (Cancer), in which Rama was born, having begun to ascend above the horizon," sec. 13. V. 3. — *' The moon forbore to shine; the sun disappeared while it was day; a cloud of locusts. Mars, Jupiter, and the other planets inauspicious, approaching," sec. 33. v. 9, 10* The facts pointed out here, show that there was an eclipse of the sun at or near the beginning of Cancer, at the moon's ascending node {Rahu being present) ; and that the planets were not for distant from each other. These circumstances, therefore, point out the time to have been the second of July, in the year 940 B.C.; so that Rama was then one-andtwenty years old. The foUowhig were the positions of the sun, moon, and planets at that time : —</p>
+<p>Sun</p>
+<p>2s 290 6' 34'</p>
+<p>Moon 2 29 5 S4</p>
+<p>— — Node ascending 3 9</p>
+<p>Mercury's geocentric L. ............ ~^ 16</p>
+<p>Venus's do.</p>
+<p>Mars's do. • 2*4</p>
+<p>Japiter's do. 2 15</p>
+<p>Saturn's do. 3 0</p>
+<p>It appears from what is above said, that the beginning of FushycLy and that of Cancer y were supposed to coincide ; because it says that both the sun and mooxi entered Pushya : now the fact is, that in the time of Rama, no part of Pushya coincided with Cancer. We are therefore led to this important conclusion, that the beginnifig of Cancer and that of PuLsh'^a coincided when the author of the Ramdyana wrote that work, and that he therefore concluded, though eiToiieously, that they were so in the time of Rama. Now this gives us a clue to ascertain the date of the Rdmayana. In the time of Rama, the beginning oi Cancer y or, which is the same thing, the beginning of the month Sravana, coincided with 3° 20' of the Luniar Asteiism Askshd ; and from thence to the beginning of Pushyd, is exactly 16° 40'. Now the beginning oi Cancer must fall back 16° 40' in respect of the fixed stars, before it could coincide with that of Pushya: — the precession was found equal to 3° 20' in 247 years and one month — therefore 16^40'=12353^- 5"- from which subtract 940, and we get A. D. 295, the tune when the beginning oi Cancer and that of Pushya coincided, and consequently the period when the Ramayana was written. In thus giving the age of the Ramayana of Valmika, as it is called, I do not mean to say that the facts on which that romance was founded, in part, did not exist long before : on the contrary, my opinion is, that they did, and probably were to be then found in histories or oral traditions brought down to the time. The author of the Ramayana was more a poet than an astronomer, and being unacquainted with the precession, he fell into the mistaJce alluded to ; for I do not suppose it was intentional, as that could answer no purpose. He made the like mistake, and from the same cause, in saying, that the moon at the birth of Rama, on the 9th of the moon of Chaitra, was in the Lunar Asterism Aditi, or PunarvOsu, which could not be the case. I have now, I think, shown pretty clearly the epoch of Rama from the positions of liie planets at his birth, as well as at the time he was invited by his father to share the government with him. There is, however, another important circumstance that occurred in the time of Rama, which we ought not to pass over, and which, while it also shows the time of that prince, points out a most material error in the chronology of the western world, in respect to certain points in history. The circumstance I allude to is what is generally called, or known by the name of, the War between the Gods and the Giants. I am not aware that any person has ever attempted to determine the time of this extraordinary fiction, which is somewhat singular, as there are sufficient data for that purpose to be met with. By what is stated in the Ramayana, it appears that Dasaratha, the father of Rama, had two wives, and that he made a promise to one of them, at the time of churning the ocean, that her issue should succeed to the throne, in preference to the children of the other. That in consequence of this promise, when he wished that Rama should be installed, he was opposed, and the compact he had unwarily entered into, brought forward as an argument against it; and as the promise of the king could not lawfully be broken, Rama, his eldest son, and the real heir to the thione, was obliged to relinquish his right, and, in sorrow of heart, to betake himself to the wilderness, where he is said to have suffered great and many hardships. The fact here stated, is sufficient to show the time of the churning of the ocean, otherwise called the War between the Gods and the Giants^ that it must have taken place after the marriage of Dasaratha, hay, after the children were bom ; for it would be absui*d to suppose that any such promise could well be made or exacted, before there was actual issue inbeing to benefit by it. However, be this as it may, we have other data to show, not only the year, but the very day and hour to which it refers.</p>
+<p>Before we proceed, however, to the data, it will be proper, in this place, to give the Hindu description of the churning of the ocean, and the subsequent battle, as a principal part of the evidence will be found to emerge therefrom. On this occasion, I shall employ Mr. Wilkins's translation, as given by him from Book i. chap. 15. of the Mahabharata, as<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">54</a></sup><sup id="fnref:p63-2"><a class="footnote-ref" href="#fn:p63-2">55</a></sup> ing the sunny rays from the splendid surface of its gilded horns. It is clothed in gold^ and is the re-spected haunt of Devas (gods), and Gandharvas (celestial singers). It is inconceivable, and not to be encompassed by sinful man; and it is guarded by dreadful serpents. Many celestial medicinal plants adorn its sides; and it stands piercing the heavens with its aspiring summit — a mighty hill, inaccessible even by the human mind. It is adorned with trees and pleasant streams, and resoundeth with delightful songs of various birds. The Suras, and all the glorious hosts of heaven, having ascended to the summit of this lofty mountain, sparkling with precious gems, and for eternal ages raised, were sitting in solemn synod, meditating the discovery of the AmHta, or water of immortality. The i&gt;et;tf Narayana* being also there, spoke unto Brahma f whilst the Suras "][, were thus consulting together, and said, ' Let the ocean, as a pot of milk, be churned by the united labour of the Suras and Asuras^; and when the mighty waters have been stirred up, the Amrita shall be found. Let them collect together every medicinal herb, and every previous thing, and let tiiem stir the ocean, and they shall discover the Amrita.'' ||</p>
+<p>** There is also another mighty mountain, whose name is Mandar, and its rocky summits ^e like towering clouds. It is clothed in a net of the entangled tendrils of the twining creeper, and resoundeth with the harmony of various birds. Innumerable<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">56</a></sup> savage beasts infest its borders; and it is the re-spected haunt of Kinnaras (celestial musicians), JDevaSy and Aiuras (celestial courtezans). It standeth eleven thousand yojans above the esurth, and eleven thousand more below its surface. As the united bands of Devas were unable to remove this mountain, they went before Vishnu, who was sitting with Brahma, and addressed them in these words * Exert, O masters, your superior wisdom to remove the mountain MandaVy and employ your utmost power for our good.* Vishnu and Brahma having said, * It shall be according to your wish,' he with the lotus eye directed the king of serpents to appear; and Ananta* rose, and was instructed in that work by Brahma, and commanded by Narayana, tp perform it. Then Ananta, by his power, took up that king of the mountains, together with all its forests, and every inhabitant thereof; and the Suras accompanied him into the presence of the Ocean, whom they addressed, saying, * We will stir up thy waters to obtain the Amrita' And the lord of the waters replied, * Let me also have a share, seeing I am to bear the violent agitations that will.be caused by the whirling of the mountains.' Then the Suras and Asuras spoke unto Kurma-rajay the king of the tortoises, upon the strand of the ocean, and said, * My lord is able to be the supporter of this mountain.' The tortoise replied, * Be it so;' and it was placed upon his back. " So tie mountain being set upon ,the back of the tortoise, Indra began to whirl it about as it were a machine. The mountain Mandar served as a chum, and the serpent Vasukif for the rope: and thus in<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">57</a></sup> former days did the Devas, the Asuras, and the Darms (or Danavas, feigned giants), begin to stir up the waters of the ocean for the discovery of the Amrita. " The mighty Asuras were employed on the side of the serpent's Ae^, whilst all the Suras assembled about his tail. Ananta, that sovereign Deva^ stood neaivNarayana. ** They now pull forth the serpent's head repeatedly, and as often let it go; whilst there issued from his mouth, thus violently drawing to and fro by the Suras and Asuras, a continual stream of fire, and smoke, and wind ; which ascending in thick clouds replete with lightning, it began to rain down upon the heavenly bands, who were already fatigued with their labour; whilst a shower of flowers was shaken from the top of the mountain, covering the heads of all, both Suras and Asuras. In the mean time, the roaring of the ocean, whilst violently agitated with the whirling of the ixiOm2Xxi*Mandar by the Suras and Asuras, was like the bellowing of a mighty cloud. Thousands of the various productions of the waters were torn to pieces by the mountain, and confounded with the briny flood ; and every specific being of the deep, and all the inhabitants of the great abyss which is below the earth, were annihilated; whilst, from the violent agitation of the mountain, the forest trees were dashed against each other, and pre-cipitated from its utmost height, with all the birds thereon; from whose violent con^cicdtioa^a raging fire was produced, involving the whole mountain with smoke and flame, as with a dark blue cloud, and the. lightning's vivid flash. The lion and the retreating elephant are overtaken by the devouring flames, and every vital being, and every specific thing, are consumed in the general conflagration. The raging flames thus spreading destruction on all sides, were at length quenched by a shower of cloud-borne water poured down by the immortal Indra.* And now a heterogeneous stream of the concocted juices of various trees and plants ran down into the briny flood. *' It was from this milk-like stream of juices, produced from those trees and plants, and a mixture of melted gold, that the Suras obtained their immortality^. " The waters of the oceai now being assimilated with those juices, were converted into milk ; and from that milk a kind of butter was presently pro^ duced: when the heavenly bands went agaiii into the presence of Brahma, the grantee of boons, and addressed him, saying, * Except Narayana, every other Sura and Asura is fatigued with his labour; and still the Amfita doth not appear ; wherefore the churning of th6 ocean is at a stand.' Then Brahma said unto Narayana, * Endue them with recruited strength; for thou art their support.' And Narayana answered and said, ' I will give fresh vigour to such as co-operate in the work. Let Mandar be whirled about, and the bed of the ocean be kept steady.'</p>
+<p>'' When they heard the words of Narayana, they all returned again to the work, and began to stir about with great force that butter of the ocean, when there presently arose from out of the troubled deep, first the moon, with a pleasing countenance, shining with ten thousand beams of gentle light; next fol-<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">58</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">59</a></sup> white lily of the waters ; then Sura Devi*, the goddess of wine, and the white horse called UchUrava.1[ And after these, there was produced from the unctuous mass, the jewel KamtubhaX, that glorious sparkling gem worn by Narayana on his breast : so Paryatakay the tree of plenty; and Surabhi% the cow that granted every heart's desire. " The moon, &amp;ira Devi, the goddess Sri, and the horse as swift as thought, instantly marched away towards the Devas, keeping in the path of the sun. " Then the Deva Dhanwantari^, in human shape, came forth, holding in his hand a white vessel filled with the immortal juice Amrita. When the Asuras beheld these wondrous things appear, they raised their tumultuous voices for the Amrita ; and each of them clamorously exclaimed, * This of right is mine.' " In the mean time, Airauata **, a mighty elephant, arose, now kept by the god of thunder ; and as they continued to chum the ocean more than enough, that deadly poison issued from its bed, burning like a raging fire, whose dreadfiil fiimes in a moment spread through the world, confounding the three regions of the universe with its mortal stench, until Sivaff , at the word of Brahma, swallowed the fatal drug to save mankind ; which remaining in the throat of that sovereign Deva of ms^c form, firom that time he hath<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">60</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">61</a></sup> been called Nilkanta, because his throat was stained blue. " When the Asuras beheld this miraculous deed, they became desperate ; and the Amrita and the goddess Sri became the source of endless hatred. " Then Narayana assumed the character and person o{ MohinJ Maya, the power of enchantment, in a female form of wonderful beauty, and stood before the Asuras, "whose minds being fascinated by her presence, and deprived of reason, they seized the Amrita, and gave it unto her. "The Asuras now clothe themselves in costly armour, and, seizing their various weapons, rush on together to attack the Suras. In the mean time, Narayana, in the female form, having obtained the Amrita from the hands of their leader, the host of Suras, during the tumult and confusion of the-4^ra^, drank of the living water. " And it so fell out, that whilst the Suras were quenching their thirst for immortality, Rahu*, an Asura, assumed the form of a Sura, and began to drink also : and the water had but reached his throat, when the sun and moon, in friendship to the Suras, discovered the deceit; a;nd instantly Narayana cut off his head, as he was drinking, with his splendid weapon Chacra.1[ And the gigantic head of the Asura, emblem of a mountain's summit, being thus separated from his body by the Ckacrd's edge, bounded into the heavens with a dreadful cry ; whilst his ponderous trunk fell, cleaving the ground asunder, and shaking the whole earth unto its foundation, with ^^Ralm, tiie mooD's ascending node personified. t Chacra, the ecliptic, by which the dragon of old was feigned to he cat in two parts, RahUf the head, or ascending node, and Ketu, the tail, or descending node. all its islands, rocks, and forests. And from that time, the head of Rahu resolved an eternal enmity, and continueth even unto this day, at times, to seize upon the sun and moon.* " Now Narayana, having quitted the female figure he had assumed, began to disturb the Asuras with sundry celestial weapons ; and fi*om that instant a dreadful battle was commenced on the ocean's biiny strand, between the Asuras and the Suras. Innumerable sharp and missile weapons were hurled, and thousands of piercing darts and battle-axes fell on all sides. The Asuras vomit blood fi'om the wounds of the Chacra, and fall upon the ground, pierced by the sword, the spear, and the spiked club. Heads glittering with polished gold, and divided by the Pattis blade, drop incessantly ; and mangled bodies, wallowing in their gore, lay, like fragments of mighty rocks sparkling wi^ gems and precious ores. Millions of sighs and groans arise on every side ; and the sun is overcast with blood, as they clash their arms, and wound each other with their dreadful instruments of destruction. " Now the battle is fought with the iron-spiked club ; and as they close with clenched fist, and the din of war ascendeth to the heavens, they cry: ' Pursue ! Strike ! Fell to the ground ! ' So that a horrid and tumultuous noise is heard on all sides. *' In the midst of this dreadful hurry and confusion of the fight, Nara f and Narayana entered the<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">62</a></sup> field together. Narayana, beholding a &lt;:;elestiai bow in the hand of Nara, it ireminded him of the Chacra, the destroyer df the Asuras. The faithful weapon, by name Sudarsanay ready at the mind's call, flew down from heaven with direct and refulgent speed, beautiful, yet terrible to behold. And being arrived, glowing like the sacrificial flame, and spreading terror around, Narayana, with his right arm formed like the elephantine trunk, hurled forth the ponderous orb, tite speedy messenger, and glorious ruin of hostile towns ; who, raging like the final all-destroying fire&gt; shot bounding with desolating force, killing thousands of the Asuras in his rapid flight, burning and involving like the lambait flame, and cutting down all that would oppose him. Anon he climbeth the heavens, and now again darteth into the field like a Pimcka to feast in blood.</p>
+<p>*^ Now the dauntless Asuras strive with repeated strength to crush the Sm^as with rocks and mountains, which, hurled in vast numbers into the heavens, appear like scattered clouds, and fell, with all the trees thereon, in millions of fear-exciting toiTents, striking violently against each other with a mighty noise; fuid in their fall, the earth, with all its fields and forests, is driven from its foundation. They thunder furiously at each other, as they roll along the field, and spend their strength in mutual conflict.</p>
+<p>** Now Nara, seeing the Suras overwhelmed with fear, filled up the path to heaven with showers of golden-headed arrows, and split the mountain summits with its unerring shafts ; and the Asuras, finding themselves again sore pressed by the Suras, precipitately flee. Some rush headlong into the briny waters of the ocean, and others hide themselves within ' '' The rage of the glorious Chacra^ Sudarsana^ which for a while burnt like the oil-fed fire, now grew cool^ and he retired into the heavens from whence he came. And the Suras having obtained the victory, the mountain Mandar was carried back to its former station with great respect ; whikt the waters also retired, filhng the firmament and the heavens with their dreadfiil roarings. The Suras guarded the Amrita with great care, and rejoiced exceedingly because of their success; and Indra, with all his immortal bands, gave the water of life unto Narayana to keep it for their use." In this highly coloured fiction, the Hindu poets have exerted all their abilities to give a most pompous description of a battle that never existed, the foundation of which shall presently be explained. By what is stated above, it will appear that the sun, mobn, and Rahu, or the mocm's ascending node personified, were present, consequently an eclipse of the sun is thereby indicated at the ascending node. Woreover, the goddess Sri*, or Lakshmi, was then bom, or produced from the sea. Therefore, in order to find the time, we refer to the Hindu calendar, where we find that her birth-day falls on the 30th lunar day of the moon oiAsmna; so that the solar eclipse at the ascending node must have happened on that day; which circumstance alone would be sufficient to point out the day and year of the eclipse. But the goddess Lakshmi was born on a Thursday; hence that day is called Laksmlwar; and therefore<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">63</a></sup> the eclipse must have been on Thursday.* From all these data, it is easy to determine the time, independent altogether of any knowledge of the time of Rama. But beside these, there are others, if thought necessary. One is, that the planet Saturn^ at tite time of this eclipse,* was supposed to be bom from the earth's shadow ; that is to say, that he was situated in that psurt of the heavens towards which the shadow of the earth projected: he was, in consequence, called the offspring of the shadow, or CKdyasuta. Another is, that Saturn was bom in the Lunar Asterism Rohirii; in consequence of which, they say, that any person born under that mansion, while Saturn is in it, is of the same nature with that planet, that is, of an evil disposition. The shadow of the earth at the time of the eclipse must therefore have pointed towards the Lunar Asterism Rohini, in which Saturn was born. All these data are more than sufficient for our purpose. Proceeding, therefore, with the three first, we find that the eclipse we are in quest of fell on Thursday, the 25th October, in the year 945 B.C. at which time.</p>
+<p>The Sun's loBgitade from Ariet was about ........ 6^ 22« S7'</p>
+<p>The Moon's do. do 6 22 37 iS^tm from the Nod^ about 0 12</p>
+<p>Mercmy's geocentric loBgitude about 6 IS</p>
+<p>Venus's do. do.</p>
+<p>7 11</p>
+<p>Mars*8 do. do. ........ 6 11</p>
+<p>JvpUsr^s *do. do. 8 26</p>
+<p>Saturn's do. do. ....*••• 0 26 From which it will appear, that all the planets, except Saturn, were on the same side of the heavens with the sun and moon. The sun's longitude at the time of the conjunction being 6' 22° 37', the point of the earth's shadow must be then directly opposite,<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">64</a></sup> that is, in 0' 22° 37'; and as Satum was in 0* 26^ the difference is something more than 2° from the line of the centre of the shadow ; which difference, however, could be of no importance, as still Satum would be considered in the earth's shadow, according to the notions of the ancients, who believed that the earth was much larger than the sun, nay, that it was supposed to be flat, and surrounded with various seas, until it reached the starry heavens. But Satum was also said to be born *in the Lunar Asterism Rohini; which fact we must now ascertain, in order to prove the truth or falsehood of the assertioh. For this purpose we make choice of the star Cor LeoniSy whose longitude is 9° in the Lunar Asterism Magha.</p>
+<p>The longitude of this star, in A. D. 1750, was 4&#36; 26o 21' 12'</p>
+<p>Subtract precession for 2694 yean 1 7 40 42</p>
+<p>Remain longitude in the jear MSB. C</p>
+<p>3 18 40 30</p>
+<p>Subtract longitude of Car Leonis in Magha •••••0 9 0 0</p>
+<p>Remain longitude of the beginning of Magha ••••3 9 40 30</p>
+<p>Subtract six Lunar Mansions, complete 2 20 0 0</p>
+<p>Remain longitude of the beginning of Rohiin, • 0 19 40 30</p>
+<p>Which taken from i9a&lt;ifni'« longitude 0 25 0 0</p>
+<p>Leases Saturn's longitude in iioAtiii • 0 6 19 30 So that Satum was actually near the middle of Rokini at the time. Rohini is the 9th Lunar Asterism, reckoning from Dhanisht'ha, as the first. Thus I have at length, I think, not only confirmed the most famous epoch in Hindu history, that of Rama, but also, in a most decisive manner, shown the real time of that most extraordinary of all fictions that ever was invented by human ingenuity, the War between the Gods and the Giants; which fiction, about two hundred years afterwards, was new-modelled and improved by Hesiod and others, sgid ultimately became the foundation of the religions of various nations of antiquity, on which more will be said in the next section. I shall now proceed to give some explanation 6i the origin of tiie fiction^ which in itself is nothing more nor less than a feigned war between light and darkness, and their imaginary offsprings. The eclipse took place on the 25th of October, at which time the longitude of the snn and moon was &amp; 22° 37 Now the Hindu months always began at the fnom^nt the sun was supposed to enter the sign : therefore it was the 23d day of the month of Kartika when the eclipse happened^ reckoning back bom this ; and the first of the month will be fouiwi to have fidlen on the end of the sixth day of the moon. This being the time of the autumnal equinox, it was found by observation that the Colures had fallen back in respect of the fixed stars, 3° 20' since the former observations in 1181 B.C.; so that the cardinal points of the year, or the Colures, were now found in the following positions : — The vernal equinoctial point in the middle of Bharanl the 7th. The summer solstice in 3° 20' oiAilesha the 14th. The autumnal equinox in the beginning of</p>
+<p>Visaka the 21st And the winter solstice in 10° of Havana the 27th- It is said^ that at this time they formed the stars into vaiious groupes or constellations, but of which we have now v^ry little or no knowledge. It is also said, that the theogony was then formed or invented, and that the heavens were divided or shared between the gods, each having a certain portion assigned to him, which stands on Hindu record to this day.</p>
+<p>Among these deities was Yama, the judge of the dead, the Pluto of the Western mythologists. To him the Lunar Asteri^m Bharam (the 7th) was a^Sr signed as his house: so that from the positions of the Colures at the tune above described, the equinoxial Golure passed through the very middle of it } and the solstitial Colures cutting Ailesha in 3° 20', and Sravana in 10°, divided the heavens exactly in two equal portions ; from which, I believe, the fiction of the heavens being divided between Jupiter and Pluto originally sprung. (See Plate III. in which the Mansions are numbered as in Plate XL) From these positions, it is evident, that the solstitial Colures, which divided the heavens, would also form the boundary between light and darkness ; and as the serpent's head was always at the winter solstitial point, as I formeiiy explained, a line drawn from it, cutting the serpent in th6 middle, would place the head, or first half, in the darkened hemisphere, and the tail, or last half, in the enlightened hemisphere. Hence the poet, in his fiction, places the ASuras at the head, and the iSuras at the tail, which Ive see was strictly true ; for Sura means light, and comes from the root ^ura, to shine, &amp;c. and Aiura means the opposite, consequently darkness. Thus the morning star (which in ancient time was supposed to be the planet JkpiVer), was called the guide of the gods, because it indicated the approach of day, or light; while, on the other hand, the evening stair {Venus) was called the guide of the Aiur(iSy because it indicated the approach of daikness, or night. This short explanation will, I hope, be considered as sufiicient; to enter more fiilly into the subject would require the whole of the Hhidu theogony to be brought forward and explained, which would swell this essay to a much greater extent than what is absolutely necessary for the purpose intended.</p>
+<p>It has been mentioned above, that the beginning of the month fell on the end of the sixth day of the moon^ and that it was found that the Colures had fallen back from their former positions 3° 20'. This made the beginning of the month Kartika coincide with that of the Lunar Asterism Visakha, in consequence of which it was made the commencement of the year; and in order to make this circumstance still more remarkable, it was made the birth of Kartikeya, or the Hindu god of war (a personification of the year, beginning with the month Kartika), naming him in the form of a patronymic, fi-om the month with which the year began. Moreover, they established a festival in honour of him, which is marked in the Hindu calendar by the name of Guha Shasti Guha, implying Kartikeya, and Shasti, the sixth day of the moon on which the year began. At the festival he is represented as riding on a peacock, indicating thereby that he is the head, and all the planets are stars in his train; whence, metaphorically, he is called the general of armies, which he is there supposed to lead. He is called by a variety of epithets, indicating his supposed exploits, qualities, &amp;g. such as, Shadanana — six-faced, in allusion to the six seasons of the year Dwddakahchana — twelve-eyed, in allusion to the twelve months of the year</p>
+<p>Yisaka — alluding to the commencement of the year with that Lunar Asterism. It appears also, that the astronomers of this period (945 B.C.), among other things, had determined the rate of precession of the equinoxes, which they found to be 3° 20' in 247 Hindu tropical years and one month ; in consequence of which determination, they settled the commencement of the former period, and made it the first of Aswina in the year II 92 B.C. i^ich fell on tiie sixth day of the moon, as mentioned in the last section. They found that in this period of 247 years and one month, in which the sun made 247 revolutions and one sign over, that the moon made 3303 revolutions and one sign over, and that there were 3056 lunations complete, and that the number of days in the whole period was 90,245i. Hence we get. Length of the Tropical year 366^- &amp;"' 60^ lO'S of the Hindu sideralyear . . 365 6 9 52^ ofalnnati&lt;m . 29 12 44 3 Moon's tropical revolution 27 7 43 6 Mean annual precession 48' 56661 Sun's mean motion for 365 days 1 1* 29'' 45' 37* Moon's mean motion for 365 days 13'* 4 9 22 57 From the circumstance of the astronomical period above maitioned, containing one month over and above 247 years, it is obvious that it must begin and end with the same month of the year, and that the next succeeding period would begin with the month following, and.thereby change the commencement of the year one month later each succeeding period: and, moreover, as there was a complete number of lunations (3056) in the period, it follows that the moon's age would be always the same at the commencement of each succeeding period. For instance, at the beginning of Kartika, 945 B.C. the sun's longitude was 6% and the moon's was 8' 12; hence it was the end of the sixth lunar day of 12"^ each : and this would be constantly the same at the beginning of each period, in succession, as may be seen by the following table of all the changes made in the commencement of the Hindu year, from 1192 B.C. down to A.D. 638, when the ancient method was entirely laid aside, and the present, or sideral astronomy introduced.</p>
+<p>ciding.</p>
+<p>Months.</p>
+<p>L. A. Coin-</p>
+<p>Calendar.</p>
+<p>Began.</p>
+<p>Longit</p>
+<p>Longit.</p>
+<p>I Sept</p>
+<p>Moon's</p>
+<p>Son's</p>
+<p>1192B.C.</p>
+<p>I Iswina</p>
+<p>Chiird</p>
+<p>Shasty Adikalpa</p>
+<p>945..</p>
+<p>1 Kdrtika</p>
+<p>Visdkhd</p>
+<p>8 12</p>
+<p>GuhaShasH</p>
+<p>5s 00 lOct.</p>
+<p>78120</p>
+<p>9 12</p>
+<p>698..</p>
+<p>MUra St^ami</p>
+<p>1 Agrahdyam</p>
+<p>451 ..</p>
+<p>IPausha</p>
+<p>Jyesthd</p>
+<p>10 12</p>
+<p>11 12</p>
+<p>27 Nov</p>
+<p>204..</p>
+<p>P. Asdd'ha</p>
+<p>Mdgha</p>
+<p>Sravand</p>
+<p>10 0</p>
+<p>25 Dec</p>
+<p>44A.D.</p>
+<p>1 PUlguna</p>
+<p>Saiiihishd</p>
+<p>0 12</p>
+<p>11 0</p>
+<p>291..</p>
+<p>1 12</p>
+<p>23 Jan.</p>
+<p>XCkaUra</p>
+<p>U.Bhddrapadd</p>
+<p>538..</p>
+<p>1 Vmadhha</p>
+<p>21 Feb.</p>
+<p>Aswini</p>
+<p>Jdknu SapUtm</p>
+<p>2 12</p>
+<p>22 Mar</p>
+<p>In the above table, the first column contains the periods, the second the year before and after Christ, the third and fourth the Hindu month and Lunar Asterism with which the periods begin; the fifth and sixth, the sun and moon's longitudes at the commencement of each period; the seventh, the names and lunar days of commencement, according to the calendar; and the eighth, the corresponding day of the European months, according to common reckoning. Thus the first period began in the year 1192 B.C. on the first of the Hindu month Aswina^ at the commencement of the Lunar Asterism Chitra^ the sun's longitude from Aries being then 6", and the moon s T 12°, corresponding to the 2d September, about sunrise, according to common reckoning in India. The commencement of each period falling at the end of the sixth lunar day, it might therefore begin either on the sixth or seventh; but the common practice afterwards being to commence on the following sunrise, the calendar states them all as beginning on the seventh, except the two first periods. The names Mitra, Bkascara, and Jaknu, are those of the sun. The third period began with the month Margasirsha, which name was changed into Agrahayana, to express the circumstance of its commencing the year, and which it has ever since retained, though no longer beginning the year. The precession of the equinoxes was reckoned from the commencement of the first period, in the year 1192 B.C., because in that year the moveable Lunar Mansions, or those depending on the sun's revolution in the tropics, coincided with the fixed or sideral ones of the same name ; and the beginning of the solar month Magha, which was always the instant of the winter solstice, and the conmiencement of the season Slisira, coincided with the beginning of the Lunar Asterism Dhanishi'ha, otherwise called Sravisht'ha. All these, that is to say, the moveable Lunar Mansions, the solar months, Colures, and seasons, fell back in respect of their then positions with the fixed stars, at the rate of 3° 20' in every astronomical period of 247 years and one month, or 48',56661, annually.</p>
+<p>SECTION III.</p>
+<p>THE WAB BETWEEN THE OOBS AND THE GRANTS IN</p>
+<p>THE WEST. The War between the Gods and the Giants in the West, described by Hesiod if! hie Theogony — The time of it determined from varieme Data — lis duration 10 years and Jive months — The ZodiaciU Constettaiions and others then formed — The original idea qf some qf them appears to have been derived from the HlnduAf^TMe Tropical Signs named after the Zodiacal OmstdlaiionS'^ The Months named qfter the Tropical Signs with which they then coincided-^ Their names compared — Homer and Hesiod not so ancient as generally ewpposed — The year represented by the Ancients under a great variety qf names and persanficatUms, as Mercuryy Hermesy AmibiSy Budha, Stc-^C* In the foregoing section I have endeavoured to show the progress of Astronomy in India in the time of Ram^, ; we shall now take a view of the labours of the astronomers in other parts of the world, particularly in Chaldea and Egypt. Before, however, we can enter on this interesting subject, which will require particular attention, it will be necessary to insert here some parts of the fiction of the War between the Gods and the Giants in the West, the idea of which doubtless was borrowed fi-om the one in the East, it being in like manner not only connected with, but serving essentially to point out the time of the formation of the constellations, to immortalize which seems to. have been the object of the fiction. Hesiod in his Theogony gives the following description : —<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">65</a></sup> He boimd them dowo, and fix«d ihdx dweUiag pUee Beneath the spaoioiu grooMd : bwaath the (TMUid Thej dwelt in pain and dofaaea in th' abjas» There sitting where earth's ntmaat boandaries end. 830 Toll long opprest wiifa ma^tj grief of heart Thej brooded o'er their wees : bat then did Jo? c, Satamian, and those other deathless gods Whom fair-hair'd Rhea bore to Satam's kHre, Bjcoonsel wise of earth, lead forth again 8S6 To light For she saooeaaive all things told How with the giant brethraa thay shoald wia The glory bright of oonqaesi.</p>
+<p>Long they foagbi With ton soal-harrowiag ; they the deities Titanic and Satamian ; each to each 840 Opposed, in Toloor of proauaoaoaa war. From Othrys' lofty samaiH warr'd the host or glorious Titaas : from Olympas, they The band of gift-dispensing deities Whom fair-hair'd Rhf»a bore to Satara's love. 846 So wag'dthey warsoal4ianrowiag: each with each Ten years and more th« farioas batHe joiaad UDintermitted : nor to either boat Was issne of stem strife nor end : alike Did either stretch the linut of the war. 860 &lt;* Bat now when Joto had aet before bis powers All things beiittug : the repast of gods. The nectar and ambrosia, in each breast Kindled th' heroic spirit : antd now all The nectar and ambrosia swoet had shar'd, 866 When spake the father both of gods and men. &lt; Hear, ye mastrioos race o f earth apd hear'o. What now the soul within «ae prompts. Full long Day after day in battle hxfm we stood, Oppos'd Titanic and Satomian gods 860 For conquest and for empire : ^till do ye In deadly combat with the Titvis job'd. Strength mighty and naconipiarable hands Display : remembering oar beiugiMiit lore ^, And tender mercies which ye prav'd, again 866 From restless agony of booda^ risen. So will'd our ooonsel, an4 from gjoom to-day.*<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">66</a></sup><sup id="fnref:p82-2"><a class="footnote-ref" href="#fn:p82-2">67</a></sup> ^gain, from bitter bondage and the depth Of darkness, all onhoping of relief^ ^75 Then with persbting spirit and device Of pradent warfare, shall we still assert Thj empire midst the rage of arms, and still In hardy conflict brave the Titan foe.'<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">68</a></sup><sup id="fnref:p83-2"><a class="footnote-ref" href="#fn:p83-2">69</a></sup><sup id="fnref:p83-3"><a class="footnote-ref" href="#fn:p83-3">70</a></sup></p>
+<p>Yea, the broad earth biini*d red, the ttreams that mix</p>
+<p>With ocean, and the deserts of the sea.</p>
+<p>Roaod and aronnd the Titan brood of earth</p>
+<p>RoU'd the hot fapoor OB its 6er7 surge; 025</p>
+<p>The liquid heat air's pure exfianse dirine</p>
+<p>Saffas'd : the radiance keen of qaiTering flame</p>
+<p>That shot fitMn writhed lightnings, each dim orb,</p>
+<p>Strong though they were, intolerable smote.</p>
+<p>And scorched their blasted Tision. Through the Toid</p>
+<p>Of Erebus, the pretemstural glare 930</p>
+<p>Spread, mingling fire with darkness. Bot to see ^</p>
+<p>With human eje, and hear with ear of man</p>
+<p>Had been, as if midway the spacious bearen,</p>
+<p>Hurling with earth shock'd — e'en as nether earth OSS</p>
+<p>Crash'd from the centre, and the wreck of heaven</p>
+<p>Fell ruining from high. So vast the din.</p>
+<p>When, gods encountering gods, the clang of arms</p>
+<p>Comnungled, and the tumult roar'd from hearen. 040</p>
+<p>Shrill msh*d the hollow winds, and ronsM throughout</p>
+<p>A shaking, and a gathering dark of dust;</p>
+<p>The omsh of thunders and the glare of flames.</p>
+<p>The fiery darts of Joye : full in the midst</p>
+<p>Of cithsr host they swept the roaring sound 045</p>
+<p>Of tempest, and of shouting : mingled rose</p>
+<p>The din of dreadful battle. There stem strength</p>
+<p>Put forth the proof of prowess, till the fight</p>
+<p>Dedin'd : bot first in opposite array</p>
+<p>Full long they stood, and bore the brunt of war. 050</p>
+<p>Amid the foremost towering in the van</p>
+<p>The war unsated Gyges, Briareus,</p>
+<p>And Cottus bitterest conflict wag'd : for they</p>
+<p>Successire thrice a hundred rocks in air</p>
+<p>Huri'd from their sinewy grasp : with nussile storm 055</p>
+<p>The Titan host overshadowing, them they drove</p>
+<p>AH haughty as they were, with hands of strength,</p>
+<p>O'ercoming them beneath the expanse of earth.</p>
+<p>And bound with gallbg chains ; so far beneath</p>
+<p>This earth, as earth is disUnt from the sky : 960</p>
+<p>So deep the space to darksome Tartarus.''</p>
+<p>Eiion's TramtlaUon, p. 108 to 114. Thus far Hesiod's description of the War between the Gods and the Giants in the West. He also gives a description of the battle between Jupiter and Typhous, or the moon's ascending node personified; but as it contains no fact to point out the time, it would be useless to insert it here. There are many other descriptions of this wa7% differing from each other, as well as the places in which it-was supposed to have commenced and ended, each poet endeavouring to transfer it to his own country. In some of these, we are told that the stai-s 8 and 7 o^ Cancer, called the Aselliy assisted Jupiter in his war with the Giants. This is a most material fact, because it serves to point out the time, independent of all other considerations. Hesiod notices the same thing, but in a very different manner : for, considering the inconsistency of two insignificant little asses assisting mighty Jove in his war with the Ittans, he metamorphoses them with Prasepe, into three mighty Giants, by the names of Briareus, Gyges, and Cottus. "When the War between the Gods and the Giants was feigned to take place in India, 945 years B.C. the solstitial Colure cut the Lunar Asterism Aslesha in 3° 20', and the opposite one Sravana in 10°; which Colure, therefore, divided the heavens in two equal portions, and formed the boundary between light and darkness at the moment of the autumnal equinox; the enlightened half belonging to the Gods, and the dark half to the Akuras, called also, from their mother, Danavas, and Daityas, the Titans of the west. At that period the stars 8, 7, and Prcesepe, were in the dark half, or on the side of the Titans, as will be seen from their respective longitudes at the time, which were,</p>
+<p>7 Cancri, 945 B. C. 2* 26° 40' 14*</p>
+<p>8 Cancri, . . . . 2 27 50 54 o Praesepe, (mean) . 2 26 19 52 Hence Hesiod, in alluding to the first War between the Gods and the Giants, tihat is to say, the one in India, poetically describes Cottus, Briareus, and Gyges, as bound with a chain of iron force, beneath the spacious ground, in the abyss where earth's utmost boundaries endy v. 822 — 830. The earth and sea were then supposed flat, and to extend to the starry heavens, m the same plane with the solstitial Colure, which was supposed to surround the earth as a wall of brass/ leaving a passage to Tartarus in the beginning of Cancer y and another passage in the beginning of Ccqpricom — the former for the departed spirits to enter, the other to admit of their ascending to heaven, when their period of punishment terminated. Fitmi the longitudes of the stars 7 and 8 of Cancer in 945 B. C. it must be obvious that the war between Jupiter and the Titans must have been subsequent to that period ; for these stars could not assist Jupiter until they were m the enlightened hemis{Aere, or at least in the boundary between light and darkness. Now the star 8 is the nearest to that boundary, being distant from the beginning of Cancer only 2° 9' 6* : the annual rate of precession at that period was 49' 6 ; consequently the war in the West must have been at least 156 years later than the one in India. We kaow, however, from other circumstances, to be noticed hereafter, that it began about 33 years still later, that is to say, at the autumnal equinox in the year 756 B.C. and terminated at the era of Nabonassar. If the star 7 had been employed in the calculation, the time would come out conmderably later, that is to say, 241 years ; to which if we add the former 156 years, ^jdA take the mean, we get 193 years; therefore 945 — 193=752 years, differing only four years from 756 B.C. To meet with extraordinary accuracy in ancient observations is not to be expected; therefore what is here exhibited must be considered as sufficiently exact to indicate the time. But over and above all tiiis, there is another circumstance to be noticed, which is, that as the stars y and Prasepe have a more northern latitude than the star 8, they would appear m Egypt and other northern places to be in the horizon, or above it, when the star 8 was in three signs, or the beginning of Cancer y at the time of the autumnal equinox at noon ; so that in fact they would then be in the enlightened hemisphere, ready to co-operate with Jupiter against the Titans y according to the fiction of the poets. Hesiod therefore makes Cottus say : " O imperial son of Saturn ! by thy counsels have we risen again, from bitter bondage and the depth of darkness, all unhoping of relief," v. 872 — 875. After the war was finished, Hesiod points out the staJ:ion or place of Gyges, Cottus, and Briareus. " There the Titanic gods in murkiest gloom lie hidden ; in a place of darkness where vast earth has end ; fi'om thence no open egress lies Neptune's huge hand with brazen gates the mouth has closed ; a wall environs every side. There Gyges, Cottus, high-soul'd Briareus dwell vigilant, the faithful sentinels of aegis-bearer Jove. Successive there the dusky earth and darksome Tartarus^ the sterile ocean and the star-bright heaven arise and end, their source and boundaiy," v. 970 — 981. And again: '[ There night and day near passing, mutual greeting still exchange, alternate as they glide athwart the brazen threshold vast," v. 992 — 995. Here it is sufficiently plain that the horizon is meant, both east and west, as^ the points where the day begins and ends. At noon, at the autumnal equinox, the stai's 8 and y, with PrcesepCy would be in the western horizon ; and at midnight, they would be in the eastern horizon.</p>
+<p>In giving this explanation, my principal object was to point out&gt; that the mighty giants Cottus, Gyges, and Briareus, of Hesiod, were no other than the stars 8 and y, called the Aselli by other poets, together with Prasepe : but whether they be considered so or not, is of no material consequence, as it is only to the positions of the stars we refer. It may now be proper to mention the manner in which the Aselli assisted Jupiter. The stars 8 and y of Cancer, or the Aselli, being found in the enlightened hemisphere, and at or near the entrance into Tartarus, in the beginning of the sign Cancer, when the Giants attempted to ascend to the celestial regions that way, the Aselli set up such. a braying noise as to dismay them completely from the attempt ; they took to their heels, resolving to try the scaling of heaven in the opposide side ; that is, where the gate or outlet was in the beginning of the sign Capricorn : but there they were equally disappointed ; for Pan, that is to say, Capricorn, being placed there, on seeing them come near his gate, set up so great a noise, that even the Gods themselves were terrified with it ; and the Giants, being panic strtick, were glad to save their lives by a precipitate retreat. This second War between the Gods and the Giants is noticed in some Hindu books, as having taken place in the next age after Rama, in whose time I have shown the first took place.</p>
+<p>Having thus far giving a short view of the Wars between the Gods and the Giants, and shown the times to which they respectively referred, we may now enter on the subject of the labours of the astronomers in the west, and other circumstances, during the period assigned to the last of these wars.</p>
+<p>During the period of the first War between the Gods and the Giants, which, according to some accounts, lasted 10,748 days, the Hindu astronomers were employed in forming the stars into constellations, or groupes^ under regular figures, and assigning to each of the Lunar Mansions its proper deity, drawn from the theogony, which is supposed to have been then, for that and other purposes, invented. The western astronomers, having, after the Is^bc of some years, received information of what was dane in the east, conceived the idea of following the example, and of forming the stars into constellaticms also. The period employed for that purpose, in imitation of the eastern astronomers, was likewise termed the War between the Gods and the Gujtnts, which is said to have lasted something more than ten years^</p>
+<p>But though the astronomers of the west had thus far followed the notions of those of the east, and adopted their astronomy and rules, yet, in forming the constellations, they deviated from them both in their number and figures; and instead of dividing the zodiac into 27 or 28 constellations, as the Hindus had done, they adopted, in preference, as perhaps more convenient, a division of twelve, and in the forming of which they were guided by particular circumstances, some of which it may be proper to notice.</p>
+<p>I have already mentione4, that the earth in ancient times was considered as flat, and that it was suppose to be surrounded with the sea on all sides, till it touched the starry heavens in the solstitial points^ which were supposed to be always in the same plane therewith. It isi therefore obvious, that in these two opposite points, the constellations must be formed after such animals a^ were capable of existing in such a situation. The only animals that could be simposed capable of existing both in the sea and air, must be amphibious: the astronomers, therefore, placed at one poiat the constellation of a Crab, and in the opposite one that of a Sea-goat, both amphibious, and capable of living in or out of the sea. On the one side, the top of the head of the goat is about 8^ above the water of the sea, and his chin nearly touching it ; on the other side, the extremity of the head of the Crab is also about the same height above the sea ; and on a level with the sea, the star S in the breast of Cancer stands (see Plate IV.X to point out that the solstitial Colure then passed through it.</p>
+<p>These two constellations being thus adjusted to their proper situations, all the rest would be easily settled, from the fables or fictions on which they were respectively founded. Some of them appear to have been derived from the Hindus. Thus the Hindu Ihirga, and the Lion on which she is feigned to ride, were converted into the constellations Virge ^nd Leo, which may be proved from the position. Durga, as I have already shown in the first section, was feigned to be bom on the first ofAswina; which month, in the ancient astronomy of the Hindus, always coincided, from its beginning to end, with the sign of the ecliptic now called Virgo. The constellation Aries, and perhaps Capricorn, in part, I suspect to have been derived from the same source. Aries, or the Ram, is to be found in the ensign of Agni, who, according to the fictions of the Hindus, was feigned to ride that animal. The first half of Kritika, over which Agni is considered as the presiding deity, corresponds with the end of the con- .stellation Aries; and therefore the positions may be sufficiently near to warrant the conclusion drawn in this respect. But in respect to Capricorn some diffic,ulty arises, from having neither position nor<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">71</a></sup> the Hindu books, I mean the Puranas, time is personified under various shapes and names. Siva, which is the greatest of all the Hindu deities, is time. He is feigned, in these books, as marrying Durga, the daughter of Daksha. Durga, as already noticed, was a personification of the year, in a feminine form; and it would appear that Daksha, her father, was Coelus, or the ecliptic, or, as some may have it. Atlas, as giving rise to all the Lunar Asterisms. Siva, his son-in-law, is said to have cut off his head, in consequence of not being invited to a feast given by Daksha; but repenting of the act, he restored him to life, and placed on him, in lieu of his own, the head of a goat. Here, to my apprehension, a change in the commencement of the sphere, or the year, is to be understood by the fiction, and that by such change, the year was made to commence from the winter solstice, which was in fact the case 1181 B.C.; and therefore I think it is from this fiction that the idea of the constellation Capricorn first arose. In like manner, some of the other constellations may have been derived from Hindu fiction. The constellation Gemini may, I think, have arisen from the story of the Aswini KumaraSy though we cannot deduce direct proofs at this time. But whether these conjectures be correct or otherwise, it is of no material consequence, as the object in view is the determination of the time when the constellations were framed, and not the various sources, from which the ideas respecting their formation may have originally sprung, which can only be of a secondary consideration. The constellations of the zodiac having been all framed and named according to the animals or things intended to be represented under such figures, the astronomers then divided the ecliptic into 12 parts of .30 degrees each, commencing the division from the vernal equinoctial point To these divisions, which are called signs, they assigned the same names they had done to the constellations — the first sign, beginning at the vernal equinox, being called ^ne^; •and as 8 Cancri was then in 3*, or the beginning of Cancer, the beginning of the sign Aries, or the equinoctial Golure, was of course three signs more to the west of that star. The signs being named after the constellations, the next important; step was to determine the year and the month, and to assign appropriate and significant names to the latter, corresponding either with the times of the year, or the signs of the ecliptic with which they then respectively coincided. If the year was precisely of the same length, as the space of time it would take the sun to pass, or run his annual course through the twelve signs, we should not be able to ascertain the time when they were first framed ; because the months would always coincide with the same signs with which they began but if there was any deviation, however small, by the constant accumulation of that deviation, the time would become known when they were first framed and settled. The Egyptian year, of all others, therefore, appears the best calculated for this purpose, and presents us with the jrequisite data. For, 1st, the Egyptian year contains only 365 days, and therefore falls back, with respect to the signs of the ecliptic, at the rate of 14' 35" 15 per annum; and, 2ndly, the names of the Egyptian months are also their names of the signs with which, at the time of their formation, they coincided, as will appear from<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">72</a></sup></p>
+<p>' Signs.</p>
+<p>Arabic Names.</p>
+<p>Egyptian Months.</p>
+<p>Foq/f I Paophi, or Faopi</p>
+<p>Aries.</p>
+<p>TAour 2 Athir, or Athyr</p>
+<p>Chayk</p>
+<p>Taurus, 3 Chojae</p>
+<p>Oemmi* 4 Tybi</p>
+<p>Tab</p>
+<p>Cancer. 6 Meehir</p>
+<p>Meeheri</p>
+<p>Leo. 6 Pkametioth</p>
+<p>Famenoth</p>
+<p>Virgo.</p>
+<p>Bachomy 7 Parmuthi, or Farmuthi</p>
+<p>Farmout</p>
+<p>EquaUty.</p>
+<p>Scorpio. 8 Pachon 9 Payni</p>
+<p>Fayni 10 Ep^ki</p>
+<p>HMib</p>
+<p>Sagittarius.</p>
+<p>^ Puces.</p>
+<p>Mesour 11 Me^ori</p>
+<p>Capricorn. 12 Thoth</p>
+<p>TouhoHt</p>
+<p>Aquarius. The month Thoth begins the Egyptian year ; but the names are here arranged according to the signs of the ecliptic, beginning with Aries^ as the first. Now the question is, when did the Egyptian months coincide with those signs of the ecliptic after which they are named ? When Julius Caesar corrected the calendar, 44 B.C. the 30th oi Chojae coincided with the IstJanuary at noon, at which time the Sun's mean longitude was, meridian of</p>
+<p>Paris . ... . 9'</p>
+<p>27 43 21</p>
+<p>8° 34' 34" Subtract motion for 89 days . 2 Remain sun's mean longitude 1st</p>
+<p>Paophi, (4th Oct. 45 B.C.) . 6 10 51 13 Substract this firom 12 signs, and we have . . . . . 5 19 8 47 the quantity by which the month Paophi had re-trograded, or fallen back, in respect of the sign Aries, from whence it derived its name. Now dividing this quantity by the annual variation or difference, we have ''""""»' ^^ = 702 years ; to which adding 45 B. C. we get the 747th year B. C. for the time when the months and signs of the same name coincided, and which corresponds with the era of Nabonassar. The same thing might have been determined much easier from the Almagest ; for, at the era of Nabonassar, the Sun's mean longitude on the first of</p>
+<p>TAof A at noon, was .. . IP 0°45' To which add 30 days' motion, . 0 29 34 We get the sun's mean longitude 1st</p>
+<p>Paophi at noon, . . . 0 0 19 And as Paophi in the Egyptian language, meant Aries, both the sign and the month then coincided, or nearly so, there being only a difierence of 19 n^inutes. The whole of this, therefore, proves beyond a doubt, that the constellations were formed and completely finished at the era of Nabonassar, and not before ; and as this was the termination of the fictitious War between the Gods and the Giants in the West, neither Homer nor Hesiod could have written earlier than the year 746 B. C. I am aware of the extreme difficulty of removing modem prejudices in favour of extraordinary antiquity, however unfounded the same may be. It may be said, that Hesiod's time must be known from the passage in his Works and Days, wherein he says</p>
+<p>** When fixtj dayA haye circled dace the snn</p>
+<p>Turned from his wintry tropic the itwr</p>
+<p>Arotnms, leayingr ocean's sacred flood,</p>
+<p>First whole apparent makes his erening rise." It may also be said, that the time of the War between the Gods and the Giants was considerably an* terior to the era of Nabonassar ; for that the names of certain kings are mentioned in history^ at or near whose time this war is supposed to have taken place : and that from the positions of the Colures in the sphere of Chiron, as mentioned by Eudoxes and others, the time of the Argonautic expedition, and of the formation of the constellations, must be placed several centuries before the era of Nabonassar: moreover, that the Egyptians and Chaldeans received their astronomy from Abraham, and were therefore possessed of that science long before the year 746 B. C. and even immensely long before the Hindus had any knowledge of it, if we are to place any credit in the supposed antiquity of the zodiacs at Tentyra or Dendera, which men of science have made out to be about 15,000 years old. I am perfectly aware of all these objections, likely to be made by persons who never gave themselves the trouble for a single moment to investigate the matter; but when all the circumstances and real facts are carefully and coolly examined without prejudice, the whole of such objections will, I am persuaded, fell to the ground^ as they will be found to rest either on misconception, or on the stories of the priests and poets of antiquity, who framed them on purpose to answer their own views, as I shall now endeavour to point out.</p>
+<p>First. — ^With respect to Hesiod, it is uncertain whether the rising of the star Arcturus meant the whole constellation, or the single star. It is also uncertain whether this" rising was observed in Hesiod's own country, or even in Hesiod's time ; particulars absolutely necessary towards making a just calculation. Moreover, the ancients were not very accurate in their observations of the solstices, which, in ititany instances, might differ a whole day or more from the truth, and thereby make a difference of upwards of 70 years in the result. Besides all these, it appears to have been the practice for the ancients to have copied from each other, without any regard to the latitudes of places, and to continue to express, or mention the times of the risings and settings of the Stars that took place some centuries before them, as if actually occurring in their own times. Hesiod makes the acronycal rising oi Arctums sixty days after the winter solstice : Pliny, in particular, says the same. How can we then be certain hut that Hesiod may have borrowed it also from some one before him? Herodotus, who was bom B. C. 484, places Hesiod and Homer 400 years before his own time. But this, as well as what is said by others, and in the Ch)ronicle of the Marbles, amount to nothing more than mere assertions without proof; nor can they stand a single moment opposed to the astronomical facts above mentioned, coupled with those yet to be noticed. Secondly. — ^With respect to the War between the Gods and Giants, it is very easy to see the reason of its being placed some centuries farther back into antiquity than the real time of it. Were those who wrote first on this fictitious war, to state that it ocr curred between the years 756 and 746 B. C. which was the real time of it, they would be called impostors, because all others living at that period, would also be able to see it, as well as the writers themselves, if it really had taken place. To avoid, therefore, this dilemma, they found it necessary to throw it back into antiquity, out of the reach of the memory of any one then living, by which means t:hey were enabled to establish it without fear of being contradicted, and to introduce into their religions, under the venerable appearance and sanction oi antiquity y the idea of a place of punishment for the wicked, under the name of Tartarus.</p>
+<p>Thirdly. — ^With respect to the positions of the Colures at the Argonautic expedition, we are in-<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">73</a></sup> Colure cut the star S Cancriy called the southern Asellus ; consequently that star's longitude from the vernal equinoctial point, or beginning of the sign Aries, was then exactly three signs. In A. D. 1690, the longitude of the same star by the Brit. Catalogue was 4* 4° 23' 4(f. The difference between the two longitudes was therefore V 4° 23' 40". Reducing this to time, at the rate of 1° in 72 years, we get 2476 years, from which deducting 1690, we have 786 years before Christ, which might be considered as sufficiently near the truth. But to be still more accurate, let us take the middle point, or 1238 years before A. D. 1690, it will be A. D. 452. The precession, in the first century of the Christian era, was r 23' 6" 4, and increased at the rate of about 2' 27 each century : therefore, 2 27 x4=9" .08, to which add r 23' 6" 4, the sum is V 23' 15" 48, the precession for the fifth century of the Christian era. Now as 1° 23' 15' 48 is to 100 years, so 34° 40', the whole precession, to 2478 years; from which taking 1690, leaves 788 B. C. for the time of the feigned Argonaut tic expedition; But the periods of the formation of the constellations, of the War between the Gods and the Giants, and of the Argonautic expedition, being all the same, and having reference to the time between the autumnal equinox in the year 756, and the entrance of the sun into Pisces in 746 B.C., the above result differs from the truth only about 32 years; which is as near as can be expected from the observations of the ancients. The Argonautic expedition being, like the TF^r between the Gods and the Giants, a mere fiction, it became, therefore, equally necessary to throw the supposed time of it back into antiquity, that the authenticity of the fabulous facts on which it was founded might not be controverted or overturned. The positioa of the star 8 Cancri, at the time of the . War between the Gods and the Giants, and at the ArgonatUic expedition, being exactly the same, that is to say, in the beginning of the sign Cancer, shows, that the time must be the same, and that the one fact corroborates the other, in so far as time is concerned. Lastly. — From all the facts thus exhibited, it appears sufficiently obvious, notwithstanding all that has been urged by writers on the supposed great antiquity of astronomy in Egypt and Chaldea, that, in reality, they had none before the era df Nabonassar, and that the whole of their pretensions were mere fictions, set up on purpose to conceal the source from whence they received it, as well as the time of its introduction ; anxious to make themselves appear to be, not only the most ancient people* on th^ face of the earth, but the first also in astronomy and other sciences. If, however, any other evidence be thought necessary to show that they were not so, we have the testimony of both Hipparchus and Ptolemy, who, after very diligent search, met with no observations made at Babylon before the time of Nabonassar. Epigenes speaks of Babylonian observations for the space of 720 years. Berosuis allows them to have been made 480 years before his time, which cisuries them back to the year 746 B. C. We have, therefore, the most direct and positive proofs that could be given, that the Chaldeans and Egyptians had no , astronomy, till they received it from India about the time above mentioned; and that it was then, and not before, that they were enabled to form the constellations, from the information and assistance they derived from the same source. It was not 'from Abraham they received their astronomy, as pretended, for the purpose of concealment, but from a Brahman^ or the Brahmans ; and though the word or name Abraham, might poi^sibly arise by corruption, from pronouncing the name Brahman, yet I am disposed to think the corruption intentional.</p>
+<p>But, should the whole of wha^t is ^hpwn above, he deemed not sufficiently accurate, we have another fact of a still more decisive nature, which, while it serves to point out the time v9^ith the utniost preci* sion, other circumstances connected with it, will be found to form the basis of an inxmense number of fictions, framed for the purpose of imposing on man^ kind. The fact that I allude to here is the ecHp^ of the sun, at the ascending node, which took place during the War between the Gods and the Giants in the West. Hesiod notices thijs eclipse under the fiction of the battle between Jupiter and Typhaeus, or Typhon, which I mentioned in a former place ; but he cautiously avoids saying ajiy thing that could point out the time of it. He makes Jupiter to conquer him, who " down wide hell's abyss his victim hurl'd, in bitterness of soiil." Others say, that the sun and moon chased Typhon till he was drowned in the Thracian sea, or, as others have it, till he was buried under M&lt;iViiLtMtna: but all these lead to no conclusion as to the time. The Egypians, however, have not acted with the sanue caution ; for, in alluding to this event, they say that Typhon put Osiris (the sun) into a chest, on the 17th day of Athyr, which there* fore serves as a clue to discover the actual time of the eclipse. But, in order to limit our enquiries within proper or reasonable bounds, I have already shown, from other circumstances, that the War he^ tween the Gods and the Giants was from the autum-<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">74</a></sup> the sun into Pisces in the year 746 B. C. being ten years smd five months : therefore, if this statement of the time be at all correct, the eclipse of the sun at the ascending node on the 17th day of the Egyptian month Athyr, must be found within that period. Beginning, therefore, our enquiry from the year 756 B. C. we find, at last, that the very eclipse we are in search of, fell on the 17th day of the month Athyr, in the year 761 B. C. being the sixth year of the War between the Gods and Giants, and therefore completely proving all that has been already stated. The eclq^e took place in the afternoon, and the sun set eclq&gt;sed in Egypt; in consequence of which the Egyptians represented it by the figure of a Hippopo-^ tamus, (a Typhonic emblem,) receiving the sun in his jaws at setting in the western ocean. The eclipse must have been considerable, as the sun and moon at the time were very near the ascending tiode; but felling in the sacred period of the Wmr between the Gods and the Giants, it could not be entered on record, like the subsequent eclipses after the eta of Nabonassar, without exposing the whole imposition. The time was, therefore, kept a profound secret from all except the initiated and the priesthood, who had formed various festivals, on purpose to blind the populace, as well as for their own benefit.</p>
+<p>Having thus far explained matters, we may now take a view of some of the other circumstances connected with this eclipse.</p>
+<p>The longitudes of the sun and moon at the time of this ec/ip^ye was Taurus, 15° 46', or thereabouts, and therefore in or very near the middle of the sign. The day on which the eclipse fell was made the birth of Hermes, the son of Osiris and Maia, one of the daughters of Atlas ; or, which is the same thing, the birth of Mercury, the son of Jupiter and Maia ; which day, according to the conection of the calendar by Julius Caesar, in the year 44 B.C. was the fifteenth of the month now called May; so named, it is supposed, after the same Maia ; and in consequence of which, the fifteenth of that month was always held sacred to Mercury in the Julian calendar. Mercury, or Hermes, was considered by the ancients as emblematic of the year : hence we find the books of Hermes, as mentioned by some writers, as amounting to 360,00, or the number of degrees which the sun passes through in one year, multiplied by 100 ; or, as others have it, 365,24, being the number of days, &amp;c. in the year, multiplied by 100: from which we gather, that the ancient tropical year of the Egyptians was 365 days 5 hours 45 minutes and 36 seconds, differing from the Julian^ exactly one day in 100 years ; which difference, in the time of Julius Caesar, reckoning from the year of the eclipse 751 B. C. was upwards of 7 days : therefore, in order to make allowance for this difference, and to make his year correspond with the Chaldean reckoning, he was obliged to change the Numaen year into another form, making the 15th* of October, in Numa's year, to be the 1st of January in his own ; so that the birth of Mercury fell on the fifteenth of May, the day on which the eclipse occurred,</p>
+<p>MYTHOLOGICAL REMARKS. Fr6m the circumstance of Hermes being considered the same as the year, he was called the great-<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">75</a></sup> est of chemists ; for time reduces all things to their original states; compounds and decompounds bodies; converts earths into stones, and stones into earth ; forming continual changes in every thing that exists : hence the science of chemistry was called the Hermetic art. The name Hermes we find also often united with others, forming thereby compounds generally expressive of the month, or sign, or other circumstance from which the year commenced : thus — Hermanubis, the year, commencing from the rising of the do^star .—Hermaphrodite. thfi...JI£ar, commencing from the ^ry^ gf Ap"^ fro^i V^gjjy^residing over that month, &amp;c. Anubis was called sometimes the year, and marked the different seasons ; but it seems the ancients had ascribed different meanings to Anubis, though all apparently expressive of cer«- tain points* of time. He was called Ajooibl^^ ^ the watchfiil dog, that gave notice of the rising luminaries : he was, therefore, by some considered as the circle of the horizon ; but this could only be at the moment of twilight. Anubis, considered as the year, had also the same offices assigned to him as Mercury had, such^ being secretary to the goda and recording all the events of a man's life, year by year, to appear for or against him at his death. In different parts of Egypt, the year had different commencements. This was done, no doubt, to multiply festivals, and, consequently, emoluments to the priests. In some places, the year began on the en* trance of the sun into the sign Taurus; at which time the Bull, ApiSf was worshipped with great expense and ceremony. In other places, the year began at the winter solstice, and the Goat was worshipped; from which circumstance the people were called Mendesians: and in other places, the yesu- began on the sun entering Aries; and that luminary was then worshipped under the name of Jupiter Ammon, and from whence the worshippers were called Ammonians. In noticing the year under the names of Hermes, the son of Osiris and Maia, and Mercury, the son of Jupiter and Maia, we shouK'not omit that of Buddha, the son of Maya of the Hindus. This name is only a mere translation of Mercury, the son of Maia, Buddha and Mercury being the same^ therefore Buddha, the son of Maya of the Hindus, is nothing more or less than the year, which is even sufficiently shown, by other names assigned to him in the Hindu books. From this circumstance, it may be plainly perceived, that though the West had borrowed all its knowledge in astronomy from the Hindus, yet that the latter had, in their turn, borrowed from the West. This may be still further seen by the fiction of the Hindu Mars, usually called Kartikeya, being born of the Pleiades, and thence called Bahuleya, and, therefore, the same as Mercury, or Hermes. The greatest of all the Hindu gods is giva^ or time, and his image is generally accompanied with that of a Bull, to indicate the commencement of the year from the sign Taurus; and therefore, must have a reference to the ancient commencement of the year in the West, from the beginning of Taurus, or first of May; for there is no record or fact, from which we could draw a conclusion that the Hindu year ever began from Taurus. All these circumstances taken together, I think, sufficiently jprove that a communication ^d exist at some former period, between the East and the West, though that period cannot be now ascertained. Woden, of the north of Europe, from his being supposed to have given his name to the fourth day of the week, as well as his presiding over battles, makes him the same as the Buddha and Mars (or Kartikeya) of the Hindus, both of which meant the year. Of all the gods of the ancients, none appear to have been personified into so many different shapes, or worshipped under so many different names^ as the year^ or time. It was made the foundation of the greatest part pf their fictions, varying the personifications and worships, according to the purpose in* tended, the better to multiply the emoluments of the priests. In general, however, the personifications of time^ or of the year, had their insignia, or characteristic symbols attached, by which they were known this symbol was generally the Serpent, which of itself was known and understood to signify the year sometimes wings were added, which had the same signification ; for it is a common saying, that time hath wings. Hence the personification of the year, under the figure and name of Mercury, with his ca- ^iaai§ and wings, — also under the figure of ^sculajpius. ^vjth_a^^rpj3itjn his hariHj (which some, without just grounds, have taken to be a leech.) Among the Romans, the ^rst of January, as the first of the year, was sacred to him. He was invoked and wor-» shipped by the sick, or others for them ; because, time and patience, are said to cure all diseases. Medusa, or rather Medusa's head, with serpents instead of hair, I have no doubt, also meant time; and the meaning of the fiction relating to her power of destruction, seems to have been this, that he who has seen her, must necessarily perish ; that is to say, all who have been brought into existence must die. All the Hindu deities which have any relation to time, or the year, are in general accompanied with the sym-<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">76</a></sup> drawings of Siva, Krishna, and others. The figure of Siva is hardly ever seen without the Serpent. But it has also another distinguishing mark, which, as it i^ierves to explain some of the customs of the Egyptians y ought not to be passed over. That is, the river G/iwg*cj is represented as springing from the head of Siva, the meaning of which is this : the celestial Ganges y or the eclipticy begins at the commencement of the year, which is the head of time, and, therefore, represented as springing from the head of Siva. The ec^(c, in ancient Hindu books, is called the cefestisd^gnge^.; and this may serve to show, that in ancient times, the ecliptic wMj£allgdjumg^« Iri Egypt y it was calle^TEiT celestial Nile ; and the gods and planets were therefore feigned to move along it in boats. At Babylony it was called the Euphrates; and so on of other places. It may be objected and said, that the serpent is an emblem of wisdom : true ; but what is wisdom itself derived from but from years? A child just born cannot be said to have wisdom, nor can it be obtained but by the progress of time : hence, making the serpent as the emblem of wisdom, is only taking it at a second hand, that is, metaphorically derived from time. This may be seen in the Hindu name for Mercury, the son of Maia, or the year, which they call Buddha, the son of Maya ; thereby calling the year by the name wise, or wisdom, and consequently inferring wisdom as coming from years, the symbol y of which is a serpent. We may also see, that Buddha, the son of Maya, or the year, being the founder of a person or persons, who may have first promulgated it, are now unknown. The epoch of Buddha is generally referred to the year 640 or 542 B. C. which probably may have been the period at which the religion of the BhuddhisU was first introduced into different parts of India and China. Time, in feet, may be considered as the author of every thing ; for every thing is produced and perfected in time. Time is considered by the Hindus under three distinct points of view : first, as creating or producing ; second, as preserving that which has been produced; and, third, as destroying ultimately that which has been preserved. These distinctions form the Hindu triad, under the names of Brahma. Vig|u)u, an4^va. All the ofiisprmgs of these, the feigned Avatars of Vishnu, so called, as Buddha, Krishna, &amp;c. are, therefore, in feet, only certain portions of time. Krishna has been considered by some as the sun : but this opir nion is not correctly founded ; for Vishnu being time, and as such always accompanied by serpents, the common symbol of time, no portion of him can be taken as the sun.* Krishna is considered by some, the same as the Apollo of the west: this,, however.<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">77</a></sup> can only be in respect of his qualities ; for Krishnar is a modem invention to serve a particular purpose.. Apollo certainly is time personified, as well as. Krishna, which may be proved by examining into his parentage, his inventions and discoveries. Jupiter and Latona are said to be his parents. Under the name of Orus, he was the offspring of Osiris and Isis in Egj/pt : in both cases, his father was probably the wn under a metaphorical name ; and his mother, no doubt, though under different names, meant time for Diodorus Siculus says, that Is^s invfinted— the ppnfinA /^f TTiAri^ninA and taught the art to her son Orus ; whence we must naturally conclude that Isis, and perhaps Latona, meant time taken generally; and tiiat from the union of time with the sun, sprung Apollo, or the year. Hence, like Mercury, Hermes, JSsculapius, and other personifications of the year, he is said to have invented eloquence, music, medicine, and poetry, qualifications not applicable to the, sun, but to time, as producing all things, according to the notions of the ancients, as well as of some of the moderns. Latona was the daughter of Saturn^ or of time, and therefore must be considered as time, as well as Isis, who was also considered the same as Ceres, Juno, Luna, Terra, Minerva, Proserpine, Thetis, Cybele, Venus, Diana, Bellona, Hecate, Rhamnusia, and all the goddesses. From the wholes of what is above shown, it is evident, that neither the sun nor moon, by whatever mythological names they may be called, can ever be considered as inventors of arts, letters, sciences, &amp;c. except in metaphorical language; and then it is not the sun ot moon that is to be understood, but their revolutions, or the time in which they are made, as years, lun-^ ations, &amp;c. A great deal more might be said in explanation of mythological subjects; but as I have already extended this article far beyond what I originally intended, I shall therefore now close it, and proceed to matters of more importance.</p>
+<p>SECTION IV.</p>
+<p>FROM eOS TO 204 B.C. Comtnencement qf the third Astronomical Period^The Precession then-^The term Rishis in Magha explained — Parasara and Garga cited — The Heliacal rising of Canopus in the time of Parasara — The same computed — Positions qf the Planets when Garga wrote —The time d^duced-^The real epoch qf YadhUthira, 2526 qf the Kaliyuga, perverted by the Modems— The fowrth Astronomical Period, We now come down to the third astronomical period, which, by the table at page 34, began in the year 698 B.C. on the first of the month Margasirsha; which name was now changed into that oiAgrahaymia, from its commencing the year. At the commencement of this period, the precession amounted to 6° 40 ; for all the months, seasons, Colures, and moveable, or tropical Lunar Mansions, depending thereon, were now found to have receded, or fallen back, in respect of the positions they had in 1192 B.C. by that quantity; and the beginning of the fixed Lunar Asterism Magha was found in the middle of the tropical, or moveable Magha^ making a difference of 6° 40' in 494 years and two months. To say that the beginning of Magha fell into the middle of Maghay would, to those who might be unacquainted with the real nature of the case, appear an inconsistency, though in fact there was none ; for the same expression, or a similar one, we now use in saying that Aries is got into Taurus: meaning thereby, that the constellation Aries is got into the sign TauruSy which every one understands ; and no doubt every one understood the meaning of the other at the time in the same way. But to do away every appearance of inconsistency, the astronomers of that period invented a term to answer the same purpose, and for showing the quantity of the precession. This was by assuming an imaginary line, or great circle, passing through the poles of the ecliptic and the beginning of the fixed Magha; which circle was supposed to cut some of the stars in the Great Bear, which, by calculation, seems to have been the star /3. The seven stars in the Great Bear being called the Rishisy the circle so assumed was called the line of the Rishis ; and being invariably fixed to the beginning of the Lunar Asterism Magha, the precession would be noted by stating the degree, &amp;c. of any moveable Lunar Mansion, cut by that fixed line, or circle, as an index. Thus, in the case above, where the beginning of the Lunar Asterism Magha coincided with the middle of the moveable mansion Magha, it would be expressed by saying, that the Rishis got into 6° 40' of Magha, that is, the line of the Rishis cut the moveable mansion Magha in 6° 40', thereby avoiding the supposed inconsistency that would arise in saying that one Lunar Mansion got into another, or that one part of the same mansion by name, got into a different one ; which simple explanation brings us to the following one, respecting a passage in Parasara, and which has greatly puzzled, or seemed to puzzle many of the moderns. At the conmencement of the first astronomical period, the fixed Lunar Asterisms, and the moveable ones of the same name, then coincided, (see Plate IL) and the positions of the Colures were therefore the same in both ; that is to say, the winter solstitial point was in the beginnifig of both the fixed and moveable mansions Sravishthciy with which the beginning of the month Magha, and that of the season of iSisira also coincided. The summer solstitial point was in the middle of the fixed and moveable Lunar Mansions A^lesha, with which point the beginning of the Solar month Sravana, and that of the season of Varsha, also coincided. The autumal equinoctial point was in 3° 20' of the fixed and moveable Lunar Mansion Visakha, with which point the beginning of the solar month Kartika, and the middle of the season Sarada, coincided. And the vernal equinoctial point was in 10° of the fixed and moveable Lunar Mansions Bharani, with which point the beginning of the solar month Vaisakha, and the middle of the season of Vasanta, coincided. Now, as the moveable Lunar Mansions, depending on the sun's revolution to the tropics, with the Colures, months, and seasons, fell back together, and at the same rate of precession, (3° 20' in 247 years and one month,) it would naturally follow, as a matter of course, that the positions of the Colures in the moveable Lunar Mansions, would still remain invariably the same, and at all times, as they were in the year 1192r B.C. The following expression, therefore, of Parasara, who, it will be shown, flourished about 575 years B. C. was perfectly correct and consistent. He says : '' When the sun having reached the end of Sravana in the northern path, or half of Ashlesha in the southern, he still advances, it is a cause of great fearT And Garga, who was contemporary with Parasara, and wrote his Sanhita in the year 648 B.C. says thus, to the same effect : " When the sun returns, not having reached Dhanishta in the northern solstice, or not having reached Ashlesha in the south-<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">78</a></sup> In these two passages there is nothing inconsistent; for they are strictly conformable to the positions of the Colures, not only then but at all times, in the moveable Lunar Mansions, which alone are here meant, and not the fixed or sideral ones; there being no other mode in this case to distinguish between them, nor none necessary. The precession was well known in the time of Parasara and Grarga, and for upwards of 500 years before them ; therefore, they could not be understood as speaking of the fixed Lunar Asterisms. If an European astronomer was now to say, " If the sun, having reached the beginning of Cancer, still advances without return^ ing great fear may be entertained,'' no one could possibly misunderstand him — no one could say he meant the constellation Cancer : so it was the same in the time of Parasara. These explanations are of the utmost importance, and should be particularly attended to, as they serve to show more clearly the impositions of the modems, which will be noticed in their proper place.</p>
+<p>There is another passage of Parasara, respecting the heliacal rising of Canopus in his time, which it is proper to notice here. He states, that " the star Agastya (or Canopus) rises heliacallt/ when the sun enters the Lunar Asterism Hasta, and disappears of sets heliacally, when the sun is in Rohini." As Parasara was contemporary with Yudhishthira, and the latter ascended the throne in the year 575 B.C. we shall make the calculation for that year. The difference between the time of rising and setting of Canopus, points out the latitude of the place of observation to have been the same, or nearly the same as that of Delhi, which lies in latitude 28° 38' North. The longtitude of Canopus in A. I&gt;. irSOwas 3^ 11° SC 40" Snbtract precession for 2325 years. according to modern theory, .... 1 2 17 0</p>
+<p>Remain, 2 9 13 40 Subtract variation in longitude of the<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">79</a></sup><sup id="fnref:p113-2"><a class="footnote-ref" href="#fn:p113-2">80</a></sup><sup id="fnref:p113-3"><a class="footnote-ref" href="#fn:p113-3">81</a></sup><sup id="fnref:p113-4"><a class="footnote-ref" href="#fn:p113-4">82</a></sup><sup id="fnref:p113-5"><a class="footnote-ref" href="#fn:p113-5">83</a></sup><sup id="fnref:p113-6"><a class="footnote-ref" href="#fn:p113-6">84</a></sup><sup id="fnref:p113-7"><a class="footnote-ref" href="#fn:p113-7">85</a></sup><sup id="fnref:p113-8"><a class="footnote-ref" href="#fn:p113-8">86</a></sup><sup id="fnref:p113-9"><a class="footnote-ref" href="#fn:p113-9">87</a></sup> prepared to proceed in the calculation of the heliacal rising of that star at the period given.</p>
+<p>Let P be the pole of the equator.</p>
+<p>PZ = 90°— 28° 38'=6r 28'=ACS</p>
+<p>T C the equator.</p>
+<p>T D the ecliptic.</p>
+<p>S place of the star.<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">88</a></sup> Now to find the point D of the ecliptic rising with S and C In the right-angled triangle r CB, right-angled at C, there is given r C 128° 6' 47" and the obliquity of the ecliptic C t B, to find t B : — t C being more than a quadrant, take its complement to the next equinoctial point = 180°— 128° 6' 47"=51° 53' 13^ then in the supplementary triangle C^j^B we have C^=5r53'13": the z^ =23° 46' 46", the obliquity of the ecliptic, to find B^. 6 As oosine of the obliquitj of the ecliptic ^ i^ 23^^ 46' A&amp;* ==9.9614706</p>
+<p>Is to radios sioe ...• 90 0 0 10.</p>
+<p>' So tangent C:£:b 61 63 13 10.1054247</p>
+<p>To tangent B£^ 64 19 36 10.1439541 Which taken from 180^ leaves r B = 125° 40' 24', the point of the ecliptic B, or the longitude of that point of the equator C, which rises with Campus.</p>
+<p>Now, the next portion of the ecliptic to be found isBD. 7 Say as radios sine 90° O' O'' 10.</p>
+<p>TosineCd^ .•<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">89</a></sup><sup id="fnref:p115-2"><a class="footnote-ref" href="#fn:p115-2">90</a></sup><sup id="fnref:p115-3"><a class="footnote-ref" href="#fn:p115-3">91</a></sup><sup id="fnref:p115-4"><a class="footnote-ref" href="#fn:p115-4">92</a></sup><sup id="fnref:p115-5"><a class="footnote-ref" href="#fn:p115-5">93</a></sup> 11 As radios sine INF O' (T 10.</p>
+<p>TocosineBD 0 14 26 9.9943272</p>
+<p>Sotmogent // 10 52 55 9^692642</p>
+<p>To«otaiig«otCDB 77 16 47 9J6S6914 12 AssineNDMsCDB 77 16 47 9.9892080</p>
+<p>IstosioeMN 10 0 0 9.2S96702</p>
+<p>So radios sine</p>
+<p>90 0 0 10.</p>
+<p>TosineDM 10 15 15 9.2504622 Now the different portions of the ecliptic thus found, being added together, we have r B+BD + DM= T M = 125*" 40' 24" + 9^ 14' 26' +10° 15' 15" = 145° 10' 5" = the sun's longitude from the vernal equinoctial point, when the star Canopits rose heliacally at Delhi 575 years before the Christian era ; and as the sun^ at the time of the heliacal rising of Canopus, was, according to Parasara, in the beginning of the Lunar. Asterism Hasta, the next thing we have to ascertain is the longitude of the beginning of Hastdy Ireckoned from the beginning of Aries, or the vernal equinoctial point, in the year 575 B.C. For this purpose we make choice of the star Cor Leonis, whose fixed longitude is 9° in the Lunar Asterism Magha.</p>
+<p>The longitode of this star in A. D. 1760 from the beginning of ^rtM was 4^ ^^ ^V T</p>
+<p>Sobtract its longitode in the Lonar Asterism</p>
+<p>MagU 0 9 0 0</p>
+<p>Remain longitode of the beginning of Magha in</p>
+<p>A.D. 1750, 4 17 21 12</p>
+<p>From the beginning of Magha to the beginning of Hasta, is jost three Lonar Mansions of</p>
+<p>130 20^ each ; therefore add 1 10 0 0</p>
+<p>The som is the longitode of the beginning of</p>
+<p>ITaxfd in A. D. 1750, 5 27 21 12</p>
+<p>Sobtract from this the precession for 2325 years,</p>
+<p>(seebefore,) • 1 2 17 0</p>
+<p>Leaves longitode of the beginning of Hastd 575 jearsB.C 4 25 4 12</p>
+<p>Son's longitode at the time of the heUacal rising of CanopiM576B.C 4 25 10 6</p>
+<p>The difference is onl J .••• *••••• 0 0 6 63 Which I think is a sufficient proof of the accuracy of the observation of Parasara on the heliacal rising of Canopus. If the place of observation wras a few miles more to the southward of Delhi^ which is generally supposed to have been the case, and at a place called Hastina-pura, the ancient seat of government in the time of Yudhisht'hira, then the agreement of the observation with the result of calculation would be still more perfect. We have now to notice Garga, an ancient astronomer that was contemporary with Parasara and Yudhisht'hira. He states the positions of the sun, moon, and planets, at the commencement of the year (1st Agrahayand), at sunrise, as follows</p>
+<p>The sun he states to be then in Anuradha,</p>
+<p>The moon . . . in Rohiniy</p>
+<p>Jupiter . . . in Pushy a,</p>
+<p>Mercury . . .in Satabhisha,</p>
+<p>Mars .... in Mula,</p>
+<p>Venus .... in Kritika. These positions, therefore, refer us to the 29th of October, in the year 548 B.C. the time when Garga wrote his Sanhita. The facts we have thus exhibited prove decidedly, and beyond the possibility of doubt, the time in which Parasara, Yudhisht'hira, and Garga lived, they being contemporaries, I have been more particular on this head than perhaps was necessary; but my reason for it was, to show the falsehood and impositions of certain modern Hindu writers, who have, through sophistry and low cunning, endeavoured to destroy the epoch of Yudhisht'hira (2526 of the Kaliyuga of the modern astronomers), and to throw back his time to a very remote antiquity; some placing him 2448 years before the Christian era, while others, more bold, even go so far as 3100 years before that period. The impositions here alluded to, and the methods employed, will be more fully explained when we come down to the times of Aryabhatta, Varaha Mihera, and others. The next astronomical period (the 4th) began on 27th of November 451 B. C. when the Hindu year commenced with the month Pausha, and the Lunar Asterism Purvashadha. In this period I have met with no observations worth mentioning, except one near the close of it in 215 B. C. when it was found, that at the winter solstice, or beginning of the solar month of Magha, the sun and moon were in conjunction on Sunday, at sunrise, in the beginning of the Lunar Asterism Sravana. This observation was the foundation of the festival called the Ardha Udaya, which is still kept up with gieat pomp and ceremony, though, strictly speaking, it cannot now take place under all the same circumstances, on account of the changes that have taken place by the precession of the equinoxes.</p>
+<p>SECTION V.</p>
+<p>PROM 204 B. C. TO A. p. 5&#36;8. Ctmmencement of the J(fth Astronomical Period — Astronomy further improved \~^More accurate Tables formed^ a&#36;id Equations introduced — The Hiniu History divided into four Periods, and the Commencement of each settled astronomically — Tables tf the four Ages, and their respective Years of Commencementf with the Errors in the Tables then used. We now come down to the beginning of the 5th astronomical period, or 25th December 204 B.C. when the Hindu year began with the month of Magha, at the winter solstice, and in the first point of the Lunar Asterism Sravana : this is marked in the calendar with the word Makari Saptamiy denoting, that the sun entered Capricorn on the 7th of the moon. Sometimes it is marked Bhaskara SaptamL The precession of the equinoxes now amounted to one whole Lunai- Mansion, or 13° 20', reckoning from the year 1192 B.C. when it was nothing; so that now the beginning of the fixed Lunar Asterism Magha, was in the beginning or first point of the moveable Lunar Mansion Purvaphalguni : or, in other words, the Rishis were in the beginning of Purvaphalguni: that is, the assumed fixed line already mentioned as cutting the beginning of the fixed Lunar Asterism Magha, and the star 0 of the Great Bear, did at this time cut the beginning of the moveable Lunar Mansion Purvaphalguni: so that the moveable Lunar Mansions, the months, and the seasons, ail had fallen back 13^ 20' from the positions they were in, 1 192 B. C. in respect of the fixed stars» It appesurs that at, or about this period (204 B. C), improvements were made in astronomy: new and more accurate tables of the planetary motions and positions were formed, and equations introduced. Beside these improvements, the Hindu history was divided into periods, for chronological purposes; which periods, in order that they might never be lost, or, if lost or disputed, might, with the assistance of a few data, be again recovered, were settled and fixed by astronomical computations in the following manner : — The years with which each period waa to commence and end having been previously fixed on, the inventor then, by computation, determines the month, and moon's age, on the very day on which Jupiter is found to be in conjunction-with the sun, in each of the years so fixed on ; which being recorded in the calendar and other books, might at any time be referred to for clearing up any doubt, in case of necessity.</p>
+<p>It was firom these conjunctions of the sun with Jupiter, that the periods themselves were named Yugas, or conjunctions ; and the order in which they were named was thus : — The first period immediately preceding the inventor, was called the first, or Kali Yuga ; the second, or next, was called the Dwapar Yuga ; the third was called the Treta Yuga ; and the fourth, or furthest back from the author, was called the Krita Yuga, and with which the creation began. The end of the first period, called the Kali, was fixed by a conjunction of the sun, moon, and Jupiter, in the beginning of Cancer, on the 26th June, 299 B. C. This was called the Satya Yuga, or true conjunction, and is the radical point from which the calculation proceeds. Having thus far explained the principles on which the four ages of the ancient J^iw^?/^ were founded and settled, I shall now exhibit them complete, with all their dates, in the following table Names and Order of</p>
+<p>Dates.</p>
+<p>Moon's Age and</p>
+<p>Error in the Hin-</p>
+<p>Month. the Four Ages.</p>
+<p>da Tables nsed.</p>
+<p>^rdrmofVaisakha, Kriia, or fourth</p>
+<p>19th AprU 2352 B.C.</p>
+<p>28th Oct. 1528 .. Tretd, or third</p>
+<p>9th .. o^Karfika,</p>
+<p>Aboat21o46'—</p>
+<p>.. 13 1 —</p>
+<p>28th .. oiBkadra, JDwapar, or second</p>
+<p>15 th Sept. 901 ..</p>
+<p>.• 6 22 —</p>
+<p>8th Feb. 540 ..</p>
+<p>15th .. otMdghay Kali, Or first &gt;- ended</p>
+<p>.. 2 33 —</p>
+<p>26th Jane 299 ..</p>
+<p>1st .. of Sravana, The mean motion of Jupiter in the Hindu tables employed for calculating the conjunctions and settling the periods, appear to have been P0°2r9"54'", or nearly so, which being too great by about 38" would cause the error to increase continually the further we go back into antiquity, as exhibited in the last column, and from which a near conclusion can be drawn as to the time the tables were framed, from the decrease in the error. I fix them to the year 204 B. C. because it was then the commencement of the astronomical period, at which the astronomers would naturally correct their table by new observations. Moreover, it appears that the Hindu history, according to the above periods, so settled and adjusted, was brought down, either by the inventor or some other person, to the year 204 B.C. and there terminated. It will naturally be observed, that the year of the Hindu creation, or beginning of the Krita, corresponds exactly with the year of the Mosaic flood, which is a most remarkable circumstance, and points out the opinion of the Hindus at that period, (204 B. C.) in respect of the time of the creation. The year 2352 B. C. was a leap-year, and the 19th April fell on Sunday, eight days after the vernal equinox. Thus the periods of Hindu history stood in the year 204 B.C.; but in the first century of the Christian era, it appears that they again changed the time of the creation, and carried it back to the autumnal equinox 4225 B.C. The particular periods then employed, the astronomical method used for fixing them, and the probable cause of the change, will be explained when we come down to that period. The Hindus commence the reigns of their kings with the Treta, which according to the table, began on the 28th of October, in the year 1528 B.C. common reckoning. Rama, whose birth we have already shown, from astronomical facts, to have been in the year 961 B.C. was the last prince that reigned in the Treta : and from the first, named Ikswaku, down to Rama, inclusive, there were about 56 reigns in the space or period of 627 years, which gives an average of about 11 and l-6th years to a reign. The Treta terminated in the year 901 B.C.; and as Rama was bom 961 B.C. he must at the close of the period have been 60 years of age, if then living. The next period, the Dtvapar^ began in 901 B.C. and ended in 540 B. C. and therefore lasted about 361 years, in which space there were thirty reigns, giving an average of about 12 years to a reign. The next period, the Kali, began in 540 B.C. : therefore Yudhisht'hira, whose time I have shown to have been 575 B. C. was of course but 35 years before the beginning of the Kali Yuga. The Kali lasted from 540 B.C. to 299 B.C.; but the reigns of the kings for that particular space of time are not distinguished from those that reigned after the period terminated. for a reason that will be hereafter explained. This, however, caimot prevent us from discovering the real period to which the reigns extended, taking them at the average already found ; whibh, taking the two periods Treta and Dwapar together, gives an average of about 12 years to a reign. Now the number of princes in the solar line, that reigned after the cwnmencement of the Kali, before that time became extinct, was 28; and 28 multiplied by 12, gives us 336 years for the period they reigned, which, being reckoned from the year 540 B. C. when the Kali began, will bring them down to the year 204 B.C. the very year at which the astronomical period commenced, and when the periods of the four ages were invented, as above stated : but what is equally remarkable, is, that the solar line of princes, the lunar line of princes, and the line of Jarashanda, should all become then extinct at one and the same time, as if the history after this period, was discontinued from some particular cause. The duration of the Kali from 540 B.C. to 299 B.C. being 241 years, the number of reigns in that period, at 12 years to a reign, would be 20; and from the year 299 B.C. down to 204 B.C. woujd be the eight remaining reigns, when the whole terminated. We may, from these circumstances, plainly perceive, that Vyasa, the son of Parasara, who lived 540 years B.C. was not the author of the ancient Hindu history, much less of its division into the periods above given, though pretended so to have been. Vyasa could have given a history only to his own time, if he gave any ; which, however, is very much to be doubted, as we find many other asserticms of the modem Hindus, not only totally void of truth, but of the slightest foundation. We shall now proceed to the next astronomical period, or the sixth, which began on the 23rd January A. D. 44, when the Hindu year commenced with the month Phalguna, on the^ 7th day of the moon, and with the LmiGur Asterism Satabhisha. At the commencement of this period, observations were made, and the positions of the planets for that epoch, together with their mean motions, corrected, where necessary. Early in this period, that is to say, about the year A.D. 51, Christianity was preached in India by St.ThomaLS. This circumstance introduced new light into IndiCy in respect of the history and opinions of the people of the west, concerning the time of the creation^ in which the Hindus found they were far behind in point of antiquity ; their account of the creation going back only to the year 2352 B.C. which was the year of the Mosaic flood, and therefore would be considered as a modem people in respect of the rest of the world. To avoid this imputation, and to make the world believe they were the most ancient people on the face of the earth, they resolved to change the tim§ of the creation, and carry it back to the year 4225 B.C. thereby making it older than the Mosaic account; and making it appear, by means of false history written on purpose, that all men sprang from them. But to give the whole the appearance of reality, they divided anew the Hindu history into other periods, carrying the first of them back to the autumnal equinox in the year 4225 B.C. : these periods they called Manwantaras, or patriarchal periods, and fixed the dates of their respective commencement by the computed conjunctions of Saturn with the sun, in the same manner as those of the four ages already given, were fixed by the conjunctions of Jupiter and the mn. This, no doubt, was done with a view of making the world believe, that such conjunctions were noticed by the people who lived in the respecfive periods ; and therefore, might be considered as the real genuine and indisputable periods of history founded on actual observations. The following table contains these periods, with their respective dates of commencement, &amp;c. Patriarchal Periods</p>
+<p>Errors in the Ta-</p>
+<p>Dates.</p>
+<p>Moon's Age.</p>
+<p>bles Dsed. or Manwantaras.</p>
+<p>Ist,</p>
+<p>25th Oct 4225 B.C. ^iiiTithioiAinvina,</p>
+<p>2nd,</p>
+<p>13th Nov. 3841 ..</p>
+<p>12th .. oiKorlika,</p>
+<p>3rd,</p>
+<p>58' 42"—</p>
+<p>3rd .. of Chaitra,</p>
+<p>12 17 —</p>
+<p>Llth April 3358 ..</p>
+<p>4th.</p>
+<p>43 14 —</p>
+<p>5th,</p>
+<p>3rd .. ofBhadra,</p>
+<p>29* Ang. . 2877 ..</p>
+<p>6th,</p>
+<p>14 38 —</p>
+<p>25th March 2388 ..</p>
+<p>30th .. orPhalguna,</p>
+<p>42 65 —</p>
+<p>23rd Dec. 2043 ..</p>
+<p>Uth- .. ofPausha,</p>
+<p>7th,</p>
+<p>13 6 —</p>
+<p>8th,</p>
+<p>2ndJolj 1628 ..</p>
+<p>loth .. ofAshad'ha,</p>
+<p>9th,</p>
+<p>8th Jan. 1040 ..</p>
+<p>7th .. orMagha,</p>
+<p>30 8 —</p>
+<p>23rd .. of SravatMy</p>
+<p>58 22 —</p>
+<p>28th Jnlj 555 ..</p>
+<p>Ended,</p>
+<p>23rd Jane 31 A. D. 15th .. ofAshad'ha,</p>
+<p>30O</p>
+<p>28 28 —</p>
+<p>14 34 — The mean annual motion of Saturn was 0" 22° 14' 2" 48'", and the error in the mean annual motion =26" +; therefore the year in which there would be no error ill the position of Saturn, would be A.D. 64, shewing the time when this division of the Hindu history was invented. The introduction of this division into the Hindu history, occasioned no derangements in the times of the reigns of the princes of India by the former division : — for Ikswaku, the first king who began his reign at the commencement of the Treta, 1528 years B.C. was transferred to the beginning of the seventh Manwantara in the above, or 1528 B.C. which, there-<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">94</a></sup><sup id="fnref:p125-2"><a class="footnote-ref" href="#fn:p125-2">95</a></sup></p>
+<p>This division of the Hindu history was, however, doomed to be superseded by another about the year A.J). 538, in which the creation was thrown back 1972947101 years before the Christtan era, and the real Hindu history entirely changed, as will be noticed and explained in the second part, whea the subject of the modem astronomy is introduced. The next astronomical period began in the year A D. 291, when the month Chaitra began the yew, with the Lunar Asterism U. Bhadrapada, and the month Sravana (which was the same as the sign of the ecliptic Cancer), began with the Lunar Asterism Pmhya, that is, the beginning of Cancer and the beginning of Pushya then coincided. I mention this merely to show that the Ramayana called Valmika's, could not be older than A. D. 292 ; but it might be a century, or even two later, the limit of the period m which it was written being from A.D. 292 to A.D. 538. I have not been able to ascertain with sufficient certainty, the time when the tropical signs were first introduced into India; but they were certainly in use when the author of the Ramayana wrote, though probably not long before : we do not find the slightest mention of them in the genuine works of Parasara or Grarga, nor in fact in any real work of antiquity. There being no observations in this period, at least none on record worth mentioning, we therefore come down to the end of it, in A.D. 538, when the year, according to the regular periods above given, began on the tiTSt of Vaisakha, which then coincided with the beginning of Aswim, on the 7th day, or Tithi of the moon. This beginning of the year was designated by the name Jahnu Saptanii in the calendars and other books of the Hindm;?^ one of the names of the sun. This year, A.D. 538, terminates the ancient astronomy of the Hindus, and commences the new, or modem, to which we shall now proceed.</p>
+<p><em>Scan pages 46–127 of the <a href="https://archive.org/details/ahistoricalview00bentgoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p49-1">
+<p>The; are supposed to be occaltations, because they are not made in the time of a single reToIation of the Moon, bat take in the space of about sixteen months, from Idth Angnst, 1425, to the 10th April, 1424, B.C. ; and this idea of the observa-</p>
+<p>tions being confined to occultations is supported by Saturn not being included, be-</p>
+<p>cause that planet was then out of the Moon's conrie.</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>NiM,&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>Mula,&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-3">
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p50-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-4">
+<p>migiuiroM,&#160;<a class="footnote-backref" href="#fnref:p50-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-5">
+<p>Jgesht'ki,&#160;<a class="footnote-backref" href="#fnref:p50-5" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-6">
+<p>Ardrd,&#160;<a class="footnote-backref" href="#fnref:p50-6" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-7">
+<p>Irdra,&#160;<a class="footnote-backref" href="#fnref:p50-7" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-8">
+<p>P.. A8Ud!U,&#160;<a class="footnote-backref" href="#fnref:p50-8" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-9">
+<p>Punarvasu,&#160;<a class="footnote-backref" href="#fnref:p50-9" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-10">
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p50-10" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-11">
+<p>U.Ashadha,&#160;<a class="footnote-backref" href="#fnref:p50-11" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-12">
+<p>P.Athadfha,&#160;<a class="footnote-backref" href="#fnref:p50-12" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-13">
+<p>Pushyd,&#160;<a class="footnote-backref" href="#fnref:p50-13" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-14">
+<p>Puskfa,&#160;<a class="footnote-backref" href="#fnref:p50-14" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-15">
+<p>U.Ashad^ka,&#160;<a class="footnote-backref" href="#fnref:p50-15" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-16">
+<p>Abh^xt*&#160;<a class="footnote-backref" href="#fnref:p50-16" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-17">
+<p>Sravana,&#160;<a class="footnote-backref" href="#fnref:p50-17" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-18">
+<p>AiUsha,&#160;<a class="footnote-backref" href="#fnref:p50-18" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-19">
+<p>AiUshd,&#160;<a class="footnote-backref" href="#fnref:p50-19" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-20">
+<p>Sravana,&#160;<a class="footnote-backref" href="#fnref:p50-20" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-21">
+<p>MagU,&#160;<a class="footnote-backref" href="#fnref:p50-21" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-22">
+<p>Maghd,&#160;<a class="footnote-backref" href="#fnref:p50-22" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-23">
+<p>Dhamski^hd,&#160;<a class="footnote-backref" href="#fnref:p50-23" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-24">
+<p>Dkamshfhd,&#160;<a class="footnote-backref" href="#fnref:p50-24" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-25">
+<p>P.PkaigwUy&#160;<a class="footnote-backref" href="#fnref:p50-25" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-26">
+<p>P.Phalgum,&#160;<a class="footnote-backref" href="#fnref:p50-26" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-27">
+<p>Saittbhiika,&#160;<a class="footnote-backref" href="#fnref:p50-27" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-28">
+<p>P. Bhddrapadd, 22 U. Phatgum,&#160;<a class="footnote-backref" href="#fnref:p50-28" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-29">
+<p>U.Phalgunl,&#160;<a class="footnote-backref" href="#fnref:p50-29" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-30">
+<p>U,Bhadrapada, 23 Hasta,&#160;<a class="footnote-backref" href="#fnref:p50-30" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-31">
+<p>Hastd,&#160;<a class="footnote-backref" href="#fnref:p50-31" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-32">
+<p>Chitra,&#160;<a class="footnote-backref" href="#fnref:p50-32" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-33">
+<p>Rwafx,&#160;<a class="footnote-backref" href="#fnref:p50-33" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-34">
+<p>Rwotx,&#160;<a class="footnote-backref" href="#fnref:p50-34" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-35">
+<p>Chitrd,&#160;<a class="footnote-backref" href="#fnref:p50-35" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-36">
+<p>SwdH,&#160;<a class="footnote-backref" href="#fnref:p50-36" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-37">
+<p>AtrntAf&#160;<a class="footnote-backref" href="#fnref:p50-37" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-38">
+<p>SwdH, yV Aswini,&#160;<a class="footnote-backref" href="#fnref:p50-38" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-39">
+<p>Bharam,&#160;<a class="footnote-backref" href="#fnref:p50-39" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-40">
+<p>Radha,&#160;<a class="footnote-backref" href="#fnref:p50-40" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-41">
+<p>Rddhd,&#160;<a class="footnote-backref" href="#fnref:p50-41" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-42">
+<p>Bharani^&#160;<a class="footnote-backref" href="#fnref:p50-42" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-43">
+<p>KHUka,&#160;<a class="footnote-backref" href="#fnref:p50-43" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-44">
+<p>Kritika,&#160;<a class="footnote-backref" href="#fnref:p50-44" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-45">
+<p>Anuradhd,&#160;<a class="footnote-backref" href="#fnref:p50-45" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-46">
+<p>Anmrddhd.&#160;<a class="footnote-backref" href="#fnref:p50-46" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-47">
+<p>Rohmi,&#160;<a class="footnote-backref" href="#fnref:p50-47" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-48">
+<p>Rohim,&#160;<a class="footnote-backref" href="#fnref:p50-48" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-49">
+<p>Indrd.&#160;<a class="footnote-backref" href="#fnref:p50-49" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-50">
+<p>Abhijit, in the division of 28, is thrown oat in the division of 27.</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p50-50" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>that is to say, from the Lunar Asteriim Maghdf</p>
+<p>the 15th Mansion The month Md^ha,</p>
+<p>U. Phalgum, from Phalguna,</p>
+<p>CkUrd,</p>
+<p>..17th. Chaitra, from</p>
+<p>VUalhd,</p>
+<p>..19th. from VaUahha,</p>
+<p>..2l8t. from Jyaishtha,</p>
+<p>..23rd. from</p>
+<p>P, Ashadhd,</p>
+<p>\:.25th.</p>
+<p>Jyesht'ha, Ijhdra, from , Srdvana,</p>
+<p>..2Tth. Bhadra, from</p>
+<p>P. Bhddrapadu Aswinat from</p>
+<p>A i vomit</p>
+<p>KHtikd,</p>
+<p>..6th. Kartika, from</p>
+<p>..8th.</p>
+<p>Pushyd Mdrgaiirsha, from</p>
+<p>..10th.</p>
+<p>Mriga^iras Pausha, from</p>
+<p>.. 13th.</p>
+<p>GooqIc</p>
+<p>Digitized by&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>desses ; and their names are applicable to her.</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>being more full than what is to be found in the gene-</p>
+<p>rality of the Puranas. It runs thus : —&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-2">
+<p>There is a fair and stately mountain, and its name is Meruy a most exalted mass of glory, reflect-</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p63-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>Vishmi — time ; 2nd person of the Hinda triad. t Brahma — time 1st person of the Hindu triad. X Suras ; feigned deities, implying light [Skt.] Aduras; feigned demons, imploring the opposite to light, or darkness. II Amrita ; the fabled liquor of immortalitj.</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>Ananta. The serpent Ananta implies time without end ; also the jear. t The serpent Vasaki, figorativelj the year.</p>
+<p>Digitized by VjOOQ IC&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>lowed Srif, the goddess of fortune, whose seat is the&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>Indra, regent of the skies — a personification of the sky. t Sri, or Laksbmi, the lunisolar year ; also the moon. — [Most of the names men-</p>
+<p>tioned here, I believe, represent time.]</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>Svra Deyf, Uie goddess ef wbe, ike consort of Baeebos — or the jear. t Veiasraiom, the white horse* probeUy the jeer ; for time has loag eara as well as wings. X KatuhAha, the glorious sparlclimg gem, the swi. &#36; Pirijaiaka, the tree of plenty, is doubtless the year. I Surabhi, the cow that grants eyery boon — the year. if Dhanwantari, the year, or time, the best physician — the same as Escnlapius.&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>Airdvaia, By this most probably is meant doads, as prodactive of thander and lightning, and appertaining to Indra, the sky, personiBed as the god of thander. ft Siya, time, the great deity of the Hindus.</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>This eclipse at the war between the gods and the giants, so poetically described, is the first on record, that on the 2d Jnljr, 040 B.C. being the second. It is remark-</p>
+<p>able, that doring the war between the gods aid the giants in the west, which will be noticed in the next section, there was also an eclipse of the sin, which is the first known or mentioned in poetic story. t Nam, the eternal, the same as Narayana or Vishna.</p>
+<p>Digitized by Google i&amp;ie bowels of the earth. Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>Tbe Venus Aphroditnt of the Westeni mytholog^sts, and emblematic of the Innifolw yew : therefore she is called the goddeas of increase, abmidaBee, &amp;c. She is the daughter of Dnrga, and the Proserpine of the West ; and, considered as time, she is the same with her mother. Metaphorically, she may sometimes represent thei</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>The day was called Thursday, because Jupiter on that day conquered the Titans.</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>WbeD first the sire 'gainst Gottas, Briareas, And Gjges, felt his moodj anger chafe Within him, ^^ sore amazed with that their strength Immeasurable, their aspect fierce, and balk Gigantic, — with a chain of iron force 825</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>He spake ; when auiwer'd Cottos the renown'd&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-2">
+<p>O JoTC aagiist ! not darkly haajt thou said Nor know we not how excellent thou art • 870 In wisdom ; from a corse most horrible Rescuing immiHrtals. O imperial son Of Saturn ! by thy coonsels have we ris'n</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p82-2" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>He oeas'd. The gift-dispensing gods aroand S80 Heard, and in praise assented : nor till then So bom'd each breast with ardoor to destroy. All in that day roosed infinite the war, Female and male : the Titan deities. The gods from Satom sprang, and those whom Xive From saf&gt;terraneoas gloom released to light, 885 Terrible, strong, of force enormous ; burst A hundred arms from all their shoulders huge From all their shoulders fifty heads up sprang O'er limbs of sinewy mould. They then array'd Against the Titans in fell combat stood, 890 And in their nervous grasp wielded aloft ' Precipitous rooks. On th' other side aleit The Titan phalanx dos'd : then hands of strength Join'd prowess, and displayed the works of war; Tremendous then th' immeasurable sea 895 Roar'd ', earth resounded : the wide heavens throughout Groan'd shattering : from its base Olympus vast Reel'd to the violence of gods : the shock Of deep concussion rock'd the dark^byss 900 Remote of Tartarus : the shrilling din Of hollow tramplings, and strong bakle-strokes, And measureless uproar of wild purdnit. So they reciprocal their weapons hurFd Groan-scattering ; and the shout of either host 905 Burst in exhorting ardour to the stara Of heaven ; ^with mighty war-cries either host Encountering clos'd.</p>
+<p>Nor longer then did Jove Curb his full power ; but instant in his soul There grew dilated strength, and it was filled 910 With his omnipotence : at once he loos'd His whole of might, and put forth all the god. The vaulted sky, the mount Olympian, flashed With his continual presence : for he pass'd Incessant forth, and scattered fires on fires ; 915&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-2">
+<p>Hnrl'd from his hardy grasp the lightnings flew Reiterated swift ; the whirling flash&#160;<a class="footnote-backref" href="#fnref:p83-2" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-3">
+<p>Cast sacred splendour, and the thunderbolt Fell : roar'd around the nurture-yielding earth In conflagration, for on every side 920 The immensity of forests crackling blaz'd,</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p83-3" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>time of the year to guide us in the investigation. In</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>the following table : — •</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>formed by Eudoxes and others, that the solstitial</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>nal equino^v in the year 756 B. C. to the entrance of</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>See this matter more fally explained in my translations of two Hieroglyphic Calendars, (foand at Dendera in Egypt,) at the end of this work.</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>bolic serpent, as may be seen in sculptures and</p>
+<p>Digitized by Google religious sect in India, is a mere fiction, and that we are rather to take it in a figurative sense ; that is to say, that time has produced this religion, and that the Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>One of the mjthologioal names of the «am u, I beliere, Otxrutta, the bird of Vifhno. Some have mistaken this for a real bird, as the eagle» &amp;o. ; bat if his de-</p>
+<p>scription had been particnlarlj attended to, this, I think, coold not happen. He is called bj a ?arietj of names, desoriptiTe of what he is : such as, that he is brother of Antma, or the dawn, and bom after him ; that he is of a beantifol plomsge, and his body of a golden colour ; and that he b the carrier of Yisbnn ; and that he is the destroyer of serpents, &amp;c. All these appear to have a reference to the tun ; for he rises after the dawn, is of a golden colonr, and his rays are the beantifal plnmage. He is the carrier of Vishnn, because the sun by his revolution carries time along with him. He destroys serpents, because the serpent is an emblem of the year ; and therefore erery past reTolntion of the jtm is a year lost, or, metaphorically, a ser-</p>
+<p>pent destroyed ; for time that is past cannot be reco?ered. The EagU of Jupiter may also, perhaps, be considered in the same light.</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>ern, then let a man fed great apprehension of danger ^</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>starchy reason of the change in the ecliptic*,&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-2">
+<p>SO Remain trae longitade of Canopus A.D.576B.C. .,,&#160;<a class="footnote-backref" href="#fnref:p113-2" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-3">
+<p>8° 47' 10^ Latitode of Cofu^m^ A. D. 1750, .. 75 51 20 Add Tariation for the change in the ecKptic*, 17 12 True Latitude of Cofiopii* 576 B. C.&#160;<a class="footnote-backref" href="#fnref:p113-3" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-4">
+<p>8 32 From which data we now get the right ascension and declination of Canopus at that time by the fol-</p>
+<p>lowing proportions&#160;<a class="footnote-backref" href="#fnref:p113-4" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-5">
+<p>As radius sine OO** O' 0^10.0000000 Is to sine of the longitude of CofMjnfi •• 68 47 10 9.9695259 So cotangent of the latitude 76 8 32 9.3921570 To cotangent of an / 72 2 55 9.3616829 Snbtract obliquity of the ecliptic 575 B.C.. 23 46 46 Leaves. 3 16 9&#160;<a class="footnote-backref" href="#fnref:p113-5" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-6">
+<p>As ladius sine 90 0 0 10.0000000 To cosine of the longitude of Canoptw ...... 68 47 10 94^585293 So cosine of the latitude of Canopus 76 8 32 9.3793284 Tocosineof 86 1 41 8.9378577&#160;<a class="footnote-backref" href="#fnref:p113-6" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-7">
+<p>As radius sine 90 0 0 10.0000000 Tooosine 53 16 9 9.7767422 Sotangentof 85 1 41 11.0605043 Totangentof the right ascension of ConopM.. 81 43 25 10.8372465 Then for the declination&#160;<a class="footnote-backref" href="#fnref:p113-7" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-8">
+<p>As radius sine...... OO^ 0' O'' 10.0000000 Tosine 53 16 9 9.9038786 Sosine 85 1 41 9.9983628 To sine of the declination of Canopus S .52 58 53 9.9022414 Having thus obtained the right ascension and declination of Canopus 575 years B. C. we are now&#160;<a class="footnote-backref" href="#fnref:p113-8" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-9">
+<p>These corrections might have been dispensed with, a^ the result would come out nearly the same without them.</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p113-9" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>AstangeatoftheoolatitiidePZsACS .... 61&lt;^ 22'</p>
+<p>10.2628291 To tangent of the declination AS 52 68</p>
+<p>10.1225046 So radios sine</p>
+<p>10.0000000 To sine of the ascensional difference AC ... • 46 23</p>
+<p>9.8697655 Add the right ascension, 81 43 The sum is the oblique ascension T C ..... . 128 6</p>
+<p>or the pwntof the Equator rising with dmcynw</p>
+<p>Digitized by Google ^&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>63 13 9.8958613 So tangent Z:£^ 23 46 46 9.6430682 TotangentBC. 19 4 6 9.6389295&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-2">
+<p>And as radios sine ..•• 90 0 0 10. Tosine/^ 23 46 46 9.6056389 So cosine C^ 51 63 13 9.7904366 To cosine CB£^ 75 36 21 9.3959755&#160;<a class="footnote-backref" href="#fnref:p115-2" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-3">
+<p>And as radios sine • • • • 90 0 0 10. Is to cosine BC «&#160;<a class="footnote-backref" href="#fnref:p115-3" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-4">
+<p>4 46 9.9754623 So tangent of the latitude of the place of observation, 28 38 0 9.7371709 To cotangent of an / which call e 62 42 26 9.7126332 Which taken from CB£^s76&lt;' 35^21'' leaves 12 62 65 which call/&#160;<a class="footnote-backref" href="#fnref:p115-4" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-5">
+<p>As cosine// 12 62 65 9.9889296 Istocosine/e 62 42 26 9.6613749 SotangentCB 19 4 46 9.5389246 TotangentBD 9 14 26 9.2113699 To which adding T B 125 40 24 We have the longitude of the point 1&gt; •••••• 134 54 50 coascendent with S and C, or the cosntieai point. The next portion of the ecliptic to be found is [Skt.] depressed 10° below the horizon.</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p115-5" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>fore, is the same time.*&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-2">
+<p>Ikswaka, on being so transferred, was called the son of the seventh Menu, who was feigned to be the offspring of the san, which shows his origin to be fictitious; and from this fiction arose the appellation of solar line, being applied to his posterity. Tha lunar line, on the other hand, was feigned to have sprung from Buddha, the soo</p>
+<p>Digitized by Google of Soma, or the mooo, by the Lunar Aiterum Rokmi, which is, therefore, ahio fiotitioof . The birth of this Buddha I have ihown, in the first section, to hare been the 17th April 1424 B.C.; conseqnentlj the solar line is older than the lunar bj 104 years. From these circomstanoes, I think it a^j probable that the Arcadians were a colony from India that settled in a part of Greece in early times, to which they gave their name (which is Sanscrit, implying descendants of the son); for they called themseUref older than the moon. Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p125-2" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="table-of-contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: TABLE OF CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+TABLE OF CONTENTS
+</div>
+</div>
+</a>
+<a href="part-ii-the-modern-astronomy-of-the-hindus.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. PART II. THE MODERN ASTRONOMY OF THE HINDUS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. PART II. THE MODERN ASTRONOMY OF THE HINDUS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
