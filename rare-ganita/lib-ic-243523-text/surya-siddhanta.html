@@ -1,0 +1,792 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-243523-text/surya-siddhanta.html">
+<link rel="prev" href="translation-of-the-surya-siddhanta.html">
+<link rel="next" href="translation-of-the-surya-siddhanta-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Surya-Siddhanta - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-surya-siddhanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Surya-Siddhanta
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Translation of the Surya Siddhanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="for-consultation.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOR CONSULTATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translation-of-the-surya-siddhanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+Translation of the Surya-Siddhanta
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Surya-Siddhanta
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="surya-siddhanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Surya-Siddhanta
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-surya-siddhanta" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Surya-Siddhanta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="translation-of-the-surya-siddhanta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Translation of the Surya-Siddhanta (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="surya-siddhanta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Surya-Siddhanta (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-surya-siddhanta" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Surya-Siddhanta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-surya-siddhanta">Chapter 1: Surya-Siddhanta<a class="headerlink" href="#chapter-1-surya-siddhanta" title="Permanent link">&para;</a></h1>
+<h2 id="11-surya-siddhanta">1.1 Surya-Siddhanta<a class="headerlink" href="#11-surya-siddhanta" title="Permanent link">&para;</a></h2>
+<p>*‘"he h^po!</p>
+<p>(In t,lia said circle)* from the ffieSijie of th« given shadow, east and west line (to its north) at a distance equal to the equinoctial shadow, draw another lino parallel to the former; the distance between the end of the<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">1</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">2</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">3</a></sup> %V^gEs^iys]jadow and the latter line is equal to the sine of ampe-1—* x"'-...': tti'ds (reduced to the hypotbenuse of the given shadow). Given th„ shadow to find</p>
+<p>The square-root of die sum of its hypothenuso.</p>
+<p>the squares (of the lengths) of the Gnomon and the given shadow is called the hypotbenuse of the shadow: from the square of the hypotbenuse subtract the square of the Gnomon; the square-root of the remainder will he equal to the shadow; and tho length of the Gnomon is to bo known (from the shadow) by the inverse calculation. The precession of the the circle of Asterisms I)brutes equinoM..</p>
+<p>500 times in a great Yuen (that is to say, all the Asterisms, at first, move westward 27°.</p>
+<p>Then, returning from that limit they reach their former places. Then from those places they move eastward the same number of degrees; and returning thence come again to their own places. Thus they complete one libration or revolution, as it is called. In this way the number of revolutions in a Yucia is 600 Which, answers to 000,000 in a Kalpa). Multiplying the Ahaeoasa (or the number of elapsed days) by the said revolutions and dividing by the number of terres­ trial days in a Kalpa ; the quotient is the elapsed revolutions, signs, degrees, &amp;c.</p>
+<p>(Rejecting the revolutions), find the Bhuja o'f the rest (i. e. signs, degrees &amp;o. as mentioned in S'loka 30th of the 2nd Chapter). The Bhuja (just found) multiplied by 3 and divided by 10* gives the degrees i%o. callbd the Ayaua (this is the same with the amountf of the procession of the equinoxes).<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">4</a></sup></p>
+<p>su^raot the amount of the precession of the ermiroxos (accorclmg as the as ten sms are moving eastward or westward at the given time) to or from the place of a planet: from the result (which is equivalent, to the longitude of the planet) find the declination, the shadow of the Gnomon, the the ascensional difference &amp;o.</p>
+<p>This motion of the asterisms (or the precession of the equi­ noxes) will be verified by the actual observation of the Sun when he is at the equinoctial or the solstitial points.</p>
+<p>11. According r.s the Sun’s true place found by computa­ tion (as stated in the 2nd Chapter) is less or greater than that which is found by observation (i. 0. the longitude of the Sun), the circle of asterisms is to the east or west (from its original place) as many degrees as these are in the difference (between the Sun’s true place and the longitude). The equinoctial shadow.</p>
+<p>A t 51 « iv e n P laCG&gt; w lie n tile</p>
+<p>Sun comes to the equinoctial, the shadow (of the Gnomon of 12 digits) cast on the Meridian Line at noon is called the P auabita or the equinoctial shadow (for that place). Given (hr equinoctial she-</p>
+<p>( 13‘ Tbe multiplied by the flow, to find the co-latitude</p>
+<p>Gnomon (or 12) and the equinoctial and latitude..<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">5</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">6</a></sup></p>
+<p>by that B huja and divide the product by the Xx52tH&amp;hse of the said shadow; the quotient will be the sine of the zenith distance: the zenith distance, found from that sine m minutes, is north or south according as the B huja is south or north respectively (at a given place).</p>
+<p>Find the sum of the zenith distance and the Sun’s declination in minutes when they are both of the same name, but when they arcs of contrary names, find the difference between them* This sum or differ­ ence is the latitude in minutes (at the given place), To find the equinoctial</p>
+<p>F in d th e sine o f th e la titu d e, shadow from the latitude.</p>
+<p>( in st fonncl) . ta k e t]!e sq u a re o f th a t sine from that of the Radiu:; the square root of the remainder is the cosine of the latitude. The sine of the latitude multiplied by 12 and divided by the cosine of the latitude gives the RA a: HA or the equinoctial shadow.</p>
+<p>Find the difference between th e Given the latitude of the degrees of the latitude (at a given place) distance at noon, to find his a n d those of th e Sun’s zenith distance decimation and longitude. at noon when they are both of the same name, but when they are of contrary names find the sum of them ; the result will be the Sun’s declination: multiply its sine by the Radius. 18. Divide the product by the sine of the Sun’s greatest declination (or 1397) : find the arc (in signs &amp;c. whose sine is equal to the quotient, just found); this arc will be the longi­ tude of the Sun when he is in the first quarter of the Soliptic but when he is in the second or third quarter, subtract or add the signs &amp;o, (contained iu the arc) from or to 6 signs; (the remainder or the sum will be the longitude of the Sun). 19. And when the Sun is in the fourth quarter of the Ecliptic subtract the signs &amp;c. (which compose the arc) from 12 signs; the remainder will bo the true longitude of the Sun at noon.</p>
+<p>(To the longitude, just found, apply the amount of the pre­ cession of the equinoxes inversely for the Sun’s true place.)</p>
+<p>the Sun’s mean</p>
+<p>(In order to find the mean ptabyoT ^ vtogi'from ins true p.aee.</p>
+<p>the Sun from his true place above found,) find the 1st equation from the true place of the Sun and apply it inversely to the place repeatedly, the result, is the mean place of the Sun (that is, assume the true place as his mean place, find the Sim’s first equation from it and add this equation to the true place if the equation be subtractive, but if it be additive, subtract it from the true place ; the result will be somewhat nearer to the exact mean place of the Sun at the given noon; assuming this result as the Sun’s mean place apply the said mode of calculation, and repeat the process until you get the exact mean place of the Sun). Given the latitude of the</p>
+<p>Find the sum of the latitude of place itfid fchti declination of the s£», to find hi, zenith a 8lven Place and tae Sun5rs decimation dietaaoe at noon.</p>
+<p>when they are of the same name, but when they are of contrary names find the difference between them; the result will be the zenith distance of the Sun (at noon).</p>
+<p>Find the sine and cosine of the (found) zenith dis­ tance. Given the Sun’, zenith</p>
+<p>TllS sine 0“^ *?«*)</p>
+<p>the distance nt noon, to find the</p>
+<p>Radius multiplied by the length of the shadow and its hypothenuse.</p>
+<p>Gnomon ut digits (or by 32) and di­ vided by the cosine (above found) give the shadow of the Gnomon and its hypothenuse (respectively) at noon. Given the Sun’s deciina-</p>
+<p>22. The sine of the Sun’s declinftarnplitade and the sine of tlon multiplied by the equinoctial .hyamplitude reduced.</p>
+<p>pothenuse and divided by 12 gives the sine of the Sun’s amplitude.</p>
+<p>This sine multiplied by the hypothenuse of the Gnomonic shadow at noon, and divided by the -Radius, becomes the sine of amplitude reduced to the shadow’s hypothenuse. Given the equinoctial aha-</p>
+<p>To this reduced sine of the</p>
+<p>Ban’s amplitude add the equinoctial shadow i the sum will be the north Bhwa (of the shadow at the given time) when the Sun is . V, dpy the! iouthem hemisphere, but when he is in the noi?nSk&gt;l '^y-nCh^ffephere, take the reduced sine of amplitude from the ^equinoctial shadow, and the remainder will be the north Bhcja.</p>
+<p>In the latter case, when the reduced sine of amplitude is greater thaD the equinoctial shadow, subtract this shadow from the reduced sine; the remainder will be the south Bhtjja between east and west line and the end of the shadow at the given time. Every day the Bill..i A at noon equals the Gno­ mon's shadow at that time.</p>
+<p>25. Multiply the cosine of the latithe Sun’s decimation, to fmd tude by the Equinoctial shadow or the sinG 0f the latitude by 12; the product the hypotheuuse of the ahadow at the time -when the Snn reaches the Prime Vcrti-</p>
+<p>(which .is the Same in both cases)</p>
+<p>divided by the sine of the Bun’s de­ clination gives the hypotlienuse of the gnomonic shadow at the time when the Sun reaches the prime vertical.*</p>
+<p>26. When the (Sun’s) north declin- UtherwiM.</p>
+<p>ation is less than the latitude, the hypothenuse of the shadow at noon multiplied by the equinoc­ tial shadow and divided by the reduced sine of amplitude at noon, gives the (same) hypothenusof (which is found in the preceding S'ioka). * This is shown thus,</p>
+<p>Let l — latitude of the place;</p>
+<p>e = the equinoctial shadow 5 d sse the sine of the San’s declination<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">7</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">8</a></sup><sup id="fnref:p35-3"><a class="footnote-ref" href="#fn:p35-3">9</a></sup></p>
+<p>The sine of the declination (of the Son) ■ nm ltiplieijjA —i X^ r t l ^ rMiaa and divided by the cosine of the latitude becomes the sine of amplitude. Multiply this sine by the hypothetmse of the shadow at a given time and divide the product by the radius: the quantity obtained is the sine of amplitude in digits (reduced to the hypothemise of the shadow at the given time).</p>
+<p>2 8 . a n d 29‘</p>
+<p>Subtract the square of Given the equinoctial shadow ami the Sun’s ampH- the sine of amplitude from the half of lude, to tint! his altitude</p>
+<p>&lt; *0 square of the radius; multiply when situated in the vertical the remainder by 144; divide the product by the half of the square of the gnomon (i. e. 72) increased by the square of the equinoc­ tial shadow. Let the name of the result be the Karan!'. Let the calculator write down this number (for future reference).</p>
+<p>Multiply twelve times the equinoctial shadow by the sine of amplitude and divide the product by the former divisor (i. e. 72 added to the square of the equinoctial shadow).</p>
+<p>Let the result be called the Pitala,</p>
+<p>Add the square of the Karan! to the Phaia and take the square-root of the sum. 31 and 32.</p>
+<p>The square-root, (just found), diminished or increased by the P hala according as the Sun is south or north of the equinoctial, becomes the Kona-s'anku* or the sine of<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">10</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">11</a></sup><sup id="fnref:p36-3"><a class="footnote-ref" href="#fn:p36-3">12</a></sup><sup id="fnref:p36-4"><a class="footnote-ref" href="#fn:p36-4">13</a></sup></p>
+<p>^ the Sun when situated at an intermediate vefcti^A 1 . X ^ -^ rs e e tin g the Horizon at the N. E. and S. W. or N. W. and S. E. points). If the sun be south of the prime vertical, then the Kona-s askcr will be south-east or south-west, bat if he be north of it, then it will he north-east or north-west. The square-root of the difference between the square of the Konas'amu and that of the radius, is called the Dbicuta or the sine of the zenith distance.</p>
+<p>Multiply the (said) sine of the zenith distance and the radius by 12 and divide the products by the Kona-s'anku (above found); the quotients will be the shadow (of the gno­ mon) and its hypothenuse (respectively, when the Sun will come on an intermediate vertical) at the proper place and time.<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">14</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">15</a></sup> X. Uc^M-v -V-M y /</p>
+<p>IL W ^ ^ ^ j / i a t i t a c le of the place</p>
+<p>3* Add or subtract the sine of -anti the Sun's declination the ascensional difference to or from being given, to find the Sun’s altitude, Zenith distance &amp;c. the radius according as the Sun is in at given time from noon.</p>
+<p>the northern or southern hemisphere. The result is called the AntyX. From the AntyX subtract the versed sine of the time from noon (reduced to degrees); Multi­ ply the remainder by the cosine of the declination.</p>
+<p>85 and 36. Divide thoproduct, (thus found), by the radios; the quotient is called the chheda • the chheda multiplied by the cosine of latitude and divided by the radius becomes the SAKKtr* or the sine of the Sun’s altitude (at the given time). Subtract the square of the S'ahku from that of the radius; the square root of the remainder is DRja-.iYA or the sine of the zenith distance (at the given time).</p>
+<p>(From the s'anxu and the BRio-JYA) find the shadow and its hypothenuso as mentioned before (in S ’loka 32). Given the gnomonieal</p>
+<p>Multiply tho radius by the given shadow and its hypothenuse, shadow (of fche gnomon) arid divide the to find the tune from noon.</p>
+<p>product bv the shadow s Hypothenuso.<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">16</a></sup> ^ v ^ ^ ^ / / T l i e quotient is the drig-jya ; the square-root oSJJlA^J ^aqgafe of the radius diminished by that of the nrffa-JYA (just found), is the s'anktt : multiply it by the radius and divide the product by the cosine of latitude (of the place),</p>
+<p>38 and 39.</p>
+<p>The result (thus found) is the chheda ; multiply the chheda by the radius; divide the product by the cosine of the declination.</p>
+<p>Subtract the quotient from the A u t y X and take the remainder.</p>
+<p>From the versed sines (given in si,okas 23—27 of the second chapter) find the are whose versed sine equals the remainder : The minutes contained in the arc are the Pbanas in the time before or after noon.* Given the latitude of the</p>
+<p>Multiply the cosine of latitude by place and the reduced sme tltS given reduced sine of amplitude or amplitude*, to find the and divide the product, by the given Sun’s declination and longishadow’s hypothenuse (at a given time).</p>
+<p>40. The quotient, (thus found), is the sine of the Sun’s declination , multiply it by the radius and divide the product by the sine of the greatest declination ■ find the arc in signs, degrees, &amp;c. ; from this arc and that quarter of the ecliptic in which the Sun is situated at the given time the Sun’s longitude can be determined (as mentioned before in S 'lo k a s 18 and 19 of this Chapter).</p>
+<p>On any day place a vertical gnomon on an horizontal plane; mark the Gnomonic shadow’^ ond rt' ulvt3‘ the end» of the shadow at three dif­ ferent times on the plane, and describe a circle passing through these points.</p>
+<p>Then the end of the shadow of that gnomon will revolve in the circumference of this circle through that day.f # This Rule is the converse of the preceding one. f This Ride is refuted by B kXskaeacharya in his Goladiiyaya, and lie is right, because the end of the gisomonical shadow revolves in an-hyperbola in th e ptaees between the arctic and antarctic circles.</p>
+<p>0 '^ order to find the right the right ascen- IrfthaiiSptte*4‘hW tigm ascensioM of the ends of the three first signs of the ecliptic i. e. Aries, Taurus and Gemini, find the declinations of the said ends) then multiply the sines of one, two, and three sines by the cosine of the greatest declination of the Sun separately, and divide the products by the cosines of the declinations (above found), respectively:</p>
+<p>The quotients will be the sines of the arcs j find the arcs in minutes.</p>
+<p>(These arcs will be the right ascensions of the ends of the three first signs of the ecliptic). To find the rising periods</p>
+<p>43. Tho number of minutes conof tiio«o Mgua at the Lquator. Gained jn the first right ascension, (above found), is the number of P rI nas which Aries takes in its rising at Lanka (or the equator); then take the first right ascension from the second and the second from the third; the remainders in minutes will denote the numbers of P ranas in f which Taurus and Gemini rise at the equator.</p>
+<p>(The numbers of the P ranas, thus found, contained in the rising’ periods of Aries, Taurus and Gemini at the equator are) 1C70, 1795 and 1935 (respectively). To find the rising perioda</p>
+<p>- (In 0rcler 1)0 fiad the rising periods place"086 Slgn8 at a siv°U three signs of the ecliptic at a given place of N. L., find at first the ascensional differences of the ends of the said signs at that place and subtract the first ascensionrd difference from the second and the second from the third.</p>
+<p>The first ascen­ sional difference and these remainders are severally called the Chakakhandas of the said signs for the given place).</p>
+<p>Sub­ tract the Ckarakhandas (of the first three signs) for the given place from their rising periods at the equator: the remainders will be the rising periods in Pranas of the said signs at the given place.</p>
+<p>Tho rising periods of the first To find flu rising periods three signs of the ecliptic at the Equator successively increased by their Charakhanpas give in %Vgc?ef»jAry order the rising periods of the following x '-2*il|*rts (i. e. Cancer, Loo and Vergo). The rising periods of the first 6 signs, thus found, answer in an inverse order to those of the latter six Libra, &amp;c. for the given place.</p>
+<p>45. 'From the Sim’s longitude asi the p o in t of t h e e c lip tic juSt certained at the given time, find the r i s i n g a t a g t t e n t i m e f r o m h U X T A a n d B H O O T A t i m e s i n P R A N A S, f sunrise.</p>
+<p>t h e f o l l o w i n g m a n n e r.</p>
+<p>F i n d t h e sign in which the Sun is and find the B hukta degrees or the degrees which the Sun has passed and the Bhoota degrees or those which he has to pass). Multiply "the numbers of the B hukta and Bhoota degrees (separately) by the rising period of the said sign (at the given place) and divide the products by 30. (The first quotient is the Bhukta time in Pranas, in which the" Sun has passed the Bhukta degrees, and the latter is the Bhoota time in Pranas in which ho has to pass the B hoota degrees.) 46 and 47.</p>
+<p>From the given time in P kXnas (at the end of which the Horoscope is to be found) subtract the Bhoota time in Pranas and the rising periods of the next signs (to that in which the Sun is, as long as you can, then at last, you will find the sign, the rising period of which being greater than the remainder you will not be able to subtract, and which is con­ sequently called the as'uddha sign or the sign incapable of being subtracted, and its rising period the as'uddha rising). Multiply the remainder thus found by 30 and divide the product by the as'Addha rising period : add the quotient, in degrees, to the preceding signs (to the as'uddha sign) reckoned from Aries : (and to the sum apply the amount of the preces­ sion of the equinoxes by subtraction or addition according as it will be additive or subtractive): the result, (thus found), will be the place of the Horoscope* at the eastern horizon. If the time at the end of which the Horoscope is to be found,<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">17</a></sup></p>
+<p>before sun-rise, then take the Bhukta time rising periods of the preceding signs, to that which is occupied by the Sun) in a contrary order from the given time; multiply the remainder by 30 and divide the product by the as'otdha rising period ; subtract the quotient, in degrees, from the signs (reckoned from Aries to the As'undha sign inclusive) ; the remainder (inversely applied with the amount of the precession of the equinoxes) will be the place of the Horoscope at the eastern horizon. To Sad the culminating</p>
+<p>Fr0Ia tiie ««»» in GHAflKAS, point of the Elliptic at the from noon, before or after, the Sun’s given time from noon.</p>
+<p>place round at the given time, and the rising periods of the signs ascertained for the equator, find the arc, in signs, degrees, &amp;c. (intercepted between the Sun and the meridian at the given place) subtract or add the signs &amp;C. (just found) from or to the Sun’s place (according as the given time is before or after noon); the result will be the place of' the culminating point of the ecliptic (at the given time). Given the place of the</p>
+<p>(Of the g iv e n p la c e o f th o Horoscope and that of the</p>
+<p>{ OfQSCOpe and t h a t of th e Sun) j find Sun, to find the time from sun-rise.</p>
+<p>Hie Bhogya time in PbAnas, of the less and the Bhukta time, in P ranas of the greater, add toge­ ther these times and the rising periods of the intermediate signs (between those which are occupied by the Sun and the Horoscope) ; and you will find the time (frffta sun-rise at the end of which the given place of the Horoscope is just rising in tho eastern horizon).</p>
+<p>When the given place of the Horoscope is less than that of the Sun, the time (above found) will be before sun-rise, but when it is greater, the time will bo after sun -rise. And when the given place of the Horoscope is greater than that of the Sun increased by 6 signs, the time found (as men­ tioned before) from the place of the Horoscope and that of the Situ added to 6 signs will bo after sun-set.</p>
+<p>End of the third Chapter called the Tkifras’na.</p>
+<p>CHAPTER IY.</p>
+<p>On tin Eclipses of tins Moon.</p>
+<p>Of the Sun of the Sun’s orb</p>
+<p>The mid Moon in XOVAjuiS und is 6,500 yojamas and . that of the their rectification.</p>
+<p>Moon's is 480 miANAs.</p>
+<p>2 and 3.</p>
+<p>Tlio diameters of the Snn and Moon multiplied by their tine diurnal motions and divided by (their) mean diurnal motions become the sphuta or rectified diameters.</p>
+<p>To liiul the San’s diameter</p>
+<p>Tho reotified diameter of the Sun multiplied b y his revolutions (in a at the Moon and their diameters in minutes.</p>
+<p>KALPA}.and divided by the Moon's revolutions (in that cycle), or multiplied by the periphery of the Moon’s orbit and divided by that of the Sun, becomes the diameter of the Sun at the Moon’s orbit.</p>
+<p>I’he diameter of the Sun at the Moon’s orbit and the Moou’s rectified diameter divided by 15, give the numbers of minutes contained in the diameters (of the discs of the Sun and the Moon respectively).</p>
+<p>4 an&lt;3 5-</p>
+<p>Multiply the true diurnal To find the diameter of M oon1“rth'S sllad"'v at the motion of the Moon by the Earth’s diameter (or 1,600) and divide the product by her mean diurnal motion ; the quantity obtained is called the SOchC,</p>
+<p>Multiply the difference between the Earth’s diameter and the rectified diameter of the Sun by the mean diameter of the Moon (or 480) and divide the product by that of the Sun (or 6,500) ; subtract the quotient from the Sue in the remainder will be the diameter (in yojanas) of the Earth’s shadow (at the moon) j reduce it to minutes as mentioned before (i. e. by dividing it by 15).</p>
+<p>-The Earth’s shadow (always) To find the probable times</p>
+<p>^ m a in o a t tb&amp; ^ s t a n c e of 6 s ig n s from of the oeoummcei of eclipses, tile Sun. When the place of the Moon’s ascending node equals the place of the shadow or that of the Sun, there will bo an</p>
+<p>(lunar or solar). Or when that node is beyond or v)W rar^ X'-25!_i®Ee-'place of the shadow or that of the San, by some degrees, the same thing will take place.</p>
+<p>The places of the Sun and the Moon found at the time of the new moon are equal (to each other) in signs, (degrees) &amp;c. and at the instant of the full moon t hey are at the distance of C signs from each other. To reduce the places of</p>
+<p>8- (hind the changes of the places of the Sun, the Moon m i her the Sun, the Moon and her ascending ftseenchng node as given at mid-night to the instant of node in the instant from midnight to the instant of the syzygy as men­ tioned in shoo. 67th of 1st Chapter).</p>
+<p>To the places of the Sun and the Moon (as found at the midnight) apply by sub­ traction or addition their changes according as the instant of the syzygy is before or after midnight: the results are called the SA.MA-KAIA places of the Sun and the Moon : .But increase the plane of the node (at midnight) by its change, if the instant of the syzygy be before midnight, or diminish it if it be after midnight. What coven the Sun and</p>
+<p>'l'he Moon being like a cloud in the Moon in their eclipses.</p>
+<p>a lower sphere covers the gun (m a solar eclipse); but in a lunar one the Moon moving eastward enters the Earth’s shadow and (therefore) the shadow obscures her disc. To find the magnitude of</p>
+<p>10, Take the Moon’s latitude (at m l,a'1JS0'</p>
+<p>ti'O time of syzygy) from half the sum of the diameter of that which is to be covered and that of the coverer (in a lupar or solar eclipse) ■ the remainder is the greatest quantity pf the eclipsed .part of the disc.</p>
+<p>I f tWa quantity should be To ascertain the occurrence of » total, partial or no greater than the diameter of the disc which js to be eclipsed, the eclipse will be a total one, otherwise it will be partial, But if the Moon’s latitude be greater than half the sum (mentioned in the preceding S'loka) there canuot be an eclipse, the ha]r “</p>
+<p>F iD d the httlV68 the sum and difference of the diameter eclipse and that of the total darkneee.</p>
+<p>Gf that which is to be covered and that which is the coverer. Subtract the square of the (Moon's) latitude (as found at the time of the syaygy) severally from the squares of the half sum and the half difference and take the square-roots of the results.</p>
+<p>These roots multiplied by CO and divided by the diurnal motion of the Moon from the Sun give the S t b it y a b d h a the half duration of the Eclipse and h a r d a RDHA the half dura­ tion of the total darkness in g h a t ik a s (respectively). To find the exact Siamr-</p>
+<p>14 and 15. The diurnal motions (of the Sun, the Moon and her ascending node) multiplied by the S t h it y a r u h a (above found) in GffA'frkas and divided by 00 give their changes in minutes.</p>
+<p>Then to find the first exact S thtty a bd h a, subtract the changes of the Sun and the Moon from their places and add the node’s change to its place; from these applied places find the Moon's latitude and the S t h it y a u d h a.</p>
+<p>This S t h it v a r d h a will be somewhat nearer the exact one, from this find the changes and apply the same mode of calculation (as mentioned before) and repeat the process until yon get the same S t k it y a r d h a in every repeti­ tion, This S t b it y a b d h a will be the exact first S t b it y a b d h a. But to find the latter S t b it y a b d h a add the changes of the Sun and Moon to their places and subtract the node's change from its place; from these applied places find the Moon’s latitude and the S t h it v a r d h a again and repeat the same process until the exact latter S t h it y a b d h a be found. In the same maimer determine the first and second exact m a rd a r d h a s by repeated calculations. To find the tiroes of the</p>
+<p>Ifi. At the end of the true lunar phases of i.n eclipse, day (i. e. at the time of the full moon) the middle of the eclipse takes place; this time diminished by the exact first Sthityardiia. loaves the time of the beginning, creased by the latter exact Sthityakdha gives the tune end.'</p>
+<p>17.- In the same manner, the time of the middle of a total eclipse diminished and increased (separately) by the exact first find second hardIbdhas gives the times of the beginning ami end of the total darkness (respectively).</p>
+<p>Multiply the diurnal motion of</p>
+<p>To find the Koti or the portion of tho eoveror’a path from the middle of the the Moon from the Sun by the (first) eclipse to a given time.</p>
+<p>Sthityaedha diminished by given g h a tik a s and divide the product by 60, the quotient is the Ko^f in minutes (or the perpendicular of the right angled triangle of which the Moon’s latitude is the base and the distance between the centres of that which is the coveror and that which is to be covered is the hypothenuse).</p>
+<p>In an eclipse of the Sun, the Koti in minutes (above found,) multiplied by the mean Sthityaedha and divided by the apparent* Sthityaedha becomes the S piidta or apparent Ko-fi in minutes. To find the quantity of the</p>
+<p>The Moon’s latitude is the eclipsed part at a given time during the first half of an ’iHWA (or base) and the square-root 011'il'so'</p>
+<p>of the sura of the squares of the Koti and liinwA is the hypothenuse (of the triangle as mentioned before in S loka 18th).</p>
+<p>Subtract the hypothenuse from half the sum of the diameters (as stated in S'i.oka 10th) ; the re­ mainder will be the quantity of the eclipsed part (of the disc) at the time (at which the Koti and Bhuja are ascertained). To find the quantity of the</p>
+<p>If it ho required to know the eclipsed part as a given time during the latter half of an ts-°Ti &lt;*c. at a given tune after the ei'!'pse'</p>
+<p>middle of the eclipse, subtract the Ghatikas (between the given time and the end of the eclipse) from the second Sthityaedha ; from the remainder find the K oti &amp;e. as mentioned before,</p>
+<p>Tho obscured part found front the second Sthityaedha is the portion of the disc yet in obscurity'.<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">18</a></sup></p>
+<p>22 and 23.</p>
+<p>Subtract the minutes 0jv«j-the quantity of the iicJSibeU part-, to find its corresponding time.</p>
+<p>c o n ta in e d 1U fell© glV6Tl eciip sccl p tlti from half the sum of the diameter of that which is covered and that which is the coveror; from the square of the remain­ der subtract the square of the Moon’s latitude at that time. The square-root of the remainder is the Kofi in minutes (in the lunar eclipse).</p>
+<p>But in the solar one the remainder (thus found) multiplied by the apparent Sthityaedha and divided by the mean Sthitvakdha gives the Kofi in minutes. From the Kori find the time in GhatikAS in the same way that you found the Sthityaedha (from the square-root as mentioned in S loka 18). At this time (before or after the middle of the eclipse,) the quantity of the eclipsed part is equal to the given one. To find the VAI.AS43 used</p>
+<p>24. Find the zenith distance* (in in the projection of eclipses.</p>
+<p>th 0 prime Vertical of the body which is to be eclipsed), multiply its sine by the sine of the latitude of the place, and divide the product by the radius.</p>
+<p>Find the arc whose sine is equal to the quotient; the degrees contained in this are called the degrees of the (Aksha or the latitudi­ nal) Y AI.ASA : they are north or south according as the body is in the eastern or western hemisphere of the place. 25, From the place of the (said) body increased by 3 signs find the declination, (which is called A yana or solstitial valana). Find the sum or difference of the degrees of this declination and those of the latitudinal valana, when those valarias are of the same name or of contrary names: (the result is called sphuta or true valanI).</p>
+<p>The sine of the true valana divided by 70 gives the valana in digits,t f ^ / m x d the akgttlas or</p>
+<p>F’licl the length of the day (of</p>
+<p>' . Ta?iS? d im J£ th6 b0dy ’wMcl1 is t0 be ecliPB0d M eclipsed part, &amp;o. at a given mentioned in s'lokas 62 and 63 of the time dunug an eclipse.</p>
+<p>second Chapter): to this length add its half and the ttnnata time (or the half length diminished by course represent the circle of position passing throughthe body (supposed on the ecliptic) and the secondary to that circle at the given place, to find the direction of the line representing the ecliptic in the disc of the body on which the know­ ledge of the exact directions of the phases of the eclipses depends, it is necessary to know the angle formed by the said secondary and the ecliptic. This angle or that arc of a great circle, 90® from the place of the body which is intercepted bo-" tween the said secondary or the prime vertical and the ecliptic is called the vaxan a. or variation (of the ecliptic). And as it is very difficult to find this arc at once, it is divided into two parts of which the one is that portion of the great circle (90° from the place of the body) which is intercepted between the Prime vertical and the Equinoctial and the other is that portion of the same circle which is intercepted between the Equinoctial and the ecliptic; these two portions are called the A'ksha. vaxana and the Ayawa-vaxana respectively. The Aks.ua v ax aka is called the north or south according as the .Equinoctial circle meets the great circle (90° from the place of the body) on the north or south of the prime vertical eastward of the body ; and it is evident from this that on the northern latitudes when the body is in the eastern or western hemisphere the A'ksha vaxana will be the north or south respectively. And the Ayana-vaxana is called the north or south accord­ ing as the ecliptic meets the said great circle oil the north or south of the Equinoctial to the east of the body, and hence it is evident that when the decli­ nation of the body’s place increased by 3 signs is north or south the Ayana-vaxana will be the north or south respectively. From the sum of these Vaxanas when they are of the same name or from the difference between them when of contrary names the are which is intercepted between the prime vertical and the ecliptic is found and hence it will be north or south according as the ecliptic meets the said great circle on the north or south of the prime vertical eastward of the body and it is sometimes called the spashta or rectified VAXANA. Let A be the place of the body; B G C L the great circle 90® from it j B A G the ecliptic ; D E F the Equinoctial; E the Equinoctial point;</p>
+<p>G K L the prime vertical; H the intersecting point of the prime vertical and th© Equinoctial, and lienee the east or west point of the Hori- / Zon and therefore G H equivalent to the / zenith distance in the prime vertical. Then the arc G D «= the AJ£6Ba[ VAXANA,</p>
+<p>D B = the Atana. vaxana, and 6 1 1 = the spashta or rectified Vaxana. These arcs can be found as follows* Let L = latitude of the place, n » the zenith distance in the prime vertical,</p>
+<p>I = the longitude of the body, e = the obliquity of the ecliptic, d = the declination of the body, a? = the A'ksha vaxana,</p>
+<p>S'urya-Siddhdnta. .v^zy ^~tHS given time from the midday of the body) ; and by the quotient divide the Moon's latitude, diameter &amp;c. in minutes; the results are the digits contained in the latitude &amp;c,</p>
+<p>(End of the fourth Chapter.)</p>
+<p>y ss= the ArANji.-VAi.iN4, and z = the rectified valana,</p>
+<p>Then in the spherical triangle D U O sin S D H : sin D H G *» sin G H : sin G D here, sin G D H = sin B D E » cos d, sin D II G = sin B;</p>
+<p>and sin G H = sin n, cos d : sin L = sin n i sin a?.</p>
+<p>sin L. sin n sin x or the sine of the Aksha valasta =</p>
+<p>--------------- in which the Radius is used, for cos d in the text cos d This YAIA2TA is called north or south according as the point D be north or south of the point G. And in the triangle D E B</p>
+<p>Bin II D I ; sin B E D = = sin B E .* sin D B, cos d : Bin e = cos l : sin y sin e X eos l / . sin y or the sine of the Ayana yalana --------------------- in which the cos d Radius is used for cos d in the text. This VAXAKA 13 called north or south ; according as the point B bo north or south of the point D. And the rectified valafa G B = G D + D B, when the point D lies between the points G and B, but if the point D be beyond them, the rectified tajlafa will be equal to the difference between the Aksha and Ayana valafab.</p>
+<p>This also is called north or south as the point B be north or south of the point G,* To mark the sine of the spashta yalaka in the projection of the eclipse it is reduced to the circle whose radius is 49 digits in the text, i. e. R : sin s&gt; = 49 ; reduced sine of the valafa;<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">19</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">20</a></sup></p>
+<p>CHAPTER V.</p>
+<p>On the Eclipses of the Sun. Where the parallax m</p>
+<p>There is EO P^H ax in lcmfen~ longitude ami that in latitude tude of the Sun when his place equals the place of the nonagesimal. And when the (north) latitude (of the place) and the north declina­ tion of the nonagesimal are equal to each other (i. e. when the nonagesimal coincides with the zenith) there will be no paral­ lax in latitude.</p>
+<p>Now I will explain the rules for finding the parallax in latitude which takes place when the connection of the place and time is different from that which is mentioned (in the preceding S'loka,) and the parallax in longitude which arises when the Sun is east or west (of the nonagesimal).</p>
+<p>A t th o e n d o f the tim e o£ Con- To find the sine of ampUtude of the horoscope.</p>
+<p>junction (from sunrise) in g hawk A'a find the place of the horoscope through thci rising periods at a given place (and apply it with the amount of the precession of the equinoxes.)</p>
+<p>Its sine multiplied by the sine of greatest declination (or sin 24") and divided by the cosine of latitude gives a quantity called the uoaya (or the sine of amplitude of the horoscope).</p>
+<p>Then find the place of the cnl- To find the aine of the m™aLg“poiS of thiTeclip- toinatin!? Poillt of the ecliptic through tio'</p>
+<p>the rising periods at the equator as mentioned before, and find the sum of the declination of the culminating point and the latitude of the place when they are of the same name, otherwise find the difference between them.</p>
+<p>The result (thus found) is the zenith-distance of the culminating point of the ecliptic.</p>
+<p>Tho sine of this zenith-distance is called the Madhyajya or the middle sine.</p>
+<p>Multiply the Madhyajya by the To find the sine und co-udaya (above found,) divide the pronine of the zenith-distance of the nonagesimal.</p>
+<p>duct by the radius and square the quotient. V S S S &lt; ^6ubtr»ct the square from the Madktajyx : the sq ih u JX j Xx^ w f o f the remainder is (* nearly, equal to) the drikshepa or the sine of the zenith-distance of the nonagesimal (or the sine of the latitude of the zenith). The square-root of the difference between the squares of the drikshbpa and the radius is the S askc or the sine of the altitude of the nonagesimal. This sine is called the dbjgoati.</p>
+<p>(Or) the sine and cosine of the zenith-distance (of the -'culminating Otherwise. point of the Ecliptic,) are the rough drikshepa and drjgqati (respectively.)</p>
+<p>Dividing the square of the sine of To find the Moon s paralo tle s ig tl ( o r 80°) b y t h e DRJGGATI lax in longitude from the Sun rodiased to u iiifiK ia.</p>
+<p>^ ( jo v e fo u n d ,) th e q u a n tity o b ta in e d is called the cbheda or the divisor.</p>
+<p>The sine of the difference between the place of the Situ and the nonagesimal divided by the ohhbda gives the Moon’s parallax in longitude from the Sun reduced to (savaua) Ghatikas, whether the Sun be east or west (of the nonagesimal.f)<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">21</a></sup></p>
+<p>the accurate pa,-al.</p>
+<p>Subtract the parallax in time</p>
+<p>(just found) from the end of the true Tea, and the apparent time time of conjunction if . the place of the ct oonj met, n. Sun he beyond that of the nonagesitnal; but if it be within, add the parallax. At this applied time of conjunction find again the parallax in time and with it apply the end of the true time of conjunction and repeat the same process of calculation until you have the same parallax and the applied time of conjunction in every repetition.</p>
+<p>(The parallax lastly found is the exact parallax in time and the time of the conjunc­ tion is the middle of the solar eclipse.) To find the Moon’s paral-</p>
+<p>10. Multiply the DBIKSHBPA (or tllO z e n jl h .,3ig ta iic e 0f the lux in latitude irom the Sun.</p>
+<p>s in e o f th e nonagesimal) by the mean diurnal motion of the Moon from the Sun, and divide the product by fifteen times the radius: the quotient is the parallax in latitude of the Moon from the Sun.</p>
+<p>11. Dividing the d e ir s h e p a by 70, the quotient is the same amount of parallax (found in the preceding S ’loka) or multiplying the prikshfj'a by 77 and dividing by the radius (i. e. 8438), the quotient is the same. To find the apparent lati.</p>
+<p>12. The amount of the parallax in tmle ot the Moon.</p>
+<p>latitude (just found) is south o r north according as the nouagesimal is south or north (of the zenith). Add this amount to the Moon’s latitude if they are of the same In this, if wo take for convenience’s sake sin d for sin j'ti -f- x) and It. for cos (l d: y) on account of the smallness of x, y and l in an eclipse, then we have sin a. sin d Now, it is evident that if p be assumed, the horizontal parallax of the Moon from the Sun in time (or p = 4 Ghatjkas) x will be the Moon’s parallax in longitude from the Sun, and then</p>
+<p>4 sin a sin d sin d sin d chheda.</p>
+<p>sin. a x^^npw i/lint if of contrary names, subtract it.</p>
+<p>(The result is the apparent latitude of the Moon).</p>
+<p>(In the solar eclipse) through the apparent latitude of the Moon (just found) find the sthityaedha* mardahdha magnitude of the eclipse &amp;e. as mentioned before : the valana, the eclipsed portion of the disc at any assigned time &amp;c. are, found by the rule mentioned in the Chapter on. the lunar eclipses. To find the apparent s t h t -</p>
+<p>M - 15&gt;</p>
+<p>1 6 a n d l 7 ‘ n d t h o P a ‘ tyahiihas and mabuXiimus rallaxes in longitude (converted into in solar eclipses, tune) by repeated calculation at the beginning of the eclipse found by subtracting the first stiutyaedha (just found) from the time of conjunction, and at the end found by adding the second bthityaedha.</p>
+<p>If the Sun be east of the nonagesimal and the parallax at the beginning bo greater and that at the end be less than the parallax at the middle, or if the Sun bo west, and the parallax at the beginning be less and that at the end be greater than the parallax at the middle, add the difference between the parallaxes at the begin­ ning and the middle, or at the end and the middle to the first or the second sthityakdha (above found) : otherwise subtract the</p>
+<p>It is then when the Sun is east or west of the difference. nonagesimal at the times both of the beginning and the middle or of the middle and the end, otherwise add the sum of the parallaxes (at the time of the beginning and middle or of the end and the middle) to the first or the second sthityardha (Thus you have the apparent sthityardhas and from these the times of the beginning and the end of the eclipses of the Sun.) In the same manner, find the apparent mabdakdhas (and the times of the beginning and end of the total darkness in the total eclipses of the Sun).</p>
+<p>End of the fifth Chapter.<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">22</a></sup></p>
+<p>CHAPTER VI.</p>
+<p>On Ihc Projection of Solar and .Lunar EclifseS.</p>
+<p>Since the and solar Eclipses cannot be exactly understood without their projection, I therefore explain the •excellent knowledge of the projection. To describe tlm circle in</p>
+<p>1 Ia v in 8- m a rk e d a t fir s t a p o in t which the ralaaa i» to be o n th e flo o r le v e lle d w ith w a te r, d e - marked.</p>
+<p>scribe, on the point as centre with 49 digits as radios, a circle in which the valana (as found in the fourth Chapter) is to be marked. Other two circles conceit-</p>
+<p>(On the same centre,) describe t™ with the first. _ a seCond circle named the sam asa with the radius equal to half the sum of the diameters of that which is to be covered and that which is the coveror, and a third circle with the radius equal to the semi-diameter of that which is to be covered. ■ The directions of"the bo-</p>
+<p>(In these circles determine the (finning and end ot the north and south, and the east and west 1 Bitar and solar eclipses.</p>
+<p>lines* as mentioned before .(in the ora Chapter). In a lunar eclipse, the obscuration first begins to the east and it ends to the west, (hut) in a solar one the reverse of this takes place. (Therefore in the projection of the lunar eclipse, the vaiana is to be marked as sine to the eastern or western side of the outer circle above described according as it is found at the beginning or end of the eclipse, but in the projection of .the solar eclipse, the vauaha found at the beginning or the end of the eclipse js to be marked to the western or eastern side of a . t b i in</p>
+<p>I n a lm ia r ecliP sc n w r k ' ^ L x^^^^Nirdo.</p>
+<p>vaiana (as directed in the preceding S'loka) to tho eastern side of the outer circle from the east and west line to its north or south according as the valaha is north or south, when it is found at the beginning of the eclipse; bat when it is found at the end of the eclipse, mark it to the west­ ern side of the outer circle from the east and west lino to the south or north according as the vaiana is north or south. And in a solar eclipse mark the VALANA inversely (i. e. mark it at the beginning or end of the eclipse to the western or eastern side of the outer circle respectively in the same manner as mention­ ed before).</p>
+<p>6. From the end of the vaiana (as m a r t llio latitudes drawn before) draw a lino to the centre. found at the beginning and ond of the eolipso in the p h o n i th is lin e d ra w a n o th e r lin e Cpersscond circle.</p>
+<p>pendicnlar to the former and) as the sine in the circle called the samasa, equal to the Moon'S latitude found at the beginning or end of the eclipse, (to the north or south of the former line according as the latitude is north or south).</p>
+<p>7. Again, draw a line from the end tlJLlmhn^miTrd’oftht of the latitude (as drawn before) to euhp»e m the disc of the the centre. Then the point, where the body which is to be covered.</p>
+<p>body which is to be covered begins to be obscured or quits the obscuration, is the same whore the line drawn before cuts the circle representing the disc of the body which is to be covered. To determine the dircc</p>
+<p>8 Rnd 9(</p>
+<p>In the P o t i o n of the solar eclipse, the latitudes of the tions of the latitudes of the M uon in the projections.</p>
+<p>.Moon are always designated by their normal name, but in the projection of the lunar one they are designated reversely. To mark the vaunA at</p>
+<p>And in the lunar projection to the the middle of the eclipse.</p>
+<p>northern or southern side of the outer circle above described, according as the latitude of the Moon V^^-SrtOT/afc the middle of the eclipse is considered north or sottwi, ^~Tfiaik the vauana determined at the middle of the eclipse from the north and south line to its east, when the VALAKA and the latitude are of the same name; but when they are of different names, mark the vauana to the west of the north and south line. And in the solar projection the reverse of this takes place. To find the magnitude of</p>
+<p>10. From the end of the VAI.ANA</p>
+<p>(just marked) draw a line to the centre. the eclipse. On this line mark the latitude (found at the middle of the eclipse) from the centre towards (the end of) the valana.</p>
+<p>11. With the end of the latitude (just marked) as a centre, and the radius equal to the semi-diameter of the coveror, de­ scribe a circle. The part of the third circle (as described before with the radius equal to the semi-diameter of that which is to bo eclipsed) contained in tko circle above described will be eclipsed.</p>
+<p>In the projection (of the lunar or solar eclipse) de­ scribed on the floor or board, reverse the positions of the points of the eastern and western halves of the horizon.</p>
+<p>The limit of the magni-</p>
+<p>13. To the 12th part of the Moon’s tudo of the evUjwed portion ^ tho obscured portion is invisible which is invisible in the solar or lunar eclipse.</p>
+<p>on account of the brightness Ox the Moon’s disc; and owing to the dazzling flash of the Sun s disc its eclipsed part when not exceeding 3 minutes, is not visible.</p>
+<p>15 and 16. Call the points</p>
+<p>To find the path of the at the e n d s o f th e la titu d e (io im il a t coveror. the beginning, middle and the end) (as marked before,) the first, the middle, and the last points respectively, describe the TIM is between the first and middle points and the middle and the last and draw two lines through these two timis; with the intersecting point of those two lines as a centre, describe such an arc as will pass through the three points. This arc will be the path of the coveror through which it will move. ^K ^tagivencclipsect</p>
+<p>17 &gt; 18 and )9'</p>
+<p>[Wll0n &gt;'0U ^S^ortfetr to project the eclipsed portion, the magnitude of which is given at the time before or after the middle of the eclipse] subtract the given portion (in digits) as found before from half the sum of the coveror and that which is to be covered. From the centre (of the three circles as described before) draw a line equal to the remainder towards the direction of the beginning or end of the eclipse according as the given time is before or after the middle, in such a manner that the end of that line may be on the path of the coveror then with the end of that line as a centre, at the distance equal to the semi-diameter of the coveror, describe a circle ; then that portion of the third circle which falls within the circle (above described) will be obscured.</p>
+<p>20 and 21.</p>
+<p>From the centre of the To find the direction of the beginning of total dark, three circles, towards the direction of Kes* tiie Pr°jt&lt;-tl0nthe beginning of the eclipse, draw a line equal to half the difference between the diameters (of the coveror and that which is to ho covered) in such a manner that its end fall on the coveror’s path. About the end of that lino describe a circle with an extent equal to the semi-diameter of the coveror. Then you will find the direction of the beginning of total darkness where the third circle touches internally the circle above described.</p>
+<p>22. In the same way draw the said To and the direction of the end of the total darkline towards the end of the eclipse and describe a circle as above.</p>
+<p>Then you will find the direction of the end of total darkness just as mentioned before.</p>
+<p>When the eclipsed portion of The colour of the eclipsed the Moon’s disc is less than the half, it portion of the Moon. appears of a smoky colour, when it is greater than the half, it appears of a black colour : and when the Moon’s eclipsed portion is greater than Jfchs of the whole it appears of a dusky copper hue, and in a total eclipse it appears of a tawny hue.</p>
+<p>(O Maya) this science, s e c r e t ^ /T-,r . WT®rfs scionco 13 very secret.</p>
+<p>even to the Gods, is not to bo given to any body, but to the well-examined pupil who has attended one whole year.</p>
+<p>End of the sixth Chapter.</p>
+<p>CHAPTER VII.</p>
+<p>On the conjunction o f the plancU.</p>
+<p>The conjunction of the live mi- Kiwis of conjunction.</p>
+<p>nor pjanet8 ;g considered their light or association with each other (according to their light mid position as will bo explained afterwards) : but their conjunction with the Moon, is considered their association with her and with the Sun is their astahana disappearance.</p>
+<p>The conjunction of two planets, both moving eastward, is past when of conjunction is pust or the place of the quick moving planet is beyond that of the slow-moving one, otherwise (i. e. when the place of the quick-moving planet is within that of the slow-moving) their conjunction is future.</p>
+<p>But when both, the planets have retrograde motions, the reverse of this takes place.</p>
+<p>When, of the two planets, (only) ono is moving east­ ward and its place is beyond that of the other (which move to the west) their conjunction is past: but when the place of the retrograde is beyond that of the other (i. o. the eastmoving) the conjunction is future. To find the time of con-</p>
+<p>(When you want to know the exact junction from a given time.</p>
+<p>tjmt. 0f conjunction of two planets, find their true places at any given time near the time of con­ junction:) (then) multiply the difference in minutes between 'A ^3Rd^)4cos (above found) by the diurnal motions of tbo planets —urinmutes (separately),</p>
+<p>And divide the two products by the difference between •the diurnal motions, when the motions of the planets are both direct or both retrograde ; but when of the planets one is retrograde, divide the two products (above found) by the sura of the diurnal motions: (the results are the changes of the planets.)</p>
+<p>•5. From the places of these two planets (found at the given time) subtract their changes when the conjunction is past, but when it is future add the changes to the places.</p>
+<p>(This rule applies when the planets move eastward,) but when they retro­ grade, the reverse of this takes place. When one of the two planets is retrograde, add or subtract its change to or from its place (according as the conjunction is past or future).</p>
+<p>6, Thus the places of the planets on the ecliptic applied with their changes become equal (to each other): divide the difference between the places of the planets (found at the given, time) by the divisor which is taken before in finding their changes, the quotient will be the interval in days, GhatiKAs &amp; c, (between the given time and the time of conjunction).</p>
+<p>Having found the lengths of the day and night of the places of the planets (found at the time of conjunction) and their latitudes in minutes, (determine for that time), the time* from noon (i. e. from the time when the planet's place comes to the meridian) and that from rising or setting of the place of each of the two planets with the horoscope (at that time according as the planet's place is cast or west of the meridian of the place).</p>
+<p>Multiply th e latitude o f th e The correction called the AKSHA BMKKAKIffJ.</p>
+<p>planet by the equinoctial shadow and divide the product by 12 ; the quantity obtained being multi­ plied by the time.in Guatikas from noon of the planet's place<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">23</a></sup> Cv®ffil^y/de(i by half the length of the day of the planet’s pktjiJ-A^i ^s''^2{SS'''f&lt;nincl before), gives the correction called the Aksha deik- KAEMA.</p>
+<p>Subtract the correction from the planet’s place when it is east of the meridian, and add when it is west; this holds when the latitude of the planet is north, but when it is south add the correction to the planet’s place when it is east of the meridian and subtract when it is west. The correction called the</p>
+<p>Add 3 signs to the planet’s place alMj Ayisa dihaeauma.*</p>
+<p>11,0 declination from the stun. Then the number of minutes contained in the planet’s latitude multiplied by the number of degrees contained in the declination (above found) gives the correction in seconds (called the Ayana pbjkkakma).</p>
+<p>Add or subtract this correction (to or from the place of the planet) according as the declination (above found) and the planet’s latitude are of the same name or of different names.</p>
+<p>In finding the times of con- The use of the, DBjKKABma in finding the eonjuuo- junctions of the stars and pfanets and ,wn* ic"</p>
+<p>those of rising and setting of the planets and in finding the phases of the Moon, this brjkkabma correction must be applied (to the place of the planet) at first.</p>
+<p>(Thus apply the two portions two jiianete in the some cir- of the PBjKKABMA correction above found, to the equal places of the two planets as found in Oth s'boka of this Chapter, and from these places applied, find the apparent time of conjunction by the Hule as mentioned in the s'lokas 2nd to Oth : and repeat tlic operation until you get the time at which the places of the two<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">24</a></sup> ^ : y with the two portions of the dbjkkabma applied bitiolA J Xjx- .Qt0x( to each other.</p>
+<p>This time is the exact apparent time of conjunction of those two planets.)' Find again the places of the planets (at the time of their exact apparent time) and their latitudes from them : then find the difference between the lati­ tudes when they are of the same name and the sum when they are of different names’; the result will be the north and south, distance (between those two planets at that time). The apparent diameter* of</p>
+<p>13. The diameters of Mars, Sa­ tin) planets ia minutes.</p>
+<p>turn, Mercury, Jupiter and Venus re­ duced to the Moon’s orbit are 30, 37&#36;, 45, 52&#36; &amp; 60 (yojanas respectively).</p>
+<p>These diameters multiplied by 2 and the,,radius and divided by the sum of the radius and the hypothenuse found in the fourth operation (as mentioned in the 2nd Chapter) become their rectified diameters'.</p>
+<p>Divide these rectified diame­ ters by 15, the quotients are the uiiuutes contained in the ap­ parent diameters of the planets.</p>
+<p>On the levelled floor (place a Ofaaervation of the planets.</p>
+<p>gnomon &amp; ) mark the shadow (found at any assigned time from the bottom of the gnonjou) to the opposite side of the planet: then show the planet in the mirror placed at the'end of the shadow (just marked): the planet will be seen in the direction passing through the end of the shadow and the reflected end of the guotuon.</p>
+<p>(When, at the time of conjunction of two planets, they will be above the horizon) erect two styles, five cubits long, one cubit buried in the ground, in the north and south line, at the distance equal to that of the two planets (as found in the 12th s lokA of this Chapter, (reduced to digits by the Rule as mentioned in s'loka 26th of the 4th Chapter).</p>
+<p>Mark the shadows from the bottoms of the styles (as mentioned in s'loka 15th) and draw lines from the ends of the shadows to those of the styles ; then the astronomer may show the.planets in the lines (above drawn),</p>
+<p>-JL—A</p>
+<p>(Thus) the planets will be seen in the heaven at the ends of the styles. The fight and association</p>
+<p>In the conjunction of any two minor of the planets.</p>
+<p>planets, there is their fight called the Umekha (paring) when their discs only touch each other: but when the discs cross each other, the fight is called the JBheha (breaking),</p>
+<p>When in the conjunction, the rays of the two planets rnix: with each other, it is their fight, called the ans'uvimakda (the mixture of the rays). When in the conjunction of the two planets, their distance (found in s'loka 12th) is less than one degree, it is their fight called the afasavya (the contrary) if one of the two planets he smaller ; (otherwise the fight is not distinct).</p>
+<p>(In the conjunction) when the distance of the planets is greater than one degree, it is their association, if the discs of the planets are both large and bright; (otherwise the association is indistinct). Winch plancl is conquer-</p>
+<p>In the fight called APASAVYA that ed in the fight planet is conquered which is obscure, small and gloomy. 31. And that planet is overcome which is rough, dis­ coloured or south (of the other).</p>
+<p>And that is the conqueror of which Which is the conqueror.</p>
+<p>the disc is the brighter and larger, whether it bo north or south (of the other). Kind* of fight,</p>
+<p>I f (in the conjunction) the planets both be very near to each other and bright, then their fight is called the samaqama : If both the planets he small or overpowered, then the fight is called the K uta or vp.ssaha (respectively).</p>
+<p>(In the fight of Venus with any other minor planet,) Yenus is usually the conqueror whether she be north or south (of the other).</p>
+<p>time of conjunction of the tri.oon with any of minor planets in the same way as mentioned before. 24. This {i. e. the association and fight of the planets) is (only) imaginary, intended to foretel- the good and evil fortune people, since the planets being distant from each other move in their own (separate) orbits. End of the Seventh Chapter called the Geahayuti or the planetary conjunctions.</p>
+<p>CHAPTER YI1I.</p>
+<p>On the conjunction of the ■planets with the Stars.</p>
+<p>I declare the number of the To find the longitudes of juiiiutes contained in the B h o o a s* of the pi’inoipai stara of the</p>
+<p>(all): theAsterisms (As'wiiff,B h a k a nI, Astensms. &amp;c. except the U t ta b a sh x d h a, Abhuit, S 'kavana and Dha- # Dividing the number of minutes contained in the longitude of the principal star of an Asberism by 800 and dividing the remainder by 10, the quotient obtained is here called the B hoga of the Asterisk. B. D. Note on Y 2 to 0. For convenience’ sake the longitudes of the principal stara of the four Asterisms IJttarasmadhT, Ab h ih t, S'ravana and D hanishtha only ere given and the Bhogas of the others from which the longitudes of the remaining principal stara can easily be found by the rule mentioned in 1st S'lojla, arc given, The longitudes and'latitudes of the stars mentioned here are the apparent ones.</p>
+<p>The apparent longitude of a star is the distance from the origin of the Ecliptic to the intersecting point of this circle and the circle of declination passing through the s ta r: and the apparent latitude of a star is the sum or difference of its true declination and the declination of the intersecting point of the Ecliptic and the circle of latitude passing through the star, according a3 the said declinations are of different names or of the same name. The following table will exhibit the names of the Asterisms and of their principal stars us supposed to be meant, their apparent longitudes as will be found from their B hogas, and their apparent latitudes. Multiply the Bhoga of each Asterism by 10 and to</p>
+<p><em>Scan pages 30–63 of the <a href="https://www.indianculture.gov.in/rare-books/title=Translation_of_the_Surya_Siddhanta/nid=243523">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p30-1">
+<p>H b tco n th e7 (h S 'im ti. Let 2 f l N H be the plane of the Meridian of the given place of north lav.;- tild e;</p>
+<p>and in that plane let G A H be the dinraeter of the Horizon, 55 the zonitli, P and Q the north</p>
+<p>tv. Vf and south poles, E A F the diameter of the Equinoeti&amp;l, P A Q that of the six the Prime vertical, C a T&gt; I that, of one of the diurnal circle in which the Sun is supposed to revolve at the given clay and s the projeot ion of the Sun’s place: and let. s o, s h be the perpendi* rulars to Z N, G H respectively. Then, A a = Aott.4 or the sine of the Sun's am-</p>
+<p>[Skt.] plitude;&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>j “ [Skt.] or thft sine of the Sun’s altitude; x r f J S A L =</p>
+<p>or the sine of the distance of the Sun from the Trime</p>
+<p>through the Sun a.0 at right angles r.if.A T</p>
+<p>°r th,° distanoe of the perpendicular drawn from the Sun’s</p>
+<p>fVom the Une (celled the U datasta-sijtba m banskut) m which the plane of the Horizon intersects that of the diurnal circle</p>
+<p>and it is evident from the figure that</p>
+<p>A a =a ah -4- A b</p>
+<p>AdEA = S'iNKtfXALA + BlTOJA !</p>
+<p>fS , t e S nidm,1?bc used “ccor‘J!ns “ th3Sun is Kow jf these A o*i, S 'i w u w u mid B u n a which are in terms of the radius ot a great circle, be reduced to the hjpothenuse of the gnomonic shadow nt the green time, it » dear that the reduced B n w i will bo equal to the distance of the end of the riuulow Irom the east and w-est hue, but the reduced Sa m w a ia Will equal the Equinoctial shadow.</p>
+<p>I t is showed thus: lot It teas the radius of a great circle:</p>
+<p>h = the hypotheuuse of the shadow;&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>ii then, h : Ki s=* 12 : s b, .Nowr, in the triangle g a b . ' l_ a s b = the latitude of ti e given place j</p>
+<p>the Bine of latitude</p>
+<p>the Equinoctial shadow</p>
+<p>the cos. of latitude the Equinoctial shadow&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>R .*. a b X — op the reduced S'ankutaila</p>
+<p>the Equinoctial shadow; The reduced sine of amplitude</p>
+<p>*** the Equinoctial shadow ± the reduce i B huja j this explains the 7th S 'loka. t This is the distance of the Stellar Aries from the vernal equinox. shadow (separately) and divided by the equinoctial hypothenuse* gives the cosine and sine of the latitude (respectively). The arcs of these sines are the co-lati­ tude and the latitude which are always southf (at the given place from whose zenith the equinoctial circle is inclined to the south). Given the Gnomon’s sha-&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>and 15. The B huja of the shadow at. jioon and Sun’s dooliimtion, to find the latitude</p>
+<p>dOW Ot the IrUOID.OTl at 110031 IS the of the place.</p>
+<p>same as the shadow itself.</p>
+<p>Multiply&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>The equinoctial hvpothsnuso is the hypothenuse of the equinoctial shadow found by taking the square-root of the sum of the squares of the equinoctial shadow and the Gnomon (or 12). t Tho south latitudes of Sanskrit (wrrespoBd to the north latitudes of the Europeans.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>altitude • &gt; wJ,on</p>
+<p>Sun readies the prime x ast the hypothenuse of the shadow j )</p>
+<p>vertical. Then, sin l : d .== R * p j and</p>
+<p>R : p = x : 12;&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>sin l</p>
+<p>e cos l</p>
+<p>e. cos l »&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-3">
+<p>sin l). f This is proved thus. Let h — the hypothenuse of the shadow at- noon;</p>
+<p>a =■ the sine of amplitude reduced to that hyp. —— s= the sine of amplitude in terms of the radius, Then — - : p (the nine of the Sun’s altitude when he is at the prime vertical) = cob l : sin l = e (equinoctial shadow)&#160;<a class="footnote-backref" href="#fnref:p35-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>a R and ,-p : I t « 12 : x (the hypothenuse of the Sun’s shadow when he reaches tile prime vertical):&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>R</p>
+<p>•---------rsx-------* supposing the Sun’s declination to&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-3">
+<p>a E</p>
+<p>undergo no ohange during the</p>
+<p>day,&#160;<a class="footnote-backref" href="#fnref:p36-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-4">
+<p>This is demonstrated thus. Ties e £=s the equinoctial shadow,</p>
+<p>a «= the sine of amplitude,</p>
+<p>k =# the K ara^I,</p>
+<p>’&amp;z the PilAtA, and</p>
+<p>x -ssf th e K ojca s' an k f. Then, 12 : e = x : -----x = S'attkutala (as shown in the note on 7 th. S'loka) j and since it is manifest from the same note that the S'atjxtttaTjA applied with the sine of amplitude by addition or subtraction according as the Sun is south or north of the equinoctial, becomes JBhcja (i. e. the sine of the Sun’s distance from the prime vertical), but when the Sun is N. E., N. W ., 8. E., or 8. W ., it is equidistant from the prime vertical and the meridian. Therefore the hypothenuse of a right-angled triangle, of which one side is the BuiTJA and the other equal to it, is the sine of the zenith distance. Now, sineo the aquar# of (he sine of the zenith distance added to the square of the sine of the altitude is equal to the square of the radius, or (e2 -f 72) x* ± 2 4 a e x « 72 Ra — 144 a«;&#160;<a class="footnote-backref" href="#fnref:p36-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>00&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>Ra — 141 a3</p>
+<p>144 ( i R* - a*)</p>
+<p>e* -f- 72</p>
+<p>e M -7 2</p>
+<p>- f 72 Now, in the foregoing equation it will be observed that the value of the side containing the known quantities is what lias been already spoken of under the name of K a i u n I , and that the half of the co efficient of x is what has been already spoken of under the name of P m ala,</p>
+<p>x9 ± 2 f x =w which gives&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>This will be manifest thus. Let l =rs latitude of the place north of the equator;</p>
+<p>d s=s the Sun’s declination j</p>
+<p>a [Skt.] the ascensional difference,</p>
+<p>t [Skt.] the time irorn noon in degrees, and &#36; = the Sun’s altitude. Then wo have the equation which is very common;</p>
+<p>cos t. cos l. cos d ± li. sin l. sin d.</p>
+<p>sin .t =</p>
+<p>I t 2</p>
+<p>tan l. tan d</p>
+<p>- ----- ) cos l. cos d</p>
+<p>(cos t 4:</p>
+<p>(cos t ±: sin a) cos l oos d</p>
+<p>(B 1- sin a — vers t) cos d</p>
+<p>cos d I t is to be observed hero, that when the latitude of the place is north the fin a becomes plus or minus according as the declination is north or south/ B, D.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>Thus th e re a re tw o p ro ce sse s fo r fin d in g th e Horoscope, o n e w h e n th e g iv en t im e is a fte r a tm -ris e a n d th e o t h e r w h e n it is b e fo re s u n -r is e , a n d w h ic h a re c o n s e q u e n tly c a lle d K h a m a o r d ire c t a n d V ytJiR E A M A o r in d ir e c t p ro e e s s w re s p e c tiv e ly.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Tho mean and apparent sthityardhas will be eiplained in the next chapter, B. D, # The distance of the circle of position (passing through the body) from the zenith of the place is called the zenith distance in the prime vertical of the body. The rough amount of this can be easily found by the following simple proportion. As half the length of the day of the body \:: the time from noon of the body at a given time \: the zenith distance in the prime vertical at the given time. t In the projection of eclipses, after drawing the disc of the body to bo eclipsed, the north and south and the east and west lines, which lines will of&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>sin z&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>sin z</p>
+<p>sin e</p>
+<p>reduced sine of the yalafa == — -------- = ? -</p>
+<p>3488 This reduced sine in digits is denominated the yal ana in the text.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>For, the square-root of the remainder multiplied by the radius and divided bv the cosine of the ecliptical part intercepted between the nonagesimal and the culminating point becomes the exact dhikshepa or the sine of the latitude of the Zenith. f Ail Hindu astronomers suppose that every planet daily traverses 12000 YOJANas nearly in its orbit and as the part of a planet’s orbit intercepted between the sensible and rational horizon is equal to the earth’s semi-diameter (or 800 [Skt.] which = Tjy th of 12000) therefore, the extreme or horizontal parallax of a planet is thought to bo equal to TV f*art o£ its diurnal motion : thus the Moon’s horizontal parallax is 52' 42" nearly and the Sun’s 3 '.. 50" and hence the horizontal parallax of the Moon from the Sun is - = 5 2 ' 42") — (3 '.. 50")</p>
+<p>And four CIhatikas in which the Moon describes 48' .. 46" from the Sun is the horizontal parallax in time.</p>
+<p>JSTow, let</p>
+<p>l = the latitude of a planet- (the Sun or Moon),</p>
+<p>d -•= the difference between the places of the planet and the nonages imM,</p>
+<p>a = the altitude of the nonagesimal,</p>
+<p>p sas the horizontal parallax,</p>
+<p>the parallax in longitude,</p>
+<p>y = the parallax in latitude. Then we have the equation,</p>
+<p>sin a, sin (d</p>
+<p>II. cos. (I dfc y)</p>
+<p>which is common in astronomy.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>This [Skt.] is called the mean sthitvabdha in the solar eclipse. B, D. the circle respectively.) ■ • It is evident that these lines will represent the circle of position, and the gecontlary to it passes through tin 'body which is to bo eclipsed.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>TIl{’ ho found by the Rule mentioned in S'aoka 49th of the 3rd Chapter, ii. D.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>D rjKKAKMA is the correction requisite to be [Skt.] the place of a pla­ net for finding the point of the ecliptic on the circle of position which passes through the planet.</p>
+<p>This correction is to be applied to the place of the planet by means of its two portions, one called the Ay ax A duikkakma and the other the A'ksiia ohjkkarma.</p>
+<p>The place of a planet with the Astana drjkkarma applied, gives the point of the ecliptic on the hour circle which passes through the planet; and this corrected place of the planet again, with the Ak»ha imiKxarma applied, gives the point of the ecliptic on the circle of position which passes through the planet.</p>
+<p>[Skt.] 1&gt;.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="translation-of-the-surya-siddhanta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Translation of the Surya-Siddhanta">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Translation of the Surya-Siddhanta
+</div>
+</div>
+</a>
+<a href="translation-of-the-surya-siddhanta-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: Translation of the Surya-Siddhanta (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Translation of the Surya-Siddhanta (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1123 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-243850-text/chapter-v-calculations.html">
+<link rel="prev" href="chapter-iv-miscellaneous.html">
+<link rel="next" href="../lib-dli-ernet-17778-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. CHAPTER V CALCULATIONS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-chapter-v-calculations" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. CHAPTER V CALCULATIONS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu-Aryan Astronomy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-aryan-astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+Hindu-Aryan Astronomy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-remarks.html" class="md-nav__link">
+<span class="md-ellipsis">
+General Remarks
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-miscellaneous.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER IV-MISCELLANEOUS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. CHAPTER V CALCULATIONS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-v-calculations.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. CHAPTER V CALCULATIONS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-chapter-v-calculations" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 CHAPTER V CALCULATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-chapter-v-calculations" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 CHAPTER V CALCULATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-chapter-v-calculations">Chapter 3: CHAPTER V CALCULATIONS<a class="headerlink" href="#chapter-3-chapter-v-calculations" title="Permanent link">&para;</a></h1>
+<h2 id="31-chapter-v-calculations">3.1 CHAPTER V CALCULATIONS<a class="headerlink" href="#31-chapter-v-calculations" title="Permanent link">&para;</a></h2>
+<p>found that the starting place of the meridian adoped by Maharaja Yudhishtara’s astronomers for his epoch of 2448 B. C. was Kurukshetra.</p>
+<p>Under theabove circumstances, it appears that Maharaja Yudhishatra started his meridian from Kurukshetra in commemoration of his victory at that place.</p>
+<p>Subsequently, Vashishta fixed Avanti, as the starting place of the meridian. This is corroborated by the fact, that according to Vishishta Sidhanta, the duration of a shortest day ih a year rvas 1591 Palas, which nearly corresponds to the latitude of Ujjain. This place was selected probably, because its latitude nearly corresponded to theobliquity of the ecliptic. This issupported by the fact, that according to Vashishta Sidhanta, when the Sun entered the sign of Cancer, a gnomau threw no shadow at noon.</p>
+<p>Thus, the Indian meridian came to be known as Avanti.— Kurukshetra meridian, but it was not followed by several astronomers, as my calculations will show.</p>
+<p>CHAPTER V CALCULATIONS.</p>
+<p>1__The principal »tar of Eevti and the Indian Sidereal motion of the Sun.</p>
+<p>According to the late Bapu Deva Sliastri, a renowned Indian astronomer of the modern period and certain Euro­ pean Scholars, rvho investigated the matter, Zeta Piscium is the principal star of the Nakshatra Revti.</p>
+<p>There are however, two stars bearing the same Greek Alphabet, but the description of the principal star of the Nakshatra, as given by various astronomers, leaves no doubt, that Zeta-1 Piscium is the star meant by them.</p>
+<p>By computing its longitudes for the years 1850 and 1890 A.D ., as per Green­ wich catologues of stars and by dividing their difference by 40, I got the star’s rate of precession for 1st January 1870 A.D. viz 50 364581 b".</p>
+<p>The duration of the tropical year, as determined by the western scientists for the epoch of 1850 A.D. a d the rate of its annual decrease, are not strictly accurate, as appears from the fact, that these astronomers differ, though slightly, from one another’s findings.</p>
+<p>The last determination is of Mr. Harkness (1891 A .D .), who apparently deduced his rates from the sun’s tropical motion during the period 1850-1890 A.D-</p>
+<p>It is therefore, clear that whatever defects there might have been in his determination of the rates for the epoch of 1850 A.D., the duration of the tropical year at his rates must be quite correct for the year 1870 A. D. which ’S the mean of the period of 40 years, viz 1850-1890 A.D.</p>
+<p>The rate of the sun’s Indian sidereal motion has thus been determined by me, vide details given below. Longitude of Zeta Piscium on 1st January</p>
+<p>1890 A.D. = 0-18-20-15-752763"</p>
+<p>1350 A.D. = 0-17-46-41-169491<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">1</a></sup> ■re useless for thi3 purpose, partly because in majority of cases the time of their composition is not known and partly because of the elaborate system of calculation used, which is based on the epoch of Kalpa and fixed number of revolutions of heavenly bodies in that period. This fact creates suspicion in one’s mind, that calculations based on these might not give strictly accurate results, even for the time when these works were composed.</p>
+<p>In fact, to remove such small errors, Brahma Gupta and the author of Maha Sidhanta have applied corrections, but unfortunately, the rules of the former cn the subject are not clear and the time of the latter is not known.</p>
+<p>Under these circumstances, the only works, which can serve the present purpose, are those which have given positions of the heavenly bodies at the comfaencement of their epochs.</p>
+<p>The oldest of such works is Vashishta Sidhanta and the next available and reliable is the one composed by Bhaskaracharya in 1183 A.D.</p>
+<p>The works of Bat Deva, composed in 505 A.D. are not properly under­ stood, as regards the Moon’s position at the time, but they are very clear, as regards the Moon’s node.</p>
+<p>As Vashishta Sidhanta is silent about the latter’s position in his time, I have selected the works of Bat Deva for this purpose. the modern works, I have taken the figures of Mr. Hansen for the first January 1850 A.D. the commencement of his epoch, as they must be strictly accurate.</p>
+<p>I have converted the longitudes to the sphere, beginning with the star Zeta Piscium and added 4'-57'32" the difference between the Indian and the European measurement, which is due to the fact, that the latter is based on observations made by means of telescopes, while the former is apparently the result of the- naked-eye observations.</p>
+<p>The figures of the Indian works have also been converted to the sphere, starting from the star Zeta Piscium.</p>
+<p>As obviously the Indian figures for the Moon and its Perigee and Node represented positions, which are now termed “ Correc­ ted mean” , I have converted them into actual mean, according to the rules of the western astronomers ■remove any possibility of doubt as regards the correctness of my results, I have tested them by means of Synodical and Anomalistic periods, which obviated the necessity of making any changes in the figures due to alterations in spheres and modes of measurement.</p>
+<p>The strongest proof, which I can offer in support of the accuracy of my results, is the fact that the Moon’s daily motion calculated for the epoch of 1850 A.D. according to my figures, agrees in a remarkable degree-, with that determined by the European astronomers, viz 47434-889438" according to the Indian sidereal motion as against 47434'889437" (vide Hersebel’* astronomy).</p>
+<p>Va8hi»l'ta Sidhaitta.</p>
+<p>Meridian 72 Palas west of Benares, time noon. Moon at the beginning of his epoch i.e. Kali</p>
+<p>Abargan 437037 days</p>
+<p>Deducted corrections</p>
+<p>-17-51707'</p>
+<p>+ 8‘66156 Net - 8-85551 or 8'-51-33" minus</p>
+<p>0-0-8-«r33 % actual meam position</p>
+<p>11-29-51-8 67 Converted to the sphere of Zeta Piscium</p>
+<p>\~0- 1- 0-0</p>
+<p>11-28-51-8*67 Converted to the meridian of Greenwich</p>
+<p>+0- 2-46-29 21</p>
+<p>0- 1-37-37-88 According to Vashishta the Moon was in its perigee.</p>
+<p>It was therefore Deducted correction</p>
+<p>0-0-25-39-60</p>
+<p>H-29-34-20'40 Converted to the sphere of Zeta Piscutn.</p>
+<p>11-28-34-20-40 Converted to the meridian of Greenwich + 0- 0- 1 -24 44</p>
+<p>11-28-35-44*4</p>
+<p>Bh--ah fc iv ’charya.</p>
+<p>Epoch, 1183 A.D.—Meridian, 39 Palas west of Bena­ res—Time, morning of Kali Ahargan 1564737.</p>
+<p>Positions as per work of Bhaskaraeharya—Moon, 10* - 29° - 5' - 50": Perigee, 10s- 15°- 12' - 59'': Node, 2* - 12u - 34' - 51".</p>
+<p>Corrections to be applied—Moon, + 15‘7814' - 23‘5032’ ov _7' _ 43'30'</p>
+<p>Perigee, + 25' - 45'3b":</p>
+<p>Node.-f- 8' - 27' 19 Add 2*- 25' with a view to convert the figures to the sphere starting from Zeta</p>
+<p>Piscium.</p>
+<p>For making the figures applicable to the noon of Greenwich add 6° - ll'- 22‘72", 3'- 8‘33' to the positions of Moon and Perigee respec­ tively and deduct 1 -29‘6i” from that of the Node. The net figures are</p>
+<p>Moon, IT - 7° - 34’ - 29"‘42: Perigee 10S - 18°- 6 -52’63” : Node Z* - 15* - 6’ - 48'58".</p>
+<p>Epoch 1st January 1850 A.D.</p>
+<p>Greenwich noon—Tropical positions according Mr. Hansen viz Moon 4* - 16°</p>
+<p>15;- 33’"70: 'Perigee, 3s - 9° - 58’ - 43’07" : Node 4s - 26° - 10’ - 25T1” —With a view alter the figures to the sidereal positions deduct the longitude of</p>
+<p>Zeta Piscium i.e. 17° - 46' - 41.17".</p>
+<p>Add also 4' - 57’32" owing to the difference due to the method of measurement (vide, part V -3 )—The net figures are: — Moon,</p>
+<p>3s - 28° - 33’ - 49”'S5</p>
+<p>Perigee, 2* - 22° - 16’-59'22H' Node, 4s-8°-28’ -4l’''26</p>
+<p>Lit Devtt.</p>
+<p>Epoch 505 A. D</p>
+<p>Kali</p>
+<p>Ahargan 1317122, Evening, Meridian 100 Palas or 40 minutes west of Benares</p>
+<p>Node, tropical position as per Romak</p>
+<p>Sidhanta</p>
+<p>7^-25 -48-57 96</p>
+<p>Added the difference between</p>
+<p>Romak and Paulis SiJhantas</p>
+<p>0-0-9-21 84</p>
+<p>Sidereal position</p>
+<p>7-25-58-19 80 Added corrections to convert into mean ...</p>
+<p>0-0-S- 47 64</p>
+<p>7-26-7-7 ‘44 Converted to the sphere of Star Zeta</p>
+<p>Piscimn</p>
+<p>4- 0-0-50-0</p>
+<p>7-26-57-7-44 Deducted 38"69” to convert to the meridian of Greenwich and added 47'69” for a quarter of a days’ motion in order to convert it to Greenwich noon</p>
+<p>+ 0 -0 -0 -9 -0 Position on Kali Ahargan 1317122</p>
+<p>Greenwich noon</p>
+<p>7-26-57-16 44</p>
+<p>Moon.</p>
+<p>Kali Ahargan</p>
+<p>1808293</p>
+<p>3s’ -28 -33 - 49 85</p>
+<p>437037</p>
+<p>0 - 1 - 37 - 37'88</p>
+<p>1371256</p>
+<p>A 3 - 26 - 56 - 11'97 ' Revolutions 50189X 1296000''</p>
+<p>65044944000” Added seconds of A</p>
+<p>4200/1 97</p>
+<p>65045364971-97” Divided by 1371256 the difference</p>
+<p>. of days</p>
+<p>= 47434-88084790148593” This was the mean rate for the period audit was actually on Kali Ahargan 1122665 as per details below. Kali Ahargan</p>
+<p>437037 Added half of the difference) of days i.e. 1371256/2</p>
+<p>V 685628</p>
+<p>) 1122665 (2) Kali Ahargan</p>
+<p>1564737 ...</p>
+<p>11S -7 -34-29 42</p>
+<p>437037 ...<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">2</a></sup> Revolutions during th* period viz 41274x 1296000</p>
+<p>53491104000 Added seconds of B</p>
+<p>120941T54</p>
+<p>53492313411'54 Divided by the difference of days —47434'87932210694333*</p>
+<p>This was the actual rate on Kali Ahargan 1000887.</p>
+<p>The difference of the two rates is divided by 121778 (i.e. by the difference of Kali Ahargans 1122665 and 1000887) and the result is 0'00000001252931l88392”—This is the daily increment in the rate of the Moon’s motion.</p>
+<p>Perigee. 1— Kali Ahargan 1808293 = 2‘ - 22° - 16' - 59 22</p>
+<p>437037 = 11 - 28 - 35 -44~84</p>
+<p>1371256</p>
+<p>2 - 23 - 41 - 14 38 =</p>
+<p>301274-38 Added complete revolutions 424 X 1296000</p>
+<p>=549504000’00</p>
+<p>549805274,38ir Divided by 1371256 days = 400-95013212704265" 2— Kali Ahargan 1564737 = 10S-18°-6'-52'63”</p>
+<p>437037 = 11 - 28 -35- 44-84</p>
+<p>1127700 10- 19 -31- 7-79=</p>
+<p>1150267*79" Added complete revolutions 348 x 1296000 = 45l008000'00</p>
+<p>452158267'79 Divided by 1127700 days= 400-95616546067216"</p>
+<p>The difference of the two rates divided by 121778 is equal to 0'00000004954370764466." This is the daily decrease in the rate of the Moon’s perigee.</p>
+<p>Node. 1—Kali Ahargan 1564737 = 2* - 15°</p>
+<p>6*-48-58"</p>
+<p>1808293 — 4 - 8 - 28- 41'26 Difference</p>
+<p>"243556</p>
+<p>10- 6 -3 8 - 732=</p>
+<p>1103887-32" Complete revolutions 35X1296000"</p>
+<p>= 4536000Q-00</p>
+<p>46463887 32 Divided by 243556 days = 190 ‘ 7729118560 A 2—Kali Ahargan 1317122 = 7*-26°-57’-16'44'”</p>
+<p>1564737 = 2 -15 - 6 *48'58 Difference</p>
+<p>247615</p>
+<p>5 -11 -50 -27‘36 =</p>
+<p>582627-36” Complete revolutions 36X 1296000” =</p>
+<p>46656000'00</p>
+<p>47238627*86 Divided by 247615 days = 190"-7745001716” B.</p>
+<p>These rates A and B were on Kali Abargans 1686515 and 1440929'5 respectively.</p>
+<p>The difference of rates is divided by the difference of days and the result is 0'0000000064674649’'. This is the daily decrease in the rate of the Moon’s Node. These variations in the rates of the Moon and of its Node and Perigee appear to have some connection with the changes in the tropical motions of the Sun and of its Perihelion, as the following figures will show: —</p>
+<p>Daily variation in the Moon's motion divided by the daily variation in the Node’s motion is equal to F937283 A. Daily variation in the motion of the Perigee divided by the daily variation in the Moon’s motion is equal to 3'954224 B</p>
+<p>AX B = 7'660450934 C</p>
+<p>A + B = 5-891507 D.</p>
+<p>The daily variation in the Moon’s motion divided by C = -000000001635584” E.</p>
+<p>The daily variation in the Moon's Node divided by D = •000000001097761" F.</p>
+<p>E+ F = ’000000002733345;.</p>
+<p>This exa'ctly agrees with M. Leverrier’s determination of the daily increase in the tropical motion of the Sun’s Perihelion.</p>
+<p>The figure marked F is the daily increment In the sideieal motion of the Sun’s Perihelion. 1 he figure mai ^ed E is the daily rate of variation in the tropical motion of the Sun and it nearly corresponds to the latest determination by Mr^ Harkuess, according to whom the variation is'000000001652385 The Sun’s tropical positions for the epoch of kata Deva ( 505 A. D .) and of Yud'nishtara ( 2448 B.C. ) if calculated according to E, show only a difference of two seconds.. It is noticeable, that this difference is the same at both the epochs, which suggests that it is not due to any error in the rate-but to some other cause.</p>
+<p>The period of lunation on 1st. January 1850 A. D., according to my rate of the increase in the Moon’s motion comes to 29'530588785703 days as against 29’ 5305887865069 as determined by the European astronomers, vide Herschel’s astronomy.</p>
+<p>The rate of decrease in the period of lunation, according to my calcu­ lations, comes to 0’00000000000843073 per day.</p>
+<p>I may mention, that 4131 lunations closely correspond to 334 tropi­ cal years and the difference between the two periods is the least, as compared with all other such periods hitherto determined.</p>
+<p>Moreover, this difference is annually decreasing owing to the variations in the Sun’s and the Moon’s motions.</p>
+<p>3—Indian Astronomical Ifor&amp;s and ErAs.</p>
+<p>As the Indian observations were not made by means of a telescope, there must have been some difference between the Indian and the modern astronomer’s measurements, vide Sir Robert Ball’s Elements of Astronomy of 1910, page 22, para 12, Instruments for measurements.</p>
+<p>It is also probable, that the vernal equinoctial point which is not a visible object in the heaven, was not so accurately determined by the ancient Indians, with the means at their disposal, as is done by a modern asuomyner, with the highly perfect instruments. With a view to find out accurately these variations, I take up first of all the Romak and Paulis Sidhantas, as revised by Eat Deva in 505 A. I)</p>
+<p>in which the exact difference of meridian in time from Benares is stated.</p>
+<p>These revised works have been treated by Varah Miliar in his Panch iiiduautika.</p>
+<p>Paul's Siclkanta</p>
+<p>Epoch 505 A. D. Kali Ahargan 1317122, time evening,. Difference of meridian in time from Benares 100 Palas W est. Sun’s daily (sidereal) motion is 3548'192515209O6".</p>
+<p>Sun’s tropical position according to M. Leverrier on 1st. January 1850 A.D. time noon, Paris, Kali Ahargan 1808293</p>
+<p>93-10°-46' -43 5l" Deduct longitude of the star Zeta</p>
+<p>0 -17 -46. -41’ IT Piscium Sun’s mean position (sidereal)</p>
+<p>‘ 0 ' 2 34 Converted to Bata Deva’s sphere which started from the point 5o’ beyond the</p>
+<p>- 0 - 0 -50 -<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">3</a></sup><sup id="fnref:p103-2"><a class="footnote-ref" href="#fn:p103-2">4</a></sup><sup id="fnref:p103-3"><a class="footnote-ref" href="#fn:p103-3">5</a></sup><sup id="fnref:p103-4"><a class="footnote-ref" href="#fn:p103-4">6</a></sup></p>
+<p>Rimak Sidhanf.a.</p>
+<p>T r o p ic a l. Sun’s daily, rate on 1st January 1S50 AD = 3548’3303969163l"</p>
+<p>at my rate of increase. Sun’s daily rate on 1st January 1850 at</p>
+<p>Professor Harkness’ rate of increase</p>
+<p>3548'33039679358 Sun’s daily motion on Kali Akargan</p>
+<p>1317122 at my rate</p>
+<p>3548’32959356488" Sun’s daily motion on Kali Ahargan</p>
+<p>1317122 at Professor Harkness’ rate</p>
+<p>3548‘32958519015</p>
+<p>Sun’s tropical position (mean) according to M.Leverrier on 1st Januaiy 1850 A.D. Paris noon, Kali Ahargan 1808293</p>
+<p>= 9-10-46-43'51 Deduct difference due</p>
+<p>Meridian l l ,-36'6f/ and the sun’s tropical motion for 3/4 of a day 44'-21‘25" ...</p>
+<p>0- 0-55-57‘85 Sun's tropical position at Dal Devas’</p>
+<p>meridian—Time evening, Kali Ahargan 1808292 ...</p>
+<p>9- 9-50-45'66 Add difference due to measurement</p>
+<p>(see Paulis Sidhauta)</p>
+<p>0- 0-4-57'32</p>
+<p>9-55 42'98 Deduct Aberration 20’ 54" and Nuta­ tion 14’30" ...</p>
+<p>0- 0 - 0-34’84</p>
+<p>9- 9-55- 8‘14 Deduct</p>
+<p>Sun’s tropical motion for</p>
+<p>491170 days at my rate of increase</p>
+<p>9-10-20-43'76 At. proKssor Ilarkness’ rate of increase</p>
+<p>9-10-20-41'67 Sun’s position at the begining of the epoch at my rate ll-29-34-24’38 At Professor Harkness’ rate ll~29-34-26'47 Sun’s position according to Rat Devas’ Rotnak Sidkanta</p>
+<p>11-29-34-22‘4I Differente A and C</p>
+<p>0- 0- 0- 1‘97</p>
+<p>B and C</p>
+<p>0- 0- 0- 4’06</p>
+<p>Further calculations made about Yudkishtra’s epoch will show that my rate of the inciease in the Sun’s tropical • motion exactly suits that epoch.</p>
+<p>No corrections due to Refraction have been applied, as the ancients used to make observations when the heavenly bodies were on their zenith. They were aware of the effects of Refraction, vide Brakm Sphut Sidhanta but not of its cause.</p>
+<p>Yudhiahtra'e Era. Epoch 2448 B. C Kali Ahargau 238562. Sun’s daily rate f tropical) on Kali Ahargan 238562 at my rate of increase 3548 32782948941,,. Sun’s daily rate at Professor Harkness’ rate 354S’327802994l4' The rates for Kali Ahargan 1317122 see Romak Sidhanta. For sidereal rate see Paulis Sidhanta. Sun’s position on Kali Sidereal as per ^ Tropical as per 1</p>
+<p>Paulis Sidhanta J Romak Sidhanta j Ahargan 1317122, time evening, meridian 100 ------- -----------— Palas West of Benares. l l 8-29°-43' -44’25" lls-29°-34' -22’4l" Deduct Sun’s mo­ tion foi 1078560days</p>
+<p>10 -18 -28 -39’21</p>
+<p>11 -29 -16 -55T1 Add Nutation at the, time of Romak.</p>
+<p>Nil</p>
+<p>0 - 0 - 0-14-30 Mean position on Kali Ahargan 238562,<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">7</a></sup><sup id="fnref:p105-2"><a class="footnote-ref" href="#fn:p105-2">8</a></sup><sup id="fnref:p105-3"><a class="footnote-ref" href="#fn:p105-3">9</a></sup><sup id="fnref:p105-4"><a class="footnote-ref" href="#fn:p105-4">10</a></sup><sup id="fnref:p105-5"><a class="footnote-ref" href="#fn:p105-5">11</a></sup><sup id="fnref:p105-6"><a class="footnote-ref" href="#fn:p105-6">12</a></sup> Sidereal position of Paulis converted to the sphere starting from the star Zeta Piscium, vide Paulis Sidhauta.</p>
+<p>0 - 0 -50 -</p>
+<p>1 -12 - 5 - 5.04</p>
+<p>0 - 0 -IT -57*54 Less motion for £tb of a day.</p>
+<p>0 - 0 - 7 - 2 3 * 5 2</p>
+<p>0 - 0 - 7 - 2 3 * 5 4 Position in the after­ noon.</p>
+<p>1 -11 -57 -41*52</p>
+<p>0 - 0-10 -34* 0 Difference between the siderealandtropical positions</p>
+<p>1 *11 *47 - 7 52</p>
+<p>This difference is equal to 3&#36; of Nakshatras, ie. 12 6/7°X3i.</p>
+<p>Therefore, the sphere started from a point, which was, at a distance of 3{ of a Nakshatra from the star Zeta Piscium.</p>
+<p>It will appear from the above calculations, that I have not applied the correction due to aberration, because the position at both the epochs viz ‘505 A. D. and 2441 B. C. were of the same kind.</p>
+<p>If calculations were made according to</p>
+<p>Profess6r . Harkness’ rate of increase, the difference between sidereal and tropical position would amount to 1-11-46-45 t.e. about 23 seconds less than 3j of a Nakshatra.</p>
+<p>I give belc^w the position (tropical) as calculated from the epoch of 1850 A. D.</p>
+<p>Sun’s tropical position according to M. Leverrier on 1st. January 1850, Paris noon, Kali Abargan 1808293 days<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">13</a></sup> Deduct meridional difference and motion for 3/4 of a day.</p>
+<p>0 - 0 -35 -57*85 Sun’s position on Kali Ahargan 1808292</p>
+<p>9 - 9 -50 - 45'66 Deduct Sun’s motion for 1569730 days at my rate.</p>
+<p>9 - 9 . -37 -08 87 Sun’s position on Kali Ahargan 238562</p>
+<p>Lata’s meridian, time evening.</p>
+<p>0 - 0 -13 - 6'79 Deduct aberration 20'5411 and add nutation at the epoch of 2448 B.C.</p>
+<p>i.e. 15’94"</p>
+<p>0 - 0 - 0 - 4'60</p>
+<p>0 - 0 -13 - 2*19 Add difference due to measurement</p>
+<p>0 - 0 - 4 -57*32</p>
+<p>0 - 0 - 1 7 -59*51 Deduct motion for l/8 of a day</p>
+<p>0 ' 0 ~ 7 ~2-V54</p>
+<p>0 - 0 - 1 0 -35*97 The result of previous calculations marked A. A.<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">14</a></sup><sup id="fnref:p107-2"><a class="footnote-ref" href="#fn:p107-2">15</a></sup> is actually 76c~20 fi,.</p>
+<p>The difference theiefore is slight# PossiDly the meridian was started from the battle field of the war, which must have been fought at some place near Kurukshetra. The reason for fixing the afternoon of Kali Aliargan 238562, as the commencement of the epoch, was the fact that the first lunar day of the Indian month of Jyeshta, which was then the beginning of the calendar, exactly commenced from the afternoon of that day. as will appear from the following calculations.</p>
+<p>For the sake of convenience in calculations I give below the position of the Moon and it« perigee from the of Vashisht Sidhanta i.e. Kali Ahargan 437037 in epoch 1905 B. C. Moon’s daily rate of motion (sidereal) for the epoch of B.C. 2448</p>
+<p>47434'86977069926142" Moon’s daily rate of motion (sidereal) for the epoch of B.C. 1905</p>
+<p>47434 87225745443758" Perigee’s daily rate of motion (sidereal) for the epoch of B.C. 2448</p>
+<p>400'99393386760242' Perigee’s daily rate of motion (sidereal, for the epoch of B.C. 1905</p>
+<p>400'98410068022764"</p>
+<p>Vashisht Sidhanta’s meridian.72 Palas f2S 4/5 seconds) West of Benares, time noon, Kali Ahargan 437037. According to Vashishta Sidhant, vide chapter</p>
+<p>Moon</p>
+<p>Perigee ll'-2 8 °-5 l'-.8 ‘67*</p>
+<p>11*-28®-34 -20’40' Sidereal motion for 198475 days at the mean rate.<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">16</a></sup><sup id="fnref:p108-2"><a class="footnote-ref" href="#fn:p108-2">17</a></sup><sup id="fnref:p108-3"><a class="footnote-ref" href="#fn:p108-3">18</a></sup><sup id="fnref:p108-4"><a class="footnote-ref" href="#fn:p108-4">19</a></sup></p>
+<p>101 Add motion for ^th of a day</p>
+<p>-38 -49 36</p>
+<p>0 - 0 - 0 -50 12 Positions in the after noon.</p>
+<p>7 -13</p>
+<p>-49 -33’51</p>
+<p>7 - 1 -16 -55 32 Deduct the difference between the sidereal and the tropical, marked B.B.</p>
+<p>1 -11 -47 - 7"52</p>
+<p>1 -11 -47 -7 52 Tropical positions.</p>
+<p>6 - 2 - 2 »25'99</p>
+<p>5 *19 -29 -47 80 Converted to Yudhishtra’smeridiauof Kurukshetra.</p>
+<p>0 - 0 - 1 -25’65</p>
+<p>0 - 0 - 0 - 0’ 72 Mean positions.</p>
+<p>- 1 - 0‘34</p>
+<p>5 -19</p>
+<p>-29 -47'08 Corrections as per details below.</p>
+<p>0 - 0 -15-16'69 - 0 - 0 -12 -32 76 Corrected mean posi*</p>
+<p>6 “ 2 -16 -17‘03</p>
+<p>"% -19 -17 -14 32 tions. Equation,</p>
+<p>0 - 1 - 4-24 True position of Moon</p>
+<p>6 - 1-11-53 Sun’s tropical posi­ tion marked A. A. (Data’s meridian)</p>
+<p>0 - 0 -10 -34 0 Convert to Yudhishtra’s meridian<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">20</a></sup><sup id="fnref:p109-2"><a class="footnote-ref" href="#fn:p109-2">21</a></sup><sup id="fnref:p109-3"><a class="footnote-ref" href="#fn:p109-3">22</a></sup><sup id="fnref:p109-4"><a class="footnote-ref" href="#fn:p109-4">23</a></sup></p>
+<p>Figures F. and G. show that there was a difference of 180 degrees and, the first lunar day of an Indian month exactly commenced from the afternoon of KaH Ahargan 238562 in 2448 B: C.</p>
+<p>Details of the Moon’s corrections.</p>
+<p>Plus,</p>
+<p>Minus</p>
+<p>3rd. correction</p>
+<p>1*2014'</p>
+<p>1st. correction</p>
+<p>4*9833'</p>
+<p>4th.</p>
+<p>0*3006</p>
+<p>2nd</p>
+<p>2.3310</p>
+<p>5 th.</p>
+<p>20*4571</p>
+<p>6th.</p>
+<p>0*1764</p>
+<p>• 8th.</p>
+<p>0*6664</p>
+<p>7th.</p>
+<p>1*0540</p>
+<p>9th.</p>
+<p>0*9533</p>
+<p>10th.</p>
+<p>0*2441</p>
+<p>23*8229*</p>
+<p>8*5447'</p>
+<p>Net + 15*2782’ or 15-16.69"</p>
+<p>Sun’s Perihelion tropical 0s-27°-42'-55"</p>
+<p>Moon’s Node</p>
+<p>3 -22 -29 -55*9</p>
+<p>The positions of the Sun’s Perihelion and of the Moon’s Node have been calculated according to the rates determined in chapter V. 2.</p>
+<p>•Foj.. the purpose of finding out the Sun’s and the Moon’s* equation, it was necessary to ascertain the greatest amounts of'.the equations for the epoch of Yudhishtara. appears; -that the</p>
+<p>Indian astronomical constants, were determined and fixed for the epoch of 2448 B. C. by the astronomers of Maharaja</p>
+<p>Yudhishtar.</p>
+<p>Many of these constants have not been changed by the subsequent Indian astronomers, probably because of the slight changes they undergo. But in the case of those constants, which showed much variations, the later astronomers were obliged to change them, but often with inperfect accuracy.</p>
+<p>The reason, 1 1 think, was the degeneracy of the Indo~Aryans( ever since the war of Mahabharat.</p>
+<p>So in the case of the Sun’s equation of the centre, thy, made little or no change.</p>
+<p>103 According to Surya Sidbanta, it is 133-47''.</p>
+<p>By calculating it according to M. Leverrier it comes to 129-36" for the epoch of 2448 B. C.</p>
+<p>There is a difference of only about 4 minutes, but considering the disagreements between the rates of the astronomical constants, as determined from time to time by the various Western astronomers, no perfect reliance can be placed in M. Teverrier’s rate, which w&lt;Jh probably based on some&gt;older figures of doubtful accuracy. So I accepted the Surya Sidhanta’s figures for the epoch of Yudhishtara.</p>
+<p>As regards the Moon’s greatest equation* the Indian astronomers made some changes from time to time.</p>
+<p>The oldest available work is Vashishta of 19Q5 B. Cl­ and there is no reason to believe, that he changed the old figure of 2448 B. C., as the Indians were very conservative people and never meddled with the old things, .unless obliged to do so. This Sidhanta is, however, silent about the Moon’s greatest equation, but I deduced the figure from his rules for converting the Moon’s mean position into a true one.</p>
+<p>I thus found, that according to his rules, the figure was 286’-36*.</p>
+<p>Thus I got the figures for the Sun’s and the Moon’s greatest equations and they exactly suit the epoch, of Yudhishtara and must therefore be correct.</p>
+<p>Vashishta Sidhanta.</p>
+<p>This Sidhanta’s epoch was Kali Ahargan, 437037* midday, 1905 B.C.</p>
+<p>Meridian, 72 Palas from Benares i.fl. Ujjain or some place close to it- lire Moon was in its perigee.</p>
+<p>The epoch commenced from the first day of the lunar month of Kartik, Yudhishtara’s era 543.</p>
+<p>The Sun’s position is calculated below:—* As per Paulis Sidhanta on Kali n , -29l,-4V-444■&gt;*&gt;M Ahargan 1317122, evening ... 1 Deduct motion for ^th of a day<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">24</a></sup> Deduct sidereal motion of the Sun for 880085 days.</p>
+<p>5 -29 -43 ~29'75 Mean position on 437037 at noon</p>
+<p>Data's meridian i.e. 100 Palas west of Benares.</p>
+<p>5 -29 -45 -27‘45 Convert to Vashishta’s sphere.</p>
+<p>0 - 1 -5 0 - 0</p>
+<p>6 - 1 -35 -27-45 Dess the meridional difference.</p>
+<p>0 - 0 - 0 -27’45</p>
+<p>6 - 1 - 3 5 - 0</p>
+<p>Paras Ram.</p>
+<p>Epoch 1176 B. C.</p>
+<p>The era of Paras Ram is used in Malayalam (Manglore to Cape Comorin). It* 4th cycle of 1000 years began in 1824 A.D. This era commences at present from 1st of Singh (Leo) or when the sun enters Magha Nakshatra, the principal star of which is Alpha Leonis. Orginally it commenced from the North Solstice and middle of Ashlesha. Rate of lunation on lat January }</p>
+<p>1850 A.D.</p>
+<p>29-5305887856 days. Rate of lunation on Kali</p>
+<p>Ahargan 703241 in 1176 B.C. J</p>
+<p>29 5305981021 New Moon according to Mr. Hansen’s position of the Moon (about'11th January 1850) Kali Ahargan 1808304</p>
+<p>1808304-855366 days. Convert to Datas’ meridian aa the above 6gures are reckoned, from the noon of Greenwich</p>
+<p>0'202810 Dataa’ meridian which is 100 Palas from Benares</p>
+<p>(west) time reckoned from noon.</p>
+<p>1808305-058176</p>
+<p>105 Deduct period for 37421 lunations at mean rate i.«- 29'5305934439</p>
+<p>1105064-337264 day*. New Moon at about the time when the era commenced</p>
+<p>703240’ 720912 * ,,</p>
+<p>The Sun’s position at the time is calculated below.</p>
+<p>Position of the Sun according to M. Deverrier on 1st January 1850 A.D, corresponding to Kali Ahargan 1808293, Paris, time noon. (Tropical position)</p>
+<p>A 9’- 10°-46'- 43-51* Deduct longitude of Zeta Pi»cium</p>
+<p>0 - 17 - 46- 41 17 Sidereal position</p>
+<p>8 - 2 3 - 0 - 2"34 Convert to Lat Deva’s meridian 'i and deduct</p>
+<p>0 - 0-55-57-71 motion for f th of a day (44' - 21" 14") )</p>
+<p>8 - 2 2 - 4 - 4"63 Convert to Dat Deva’s sphere</p>
+<p>5 0 - 0</p>
+<p>8 - 2 1 - 1 4 - 4"63 Add difference due to mea*urement</p>
+<p>4 - 57"32 Position on Kali Ahargan 1808292 at Data’s meridian, time evening<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">25</a></sup><sup id="fnref:p113-2"><a class="footnote-ref" href="#fn:p113-2">26</a></sup><sup id="fnref:p113-3"><a class="footnote-ref" href="#fn:p113-3">27</a></sup><sup id="fnref:p113-4"><a class="footnote-ref" href="#fn:p113-4">28</a></sup><sup id="fnref:p113-5"><a class="footnote-ref" href="#fn:p113-5">29</a></sup><sup id="fnref:p113-6"><a class="footnote-ref" href="#fn:p113-6">30</a></sup><sup id="fnref:p113-7"><a class="footnote-ref" href="#fn:p113-7">31</a></sup><sup id="fnref:p113-8"><a class="footnote-ref" href="#fn:p113-8">32</a></sup></p>
+<p>106 Add difference due to measurement</p>
+<p>0 - 0 - 4 - 57"32</p>
+<p>9 - 9 - 55 -.42-98 Deduct motion for 1105051 days</p>
+<p>6 - 10 - 17 - 24’41</p>
+<p>2 - 29- 38 - 18-57 Add motion for’a quarter of a day</p>
+<p>. 0 - 0 - 14 - 47'08</p>
+<p>2 - 29 - 53 - 05"65 Deduct Aberration and Nutation</p>
+<p>0 - 0 - 0 - 2474 Kali Ahargan 703241, time midnight</p>
+<p>C 2 - 29 - 52 - 40’91 Difference between B and C</p>
+<p>0 - 23 - 26 - 20"95</p>
+<p>The sidereal position (B) should be 3s-23° 20'.</p>
+<p>The slight difference was apparently due to meridian. The sphere was the same as that of Bat Deva’s, D should be 23°-20' and the difference is most probably due to some defect in ascer­ taining tropical position at the time.</p>
+<p>The era now com­ mences from the beginning of Magha instead of the middle ofAshlesha,</p>
+<p>The change is due to the Indian rate of the Sun's motion which is slow.</p>
+<p>Jyotish Vedang.</p>
+<p>According to this work, the southward and the northward courses of the Sun used to take place from the middle of Ashlesha and the beginning of Dhanishta Nakshatras, respectively. The number of Nakshatras was therefore</p>
+<p>No year of the epoch is,; given, but it is stated that the first Yuga commenced when the northward course of the Sun began from the first of Dhanishta at the end of the dark half of the month of Paus and the beginning of the bright half of Magh at sunrise and when Jupiter had set or was close to the Sun.</p>
+<p>This shows that lunar months according to the work commenced from a new moon. •</p>
+<p>I have found by calculations that the only year which could suit the above circumstances was 1181 B. C. KaV Ahargan 701233 days.</p>
+<p>107 The Sun’s tropical position according to M. Leverrier on 1st January 1850 A. D. Paris, noon of Kali Ahargan 1808293</p>
+<p>98-10°-46,-43'51,/ Deduct mean longitude of Zeta Piscium</p>
+<p>0 -17 -46 -41'17 The Sun’s sidereal position</p>
+<p>8 -23 - 0 - 2’34 Convert to Lata’s meridian 100 Palas west of Benares</p>
+<p>0 - 0 -11 —36*57</p>
+<p>8 -22 -48 -25'77 Deduct a quarter day’s motion</p>
+<p>0 - 0 -14 -47’05</p>
+<p>8 -22 -33 -38'72 Add difference due to measurement</p>
+<p>0 - 0 - 4-57'32 Sidereal position at Lata’s meridian at sunrise</p>
+<p>8 -22 -38 -36'04 Deduct motion for 1107060 days</p>
+<p>10 -28 -20 - 5‘89 Sidereal position on Kali Ahargau 701233</p>
+<p>9 -24 -18 -30T5 Convert to the probable sphere of the book</p>
+<p>0 - 1 - 0 - 0’0</p>
+<p>A 9 -23 -18 -30' 15 The position should be 9-23-20, so the difference is due to the change in meridian + 0 - 0 - 1 -29'85</p>
+<p>9 -23 -20 -00’00</p>
+<p>The meridian therefore started from a place 63*54' east of Greenwich and 35°-49'-5” N. Latitude.</p>
+<p>The latter is according to the book’s minimum duration of a day. The Sun’s tropical position according to M. Leverrier on 1st January 1850 A.D. Paris, noon of Kali Ahargan 1808293</p>
+<p>9,-10o-46'-43’5l'' Convert to Lata’s meridian<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">33</a></sup><sup id="fnref:p115-2"><a class="footnote-ref" href="#fn:p115-2">34</a></sup> Deduct motion for a quarter day</p>
+<p>° * 0 -14 -47‘OS</p>
+<p>9-10 -20 -19'83 Add diligence due to measurement</p>
+<p>0 - 0 - 4 -57 32</p>
+<p>9 -10 -25 -17*15 Dfl luct motion for 1107060 days</p>
+<p>Q -10 -27 -16'51</p>
+<p>8 -29 -5S - 0‘64 Deduct Aberration</p>
+<p>0 * 0 ' 0 'n Tropical position on 701233 Kali Ahargan</p>
+<p>8 -29 -57 -39 Sidereal position marked A</p>
+<p>9 -23 -18 -30</p>
+<p>0 -23 -20 -51</p>
+<p>The above should be 0-23-20-0, only a slight differ­ ence, a part of which might be due to Nutation. Synodical revolution of Jupiter according to Arya Bhatta. Kali Ahargan</p>
+<p>1314340"89 days Deduct 1537 revolutions at 398 8841 days</p>
+<p>613084-86</p>
+<p>701256-03 The Ahargan of the epoch</p>
+<p>701233</p>
+<p>Difference only days.</p>
+<p>New Moon according to the Moon’s position of Mr. Heusen in the beginning of 1850 A. D. Time reckoned from the morning of Greenwich Kali Ahargan 1808305T05366 day# Convert to Data’s meridian</p>
+<p>0 202810</p>
+<p>1808305‘308176 Deduct 37489 lunatfona ii07072"417944 The new Moon (mean at epoch)</p>
+<p>701232 890232</p>
+<p>Original Paulit Sidhanta.</p>
+<p>-Epoch 51 B. C. Kali Ahargan 111404S, Ninth lunar day *f the bright half Of the mouth of Chaitra,</p>
+<p>Tim e norm The meridian 39’6&#36; Palaa west of Beware#.</p>
+<p>( 109 )</p>
+<p>The Sun’s Sidereal position at the beginning of Cat Deva’s epoch Kali Ahargan</p>
+<p>1317122 time evening. Meridian 100 Paias west of Benares sphere, 5o'from Zera Piscium llS-29°-43'-44'25" Deduct motion for £ of a day</p>
+<p>0 - 0 -14 -47'05 Position at noon</p>
+<p>11 -29 -23 -57'20 Convert to the sphere of Zeta Piscium + 0 - 0 -50 - 0</p>
+<p>0 - 0 - 1 8 -57'20 Deduct motion for 203074 days</p>
+<p>11 -21 -54- 6'83 Position on Kali Ahargan 1114048</p>
+<p>0 - 8 -44 -5.237 Convert to the meridian of Paulis</p>
+<p>.39-43</p>
+<p>0 - 8 -43 -50-89 Tne bun s tropical position at the beginning of Bat Deva’s epoch ll -29°:34'-22-4l" Deduct motion for £ of a day</p>
+<p>0 - 0 -14 -47*0JJ</p>
+<p>11 -29 -1 ! -35-33 Position at noon Convert to the meridian of Paulis</p>
+<p>— 0 - 0 - d -5</p>
+<p>11 -29 -18 -35-34 Deduct tropical motion for 203074 days</p>
+<p>11 -29 -17 -30‘ lb Difference</p>
+<p>0 - 0 - + - 5 33</p>
+<p>The difference is partly due to nutation and partly to the defect in observation.</p>
+<p>Any how the tropical ye &gt;r ced almost fioni the commencement of the epoch of 1 autiS. New Moon in January-1850 A. D. according to Furopean astronomers, Kali Ahargan, J^at Deva’s mc-auiaul</p>
+<p>1808305’058176 days Deduct period for 23510 lunations at the mean rare of the two epochs, viz 29-5305917126 days</p>
+<p>694264'211153 New Moon (mean)</p>
+<p>1114040'847013</p>
+<p>Pita Maha Sidhanta,,,</p>
+<p>Epoch 80 A. D. Kali Ahargan 1161822.</p>
+<p>According to the work the Sun and the Moon were in conjunction at the commencement of the epoch in Dhauishta Nakshatra i.«. their position was 9s-23°-20'-0''.</p>
+<p>Sun’s position according to Lata’s Paulis Sidhanta, Kali Ahargan 1317122, time evening, meridian 100 Pala’s west of Benares lls-29°-43’-44-23" Convert to the sphere of the star Zeta Piscium •</p>
+<p>+ 0 - 0 -50 - 0</p>
+<p>0 - 0 -33 -44'25 Deduct Sun’s motion for i a day</p>
+<p>0 - 0 -29 -34'10 Sun’s position in the morning</p>
+<p>0 - 0 - 4 -10 15 Deduct Sun’s sidereal motion for 155300 days</p>
+<p>2 - 5 - 4 -57'61</p>
+<p>9 -24 -59 -12’54 Add meridional difference</p>
+<p>0 - 0 - 0 -47'46</p>
+<p>9 -25 - 0 - 0 As per Pita Maha Sidhanta</p>
+<p>9- 23 -20 Difference due to the change in the starting point of sphere</p>
+<p>0- - 1 -40 - 0</p>
+<p>The starting point of Pita Maha Sidhanta was l°-40 from the star Zeta Piscium and the starting place of his meridian was 48'1</p>
+<p>Palas west of</p>
+<p>Data s meridian or 68°-12’ East of Greenwich and 65°-52 East of Paris.</p>
+<p>Surya Sidluinta.</p>
+<p>Calculations are made according to the existing work and that treated by VarahMihar.</p>
+<p>The starting point of the sphere as stated iti the existing work is 10 minutes from the star Zeta Piscium,</p>
+<p>It does not however suit the point of the Sun’s perihelion, mentioned in Surya Sidhanta.</p>
+<p>Calcu­ lations are therefore made on the assumption that in the original work the starting point was made to commence from the star Zeta Piscium.</p>
+<p>It may however be noted that the former will give a later year as the time of the com­ position of the work i.e. about 72 years.</p>
+<p>Existing Work.</p>
+<p>Sun’s motion 3548'16955652015'* per day.</p>
+<p>Rate of Perihelion 0'116l" per year. •</p>
+<p>129 A.D. Saka 51 Kali Ahargan 1179776, time mid-night. Sun’s position at the beginning of Kali Add motion for 1179776 days,</p>
+<p>11. -20 -21 -26*71 Sun’s position at mid-night</p>
+<p>11 -20 -21 -26'71 Position of Perihelion at commencement of Kali</p>
+<p>2 - 1 7 - 7 -48 Motion in 3230 years</p>
+<p>0 * 0 - 6 - 1 5 Position of Perihelion, on Kali Ahargan 1179776</p>
+<p>2-17 1 4 - 3 Sun’s Kendra i.e. b-a</p>
+<p>9 - 3 - 7 -23 71</p>
+<p>Sun’s tropical position according to M. Leverrier on 1st January 1850 A.D. Kali Ahargan 1808293, Paris noon<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">35</a></sup><sup id="fnref:p119-2"><a class="footnote-ref" href="#fn:p119-2">36</a></sup><sup id="fnref:p119-3"><a class="footnote-ref" href="#fn:p119-3">37</a></sup> Deduct motion for half a day</p>
+<p>0 - 0 -29 -34'09 Position at midnight</p>
+<p>8 -22 -18-51*68 Add difference clue to measurement</p>
+<p>0 - 0 - 4 -57*32</p>
+<p>8 -22 -23 -49-00 Motion for 628517 days</p>
+<p>9 - 2 - 1 -55'0S Position on. Kali Ahargaii 1179776</p>
+<p>11 -20 -21 -53‘92 As per Surya Sidhanta</p>
+<p>11 -20 -21 -26'71 Difference due to meridian (Ujjain)</p>
+<p>0 - 0 - 0 -27'21 Sun’s K'</p>
+<p>' -a • ■ rdfng to Mr. Leverrier on 1st January 1850, Paris noon</p>
+<p>6 - 0 -25 -22*01 Deduct difference due to meridian</p>
+<p>0 - 0-11 -36*54</p>
+<p>6 - 0 - 1 3 -45‘47 Deduct motion for half a day</p>
+<p>0 - 0 -29 -34'08</p>
+<p>5 -29 -44 -11*39 Add difference due to measurement</p>
+<p>0 - 0 - 4 *57*32</p>
+<p>5 -29 -49 - 8*71 Motion for 62S517 days</p>
+<p>8 -26 -40 -24*28</p>
+<p>9 - 3 - 8 -44*43 Convert to meridian of Ujiain<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">38</a></sup><sup id="fnref:p120-2"><a class="footnote-ref" href="#fn:p120-2">39</a></sup><sup id="fnref:p120-3"><a class="footnote-ref" href="#fn:p120-3">40</a></sup><sup id="fnref:p120-4"><a class="footnote-ref" href="#fn:p120-4">41</a></sup></p>
+<p>( llg ) Add motion for 1183055 days</p>
+<p>11 -12 -10-9'17 Kali Ahargan 1183055, midnight</p>
+<p>11 -12 -10 -9' 17 Pos;tion of Perihelion at the commence­ ment of Kali</p>
+<p>2 - 1 7 - 7 -49 Motion for 3239 years</p>
+<p>0 - 0 - 6 -16‘04</p>
+<p>2 -17 -14 - 4’ U4 Sun’s Kendra on Kali Ahargaii 1183055</p>
+<p>8 -24 -56 - 5-13 Sun’s Kendra according to M. Leverrier marked&gt; A</p>
+<p>5 -29 ,49 - 871<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">42</a></sup><sup id="fnref:p121-2"><a class="footnote-ref" href="#fn:p121-2">43</a></sup><sup id="fnref:p121-3"><a class="footnote-ref" href="#fn:p121-3">44</a></sup><sup id="fnref:p121-4"><a class="footnote-ref" href="#fn:p121-4">45</a></sup><sup id="fnref:p121-5"><a class="footnote-ref" href="#fn:p121-5">46</a></sup><sup id="fnref:p121-6"><a class="footnote-ref" href="#fn:p121-6">47</a></sup><sup id="fnref:p121-7"><a class="footnote-ref" href="#fn:p121-7">48</a></sup><sup id="fnref:p121-8"><a class="footnote-ref" href="#fn:p121-8">49</a></sup><sup id="fnref:p121-9"><a class="footnote-ref" href="#fn:p121-9">50</a></sup><sup id="fnref:p121-10"><a class="footnote-ref" href="#fn:p121-10">51</a></sup><sup id="fnref:p121-11"><a class="footnote-ref" href="#fn:p121-11">52</a></sup><sup id="fnref:p121-12"><a class="footnote-ref" href="#fn:p121-12">53</a></sup></p>
+<p>Arya Bhattiya,</p>
+<p>The woik was composed by Arya Bhatta in 498 A, D.</p>
+<p>The Sun’s position according to the work at the beginning of the Indian calendar in 498 A.D. Kali Ahargan 1314554 time morning l l s-18 -10 -52 76 Deduct motion for half a day</p>
+<p>0 - 0 - 2 9 -54 09 Evening of Kali Ahargan 1314553</p>
+<p>11 -17 -41 -18'67 Add motion (sidereal) for 2569 days.</p>
+<p>0-12 - l -46-57 Sun’s position at Lata’s epoch</p>
+<p>11 -29 -43 - 5'24 Sun’s position as per Lati’s Paulis Sidhanta</p>
+<p>11 -29 - 43 -44'25 Difference</p>
+<p>0 39 or 39'57 Palas</p>
+<p>The starting point of the sphere was therefore the same as that of Lata but there was a change in the meridian .which was 39'57 Palas East of Lata’s meridian. Rate of Lunation in 1850 A.D.</p>
+<p>29 530568/856 days Rate of Lunation in 498 A.D.</p>
+<p>29 5305929483 Mean of both the epochs</p>
+<p>29'53059086/0 New Mbon according to European astronomers, time reckoned from noon of Greenwich</p>
+<p>1808305 0581/6 days Convert to Arya Bhatta’s meridian</p>
+<p>'010992</p>
+<p>1808305'069168 Add ith of a day, as Arya Bhatta’s astronomical time began from morning</p>
+<p>0 25</p>
+<p>1808305 319168</p>
+<p>115 Deduct period of 16720 lunations at the mean rate</p>
+<p>493751'479297</p>
+<p>1314553'839871 According to Arya Bhatta as per details below</p>
+<p>1314553‘839818</p>
+<p>The difference between A and B is very slight, and considering the fact that calculations according to Arya Bhatta’s work are made from the beginning of the creation or Kalp, a very lengthy period, it is strange that the differ­ ence is so little.</p>
+<p>The details of the figures marked B.</p>
+<p>Moon’s position according to Arya Bhatta’s work ll»-20u- T-12" Add corrections</p>
+<p>0 - 0 - 6-50 Mean position</p>
+<p>11-20- 8 - 2 Sun’s position according to Arya Bhatta</p>
+<p>11 -18 -10-53 Difference</p>
+<p>0~ 1-57- 9 The time of conjunction was therefore 1314553‘839818 days.</p>
+<p>Mnha Sidhanta.</p>
+<p>According to my calculations this work -was composed in 888 Shaka or 966 A.D. Kali Ahargau 148*5507. Sun’s position according to M. Beverrier on Kali Ahargan 1808293, Paris, noon of 1st January 1850 A..D.</p>
+<p>9s 10o-46'-43‘5l" Deduct longitude of the star Zeta Piscium 0 -17 -46 41*17<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">54</a></sup><sup id="fnref:p123-2"><a class="footnote-ref" href="#fn:p123-2">55</a></sup></p>
+<p>11(5 Deduct difference due to meridian'</p>
+<p>0 - 0 -11 -36*5? Position at Dat Deva’s meridian</p>
+<p>8 -21 - 3 -25*77 Deduct motion for quarter of a day</p>
+<p>0 - 0-14 -47‘05 Position at day break</p>
+<p>8 -20 -48 -38'72 ' Add difference due to measurement</p>
+<p>0 - 0 - 4 -57'32</p>
+<p>8 -20 -53 -36'04 Deduct motion for 322786 days</p>
+<p>8 -20 -47 -49’21 Position on Kali Ahargan 1485507.</p>
+<p>0 - 0 - 5 -46'83 As per MahaSidhauta, vide details below A</p>
+<p>0 - 0 - 5</p>
+<p>- 4'21 Its meridian therefore started from Cape Comorin</p>
+<p>0 - 0 - 0 -42*62 Suns position at the beginning of Kali</p>
+<p>0 - 0 - 0 -0 Motion for 1485507 days at Maha Sidhanta’s rate (3548*17062741039")</p>
+<p>0 - 0 - 5 - 4'21 Sun’s position</p>
+<p>0 - 0 - 5 - 4*21 Sun’s Kendra’s position according to Maha Si hanta.</p>
+<p>Perihelion at the beginning of Kali</p>
+<p>2 -17 -45 -0 Motion for 1485507 days at *00075713</p>
+<p>0 - 0 -18 -4472</p>
+<p>2 -18 - 3 -4472 Deduct from the Sun’s position</p>
+<p>9 -12 - 1 -19'49 Kendra’s perltum calculated from the year 1850 A. V.</p>
+<p>Siui’s tropical position, according to M. Deverrier on 1st January 18 50 A. D. Kali Ahargan 1808293, Paris noon</p>
+<p>9‘-10°-46-43*51'<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">56</a></sup> Difference due to meridian i) - 0 -U -do M</p>
+<p>6 - 0 -Id -45'47 Deduct motion for l/4 th of a day</p>
+<p>5 -29 -58 -58-45' Add difference due to measurement</p>
+<p>°_1° J 4_ J</p>
+<p>6 - 0 - 3 -55*75 Motion for 322786 days</p>
+<p>18 ' 1 ' 4b 3S</p>
+<p>9 -12 - 2 - 9'37 Convert to the meridian of Malia Sidhanta “ 0 - 0 - 0 -4 2 t l</p>
+<p>9 -12 -1 -20*75 As per Maha Sidhanta</p>
+<p>0 - 0 - 0 - 7 26 Difference</p>
+<p>Bhashkaracharya.</p>
+<p>Epoch 1183 A. D. He lived in the 12th century A.D. His standard work on astronomy called Sidhanta Shu Oman. is held in great esteem by the modem Hindu astronomers. He composed another work later called Karn Kutuhal.</p>
+<p>Its epoch was 1183 A.fo. 1st day of the bright half of the lunar month of Chaitra.</p>
+<p>Ilis day commenced from morning. was Kali Ahargan 15647.17.</p>
+<p>Sun’s position according to Kata Deva on Kali Altaigan 1317122 evening Convert to the sphere of Zeta Piscium + 0 - 0 -50 - o</p>
+<p>0 - 0 -33 -44'H Add motion for half a day Position on 1317123 morning Add motion for 247614 days</p>
+<p>1 1 - 0 -35 -41*50 Position on 1564737 morning l i - 1 - 38 -59'84 ' As per Bliaskaracharya</p>
+<p>10 -29 -13 - 0 Difference as detailed below</p>
+<p>0 - 2 -25 -59'84</p>
+<p>* Difference due to the change in the sphere 1</p>
+<p>2 -25 in the meridian</p>
+<p>59'84"</p>
+<p>Data’s meridian was 100 Palas west of Benares. Bhaskar s was the re tore ( 100-61) 39 Palas west of Benares (59-84’’ being nearly equal to 61 Palas).</p>
+<p>Please also see the chapter on the variation in the Moon’s motion.<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">57</a></sup></p>
+<p><em>Scan pages 94–126 of the <a href="https://www.indianculture.gov.in/rare-books/title=Hindu-Aryan_Astronomy_and_Antiquity_of_Aryan_Ra.../nid=243850">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p95-1">
+<p>Difference</p>
+<p>0-0-33-34-583272</p>
+<p>Divided by 40 =50-3645818 in 1870 A.D. The Sun’s tropical daily motion according to the rates of Mr. Harkness for 1870 A.D. = 3548-33040886425 Deducted Dailv rate of orecession - ?0-'3645-8-lb— -— = O’ 13789365519^ Daily rate oi precession 365-242i986303 days The Sun’s sidereal daily motion (Indian) 3548T925152Q906'</p>
+<p>There is not the least doubt about the strict accuracy of the Sun’s sidereal daily motion, as it has given correct results even for the epoch of Vashishta Sidhanta (1905 B.C.) f _Variation* in the motion of the Moon, its perigee and nod*</p>
+<p>and of the Sun (tropical) and its perihelion.</p>
+<p>It is only by means of comparing longitudes at long intervals, that exact rates of variations can be ascertained. Unfortunately the standard Indian works, ended Sidhantas,&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>- 1 -37 -37 88</p>
+<p>1127700 ...</p>
+<p>B 11 - 5 -56-51’&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>star.&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-2">
+<p>-22 -10 - 2'34 Deduct difference due to meridian 11’ -36’5i" and the Sun’s sidereal motion for 3/4Lh of a day 44 -21 Sun’s mean position (sidereal) Kali Ahargan 1808292 at hat Deva’s meridian,</p>
+<p>a -21 -14 - 4T62 time evening. Deduct sidereal motion for 491170 days.&#160;<a class="footnote-backref" href="#fnref:p103-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-3">
+<p>-21 -35 -17 69 Sun’s position at the beginning of the epoch.</p>
+<p>H- 29 -38 -46’93 Sun’s position according to Eat Deva s Paulis Sidhanta.&#160;<a class="footnote-backref" href="#fnref:p103-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-4">
+<p>-29 -43 -44 25 Difference due to the method of making</p>
+<p>0-- Q - 1 -o7 32 observations.&#160;<a class="footnote-backref" href="#fnref:p103-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>time evening&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-2">
+<p>-11 -15 - 5*04&#160;<a class="footnote-backref" href="#fnref:p105-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-3">
+<p>- 0 -17 -41’60</p>
+<p>Add Nutation on</p>
+<p>Kali Ahargan 238562</p>
+<p>Nil&#160;<a class="footnote-backref" href="#fnref:p105-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-4">
+<p>- 0 - 0 -15'94&#160;<a class="footnote-backref" href="#fnref:p105-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-5">
+<p>-11 -15 - 5 04&#160;<a class="footnote-backref" href="#fnref:p105-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-6">
+<p>- 0 -17 -57 54&#160;<a class="footnote-backref" href="#fnref:p105-6" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>-10*-46 -43'5l”&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>- 0 - 1 0 -34* 0 Difference&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-2">
+<p>- 0 - 0 - 1 9 /</p>
+<p>Thus my rate of the Sun’s motion gives the same difference as in the case of Romak Sidhanta, marked D.</p>
+<p>It was the practice of the ancient Indian astronomers to statt their epochs from the San’s positions having no fraction of a minute, as will appear later on; hence the fraction of 34 Seconds in the figures marked A.A. represents the meridional difference.</p>
+<p>It is equal to 34 5 1 alas.</p>
+<p>This deducted from 100 Palas, the difference in time between Benares and Lat D'eva’s meridian gives 65*5 Palas, which was the difference between BeuaTes and udhishtara s meridian.</p>
+<p>The latter tberefoie, started from 3 place at 76°-27' East of Greenwich.</p>
+<p>The longitude of fcurukshetra&#160;<a class="footnote-backref" href="#fnref:p107-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>-16 -40 -24'52^&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-2">
+<p>-27 -18 [Skt.] Sidereal position on 238562 time noon.&#160;<a class="footnote-backref" href="#fnref:p108-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-3">
+<p>-12 -10 -44'15&#160;<a class="footnote-backref" href="#fnref:p108-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-4">
+<p>- 1 -16 - 5'20&#160;<a class="footnote-backref" href="#fnref:p108-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>- 0 - 0-34 0&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-2">
+<p>- 0 -10- 0 Equation&#160;<a class="footnote-backref" href="#fnref:p109-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-3">
+<p>- l - 1-52 True position of the Sun.&#160;<a class="footnote-backref" href="#fnref:p109-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-4">
+<p>- 1 -11 r52&#160;<a class="footnote-backref" href="#fnref:p109-4" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>- 0 -14 [Skt.] Mean position at noon.</p>
+<p>■ H "29 -28 —57 2(1&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>— 21 — 19 — 1*95 Deduct motion for 1105051</p>
+<p>days.&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-2">
+<p>-28 - 14 - 47 "11 Position on Kali Ahargan 703241, time evening.&#160;<a class="footnote-backref" href="#fnref:p113-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-3">
+<p>-23 - 4 - 14-82 Add motion for a quarter of a day&#160;<a class="footnote-backref" href="#fnref:p113-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-4">
+<p>- 47 04 Kali Ahargan 703241, time midnight&#160;<a class="footnote-backref" href="#fnref:p113-4" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-5">
+<p>- 23 - 19 - 1'86 Tropical position marked&#160;<a class="footnote-backref" href="#fnref:p113-5" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-6">
+<p>-10 - 46 - 43 51 Covert to Dat Deva’s meridian (minus ll'-36""60) and deduct motion for 3/4th cf a day i.e. 44-21*25"&#160;<a class="footnote-backref" href="#fnref:p113-6" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-7">
+<p>- 0 - 55 - 57*8&#36;&#160;<a class="footnote-backref" href="#fnref:p113-7" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-8">
+<p>r 9 [Skt.] 50&#160;<a class="footnote-backref" href="#fnref:p113-8" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>- 0 - 1 1 -36’60&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-2">
+<p>-10 -35 - 6*91&#160;<a class="footnote-backref" href="#fnref:p115-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>[Skt.] Deduct longitude of Zeta Piscium</p>
+<p>p - n [Skt.] 17&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-2">
+<p>-23 - 0 - 2'34&#160;<a class="footnote-backref" href="#fnref:p119-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-3">
+<p>- 0 - 1 1 -36'57 Difference due to meridian Position at Data Deva’s meridian&#160;<a class="footnote-backref" href="#fnref:p119-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>- 0 - 0 -27*21&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-2">
+<p>- 3 - 8 -17*22 As per Surya Sidhanta&#160;<a class="footnote-backref" href="#fnref:p120-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-3">
+<p>- 3 - 7 -23*71 Difference&#160;<a class="footnote-backref" href="#fnref:p120-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-4">
+<p>- 0 - 0 -53 51</p>
+<p>Surt/.r, Sidhanta a&lt; treated ty/ Varab. Mihar in hie book.</p>
+<p>Sun’s mo ion per day' 3548*16961948208”</p>
+<p>l.i'i A.D. Snk.a 60 Kali Ahargan 1183055 midnight {Sum's position al the beginning of Kali</p>
+<p>CS- 0°jj 0 -0&#160;<a class="footnote-backref" href="#fnref:p120-4" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>Deduct motion for 625233 days&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-2">
+<p>. 4 _53&#160;<a class="footnote-backref" href="#fnref:p121-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-3">
+<p>-24 -55 -5 f 15 Convett to meridian of Ujjain&#160;<a class="footnote-backref" href="#fnref:p121-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-4">
+<p>- 0 - 0 -28&#160;<a class="footnote-backref" href="#fnref:p121-4" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-5">
+<p>-24 -55 -23‘15 As per Surya Sidhanta&#160;<a class="footnote-backref" href="#fnref:p121-5" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-6">
+<p>-24 -56 - 5 Difference&#160;<a class="footnote-backref" href="#fnref:p121-6" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-7">
+<p>- 0 - 0-42</p>
+<p>Sun’s position according to M. Leverrier at Lata Deva’s meridian at midnight on Kali Ahargan 1808293</p>
+<p>8S-22°-23’-49 00" Motion for 625238 days&#160;<a class="footnote-backref" href="#fnref:p121-7" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-8">
+<p>-10 -13 -11'83 Position on Kali Ahargan 1183055&#160;<a class="footnote-backref" href="#fnref:p121-8" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-9">
+<p>-12 -10 -37‘ 17 As per Surya Sidhanta&#160;<a class="footnote-backref" href="#fnref:p121-9" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-10">
+<p>-12 -10 - 9.17 Difference due to meridian&#160;<a class="footnote-backref" href="#fnref:p121-10" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-11">
+<p>- 0 - 0 -28,0&#160;<a class="footnote-backref" href="#fnref:p121-11" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-12">
+<p>Note—T he motion has been calculated on the rate based on M. Leverrier’s determination.&#160;<a class="footnote-backref" href="#fnref:p121-12" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>-23 - 0 - 2’34 Convert to the sphere of Maha Sidhanta — 0 - 1 -45 Sidereal position, Paris noon&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-2">
+<p>-21 -15- 2*34 Deuuct (J 'StLiou of Perihelion&#160;<a class="footnote-backref" href="#fnref:p123-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>—10 -21 -21*50</p>
+<p>fe- 0 -25 -22*01&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>Note—As the Sun’s motion of Surya Sidhanta was slower by about 8'4’ per j-ear than the actual rate, all subsequent astronomers were obliged to change the starting point of (heir sphere, with a view to disturb as little as possible the calendar based on the above book, which was held in great esteem.</p>
+<p>There was a difference of about 2*-25 in 1183 A.D.</p>
+<p>Conclusion.</p>
+<p>Before concluding this book, I have to add, that I am much indebted to my old friend Rai fk.lru Babu Hira Singh Rana, pensioner, Survey of India Department, for the help he has rendered me in passing the press proofs.</p>
+<p>MS l&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-iv-miscellaneous.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. CHAPTER IV-MISCELLANEOUS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. CHAPTER IV-MISCELLANEOUS
+</div>
+</div>
+</a>
+<a href="../lib-dli-ernet-17778-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,963 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-243850-text/general-remarks.html">
+<link rel="prev" href="hindu-aryan-astronomy.html">
+<link rel="next" href="chapter-iii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>General Remarks - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#general-remarks_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+General Remarks
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu-Aryan Astronomy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-aryan-astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+Hindu-Aryan Astronomy
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+General Remarks
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="general-remarks.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+General Remarks
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#general-remarks_1" class="md-nav__link">
+<span class="md-ellipsis">
+General Remarks
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-miscellaneous.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER IV-MISCELLANEOUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-calculations.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER V CALCULATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#general-remarks_1" class="md-nav__link">
+<span class="md-ellipsis">
+General Remarks
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="general-remarks">General Remarks<a class="headerlink" href="#general-remarks" title="Permanent link">&para;</a></h1>
+<h2 id="general-remarks_1">General Remarks<a class="headerlink" href="#general-remarks_1" title="Permanent link">&para;</a></h2>
+<p>Since the advent of the British Government in India, botn Western and Indian Scholars have tried to solve the problem of the ancient Indo-Aryan Civilisation and collect­ ed a lot of useful information about different subjects including the Hindu-Aryan Astronomical science, but as far as I gather from their writings, most of them have arrived at no satisfactory conclusions, which can convince an unbiassed mind of their correctness. They have generally differed from one another’s views and have assigned various periods to the antiquity of the ancient Indo-Aryan Civili­ sation.</p>
+<p>The reasons for all this chaos are many, but I mention below only tnose which are important.</p>
+<p>(a) The present state of the ancient Sanscrit works which have come down to the present time, is that most of them were amended and enlarged from time to time while many old works of remote antiquity were reproduced in some later periods in the present classical Sanscrit, with the necessary additions to suit the time.</p>
+<p>This is the reason that different and sometimes contradictory views are expressed in them.</p>
+<p>These books are however very useful because they show the different stages of the Indo-</p>
+<p>Aryan.^Civilisation but they have misguided the judgment of many scholars who were ignorant of the fact.</p>
+<p>Religious, or natural prejudices or personal convictions of researchers who could not divest themselves of these defects owing to the first mentioned cause.</p>
+<p>t&lt;U The researchers have completely ignored the</p>
+<p>Indo-Aryan astrological science which has been of great help to me, as many works op that subject contain many valuable informa­ tion,.</p>
+<p>The existence of this science among the Indo-Aryans has been traced by me to a very remote antiquity.</p>
+<p>The Hindu nation, I think, is the only one in the present world/which braved numerous oppressive onslaughts, but escaped extinction and somehow managed to outlive other old nations and preserved the remnant of their ancient literature.</p>
+<p>The credit for this is chiefly due to the priestly caste or Brahmans and I think they have thus atoned for all the faults which are attributed to them. Whether this old nation which now shows signs of decay under its present environments will continue to exist, is a matter which only the futurity will show.</p>
+<p>Unfortunately, the Brahmans could generally preserve some of their religeous works which they esteemed much, and all other works, with a few exceptions, have been lost. The result is, that there is no reliable history of the ancient vast period.</p>
+<p>In these circumstances, a researcher must try to gather his information from all the available sources.</p>
+<p>In the absence of any ancient Indian history it is only by means of Indian Nakshatras, divisions of time and old traditions narrated in the Indian religeous works that the antiquity of the Indo- Aryan race can be traced.</p>
+<p>The solution of these points, however, depends to a considerable extent on the discovery of the ancient abode of the Aryan race.</p>
+<p>I inteud, therefore, to deal with these matters in the following paras of this Chapter.</p>
+<p>Before proceeding further, 1 wish to draw special attention of researchers to the fact, that the Vedas and the works called Brahmans are the only ancient books now existing in the world, which contain a mass of useful information on the past history of the Aryan race and that they should be studied thoroughly without any religeous bias.</p>
+<p>The original home of the Ancient Aryan race</p>
+<p>According to the Indo-Aryan "religeous works, the Creator had a son called Kashyap,/ who had two wives named Aditi and Diti. »It is stated in the Rig Veda (X -72-8), that Aditi gave birth to 8 sons. With seven, she went up to the heavens and cast away the 8th called Martand, which is a name of the /sun.</p>
+<p>the next verse (X-72-9), it is stated that the seven sons of,Aditi were born in a former Yuga but as the 8th son (Martand) used to die and again spring to life, she again gave birth to</p>
+<p>The sun was supposed to die, while fighting with Asuras, at evening, and spring to life daily, vide Vishnu Puran II-8-45 &amp; 46.</p>
+<p>Aditi was Devas’ mother and Diti of Daityas or Asuras (Rig Veda 1-113-19 &amp; V-62-8.) Accord­ ing to the Rig Veda (IX-114-4; the seven Aditya Dewas (i.t. the Dewas, the sons of Aditi) were called Vasus. According to Taitraiya Brahman (I-5-2-5) the Nakshatras or constellations were the Dewas’ abodes.</p>
+<p>The root meaning of the word ‘ Dewa ’ is a shining object and it is therefore clear that the visible heavenly bodies were origi - nally called Dewas.</p>
+<p>According to Amarkosh, an ancient Sanscrit dictionary,</p>
+<p>Asuras were also called Daitya? (Sons of Diti) and Pu&gt;rva Dewas or former Dewas.</p>
+<p>It is stated in the Rig Veda (1-22-18) that Vishnu traverses the heaven with three steps.</p>
+<p>The sun was also called Vishnu, Vide Nirukt (IV 2-37), r;n ancient Vedic dictionary.</p>
+<p>According to Surya Sidhanta and other Astrono­ mical and religious works, a Dewa’s day is equal to six months corresponding to a night of Asuras and vice versa.</p>
+<p>It is stated in the Rig Veda (IX —42—l) that Aditl begot heavenly bodies and the sun in waters.</p>
+<p>In conneeticn with the 48 ancient constellations, which have come down to the European nations through the ancient Greeks, it is noticeable that all the constellations having high North celestial latitudes, with the single exception of that called Delpkinus, are figured and named as birds, land animals including man and reptiles and objects pertaining to land, viz,,</p>
+<p>The Bears, The Eagle, The Dragon, The herdsman, The Swan, The</p>
+<p>Kneeler, The Serpent holder, The Serpent, The Maiden (Andrameda) and her deliverer ("PerseusA The lady on her throne and her husband* The^'Chariotcer, The Crown* The harp and The flying horse.</p>
+<p>As regards Delphinus, it is quite possible, that its name was changed at some time when it was close to the heavenly equator and included the stars now formed into a separate constellation called Equuleus..</p>
+<p>On the other hand several of the remaining cons­ tellations are figured and named as marine animals and rivers.</p>
+<p>In consideration of the above mentioned facts, I bare come to the following conclusions.</p>
+<p>(a) The celestial sphere was called Kashyapa.</p>
+<p>The invisible and the visible parts of the heaven were called Diti and Aditi respectively.</p>
+<p>The heavenly equator was the horizon. (d) The movement of certain stars into the invisible part of the heaven and vice versa which Was of course caused by the retrograde motion of the vernal equinoctial point, caused the ancient Aryans to name the visible stars as Dewas ( Sons of Aditi) and the invisible but formerly visible stars as Daityas (SonsofD iti) as well as Purva Dewas or former Dewas. (e) The stars marking the half of the ecliptic were Vasus.</p>
+<p>They were considered the best of all the Dewas,[vide the Rig Veda (1-43-5).</p>
+<p>They were seven in number because the three marked the equinoctial and the North Solstitial points and the rest the intervening signs.</p>
+<p>Every sign was equal to a step of Vishnu or the sun.</p>
+<p>Thus Vishnu moved upwards with three steps and downwards with three. The North Circumpolar stars and Jupiter, which was the only planet first known to the ancient Aryans, must have appeared as making about 180 revolutions in a night near the po’fe.</p>
+<p>In a day and a night of the arctic region Jupiter’s movement on the ecliptic must have been nearly equal to a sign. These facts must have led the ancient Aryans to devide the ecliptic into 6 parts and each part Into thirty degrees, corresponding to about thirty sidereal revolutions. Similarly the moon’s revolutions in the six signs which numbered about 14 caused the ancient Aryans to devide the half of the Zodiac into foui teen constellations which were called Nakshatras.</p>
+<p>When the Aryan race migrated southward and the whole of the ecliptic and .the Zodiac were known, the signs and Nakshatras were doubled. The invisible part of the heaven was supposed to have been filled with water and inhabited by Daityas, snakes &amp;c. Hence, it was presumed that the sun, the moon &amp;c. were born in waters. A Yuga, which means a couple, was originally equal to a day and a night of the arctic region. The North portion of the ecliptic was the Aryaman’s or the Sun’s path, vide(Rig Veda 1-105-6, &amp; Taitraiya Brahman I-7-6-6).</p>
+<p>It appears from the Rig Veda (V III-85-13) and Atharva Veda (X I I I -2-42 to 43) that the ancient Aryans must have discovered at some later period tlia half of the ecliptic was below their horizon, as it is inferred from these quotations that the southward half of the ecliptic was called Ansumati and the sun when moving in that part was called Krishna or dark.</p>
+<p>It was also called Rama, vide the Yajur Veda XXIX-19-58 and Nirukt 1-7. (i) The facts stated above about the 48 ancient cons - tellatious, show that the most of them were originally designed by the Aryan race but some of them were revised by different tribes of that race when they migrated southward and settledj: in different parts of the earth. It will appear from the above mentioned facts that the original home of the ancient Aryan race was in the ot ‘ h arctic region, though it is not understood how they managed to live there. It is however, quite possible that the region was formerly warmer than at present.</p>
+<p>There are also other facts which support the above conclusion and I mention below some of them. (a) It is1 noticeable that in the Vedas, there are numerous hymns praying for a life of 100 Sharats (winter)</p>
+<p>or Hima (Him means snow).</p>
+<p>The former word means winter but came to be regarded in the post vedic period as a synonym of the word ‘year’ but the second word i.e. ‘Hima’ clears the point beyond doubt.</p>
+<p>These facts show that winters were long and rigid in the regions where the ancient Aryans lived.. Atleast, they show that the original home of the Aryan race was, in some snowyj region and importance to this season was given, because the human life was considered precarious in the winter season. The author of Vrihat Arayanak Upnishad, expressed some old idea whenjhe said, that in Salvation there was neither grief nor snow. The numerous hymns in the Vedas about Indra’a (a name of the Sun) fighting with Asuras and especially Vritta ( darkness) and those praising dusk and dawn, would simply appear childish and nonsense, unless they were based on some special circumstances. (c) It appears from Grahya Sutras, the Vedic theological works, that performance of social and religeons ceremonies including that of marriage was forbidden in a dark^fortnight and in Hakshnayan. The former restriction is no longer observed but the latter is still followed* The latter term actually means the Sun’s position in the southern Solstice or when fhe Sun is in the southern hemisphere, but according to the present practice the period of the southward course of the Sun is meant.</p>
+<p>There is some special reason for.) every custom but I have beett unable to find out any satisfactory reason for these prohibi­ tions*</p>
+<p>In India, of course, three or four months of the rairnr season are somewhat inconvenient but not the the whole period how called Dakshn^yan.</p>
+<p>As regards the lunar fortnights, they are practically the same as regards the general convenience, and this is probably the reason for the discontinuance of this restriction. In the Arctic regions the circumstances are, however, different and the prohibitions for those regions, are reasonable. Pitri’s ceremony are now performed for the satisfaction of departed souls.</p>
+<p>The proper time for their performance is evening or after­ noon and the first fortnight preceding the autumnal equinox. The origin of these practices could satisfactorily be ^explained, if it were supposed that the original home of the ancient Aryan race was in the Arctic region.</p>
+<p>I think they were originally performed for tfie departing sun when it was nearing the Autumnal equinox. As according to the verses of the Rig Veda and Vishlu Puran, the sun was supposed to die and bori again, it is very probable that this belief wr the origin of the Pitri’s ceremony and the loctrine of transmigration soul. Accordii j to Vishnu Puran (II-8-80), the abode of Pitris was beyond the south solstitial point. Phis fact also explains satisfactorily the statement in Purans,, that Pitris have to cross a vast river or ocean befor they reach their destination, as the region beyond the arctic horizon was believed to have been filled with water.</p>
+<p>Iu chapter</p>
+<p>XIV of</p>
+<p>Surya Sidhanta, 9 kinds of divisions of time are mentioned.</p>
+<p>Of these, the following are noticeable in connection with this subject.</p>
+<p>Sidereal day which was equal to one Sidereal revolution.</p>
+<p>Jupiter—y.ar which commenced from the planet’s rising and setting.</p>
+<p>Manwantra, probably based on the revolutions of Pole Stars.</p>
+<p>The adoption of such a "day and a year for ordinary purposes is strange, but in the arctic region it might have been the practice to reckon time during long nights by means of Star’s and Jupiter’s revolutions around the Pole Star, for details see part 4 of this chapter.</p>
+<p>The legend of the great flood, which is also narrated in the ancient Indian religeous works, probably refers to the time when the ancient</p>
+<p>Aryans were forced to leave their arctic home, owing to some serious flood caused perhaps by glaciers.</p>
+<p>(g) The legend in Maliabharat,</p>
+<p>Valmikt Ratnayan and some other works about the creation of</p>
+<p>Stars, iu the southern region by Vishwamitra, is apparently based on the fact that he was the astronomer, who formed these clusters of Stars, when the Aryan race migrated downwards.</p>
+<p>Now I proceed to mention a very 'important point 911 this subject.</p>
+<p>Among the 48 constell­ ations which have come down from the extre­ mely ancient time and are still used by the westemastronomers, there is one which is called</p>
+<p>Hydra and is the longest of them, .e. dbout 100 degrees.</p>
+<p>Now the question arises, as to why this constellation was figured and named as a wiMur snake</p>
+<p>I have already quoted above the</p>
+<p>Vedic hymns in support of the fact, that the invisible part of the heaven was supposed tohave been filled with water or most probably that part which was between the south solstice and the autumnal equinoctial point, as the rest was the abode of Pitris.</p>
+<p>When the precession of the vernal equinoctial point caused the invisible stars to appear on the horizon of the arctic region they were figured into clusters repre­ senting marine animals, &amp;c.</p>
+<p>In support of this fact, I mention a legend narrated in the ancient</p>
+<p>Indian religeous works.</p>
+<p>At some remote past time, Dewas and Asuras churned the ocean out of which fourteen jewels were produced, includingnectar. Vishnu, so arranged the distribution of the nectar that only Dewas should drink it.</p>
+<p>But a cunning demon managed to mingle with the Dewas and drank the nectar. When found out, his head tvas cut off by Vishnu.</p>
+<p>As the demon could not die, because he had drunk the nectar, his head parsed into Dewas’ and his tail into Asuras’ regions as separate bodies.</p>
+<p>This legend apparently refers to an astronomical event which necessitated a rearrangement of Nukshtras, owing to the appearance of some new stars on the heavenly sphere in the arctic region,</p>
+<p>The legend is supported by the following facts.</p>
+<p>Among the Indian Naksliatras there is one which is called‘ Ashlesha’.</p>
+<p>The word means an object which has lost its connection with its body.</p>
+<p>The Nakshatra is figured as the head of a dragon and its presiding deity is sarp or serpent.</p>
+<p>The Nakshatra is the head of the constellation called Hydra by the ancient Greeks.</p>
+<p>As it was a watei snake, its presiding deity was a land serpent called Draco. It is noticeable that the longitude of Delta Hj^drae and Lambda Draconis is nearly the same.</p>
+<p>The former star marks the commencement of Hydra’s head, while the latter of Draco’s tail.</p>
+<p>Draco is a North circumpolar constellation and is situated very high above Hydra. It appears from the above mentioned facts that these constellations were purposely designed and that the above legend, as narrated in the Indo-Aryan religeous works, was based on an actual astronomical event.</p>
+<p>It is noticeable that the old principal stars of</p>
+<p>Chitra Nakshatra i.c. Delta and Theta Virginis, which are referred to in the Indian astronomi­ cal works and even in the Rig Veda (II-35-3)</p>
+<p>were called ‘Apa’ (water) and Apam Napat or</p>
+<p>Apam Vatsa (child of water), while the cons­ tellation beyond 180 degrees or half of the zodiacal sphere was called Revti, Min or Fishes.</p>
+<p>According to Rig Veda (VI-55 4 and 0, VI-53-1)</p>
+<p>Pushan, which was a name of the sun and of the presiding deity of Revti or the Fishes, was the lord of the sun’s path and had goats (Pegasus^ for the team he drove and had other bay steeds (Aries) at hand and with the aid of both of them he slew Vritta or darkness.</p>
+<p>It appears, that Delta and Theta Verginis were named ‘water’</p>
+<p>and ‘child of water’ when they appeared for the first time on the horizon of the arctic region.</p>
+<p>CHAPTER III.</p>
+<p>3. Antiquity ot Indian Nakshatras.</p>
+<p>At the outset, I may note with a view to avoid any misunderstanding that I shall use the word ‘Constellation’ only for those groups of stars which are not the Indian Nakshatras.</p>
+<p>When the ancient Aryans were living in the arctic region they had naturally much regard for the sun and fire, which were the chief objects of their comfort.</p>
+<p>I belive, in fact, that the ancient Aryans were originally the sun and fire worshippers.</p>
+<p>They called the suu by various names, some of which were subsequently assigned to certain groups of stars with regard to their position iu respect to the sun. It appears, however, that in course of time the origin of such names was forgotten and stars were ranked as superior and inferior Dewas.</p>
+<p>When the ancient Aryans came to know that certain stars were not subject to periodical disappearance from the arctic horizon, they were even deified and Specially those which had very high altitudes.</p>
+<p>Accor­ ding to the Vedas the chief work of Indra was the killing of Vritta or the demon of darkness and it appears therefore that the rising sun was called by that name!</p>
+<p>The setting sun was probably named Rudra, because it was the fore­ runner of a terribly cold long winter in the arctic region and the ancients used to mourn for the departing sun.</p>
+<p>The word Rudra is derived from the root‘ Rud’ to weep and iu secondary sense a terjjble object is also called Rudra.</p>
+<p>The midday sun was probably called Prajapati or Brahma.</p>
+<p>The sun s position at the south solstitial point or the midnight sun was named Vishnu or Krishna.</p>
+<p>This is the reason that these deities are figured as having dark complexion. far as I have been able to ascertain the above mentioned names ot the Sun were subsequently assigned to the follow­ ing constellations.</p>
+<p>Indra—Ophiuchus and Hercules.</p>
+<p>Rudra— Ursa Minor.</p>
+<p>Brahma— Lyra and Auriga.</p>
+<p>Vishnu— Cygnus.</p>
+<p>The longitudes of Alpha and Epsilon scorpii, the present and the former chief stars of</p>
+<p>Jyeshta Nakshatra, the presiding deity of which is Indra nearly agree with those of Epsilon and Alpha Hercules respectively.</p>
+<p>According to a legend which is narrated in several Indian religeous works, there was a hero called Vali or a mighty one.</p>
+<p>He conquered Dewas and became their lord or Indra.</p>
+<p>He had a celestial necklace, vide Mahabharat ( XIV-223-23 ).</p>
+<p>Subsequently he was deprived of his position by Vishnu and another Deva became India.</p>
+<p>Vali was granted a boon by Vishnu that the latter would guard the former’s new abode in Fatal or lower region in the shape of a dwarf.</p>
+<p>It appears tuat originally there was a constellation called Vali, which included the present three groups of stars, now known as Ophiuchus, Corona and Serpens. Apparently owing to its size it was called Vali or a mighty one,</p>
+<p>When a part of it disappeared from the arctic horizon in consequence of the polar movements, the constellation known as Hercules was appointed as the successor of Vali and the latter was divided into three parts called Corona, vSerpeus or Serpent and Ophiuchus or Serpent holder.</p>
+<p>From the nature of the boon granted to Vali, it appears that Hercules was named Irdra when Alpha Ophiuchi marked the Sun’s south Solstitial position.</p>
+<p>This is also supported by the fact, that Alpha Aurigae marked at the time the North solstitial point and that the constellation of Auriga is still called Brahma Kashi or the sign of Brahma.</p>
+<p>Brahma is also the presiding deity of Abhijit Nakshatra and apparently</p>
+<p>Auriga succeeded to the position when a new Indra was appointed.</p>
+<p>Thus in a complete revolution of the vernal equinoctial point, there were 2 Indras and 2 Brahmas, vide the last part of this • chapter.</p>
+<p>Rudra is the presiding deity of Adra Nakshutra the principal star of which-is Alpha Oriouis.</p>
+<p>Its longitude is almost the same as that of Alpha Ursae Minoris.</p>
+<p>The latter constellation was therefore called Rudra.</p>
+<p>Moreover, this deity is associated with serpents and in fact the constellation called Draco almost encircles Ursa Minor or Rudra.</p>
+<p>When the abode of the Aryan race was in the arctic region the half of the Zodiac Northward of the heavenly equator was divided into 6 signs and 14 Nakshatras.</p>
+<p>Some other constellations were also designed for determining the Sun’s probable movements below the arctic horizon, which the ancient Aryans might have been able to find out by means of a full moon. least they might have been, able this way ascertain the</p>
+<p>Sun’s position at the South solstitial point for the purpose of finding out the time their midnight.</p>
+<p>In thi'- connection it is noticeable that the chief stars of the Indian Nakshatras are with a few exception^ neither the most brilliant stars of their Naksha­ tras nor do the)’ mark the limits of the latter, but the majority of 1hem were so selected that two of them must have marked approximately the North and South solstitial points at a time.</p>
+<p>I believe that this was the case originally with all the principal stars but some of them have undergone changes in course of time.</p>
+<p>The above, of course, appears very strange, considering the fact that the Indo-Aryans used to measure longitudes of stars on polar circles or declination and not n latitudinal circles. Vide Whitney’s Stirya Sidhanta.</p>
+<p>Under these circumstances, I am of opinion that originally it was the practice among the ancient Aryans to note down the stars, which from time to time marked the North and South solstitial points.</p>
+<p>Such stars numbered 120 which were called Asuadityas.</p>
+<p>When the Nakshatras were formed, certain Asuadityas were fixed as the principal stars of the former.</p>
+<p>It is very Atrange, that there are sons principal stars of the Indian Nakshatras which have almost the same longitudes, if measured on latitudinal circles, as those of Alpha Ursae Miuoris, Delta Cygni and Gamma 'Cephei which must have served the purpose of a pole star in the past ages.</p>
+<p>Alpha Lyrae the chief star of Abhijit Nakshatra must have been also at some time close to the pole.</p>
+<p>The above coincidence cannot be a mere chance, but must have been due to the fact that the principal stars of the Naksha­ tras concerned (Alpha Orionis, Beta Delphini and Eta Tauri the chief stars of Adra, Dhanishta and Kritika respectively) were selected when Alpha Ursae Minoris, Delta Cygni and Gamma Cephei were .either pole stars or situated at the tipie near the pole. It is however, remarkable that longitude o: Alpha Draconis which was the pole star about 5000 years ago, does not coincide with that of ail}' principal star.- o' the Indian Nakshatras.</p>
+<p>This is pronably due to some change in the chief star of Purva Phalguni, the Nakshatra concerned.</p>
+<p>It is stated in the Indo-Aryan religeous works, that at the beginning of the Creation, Vishnu or the Sun was sleeping on a Nag (water snake) and Brahma was sitting in a lotus flower, the plant of which grew from the navel of Vishnu. Nag was, of course, the constellation subsequently figured and named as Ashlesba or the head of Hydra, Vide the preceding part of this chapter.</p>
+<p>As already stated, the presiding deity of Abhijit Nakshatra is Brahma ami its principal star is Alpha Lyrae.</p>
+<p>It appears, however, from the legend that the star referred to was not the pole star at the time, but it was not very far from the pole.</p>
+<p>Appa­ rently the time alluded to was the period when the South solstitial point was marked on the Arctic horizon by Alpha Ursae Majoris, a star of the constellation of Bears.</p>
+<p>The abode of Pitris or departed souls which was, according to th£ belief of the ancient Aryan race, beyond the South solstitial point, was marked on the Arctic horizon by Delta Ursae Majoris.</p>
+<p>There is only a difference of about a degree in the longitude of this star as compared with that of Alpha Deonis, the principal star of Magha Nakshatra.</p>
+<p>This is the reason that Pitris were fixed as the presiding deities of this Nakshatra when it subsequently appeared on the Arctic horizon and was designed as a Nakshatra.</p>
+<p>The following facts strongly support the above conclusion.</p>
+<p>Accordine to the Rig Veda, the Bears or the Sapt Rishis were the old Dewas of Pitris, Vide (X-1G9-4).</p>
+<p>The dead used to go to them ( X -16-1) and they puuislitd Pitris for their sins (X-15-G;.</p>
+<p>Subsequently, Yama was appointed as Deity of Pitris.</p>
+<p>Phther Cassiopeia or Triangulam was Yama but most probably the latter.</p>
+<p>When Alpha Ursae Majoris marked the South solstitial point on the Arctic horizon the constellation called Draco or land serpent was designed as a contrast to the supposed Nag or water snake below the horizon.</p>
+<p>It was called hiahush by the ancient Indo-Aryans and was figured, as if it was riding on a chariot, vide Rig Veda f i l l -53-6 &amp; VIII- 46-27;.</p>
+<p>The constellation of Bears and Auriga were then named chariot and charioteer respectively.</p>
+<p>When in the course of time the North solstitial point was marked by Ashlesha Nakshatra or the head of Hydra, the latter was figured as a water snake and the constellation of Draco or sarp was fixed as its presiding deity.</p>
+<p>The Bears were renamed as Sapt Rishis or the seven saints, owing to their changed position. It is stated in the Indian religeous works, that Nahush became a serpefit with his head downward as was his position at the time, owing to his former sin. which he had committed by making Sapt Rishis as his chariot. course the legend was devised to account for the cha- -ed positions of the constellations concerned. Subsequently Aunga was also named Brahma, as already stated.</p>
+<p>From the above mentioned facts, I have drawn the following conclusions.</p>
+<p>When the Nakstatras and Constellations were formed in the Arctic region, the star called iieta</p>
+<p>Delphini. which is, the chief star of Dhanishta marked the North solstitial point. Delia Cygui, the longitnale of which is almost the same as that of the former, was the pole star. Alpha Lyi ae was also not very far from the pole and the position of the midnight Sun was marked by</p>
+<p>Alpha Ursae Majoris.</p>
+<p>Since the formation of Nakstatras, the ancient</p>
+<p>Aryans continued to live in the arctic region till at least the time when the North solstitial point was marked by Alpha Auiigae.</p>
+<p>There is however a strong evidence to show that they continued to live in the arctic region, even after the time alluded to above.</p>
+<p>The stars Delta and Theta Virgims were called by the Indo*Aryans as Apa (water) and Aparn Vatsa (child of waters), respectively.</p>
+<p>It is quite clear ll.erefore that they weie so called when they last appeared on the arctic horizon u when they coincided with the vernal equinoctial point. In this Connection it is noticeable, that at the time referred to the Autumnal equinox was in Revtt Nakshatra, which is still called the Fishes.</p>
+<p>Probably the Aryan race migrated South ward at about this period, owing to some serious flood in the Arctic region caused perhaps</p>
+<p>Glaciers. T think it was the greatdeluge, which to alluded to bv Hebrew and Babylonian taditions.</p>
+<p>The legend about l i e</p>
+<p>,» the ludo-Aryan religeous , .rent fist, which helped the ancients at the time. It quite possible that the com■'cUaticm of F.sl.es ought have pome connection with the great fish or the astensm was so named in commemoration of the deluge.</p>
+<p>According to the Indian astrological works, a death in a family when the moon is in the five Nakshatras, commen­ cing from Dhanishta (Dolphin) forebodes successive deaths in that family.</p>
+<p>This superstition, apparently originated at the time when the abode of the Aryan race was at some place where the part of the Zodiac marked by these Naksha­ tras was below the horizon.</p>
+<p>The superstition was most probably due to the fact that a death in a family during a long cold night and specially when there was no moon, must have been very inconvenient and dangerous to other members of that family.</p>
+<p>In this connection, it is noticeable that the constellations corresponding to these five Nakshatras, are figured as marine animals among the 48 constellations which have come down through the ancient Greeks.</p>
+<p>When the South solstitial point reached the Indian Nakshatra, now called Mul, the abode of the Indian branch of the Aryan race, was in some place the latitude of which was about 50 degrees North.</p>
+<p>The position of this Nakshatra at the time is clearly referred to in the Vedic theological works.</p>
+<p>It appears from Taitraiya Aranyik (TI - 6 l and the AthafVa Veda (III-2-7-4) that there were two stars Which were called Vrichritrau. It is stated in the Atharva Veda (V i-110-2) that one of them was detached from Jyeshta, that they were formed as a Nakshatra, which was called Mul Varhni and that they belonged to Yama, the present deity of Pitris or departed souls. The present Nakshatra Mul, which is next to Jyeshta was formerly called Mul Varhni, Vide Taitraiya Brahman</p>
+<p>The word means a destroyer of its race or its lower body.</p>
+<p>These stars were probably also called Shablau a id Kal Kunjas. Itis stated in the Rig Veda (X-14-10-U) that the two dogs named Shablau guarded the Pitris’ path to Varna’s abode.</p>
+<p>According to Taitraiya Brahman (I -i-2-4 to 6) some demons called Kal Kunjas constructed a fire altar (probably ^THe tower of Babel referred to in the holy Bible) to go up to heaven.</p>
+<p>Indra the head of Dewas also put a brick called ‘‘Chitra’ which is at present a name of a Nakshatra (Virgin,). They climbed up to heaven, but Indra pulled out his brick and they tumbled down, but two of them flew up to heaven and the rest were killed by Indra.</p>
+<p>The two, who flew up to heaven, were called heavenly dogs, vide also Shatpath Brahman (II—I -2-13 to 17).</p>
+<p>In the Atharva Veda three heavenly dogs called Kal Kunjas are mentioned Vide VI-80. According to Mr. Robert</p>
+<p>Brown, the 27th Babylonian asterism consisted of Theta, Iota, Kappa,</p>
+<p>Lambda and Upsilon, Scorpii and its presiding deity was a leader of the dogs.</p>
+<p>The stars stated above are situated in the present Indian Nakshatra called Mul.</p>
+<p>According to astrological works and Valmiki Ramayan, the birth of a child when the moon is in the above Nakshatra forebojdes the destruction of the child’s family.</p>
+<p>The birth of a child at the end of Jycshta is also inauspicious.</p>
+<p>It is clear from the above mentioned facts, that the Nakshatra now called Mill lost, at some time, its lower body and that the Nakshatra was replaced by an asterism called. Mul VarhnL, which was formed by detaching a star from Jyeshta.</p>
+<p>Its other name Vrichritrau shows that the new Nakshatra consisted only of two stars, as the word was used in its dual form.</p>
+<p>This shows that only one star of the old N akshatra did not disappear.</p>
+<p>The Nakshatra’s position at the South solstitial point at the time is proved by the facts, that it belonged to Yama the god of 'Pitris and that the two stars consisting the Nakshatra guarded the Pitris’ path to Yaraa’s abode.</p>
+<p>Foreign evidence on the point is furnished by the Babylonian scheme of asterisms.</p>
+<p>There can be no doubt that the stars referred to are Epsilon and Upsilon Scorpii.</p>
+<p>The former was originally the principal star of Jycshta and was replaced at the time by Alpha Scorpii, the present chief star of that Nakshatra.</p>
+<p>There is another .-eSt^X Star called Lambda Scorpii which is very close to Upsilou Scorpii.</p>
+<p>It must have been included later in Mul Varhni Nakshatra, thus increasing the number of heavenly dogs to three, as stated in the Atharva Veda.</p>
+<p>Now the question arises as to how the old Nakshatra lost its lower portion.- It must have been dire to the fact that the latter had disappeared from the horizon of the then abode of the . Aryan race.</p>
+<p>About 900 years later when the South solstitial point reached Jyeshta, this Nakshatra was named Rohni, because the Sun’s Northward movement then commenced from Jyeshta.</p>
+<p>It is no longer called Rohni, but it appears from Taitraiya Brahman [1-5] that at least up to the time when that work was composed, the two Nakshatras, the chief stars of which are4 Alpha Tauri and Alpha Scorpii, were called by that name.</p>
+<p>Iota Aurigae was probably the original principal star of the Nakshatra now called Mrigshira.</p>
+<p>Beta Orionis was substituted for it and the Nakshatra was named Mriga or deer, as appears from the Rig Veda [ VII -93 -14].</p>
+<p>Mriga is also mentioned in Taitraiya Brahman [1-5], not as a Nakshatra, as in the Rig Veda, but as a constellation situated close to the present Nakshatra Mrigshira.</p>
+<p>It is therefore quite reasonable to suppose, that the latter was substituted for the former Nakshatra Mriga.</p>
+<p>This was not however the actual fact, as appears from the Rig Veda (X -61-59) and Aitraiya Brahman (III-33).</p>
+<p>In the Rig Veda hymn, it is stated that Prajapati or Brahma approached his own daughter.</p>
+<p>This hymn is explained as stated below by the auther of Aitraiya Brahman.</p>
+<p>‘ ‘ Prajapati fell in love with his own daughter. transformed himself into a buck, while his daughter assumed the shape of a female deer.</p>
+<p>The Dewas then became angry and produced a horible Dewa and ordered him to kill Prajapati.</p>
+<p>The former then pierced the latter with an arrow.</p>
+<p>Then Prajapati became Mriga, the killer Mrig Vyadh, the female deer which had been called Rohit became Rohni and the arrow was named the three knotted arrow. Vide also shatpath Brahman (II-1-8).</p>
+<p>According to Surya sidhanta, Delta Aurigae, Alpha Auri ,ae and Sirius are respectively called Prajapati or Brahma, Brah ua PIriday or the heart of Brahma and Mriga Vyadh or the hunter of deer. Alpha Aurigae is the brightest star of the constellation and must have been originally called Prajapati instead of his heart. Moreover, its right ascension nearly eoincides with that of Alpha Tauri, the chief star of Rohni Nakshatra, when these stars mark the vernal equinoctial point.</p>
+<p>This was most probably the reason, that Alpha Aurigae was hired as the presiding deity of Alpha Tauri and was therefore cosidered as the latter’s, father.</p>
+<p>From the above mentioned facts, I have come to tne conclusion that the star Alpha Tauri was originally called Rohit, on account of its colour, that it became Roh ni when it bevan to move Northward from the South solstitial point,, as its present name (Rohni) shows, that Mriga Vyadh or Sirius became visible for the first time when the right asoeusion of Alpha Aurigae coincided with that of Beta Orionis, the principal star of the old Nakshatra Mriga, that Prajapati was then substituted for the former and the belt of the Orion was named as Ishu trikanda or a three knotted arrow.</p>
+<p>When Alpha Aurigae no longer served the purpose of Mriga Nakshatra, the present Nakshatra Mrigshira or the head of the deer was formed.</p>
+<p>It appears therefore that the abode of Indo- Aryans was in 33 or 34 latitude North when Alpha Tauri marked the South solstitial point, i.e. more than 11000 years ago.</p>
+<p>It is stated in Puranas, that e. Dewa calted Skand, YJhos,e , foster .mothers were</p>
+<p>Kritikas or Pleiades was bora tor destruction of demons and was appointee, Indra to the command of Dewas army, vide also Mahnbliarat till-Chapters 223 to 2291.</p>
+<p>It is qiut'e possible that this Dewa was Beta Orionis and was so named when, at the autumnal equinoctial point, there was a slight difference between its right ascension and that of Eta lauri, the principal star of Kritika.</p>
+<p>It is also quite possible, that the latter star was called Skand, when it was fixed as the chief star of that Nakshatra.</p>
+<p>There is, however, one strong evidence, which does not support either of the above suppositions.</p>
+<p>In Yajur Veda, the Kali</p>
+<p>Vuga is called Skand.</p>
+<p>Another name of this Yuga is 1 ishya or Pushya, and Skand must have had some connection with that Nakshatra.</p>
+<p>Skand was either Alpha Canis Minoris or it was another name of Sirius.</p>
+<p>Most probably it was the latter, as right ascension of Sirius coincided with that of the chief star of Tishya, when Alpha Tauri marked the South solstitial point vide the legend about Prajapati,</p>
+<p>So far, I have dealt with the Vedic Theologieal works, which of course, are very ancient.</p>
+<p>I now proceed to give some infoimation bearing on the subject of the Indian Antiquity, which I have gathered from astrological and other works of later period.</p>
+<p>The works on the Indian astrology, are very important, because they contain some valuable information about the history of the Indian Nakshatras, since the time when the vernal equinoctial point began toretrogade through the Indian Nakshtra called Adra, the principal star of which is Alpha Orionis.</p>
+<p>As these works contain no reference to any obsolete Nakshatras, i must presume that this was the time, when the science of Astronomy began to be used for Astrological purposes, though there are some indications in those works which certainly show, that Astrology in primitive form was in vogue, even in a very remote period. Periods of planets were fixed from time to time for the purpose of for telling a mgn s-</p>
+<p>114S» fortune during bis life time.</p>
+<p>Tliese were called Daslia? and they were of several kinds.</p>
+<p>I propose to mention a few of them in the order of their antiquity. The oldest of them is called Ashtotri, aggregating 108 years.</p>
+<p>Perhaps this period was considered at that time the maximum duration of the human life and this fact, probably accounts for the practice of using a string (Mala) of 108 beads for the purpose of a prayer.</p>
+<p>The period w’as divided into 8 unequal parts and they were allotted to the Snu, the moon, five major planets and to the moon’s node, which was called Rahu. Four were considered good and the rest bad, but it is significant, that the order, in which they follow one another, is not in accor­ dance with the practice of the Indian Astronomers, whose works are still in existence.</p>
+<p>It does not even agree with the names of the heavenly bodies, assigned to week-days. The order in which the Dachas are stated is the following. Snn, Moon, Mars, Mercury, Saturn, Jupiter, Rahu and . Venus.</p>
+<p>The number of Nakshatras used is 28, of which the first is Adra, which is the sixth of the present arrangement of</p>
+<p>This shows that the Dashas were designed 27 Nalcshatras. when Adra Nakshatra beaded the list or the Vernal equinoc­ tial point was retrograding through it.</p>
+<p>It is also a proof beyond doubt of the fact, that the five major planets were known to the Hindu Aryans at the time.</p>
+<p>As regards Rahu, it cannot be said positively that it was even at that time the name of the moon’s node, as is the case at present.</p>
+<p>It is quite possible that the Indians of that period gave that name to a supposed demon, who caused eclipses of the Sun and the moon.</p>
+<p>The second Dasha is called Yogni of 36 years, a period which shows that the maximum age was still considered of 108 years, and every Dasha was to run thrice in a full age.</p>
+<p>This Dasha also begins from Adra Nakshatra.</p>
+<p>The third Dasha is called Binsotri, aggregating 120 year? which commences from Kritika Nakshatra, i-e. the third niln constellation of the present arrangement.</p>
+<p>The number of the Dashas is nine, id. one more Dasha for the moon’s second node,</p>
+<p>It is therefore probable, that the Indians of that period knew the true cause of eclipses.</p>
+<p>The Dasha was designed when Kritika headed the list of Nakshatras, and the vernal equinoctial point was retrogading through it. regards the works on the Muhwrtas. a careful study of the various groups in which the Nakshatras were formed from time to time, gives very valuable information on the subject. I lie oldest classification which is even referred to in Graliya Sutras, the ancient works on the Vedic rituals, is the division of Nakshatras into three groups, namely female, neuter and male begin nig with Adra Nakshatra, as is the case with the above mentioned AshtotH and Yoffni Dashas.</p>
+<p>This division was theicfore made, when the vernal equinoctial point was in that Nakshatra. When it retrograded to Rolrui, the fourth constellation of the present arrangement, the Nakshatras were formed into 4 groups of 7 constellations each, which were termed blind &amp;c and commenced from Rohni.</p>
+<p>It also appears probable that another division of 2S constellations into 7 groups, corresponding to week days and called Dliruva &amp;c was also made at about the same time, as Rohni is placed in the fust group.</p>
+<p>This is the oldest reference to the week ^ays in the Indian books which have come under my notice. WhetJ the vernal equinoctial point retrograded to Kritika Nakshatra, the Nakshatras were again formed into several groups commencing from Kritika for various astrological ' purposes, including the marriage ceremony and suitability. of brides and bridegrooms on astrological points of view. Of these, I may mention Yoni, Ranch Shalaka, Yamitra, Shaui Chakra, Aikargal and Sapt Nadi Chakra.</p>
+<p>A curious way. of naming children still exists among tLc .Jmdus, which was apparently devised for the sake of facility in foretelling events.</p>
+<p>It was first designed when the venial equinox was either in Adra or Kritika.</p>
+<p>Every Nakshatra was divded into 4 parts and one alphabet was</p>
+<p>This is calld Aval' Horn C ha A. allotted to every part. It at present begins from the first quarter of Ashwar (Aries), which flow heads the list of Nakshatras. with theletter ‘C u. But why it is galled Avak and whs it begins from ‘Chu and not from the letter iOha The reason is simply this, that the method of thus naming children was dev sed long before the Venial equinoctial point retrograded to</p>
+<p>Ashwani Nakshatra, as will appear from the following circumstances. The first part of Kritika is represented by the Vowel V i Then 4 short vowels, follow.</p>
+<p>Then the first consonant is ‘va’ with its inflections according to the sound of every vowel. The next consonant is ‘Ka’ and so on.</p>
+<p>I*or facility of reference, the first three Alphabets were grouped in naming the design. It is also noticeable, that the letter Cha’ and its inflections are partly allotted to the first Nakshatra Ashwani and partly to Revti, the last Nakshatra of the present arrangement.</p>
+<p>These facts very clearly show, that this method of naming children was adopted, when Kiitika was the first Nakshatra and when the Vernal equinoctial point was retrograding through it, but a further scrutiny of the arrangement of Alphabets, produces an impression, that the origin of the method was earlier and that it was revised during the</p>
+<p>Kritika period.</p>
+<p>There being</p>
+<p>112 parts of 28 Nakshatras, 5 vowels and 19 consonants were allotted</p>
+<p>100 parts</p>
+<p>(5 parts for vowels and 95 for 19 consonants with their inflections) and the remaining 12 consonants without infh;ctio7i8 to the rest. These 12 letters were allotted to the second, third and fourth parts of only 4 Nakshatras, situated at intervals of six Nakshatras, commencing from Adra.</p>
+<p>It is also noticeable that the arrangement of Alphabets neither agrees with the present classification nor with that of the renowned gramm arian Painini, though there would not have been the least inconvenience, if either classification were followed.</p>
+<p>This shows that the Indian classification of Alphabets have ntvdcrgoue many changes.</p>
+<p>The above facts also prove beyond doubt, that Alpha­ bets with their classification into vowels and 'consonants, with their inflections, were known to the ancient Indians, at least in the Kritika period, if not earlier.</p>
+<p>When the Vernal equinoctial point retrograded to Bharni, the 27 Nakshatras (the number was reduced to 27 during the Kritika period) were divided into 3 parts of 9 each, commencing from Bharni, for foretelling events, according to the positions of Venus, vide chapter 9 of Varahi Sanhita.</p>
+<p>When the Vernal equinoctial point reached Ashwani ( the aries ), the first Nakshatra of the present arrangement, the Indian Astrologers made some further divisions of 27 Nakshatras, commencing from Ashwani (The Aries), as for an instance, the Trinadi chakra. I have now traced the Indo-Aryan antiquity by means of Naksha­ tras, but I think it would not be out of place to mention here, some other facts which are connected indirectly with the above subject.</p>
+<p>The Sanscrit word for Sign is Rash or Rashi, vide Indian Astronomical works and Amarkosh dictionary.</p>
+<p>The word is also used in this sense in Mahabharat, vide Ban Parva, chapter 190 verses 90 &amp; 91. This word has been used in connection with the constellation of Auriga, which Was called</p>
+<p>Brahma Rashi, vide Mahabharat Bhishma Parva, chapter 3 and Valmiki Ramayan VI-4-48.</p>
+<p>It is strange,' that the ancient names of Alpha Ilerculis and Alpha Opbiuchi should begin with the word ‘Ras’ ie Ras-al-Gathi and Ras-al-IIague.</p>
+<p>a he difference ■ between the longitude of Alpha Ophiuchi and that of A' dm Auric.;e, the most brilliant star of the constellatin'’ called' Brahm Rashi, is almost equal to 180 degrees or one half of the sj uere. I have already stated that the latter constellation, which had been Oiiginally named charioteer was called Brahm Rashi, when its chief star Alpha Aurigae marked the North solstitial point.</p>
+<p>The longitude of the former principal star of Jveshta Nakshatra (Epsilon Scorpii) is nearly the same as that of Alpha Hereulis and they both marked therefore the North solstitial point at some time.</p>
+<p>I have already stated that the former was transferred to Mul, when South solstice was in that Nakshatra.</p>
+<p>The Indian Nakshatras, with their presiding dieties and the 43 constellations which have come down to the European nations through the ancient Greeks, appears to have had a common-origin. In support of this conclusion, I have already referred to the similarity in the names of the constellations, called Ursa Major, Draco and Hydra, as well as in their posi­ tions.</p>
+<p>There are however, some other important points .in connection with this subject.</p>
+<p>Among the 48 constellations there is one which is called Aquila or the eagle.</p>
+<p>It corres­ ponds to the Indian Nakshatra, called Shrawan, the presiding deity of which is Vishnu. The riding bird of this divinity is Garur or Eagle.</p>
+<p>Another Sanscrit name of Kritika Nakshatra is Vahula, which means‘many’.</p>
+<p>Its Greek name Pleiades also means ‘Many'.</p>
+<p>Its Hebrew name ‘ Kimali’ means cluster, and its Babylonian name ‘Kimtu’ means ‘family’. It may, however, be argued, that the Indians borrowed the name from the ancient Greeks.</p>
+<p>Fortunately, there is a clear evidence rebutting the above argument.</p>
+<p>far as I know, there is no explanation for assigning such a name to this asterism in any foreign work.</p>
+<p>This is, however, not the case with the ancient Indian works.</p>
+<p>It is clearly stated in Shatpath Brahman (II-1-8-2), which is a very ancient work and was composed when the Vernal equinoctial point was retrograding through Kritika Naksha­ tra, ie more than 4000 years ago, that other asterisms consist of one, two, three or four stars, but the stars in Kritika are more than in any Nakshatra.</p>
+<p>The above facts clearly show, that originally, the zoadical constellations among the Aryan races were like those of Indo-Aryans.</p>
+<p>It appears therefore, that these cons­ tellations were grouped together represent the twelve signs of the zodiac, most probably, when the Vernal equinoctial point was in Pleiades and figured according to some old name of one of the components or according to the whim of the designer. I have seen it stated, that because tiger, elephant, &lt;Stc are not represented in these figures, these constellations were not formed in India. this connection, I may refer to the Rig Veda hymn X-28-4in which Lion or Tiger and Fox are mentioned.</p>
+<p>Moreover* in the calendar of Paras Ram, which was started in 11,6 B.L. commencing from the then North solstice, the months are named after the Signs and these agree with the present Sanscrit names of the twelve signs.</p>
+<p>It will however appear from the facts stated above in connection with the word ‘Ras or Rashi’ that this was not the first attempt for grouping of constellations but there had existed some former groups whioh were revised to suit the time in the Kritika period.</p>
+<p>4-Cycpes, Y ogas and K appas.</p>
+<p>A-Gemral Information.</p>
+<p>Among the diffeicnt kinds of days, months and years, as mentioned in the Hindu astronomical works, the following are noticeable : —</p>
+<p>Hakshatra d iy ...</p>
+<p>A Sidereal revolution.</p>
+<p>Pam’s day</p>
+<p>One lunar mo(nth.</p>
+<p>D m is day</p>
+<p>One Tropical year.</p>
+<p>Dewa’syear</p>
+<p>360 Tropical years.</p>
+<p>Nakshatraysar ...</p>
+<p>A Synodical revolution of Jupiter.</p>
+<p>The first was based oa the revolution oi stars which is caused by the earth’s rotation on its axis.</p>
+<p>J he modern .scholars believe that the second was based on the discovery made by the ancient Indo-Aryans about the Moon's rotation on its axis once in a lunar month. According to their belief, a full Moon is Pitri’s Midday. is therefore very probable, that the ancient Aryans when living in the arctic region used to determine the Sun’s South Solstitial position, winch was according to their belief the abode of Pitris or departed souls, by means of a full Moon.</p>
+<p>The third was apparently a day and a night of the arctic region.</p>
+<p>The fourth is not mentioned in Mahabharat and was probably designed for astronomical purposes.</p>
+<p>1 he fifth is mentioned in Surya Sidhanta, Vide Chapter XIV, and was based on Jupiter’s rising or setting.</p>
+<p>According to the Indo-Aryau astronomical works and Manusmriti, there were the following kinds of Yugas and Cycles.</p>
+<p>Jupiter’s Yuga, which consisted of twelve Synodi­ cal revolutions of the planet and commenced from its rising or setting.</p>
+<p>This is the oldest of all the</p>
+<p>Yugas and is mentioned even in the Rig-Veda.</p>
+<p>B'ive years Yuga, consisting of 62 lunar months, viz, 60 ordinary and two additive lunar months.</p>
+<p>The Yuga was divided into five years of 366 days each.</p>
+<p>(e) A Cycle of 60 years, based on five revolutions of</p>
+<p>Jupiter and two of that of Saturn, Vide Bhishma</p>
+<p>Parva of Mahabharat, Chapter 3.</p>
+<p>It is stated therein that the Indian year, used at the time, was based on these two planets.</p>
+<p>(&lt;*) A Cvcle called Kalpa or a day of Brahma but exclvuive of night.</p>
+<p>It consisted of a very long period, as per details given below —</p>
+<p>DEWA’S YUGA.</p>
+<p>Krit yuja</p>
+<p>4800 Dewas years.</p>
+<p>Tret*</p>
+<p>3600</p>
+<p>Dwapardo.</p>
+<p>2400</p>
+<p>Kali</p>
+<p>1200</p>
+<p>Dewci’s Yuga</p>
+<p>... 12000</p>
+<p>1000 Dewa’s Yugas or 4320000000 tropical years- were equal to a day of Brahma and a night was also of the same duration.</p>
+<p>A day of Brahma was divided into 14 parts, called Manwantras.</p>
+<p>According to the Hindu Astronomical works, the present period is the 28th Kali Yuga of the 7th Mamvantra. It commenced from the first day of the month of Chaitra in 3101 B.C.</p>
+<p>According to these works, every Yuga commences from the first day of the bright half of the month of Chaitra, i.n. from a new Moon of that month.</p>
+<p>Now, I quote below the Indian religeous works, which differ on some points from the astronomical works. this connection, it may be noted that all those works in which astronomical calculations are based on the above mentioned figures of Kalpa and Yugas, were composed after the commencement of the Christian era ( see also note about Surya Sidhanta).</p>
+<p>In the Mahabhafat, the xreriods of the four Yugas are stated fn Ban Parva, chapter 188 and Shanti Parva, chapter 231, but in the text, the word ‘year’ is simply used.</p>
+<p>In the latter Parva, however, the description of Brahma’s day is preceded by some explanatory words, which clearly show, that the periods are expressed in human years.</p>
+<p>In fact, there is no mention? of a Dewa’s year but only a Dewa’s Yuga of 12000 years is stated.</p>
+<p>In the Atharva</p>
+<p>Veda ( VIII-1-2-21 ), the figures 432X10000X100 are mentioned in words, which probably \~refer to the number of years in a Kalpa, but the last multiplier should be 1000, instead of 100 to give the figure, as mentioned in the Surya Sidhauta.</p>
+<p>The word used is ‘Shat’ , which ordinarily means 100.</p>
+<p>It is stated in Brahmand Puran, that the present Kali Yuga cummeiictd from a fu-U Moon in the mouth of Magh, while according</p>
+<p>Muhurt</p>
+<p>Chinta</p>
+<p>Maui (an Astrological work), Kali Yuga began from a new Moon. The disagreement between these two woiks is, however, not of any importance, considering the fact that two kinds of calendars were once prevalent in India.</p>
+<p>One of them used to commence from a full Moon and the other from a new Moon.</p>
+<p>According to Ban Parva of the Mahabharat (chapter 190 verses 90 and vl), Kali Yuga was to end when the conjunction of dm San, the Mcon and Jupiter was to take place in Tiskya or Pitshya Nakshatra in one Sign.</p>
+<p>The use of the word Kashi or Sign is noticeable specially, because Pushya is in the sign of Cancer, according to the present arrangement of Nekshatras commencing from Ashwanj. The use of the vm d, therefore clearly shows that the Nakshatra was not in one sign, at the time when the Mahabharat or at least the chapter referred to was composed, and that the word Raslii meant a Tropical sign and not a Sidereal one, as is the practice at present.</p>
+<p>This practice is not supported even by Surya Sidhant, Vide Chapter XIV of the work.</p>
+<p>It was state 1 by Gnrga and Parasar astronomers, that if the Sun should (urn to the North without reaching the end of Shrawauor to the South without reaching the middle of Ashlesha, then there would be much danger to the world, Vide Bridh Garga Sanbita.</p>
+<p>This statement simply meant, that in the circumstances referred to, Kali or dark Yuga would commence.</p>
+<p>dear from the above quoted references, that Kali Yuga actually commenced when the</p>
+<p>North solstitial point began to retrograde from the middle of Ashlesha and ended, when the conjunction of the Sun, the Moon and Jupiter took place in Pushya Nakskatra in one sign, at about the North solstitial point.</p>
+<p>In certain Astrological works, the lunar days from which the past four Yugas commenced, are stated as follows</p>
+<p>Krita</p>
+<p>9th day of the bright half of the month of Kartik.</p>
+<p>Treta</p>
+<p>3rd day of the bright half of the month of</p>
+<p>Vaisakh.</p>
+<p>Dwapar...</p>
+<p>Full Moon of Phalgun, according to Muhurt</p>
+<p>Ganpati and some other works, while according to some books new Moon of</p>
+<p>Magli.</p>
+<p>Kali</p>
+<p>New Moon of Magh, full Moon of Magli and 13th day of Asliwin.</p>
+<p>The variations in the dates of the last two Yugas were, ofcourse, due to the revision of the periods of the four Yugas and to the changes in the Calendars.</p>
+<p>But these dates clearly show, that the assumption of the author of Surya Sidhanta and of the other Astronomical works of the same type, that all the four Yugas commenced from the new Moon of the mouth of ChaiDa, is quite wrong.</p>
+<p>The first two Yugas did not commence even from a full or anew Moon.</p>
+<p>It was believed by the ancient Indo-Aryans at about the period of the great.war of Mahabharat, that prosperity and good actions were supreme in Krita Yuga, that in the next Yuga, they were three fourths, that in Dwapar one half and that in Kali Yuga one fourth.</p>
+<p>This belief is still held by the orthodox Hiudus, but I. shall shortly show that, otiginaily these Yugas were simply designed for Astrono­ mical purposes.</p>
+<p>When the general condition of the world did not improve after the end of the last Kali Yaga,1 as had been anticipated, the period of the Kali Yuga was increased under the pretext, that in older works the periods of the four Yugas had been stated according to Dewa’s years and not human years.</p>
+<p>It appears, however, from the hymn of the Atharva Veda, already referred to, that a Kalpa did not correspond to a day and a night of Brahma but was equal to the period state ' in the hymn.</p>
+<p>The Dewa’s Yuga and its division into 4 parts were based, in fact, on the movement of the North solstitial point, as per details given below. Treta ... The period during which the</p>
+<p>North solstitial point retrogrades through</p>
+<p>Visakha. Swati, Chitra, Hasta(l2- X 4 =</p>
+<p>51- degrees) and 2 - degrees of Uttra</p>
+<p>Phalguni Nakshatra</p>
+<p>54degrees. JDwapar Uttra Phalguni 10^ , Furva Phlaguni 12^ andMaghal2~ Kali</p>
+<p>... Ashlesha 12^ and Pushya 5^ Krita ... Pushya 7’’, Punarvasu 12^, Adra 12^</p>
+<p>Mrigshiral2^, Rohni lZ^andKritika^- 72 Total of 14 Naksbatras</p>
+<p>ISO do.</p>
+<p>When a full Moon occurs either in Ashlesha or Magha, the month is called Magh.</p>
+<p>The last Kaliyuga therefore commenced from the month of Magh. .Similarly, Treta began in the mouth of Vaisakh and Dwapar in that of Phalgun. Kiita Yuga must have begun from Pausb and ended in Kartik,</p>
+<p>So the date given in Astrological works is actually the one on which a Treta began and a past Krila Yuga came to its end.</p>
+<p>I think, the date was purposely preserved to show the period of an entire Dewa’s Ynga of 12000 Jupiter’s years. Thus, a Treta Yuga commenced from 9th of Kartik and the next on 3rd of Vaisakh.</p>
+<p>This shows that the number of lunations during the period were not full, but were short of five days.</p>
+<p>Kali Yuga commenced from Ashlesha ("Water Snake or Hydra) Naksliatra and wa.s there­ fore called a dark Y uga.</p>
+<p>It was also named Tishya, because it ende.d when the</p>
+<p>North solstitial point was in that Nakshatra.</p>
+<p>Dwapar and Treta were so named, because their periods were double and treble of the shortest Yuga respectively.</p>
+<p>According to Astronomical works, the word ‘Krit’ means four and it appears therefore that the first Yuga was also called on the same principle.</p>
+<p>The last Kali Yuga commenced when the North solstitial point was in the middle of Ashlesha, because prior to its commence­ ment, the number of Nakshatras was reduced from 28 to 27.</p>
+<p>When the ancient Aryans were living in the arctic region, they adopted a Yuga which was equal to 12 Synodical revolutions of Jupiter.</p>
+<p>It appears that in course of time, they were able to find out by experience, that 1000 of these Yogas were equal to a Dewa’s Yuga or the period during which the North or the South solstitial point moved 180 degrees.</p>
+<p>They divided this Dewa’s Yuga into four parts, apparently for the sake of convenience.</p>
+<p>By calculat­ ing the periods according to the mean rates of motions, as stated in Herschel’s Astronomy for the epoch of 185o A.I)., I found that 12 Synodical revolutions of Jupiter were equal to 4786*60,908 days and 162,08986 lunations and that a Dewa’s Yuga was equal to about 13104*8 Sidereal and 13105 3 Tropical'years, according to the present rate of the precession. It appears that, the ancient Aryans divided the Debra's Yuga into 4 parts with regard to lunations, as per detail below : — Kali</p>
+<p>' ... 1200 Jupiter’s years ... 16208.9S6 lunations. liwapzr...</p>
+<p>2400</p>
+<p>32417.972 Treta</p>
+<p>... 3600</p>
+<p>4S626.958 Krila</p>
+<p>... 4800</p>
+<p>64S35.943</p>
+<p>Total</p>
+<p>12000</p>
+<p>162089.859</p>
+<p>A Dewa’s Yuga consisted therefore of 162090 lunations, mi nits abou; 4 or 5 days, and the fraction is almost the ••••;• as dedumul from the above mentioned dates of the Y</p>
+<p>",'ii rite of the precession is 54 seconds per Jupiter’.'</p>
+<p>' -d revolution.</p>
+<p>This rate was apparently taken by i’.u .:i:j &gt;r of-Surya Sidbanla from some ancient work a id he ad ’pic l it under the misapprehension that it was for a ridereal year.</p>
+<p>The mean rate per Sidereal year amounts to nearly 49.45 seconds, instead of 50.44 as determined by Mr. Stockwell.</p>
+<p>According to the ancient Aryans the obliquity was equal to 24 degrees.</p>
+<p>I think it was the mean quantity, as was the case with he rate of the preces­ sion of equinoxes.</p>
+<p>According to my determination, the rate of the precession varies twice between 52.5266 and " 55.-.'334 seconds per Jupiter’s Synodical year during a complete revolution of the vernal equinoctial point 16. ju 24000 Synodical years of Jupiter.</p>
+<p>As regards the period of a Kalpa stated in the Atharva * Veda, I am of opinion that a Dewa’s Yuga consisting of about 162'." -'</p>
+<p>\: ’°4 k nations was multiplied by 36000, with a yin ■/ to avoid Inc fru 2 ' t by designing a year of Brahma and by assumi” .?</p>
+<p>of hi-</p>
+<p>• as the duration of his age.</p>
+<p>Brahma s y ... ■ h*; r&gt;re are also mentioned in Surya !r ihanta, but the author of that work has increased eyeu this peiiod of Kalpa.</p>
+<p>When the ancient Aryans were living in the arcticregion, the only heavenly bodies known to them which moved from one star to another during- the night time, were the Moon and Jupiter, as Venus and other plan s were discovered long afterwards.</p>
+<p>By means of these two, they designed the constellations, the lunar months and the Yuga,. based on twelve</p>
+<p>Sjmodical revolutions of Jupiter. It is noticeable, that a revolution is nearly equal to 13’- lunations, and that 67 revolutions ar almost -nual to 9- 3 k think, this war the reason which le to ado t two kinds of calendars i.e» one begin i ng V mfuili' the other from a new Moon.</p>
+<p>ProVbly i.</p>
+<p>also dm the above mentioned facts, that J^Viter was c V ! Dewars priest and guide. When Vends s discover.- , it was first named Ushtra, as it was visible only at dusk or dawn.</p>
+<p>This planet was made the priest of Asuras, because it remained generally in their region, -i . below the arctic horizon.</p>
+<p>The word Yuga actually means a coup1:-, and .a day and a night of the arctic region was called, a Yuga, Vide the Rig Veda (X-72-9).</p>
+<p>Similarly the Yuga of Jupiter was so named, because during a revolution the planet remained partly above and partly below the arctic horizon.</p>
+<p>When the ancient Aryans found in course of tun;, that their pole star was also moving, they designed nDcwn’s Yuga, based on a half of the revolution of a pole star.</p>
+<p>The polar movement is dearly referred to in Yog Darshau, wlncil is a Philosophical work.</p>
+<p>When the Aryan race migrated southward, a Yuga of 5 years and a cycle of CO years were designed apparently to suit the changed circumstances.</p>
+<p>The former was called t. Yuga, because it consisted of two,additive lunar mouths. The cycle was based on five Jupiter's and two tv-turn's revolutions, Vide Mahabharat BhisLtna Parva chapter 3. It is stated therein, that the Indian calendar was based on thg movements of these two planets.</p>
+<p>B — Antiquity o f the Yugas.</p>
+<p>Dewa’s and human Yugas are mentioned in the Rig Veda (X-72-3), (1-92-11) and (VII-9-4).</p>
+<p>In the Rig Veda hymn (1-158-6), the words ‘Dashme Yuge’ are stated. . This shows that the nuniber of Yugas was not less than ten. The hymn most probably refers to the Yuga of Jupiter, based on its twelve Synodical revolutions.</p>
+<p>Five years Yuga mentioned in the Mahabharat (Virat Parva chapter</p>
+<p>Panch Sidhantika, fehushrut, Chanakya Arth F sKra &amp;c.</p>
+<p>The years of this Yuga were called by diffe’-a" name?. which are mentioned in several works and even in the Ya/ir Veda (X X V II-45).</p>
+<p>I lie words Krita, Treta, Dwapar and .Yskand are stated in the Yajur Veda (X X X .18).</p>
+<p>The first three are the names of the first thiee part:: of Dewa’s Yuga and the last was most probably another name of Kali Yuga.</p>
+<p>As already state-’ . Kali Yuga was also called Tishya Yuga, because it was to end when the North solstitial pbint was to reach that Nakshatra. There are no prominent stars in this asterism and it is very probable that some brilliant star, the right ascension of Which coincided with a star of this Nakshatra, when it was at the vernal equinoctial point, was selected as the principal star of the asterism.</p>
+<p>In Mahabharat and several other works, a legend about the birth of ,Skanda is narrated, from which it appears that the star so selected, was either first seen by the ancients above their horizon or was not included formerly in any Nakshatra.</p>
+<p>But the former fact is more probable than the latter from the context of the legend. This star might have been either Alpha Canis Majoris or Sirius.</p>
+<p>5. T he Vedtc period.</p>
+<p>No astronomical work of this period has come down to the present time and it is only from the religious works generally that some information about the time can be drawn.</p>
+<p>The most sacred books of the Hindu Aryans are tie four holy Vedas, Viz Riga, Sam/ Yajur and Atharva. Opinions differ as to the time, when they were composed, but there is not the least doubt that they are the oldest books in the world, a-fact not contested even by the Western Sanscrit scholars.</p>
+<p>The followers of the Vedic religion, of course, believe that the Vedas are the revealed works, and have existed since the beginning of the human, creation. The -word ‘Veda’ means kowledge, and the true knowledge is of course eternal, but this fact does not imply that the books called the Vedas havt</p>
+<p>-isted in their present form since the creation.</p>
+<p>They composed in verses in a cultivated and perfect language and metres used are based on a scientific system of music.</p>
+<p>Every word is marked with a particular sign for its proper pronouncement.</p>
+<p>They were therefore not composed by. a primitive nation.</p>
+<p>The Vedas are generally the collections of hymns and Consequently do not give much information about the state of the r ation’s civilisation.</p>
+<p>Moreover, the</p>
+<p>Vedic scholars are not unanimous in their interpretation of the Vedic text and therefore no implicit reliance can be placed on the existing translations of the Vedas.</p>
+<p>There are, however, clear passages in the works which are geuejally free from controversial points and they show the advanced state of civilisation existing in the Vedic period.</p>
+<p>In the Vedas the following particulars are given at 'the commencement of each prayer.</p>
+<p>At least this is the case with the first three Vedas, but these particulars are not given in the copy of the Atharva Veda, which is in my possession.</p>
+<p>Name of composer and often his parentage and family name.</p>
+<p>Metre used.</p>
+<p>Name of the deity to whom the hymn is addressed.</p>
+<p>that family</p>
+<p>A Scrutiny of the family names show prayer songs composed at different periods formed the nuclei's of the Vedas. Many hymns are repeated in two, thre.e or all the Vedas and in a few cases with changed wordings, As for au instance, in the 13th hymn of the Rig Veda X-S5, the words ‘Agha’ and ‘Arjuni’ occur.</p>
+<p>This hymn is repeated in the Atharva Veda (VIJfl-1-2-21) but the above words are replaced by</p>
+<p>‘Maglm’ and</p>
+<p>‘Phalguui* respectively, which are the present names of the 10th and Util Indian Nakshatras, beginning with Ash win: (Aries.;. The former word ‘Agha’ is so ar &gt;Vc that it is not traceable</p>
+<p>This is r in any other work.</p>
+<p>the reason that the compiler of the Atharva V</p>
+<p>, thought it advisable to repeat the hymn in the book vitk changed wording.</p>
+<p>The hymn therefore is a very old. one.</p>
+<p>In the previous parts of this chapter, I • have already quoted several hymns bearing on the subject of the Indo-Aryan antiquity : it is needless for me to refer to them again.</p>
+<p>The latest astrono­ mical event which is alluded to in the Rig Veda, concerns Rohni Naksliatra. It refers to the period when Alpha Tauri marked the South solstitial point about mere than 11000 years ago.</p>
+<p>The present names of the Indian lunar months are not mentioned in the Vedas, with (he probable exception of the verses X III-25 and 26 of lbe Yajur Veda, in which the words Jyeshta and Asbarha occur in connection with.the spring season: they might have reference to the Indian months of the same names.</p>
+<p>Obsolete names of the Indian months, v I rich were based on the seasons, are detailed with the s ’usovs concerned in the Yajur Veda, vide chapter XIII and X IV and some of them are also mentioned in the Rig Veda (VII 14-1 and V II-56-19).</p>
+<p>This1 fact show that these hymns were composed before tie</p>
+<p>Indian months were named after Nakshatras.</p>
+<p>It should, however, be borne in mind that the existing. Sanscrit dictionaries are no guide in this matter.</p>
+<p>They were composed at about the tune, when the months of Cliaitfa and Vaisakh corresponded to the spring season and the anthors th.ereof naturally concluded that the months of Madhu and Madhava mentio.ned in the Yajur Veda, as the months of the spring season meant Chait'ra and Yais^kh. This however, was uqt the actual fact, as the former were based on a Sidereal and the latter on the Tropical year.</p>
+<p>But it is certain that the lunar months are very old, vide part 4 of this chapter, though it cannot be said with certainty when they were named after Nakshatra. There Eire however, reasons to believe that the present names were designed when the Vernal equinoctial pohu was retrograding through Adra or Mrigshir Nakshatra.</p>
+<p>It is stated in Malic,'bharat, that some of the hymns of the Yajur Veda had been lost and a sage named Yagyavclka obtained them from the Sun god, vide1 Shanti Parva chapter 318.</p>
+<p>So it is quite possible, that the verses of the Veda referred to above in which the words Jyeshta and Ashailia occur, in connection with the spring season, were composed by Yagyavalka.</p>
+<p>As regards the number of the Vedas, there was difference of opinion even in the time, when Mahabharat or at least the chapter 43 of Udyog Parva was composed. is also stated in Ba.i i'urva chapter 149, that tlier was only one Veda, and o e w 'w in Krit Yuga and four Ved,as and 4 castes in Dwc.pi.r Yuga.</p>
+<p>Acco -ding to Adi Parva of the same work, a Sage mmic.'. . V'yw ; anauged end divided the Veda into four parts.</p>
+<p>It is also noticeable, that in the country of Siam, the persons professing the Yedic religion recognise only some parts of the first three Vedas, viz, most part of the Sam Veda and parts of the Pig and Yajur Vedas. There are many hymns in which the Vedas are mentioned bv their names,bin it is noticeable tl.-j v.</p>
+<p>■ i only two Vedas are stated, they are geneially the Rig and the Sain, when three, they are the Rig, the Sam and the Yajur, and the name of the last Veda is mentioned only, when all the four Vedas are stated by name.</p>
+<p>Only 3 Vedas are mentioned in Mauusmriti, Atrismriti, Gita and several other ancient works.</p>
+<p>In Vrilrat Arnyak, Ckkandogya, and Taitriya Upuisliadas and Katyayan and Vyas Sfuritis, a work called Artkavangiras is mentioned after tke three Vedas.</p>
+<p>An Atkarva sect is mentioned in Amarkosh dictionary.</p>
+<p>Under the above circumstances, I have come to the following conclusions :—</p>
+<p>That family prayer songs formed the nucleus of the original Veda and that it was enlarged from time to time.</p>
+<p>(b) That the' hymns best suited to singing were collected together and named the Sam Veda.</p>
+<p>(c) That when sacrifices came into much vogue and were considered as the best means of securing salvation, the Veda called Yajur, which specially treats this subject, was compiled from the theological works existing at the time. ■</p>
+<p>That some portion of the existing Yajur Veda was composed by Yngya Valka, who thus enlarged the original work.</p>
+<p>That the last Veda, which was originally named</p>
+<p>Arthavangiras, was probably composed by a physicion named, Atharva, as appears from the following facts : —</p>
+<p>The Indian Medical Science is treated occasionally in this work.</p>
+<p>Preference was given to this Veda and to the Brahnm js versed in it by the author of Charak, the well known ancient medical work.</p>
+<p>A sage named Bhishag Atharva and some othe sages bearing the same family names composed some hymns which are now found in all the Vedas,</p>
+<p>They were apparently incorporated in the first three Vedas by their composers or by Vyas who arranged the Vedas.</p>
+<p>It appears that Arthavangiras was formerly not recognised as a Veda, except by the Brahmans of the medical profession.</p>
+<p>Probably the majority of the priest­ hood viewed ic contemptuously, as appears from the facts that according to Mauusmriti (X I-38), the hymns of Atfiarva were used for evil purposes and the Brahmans versed in it were not allowed to participate in Sliradh (Pitris) ceremonies, vide Atri smrili verse 382.</p>
+<p>In course of time, the prejudices against it wore off gradually, as is apparent from the fact that in certain Upnisliadas and Smritis, its teaching is recommended but it is called by its original name i.e. Arthavangiras.</p>
+<p>I think, the sage named Vyas formally recognised the work as one of the Vedas. lie arranged the Vedas mid numbered their hymns, chapter &amp;c, and I believe there have been no further additions to the works.</p>
+<p>As regards the antiquity of the Vedas, I have already stated that they are the collections of the hymns composed at different periods.</p>
+<p>The Rig Veda hymns (X -7 2 -8 &amp; 9, IX-114-4-&amp;C), which refer to seven Vasus and to the Yuga consisting of a day and a night of the arctic fegion, are apparently the oldest.</p>
+<p>The Atharva or the last Veda was composed aflei the war of Mahalharat i.e. about 2400 B.,C. as will appear from the following facts: —</p>
+<p>The Ayan or the North solstitial point was in fagha Naksliatra, vide the Atharva V( da</p>
+<p>XIX-1-7.</p>
+<p>In the above quoted hymn, a complete list of</p>
+<p>28 Nakshatras beginning with Kritika is given</p>
+<p>In their regular order.</p>
+<p>This hymn clearly shows that Magha marked the North solstitial point and that the vernal equinoctial point was retrograding through Kritika.</p>
+<p>King Pariksliit of Kuru race is mentioned in the</p>
+<p>Atiarva Veda, vide chapter X X.</p>
+<p>He was the grandson of Arjun of the Mahabharat war and ruled India after Yudhishtara’s death.</p>
+<p>The work was therefore composed probably in the time of Parikshit and certainly before the reduction in the number of Nakshatras, i.e.</p>
+<p>before 1905 B.C.</p>
+<p>The last fact clearly show's, that the Atharva Veda was not composed in any previousi revolution of the vernal equinoctial point.</p>
+<p>6 - T h e W a r of M a h a b h a r a t.</p>
+<p>This war is described in the epic poem called Maha­ bharat, but unfortunately the following extracts from the work about the time when it occurred, are vague and unsatisfactory.</p>
+<p>Ban Parva, chapter 121 verse 20.</p>
+<p>The time was the conjunction of the Treta and Dwapar Yugas.</p>
+<p>Ban Parva, chapter 149 verse 38.</p>
+<p>The present is the Kali Yuga, which has lately commenced.</p>
+<p>Gada Parva, chapter 60 verse 23.</p>
+<p>“ Know that KalfYuga has commenced.’ ’</p>
+<p>Shanti Parva, chapter 339,</p>
+<p>Shri Krishna was born in the period of conjunction of Dwapar and Kali Yugas.</p>
+<p>There are, however, other works which give the information in question.</p>
+<p>The author of Panch Sidhantika ( Varah Mihr) composed another work called Varahi Sanhita. it is stated therein, on the authority of Bridh Garga, that Maharaja Yudhistar was the ruler of India 2526 years before the commencement of the Shaka era, when the Sapt Rishis were in the constellation of Magha.</p>
+<p>A similar statement is met in Raj Tarangni, an ancient history of Kashmir. is noticeable that the number of years is not mentioned in round figures, i.e. in hundreds or even tens, which might have been the case, if these gentlemen had any doubt about the accuracy of their statements.</p>
+<p>This clear evidence is however, not generally accepted, as I have discovered from discussions on the subject in several, papers.</p>
+<p>Oue of them has tried to prove that the era meant by Varah Mihr was that of IyOid Budha.</p>
+<p>I think this is the view of the orthodox people who try to reconcile in this way the statement of Varah Mihr -with the vague expressions in Mahabharat on the subject.</p>
+<p>But there is not the least evidence in support of this argument, as the era of Lord Budha is nowhere used by the Hindu astronomers, including Varah Mihar. It is therefore absurd to believe that the latter used that era in this particular instance.</p>
+<p>Moreover, the word used is ‘ Shaka.’ No other era than that of Salivahan is, generally meant by that word. Other scholars of advanced views dis­ believe Varah Mihra’s statement, owing chiefly to the apparent absurdity of the latter part of it and partly to the fact that the period is irreconcileable with the geneologies of the Indian kings, given in the Puranas.</p>
+<p>As regards the first point, they have ignored the fact, or probably they had no idea, that the. principal stars of the Indian Nakshatras Had been arranged according to their places in their right ascension, as is the present practice of modern astronomers, vide star cotalogues, nautical almanacs, &amp;c. The apparent movement stars their right ascension not uniform, but varies case every star, according to its position in the heaven at different periods.</p>
+<p>A reference chapter 230 of Jiau</p>
+<p>Parva of</p>
+<p>Mahabharat, will show that a calendar beginning from Dhanisbta was brought into use, that "prior to its adoption the time was calculated from Rohni and that the change in the calendar was made owing to the fact that the star Abhijit (a. Lyrae) had left its former position among, the Nakshatras.</p>
+<p>This fact clearly supports the above statement, that the principal stars of the Indian Nakshatras were arranged according to their right ascensions. regards the Sapt Rishis ("The Bears,), the change in their position was simply due to their present faster motions in their right ascension than that of the principal star of Magha (a. Leouis'.</p>
+<p>The ignorance of the real cause led the Indian astronomers to ascribe fanciful movements to Sapt Rishis, with a view to reconcile their positions in their (astronomer’s^ time, with those at the time of the war.</p>
+<p>As regards the geneological tables of the Indian kings in the Puranas, I may state that they are not reliable, considering the mutilated state of the existing works which differ from one another numerous points.</p>
+<p>Some gentlemen have tried to amend in places the various state­ ments in these works, bearing on the point in question, in order to reconcile them to their views.</p>
+<p>As for an instance, they have modified some unreasonable long durations of certain dynasties, with reference to the number of their kings.</p>
+<p>They have, however, quite ignored the fact, that it was more probable that the errors were in the number of kings, because it was the tendency of the authors Puranas to show that the human life lasted for longer periods in past ages than at present.</p>
+<p>On the other hand, a clear statement of Garga, who is even mentioned in Mahabharat as an astronomer, (Shanti Parva chapter 59) and that cf the author of the ancient history of Kashmir, cannot he lightly treated, especially when there is a strong corroborative evidence on the point in the Atharva Veda, vide the Vedic period.</p>
+<p>It appears also from many astronomical works, that Yudhishtara’s era was once prevalent in India and there is therefore no reason to suppose, that all records about it were lost before Garga’s time, who lived before Mahabharat was composed and long before the time when the country was covulsed with serious and hostile foreign invasions.</p>
+<p>It is therefore, quite clear that his statement was based some authentic records.</p>
+<p>will appear from my calculations, that Yudhishtara’s era commenced in 2448 B. C. (2526 + Shaka era minus the Christion era) from the vernal equinox, which occurred on a full Moon the end of the Indian month called Vaisakh, that the first month of the era was Jyeshta, that the time of commencement was afternoon and that the starting place of the meridian, which suits the calculation, wms some place near Kurukshetra, the battle field of the war.</p>
+<p>It also appears that the old /limits of the Nakshatras were revised, commencing from the vernal equinox at the time, that Rohni was the first constellation, that the time was reckoned from that Nakshatra, as stated in Mahabharat, and that a sphere was started from a point, which was exactly at a distance of;3|th&lt;of a Nakshatra from the star Zeta Piscium, the principal star of Revti.</p>
+<p>It is noticeable that according to this sphere, the longitude of Chitra ^a. irginis), as reckoned from the beginning of Ashwiui was 180 degrees, as stated in Surya Sidhanta.</p>
+<p>All these facts cannot be considered as the result of a mere chance. There can therefore, be no doubt about the facts, that Raja Yudhishtar started an era after his accession to the throne, which commenced from the vernal equinoctial day on the full Moon and from the beginning of an Indian lunar month (Jyeshta), and that the meridian started from a place neat Kurukshetra, which was fixed iu commemoration of his victory at that place.</p>
+<p>The various statements in Mahabharat, about the time of the great War, were due to the changes iu the periods of the four Yugas, referred to in part 4 of this chapter and to the enlargement of the book at different periods.</p>
+<p>It appears from Mahabharat chapter 230 verses 7 and S, that the calendar beginning from Dhanishta Nakshatra was prevalent when the chapter referred to was composed and that the calendar was substituted for the one beginning with</p>
+<p>Rohni</p>
+<p>Nakshatra.</p>
+<p>The latter was apparently Yudhishtra’s calendar.</p>
+<p>It is also referred to even by Jains, vide Jin Vijaiva Kavya, in which it is stated that Kumaril Bhatta was born in 2077 of Yudhishtra’s era. 7—State of Indian Civilisation in the Vedic and</p>
+<p>POST'VEDIC p e r io d.</p>
+<p>As this subject is quite distinct from the scope of this work, I shall briefly state the facts which have come to my notice, while making astronomical researches.</p>
+<p>The state of the Indian civilisation when the Yajur Veda was composed, can be inferred from the fact, that a considerable number of professions and industries are stated therein, vide chapter X X X -5 &amp;c,</p>
+<p>Some of them I mention below. Iron arms holders, priests, soldiers, dancers, singers, carriage builders, carpenters, potters, jewellers, rope makers, physicians, star gazers, syce, elephant keepers, cowherds, character builders, bankers, iron and gold smiths, drivers, &amp;c.</p>
+<p>The mathematical knowledge of the ancient Indo- Aryans can be judged from chapter XVII of the Yajur Veda, the works of Arya Bhatta, Brahma Gupta, &amp;c. and from the skill they displayed in making their sacrificial grounds of numerous geometrical figures. There are numerous works on the medical science which is also treated in the Atharva Veda. The Musical science can best be judged from the various metres adopted in composing the Vedic songs.</p>
+<p>The ancient ^-AAr^fan’s knowledge of astronomy can be ascertained from the information contained in this work.</p>
+<p>They were aware of the fact, that the Moon shines with the Sun’s light, vide the Rig Veda IX-97-41 and Nirukt XI-1-8.</p>
+<p>The earth’s rotation about its! axis and around the Sun was discovered by some of the Indian astronomers, as appears from Arya Bhattiya (498 AD) and Pauch Sidhautika. The ancient Aryans were aware of the movements of the celestial poles, vide Yog Darshau.</p>
+<p>8—Indo Aryan Religton.</p>
+<p>As in the case of the Ancient Indian civilisation, I shall confine myself to a few general remarks on the subject. The religious beliefs of the ancient Indo-Aryans are embodied in the Vedas, but unfortunately there is much controversy about the interpretation of the Vedic terminology. Some state, that the Vedic Aryans were worshippers of elements, while others believe, that they were pure monotheists.</p>
+<p>In fact, some of the hymns are so clear, that even the western scholars had to admit that those were addressed to the Almighfly.God. As regards the existing, religion, I think there can hardly be any kind of spiritual belief, whi'ch is not to be found in the religion called Hinduism.</p>
+<p>This is most probably due to the fact, that the Vedic religion is a very ancient one, dating back to thousands of years; that during this long period it came into contact with numerous faiths and that its followers had no idea of fanaticism but had, even among themselves, the full liberty of holding religious views.</p>
+<p>It was appar­ ently due to this fact, that even atheists were tolerated, as appears from Mahabharat and Valmiki Ramayan.</p>
+<p>Rven to this day, marriages are allowed between Hindus and Jains, though the latter hflld quite different religious views.</p>
+<p>Lord Budha, the founder of the Budhist religion, was one of the ten incarnations of Vishnu, according to Hindu" belief. Under these circumstances, it seems very strange that dtnong the Hindus there are numerous classes of peoples, who are called untouchables.</p>
+<p>The real fact is that there ' has always been an inherent racial pride in the Aryan race. They easily tolerated different religious beliefs, but could on no account allow any union by marriage or otherwise, with persons of different race.</p>
+<p>To carry out this principle, they had lo prescribe very hard rules and incorporated them into religious works.</p>
+<p>As appears from Mahabharat, there was originally one caste, but subsequently for economic reasons, the people were divided into three castes, based on pro­ fessions.</p>
+<p>W hen the ancient Aryans came into contact with other races, probably as conquerors, they classed them as Shudras or the serving caste.</p>
+<p>It was-- purely a colour question, as according to chapter XVIII of Vashishta sruriti, Shudras were black people.</p>
+<p>In course cf time, the rigid­ ness of the caste system increased and persons born of intermarriages between the three original castes of the Aryan blood were also classed as Shudras, but of a superior status.</p>
+<p>But persons of Aryan race who contracted alliances with Non-Aryan races and their issues were classed as untouchables, as a deterring punishment.</p>
+<p>9— A n t iq u it y of t iie I n d ia n A st r o l o g y.</p>
+<p>I have already traced the antiquity of the Indian superstitions about the five Nakshatras, begining with Dhanista and the Nakshatras called Jyeshta and Mul.</p>
+<p>The present system of foretelling a man’s fortune by means of a horoscope was most probably devised by tne ancient Greeks and was adopted by the Indo-Aryans, between 300 and 100 B.C.</p>
+<p>It is referred to in Valmiki Ramayan, but no trace thereof is to be found in Mahabharat and earlier works.</p>
+<p>The use of many Greek wordsT such as Hora, Leo &amp;c in the Indian astrological works, also supports the above conclusion.</p>
+<p>The original Indian system of astrology was based on the Moon’s Nakshatras.</p>
+<p>The antiquity of this</p>
+<p><em>Scan pages 12–60 of the <a href="https://www.indianculture.gov.in/rare-books/title=Hindu-Aryan_Astronomy_and_Antiquity_of_Aryan_Ra.../nid=243850">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="hindu-aryan-astronomy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Hindu-Aryan Astronomy">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Hindu-Aryan Astronomy
+</div>
+</div>
+</a>
+<a href="chapter-iii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER III">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER III
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

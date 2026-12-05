@@ -1,0 +1,716 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-243523-text/translation-of-the-surya-siddhanta.html">
+<link rel="prev" href="for-consultation.html">
+<link rel="next" href="surya-siddhanta.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Translation of the Surya-Siddhanta - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#translation-of-the-surya-siddhanta_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Translation of the Surya-Siddhanta
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Translation of the Surya Siddhanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="for-consultation.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOR CONSULTATION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Translation of the Surya-Siddhanta
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="translation-of-the-surya-siddhanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Translation of the Surya-Siddhanta
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#translation-of-the-surya-siddhanta_1" class="md-nav__link">
+<span class="md-ellipsis">
+Translation of the Surya-Siddhanta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="surya-siddhanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Surya-Siddhanta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translation-of-the-surya-siddhanta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Translation of the Surya-Siddhanta (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="surya-siddhanta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Surya-Siddhanta (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#translation-of-the-surya-siddhanta_1" class="md-nav__link">
+<span class="md-ellipsis">
+Translation of the Surya-Siddhanta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="translation-of-the-surya-siddhanta">Translation of the Surya-Siddhanta<a class="headerlink" href="#translation-of-the-surya-siddhanta" title="Permanent link">&para;</a></h1>
+<h2 id="translation-of-the-surya-siddhanta_1">Translation of the Surya-Siddhanta<a class="headerlink" href="#translation-of-the-surya-siddhanta_1" title="Permanent link">&para;</a></h2>
+<p>&lt;-}ocl ®un&gt; having thus spoken 'to, and ordereSeuL i y h o m from himself (to teach Mata), disappeared. That man spoke to Mata, who stood bending and folding his hands close to his forehead, in the following manner.</p>
+<p>(0 Mata), hear attentively the excellent knowledge (of the science of Astronomy) which the Sun himself formerly taught to the great saints in each of the Yuqas.</p>
+<p>I teach you the same ancient science, which the Sun himself formerly taught.</p>
+<p>(But) the difference (between the present and the ancient works) is caused only by time, on account of the revolution of the Y coas.</p>
+<p>Swd. of time.</p>
+<p>Time is °f two kinds; the first</p>
+<p>(is continuous and endless which) de­ stroys all animate and inanimate things (which is also the cause of creation and preservation), the second is that which can be known,</p>
+<p>I his (latter kind of time) is also of two kinds; the one is called Mt/RTA (measurable) and the other is AbiiIrta (immeasurable, by reason of bulkiness and smallness respec­ tively).</p>
+<p>and GhatiM,</p>
+<p>The time called MYrta, begins with P rana (a portion of time which contains lour seconds,) and the time called A itIIkta begins with Tbutx (a very small portion of time which is the ^ f^ tli part of a second.)</p>
+<p>The time which contains six PkXnas is called a Pala, and that whioh contains sixty Paus is called a GitatikY Dny m i Month.</p>
+<p>time' wllicil fohtams sixty</p>
+<p>IjHtTiK.i's is called a KYkshatra A ho. Batba (a sidcrpal day arid night) and a Nakshatka Masa (a sidereal month) consists of thirty Nakshatka AbokjCtkas. Thirty Sa'yana (terrestrial) days (a terrestrial day being reckoned from snn-risp to sun-rise) make a Havana month.</p>
+<p>Thirty lunar days make a lunar Tho lunar and solar mouth and the Divino Day.</p>
+<p>month, and a solar month is the time which the Sun requires to move from soier mouths , and this is called a day of the (jlods.</p>
+<p>An A it ok a tea (day and night)</p>
+<p>o{ &lt;*«-&gt; G°ds *«* ttat * **°Dera^ 8 are mutually the reverse of each other, (viz. a day of the Gods is the night of the Demons ; and ,coixversly, a night of the Gods is the day of the Demons).</p>
+<p>Sixty A hobatbas, multiplied by six, make a year of the Gods and Demons.</p>
+<p>15 &amp; 16. The time containing twelve thousand years of the Gods is called a x v a Z le'’gth 0t * gre!*1</p>
+<p>CitATtiKYUtiA (the aggregate of the four yogas, Kkita, TretjI, Dwdi'AitA and Kali), These four yogas including their SANDHYif and San- »HY.vns a cont.un 4,320,000 solar years. The numbers of years included in these four small yogas are proportional to the numbers of the legs ofDiiABMAj (virtue personified).</p>
+<p>The tenth part of 4,320,000 The length of the four small yvgab, th e number of years m a great yuoa, multiplied by 4, 8, 2, 1 respectively inako up the years of each of the four yogas, Kbjta and others, the yeans of each yoga include their own sixth part, which is collectively the number of years of Sakdhya and Sanbhy^ks'a, (the periods at the commencement and expiration of each yoga), The length of a period</p>
+<p>,8 ; (According to the technicality of</p>
+<p>“nd that of its the time called M d atA,) 71 great yucas</p>
+<p>(containing 806,720,000 solar years) constitute a Makwantara. (a period from the beginning of a<sup id="fnref:p5-1"><a class="footnote-ref" href="#fn:p5-1">1</a></sup></p>
+<p>its end) and at the end of it, 1,728,00') the "whJeA—i 5»l«SSroer of the (solar) years of the Kjsjta, is called its Sandhi; and it is the time when a universal deluge happens.</p>
+<p>Fourteen such Manus with nigno their Sandhis (as mentioned before), constitute a K ai.pa, at the beginning of which is the fifteenth Sandhi which contains as many years as a KrIta does.</p>
+<p>Thus a thousand of the great u%ht oftieold C , L r TTOAS mate a Kai'pM » period which destroys the whole world.</p>
+<p>It is a day of the God B rahma, and his night is equal to his day.</p>
+<p>And the age ofBRAHMX con-</p>
+<p>S”a sists of a hundred years—according to the enumeration of day and night (mentioned in the preceding s'loka).</p>
+<p>One half of his age has elapsed, and this present Kama is the first in the remaining half of his age.</p>
+<p>Out of this present Kama six Manus with their Sandhis, and twenty-seven vuoas of the seventh Mann called Y aivaswata have passed away.</p>
+<p>Of the twenty-eighth great ttoia, the Krtta Y’ug.a has passed away.</p>
+<p>Let (a calculator,) reckoning the time from the end of the Kkjta compute the number of years passed.</p>
+<p>47,400 years of the Gods have elapsed in the creation of the God BrarmX, of animate and inanimate things, of the planets, stars, Gods, Demons, &amp;o.</p>
+<p>Now the p</p>
+<p>Pkn8ta mOTe</p>
+<p>Sun) being on their orbits, go very rapidly and continually with the star’s towards the west and hang down (from their places towards east) at an equal distance, (i. e. they describe equal spaces daily towards the east,)* as if overpowered by the stars (by reason of their very rapid motion caused by the air called P kavaha.)<sup id="fnref:p6-1"><a class="footnote-ref" href="#fn:p6-1">2</a></sup> i p y J Therefore, the motions of the planets appear tuw ^fe^ j X%*, .tiw^Seast, and their daily motions determined by their revolutions {by applying the rule of proportion to them) are unequal to each other, rin consequence of the circumferences of their orbits ; and by this unequal motion, they pass the signs (of the Zodiac.)</p>
+<p>27. The planet which moves rapidvoWmWl&gt; °r * "A&gt;re*1 re" ly&gt; requires a short time, to pass the signs (of the Zodiac,) and the planet that moves slowly, passes the signs (of the Zodiac) in a long time. Bhagana means that revolution through the signs (of the Zodiac which a planet makes by passing round) up to the end of the true place of the star called Ruvim (£ Piscium, from which end they set out.)</p>
+<p>Sixty V ik a las (seconds) make The circular measures.</p>
+<p>a Kali (a minute) and sixty minutes constitute an Ahs'a (a degree.) A Eisi (a sign) consists of thirty degrees and just twelve Eas'is (signs) make a Bhagana (revolution.)</p>
+<p>29. In a great ycga each of the .IheutmiWerofrswolutions p]anGtlg the Sun, Mercury, Venus and of the Sun, M ercm-v, Venus, and the S'fghrochcto of the S’fOHROCHCHA (i. 0. the farthest uTgreat'YcoA?*1'' Jupl,flr point from the centre of the Earth in the orbit of each of the planets) of Mars, Saturn ami Jupiter moving towards the east make 4,020,000 revolutions (about the Earth).</p>
+<p>30. There are 67,753,336 revolu- Of Moan and Man,.</p>
+<p>and 2&gt;?fl6&gt;832 revo. lutions of the planet Mars.</p>
+<p>81. There are 17,937,060 revolnsnajfpSr"’8 V{*a"Sba* tions of the STghbochoha of the planet</p>
+<p>Mercury* and 364,220 revolutions of the planet Jupiter.<sup id="fnref:p7-1"><a class="footnote-ref" href="#fn:p7-1">3</a></sup></p>
+<p>There are 7,022,376 revomiSarflrtun,! 8 ‘8hrodM** tions of the STohuochcha of the planet</p>
+<p>Venus* and 146,568 : revolutions of the planet Saturn.</p>
+<p>lu a great TPGA, there are N.Mo. MO ' S 'Al Of&gt;,e0 ftml 488,203 revolutions of the Moon’s</p>
+<p>Mandocbcha (apogee,) and the number of the retrograde revolutions of the Moon’s ascending node is 232,238.</p>
+<p>34. There are 1,582,237,828 siderelutiona and the made of w revolutions, m ft great yuoa (a sidereal rooT"** rewjation is the time from one rising of ft star to the next at the equator and it is a sidereal day as mentioned in the twelfth S loka.)</p>
+<p>Those sidereal revolutions diminished by each planet’s own revolutions (before mentioned) are its own risings in a great yuga.</p>
+<p>35. The number of Lunar months Tils mope of finding the</p>
+<p>Iy equal to the difference between the No. of Lunar months and £ ? £ £ ! a&lt;lditiTO “ °ntli8 evolutions of the Moon and those of the Sun.; and the remainder of the Lunar Months lessened bv the Solar months is the number of AnHiMiisAS (additive months.)</p>
+<p>36. If the Savajta (terrestrial) days The mode of finding the be subtracted from the Lunar days, No. of eubt.racf.ive days in a</p>
+<p>°f the remainder constitute the days called the Tithi-kshaya (subtractive days.)</p>
+<p>There the Savana days are those in which a 8.4vana day or terrestrialf day is equal to the time from sun-rise to sun-rise (at the equator).</p>
+<p>37. There are 1,577,91.7,828 terres- ^ No. of terrestrial and lunar dayB ^</p>
+<p>1j6O8,0OO,O8O lu n a r d a y s in a groat yuga.<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">4</a></sup></p>
+<p>(Tn a groat tuga) there additive months and</p>
+<p>25,082,252 subtractive days.</p>
+<p>There are 51,840,000 Solar</p>
+<p>No. of Solar months m a ■stoa and the way to know mouths in a great toga, and the terthe No. of terrestrial day«i restnai clays are the sidereal days diminished by the Sun’s revolutions.</p>
+<p>The revolutions of the planets, the additive months, the subtractive days, the sidereal days, the lunar days and the terrestrial days (mentioned above) separately multiplied by 1000 make the revolutions, the additive months &amp;c., in a Kalpa, (because a K alpa consists of 1000 great togas.)</p>
+<p>41 &amp; 42. In a Kalpa, there are tt 08. of Revolutions of the oar, Apogees of the planets.</p>
+<p>o o t re v o lu tio n s Oi tilO DU 11 a A p o g e e</p>
+<p>(about the Barth),204 of Mars’ apogee, 808 of Mercury’s apogee, 900 of Jupiter’s apogee, 535 of V enus’ apogee and 39 of Saturn’s apogee.</p>
+<p>Now we proceed to mention the retrograde revolutions of the Nodes (of the planets Mars, &amp;c.)</p>
+<p>43 &amp; 44.</p>
+<p>There are 214, 488, 174, 903, 602 revolutions of the Nodes of the planets Mars, Mercury, Jupiter, Venus and Saturn respectively.</p>
+<p>We have already mentioned the revolu­ tions of the apogee and node of the Moon.</p>
+<p>45, 46 &amp; 47.</p>
+<p>Collect togothor the tL* time Jears of the six Masus, with their six</p>
+<p>HakdiiiS3 and the SaNI,H! which tl» last KriU YoeA.</p>
+<p>the beginning of the K alpa, those of twenty-seven great togas of the p re - sent Mamo named V aivaswata and those of the K sm toga; and subtract from the Sum, the said number of years of the Gods, reduced to solar years, required (by the God Brahma) in tne creation of the universe, (before the commencement of t he planetary mentions,) and the remainder 1,953,720,000 fs the number of solar years before the end of the K e(Ta tcoa.’</p>
+<p>^ ° LD J, 720,000 the nuitiFel—^ the AHAKGA.yi or</p>
+<p>Of terrestrial days</p>
+<p>0f elap sed y ears, a d d th e n u m b er of from the tune the planetary motions commenced to the years elapsed (from the end of the last vrmen&gt;</p>
+<p>Kirfra yuga to the present year;) reduce the sum to months (by multiplying it by 12 ;) to the result add the number of lunar mon ths from the beginning of the light half of the Chaitka* (of the current year to the present lunar month.)</p>
+<p>Write down the result separately,- multiply it by the number of additive months (in a yoga) and divide the product by the number of solar months (in a yto a) ; the quotient, (without the remainder,) will be the elapsed additive months,</p>
+<p>Add the quotient (without the remainder) to the said result, reduce the Bum to days (by multiplying it by thirty) and increase it by the number of (lunar) days (passed of the present lunar month). 50 and 51.</p>
+<p>Write down the amount in two places; (in one place,) multiply it by the number of subtractive days (in a yuga) ■ divide the product by the number of lunar days (in a ydoa) a n d the quotient (without the remainder) will be the number of elapsed subtractive days. Take the number of those days from the amount (which is written in the other place) and the remainder will be the number of elapsed terrestrial days (from the time, when the planetary motions commenced) to the pre­ sent midnight at L anka.f<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">5</a></sup> y J P 5 fifegt the number of these elapsed days, the Rulers ' 5 prOcCui day month and year can be known (by reckoning the order of them) from the Sun.</p>
+<p>Divide the number of elapsed ter- To fimt t]ie Euler of the reBtx'i»l days by 7, and reckoning the present day.</p>
+<p>remainder from the gun-day, the Kttler of the present day will he found.</p>
+<p>Divide the number of elapsed To find the Eulers of the t c r t ’ostri&amp; i d a y s b y t l i 0 number oi d a y s present tecrebtrial month and y8ar'</p>
+<p>in a month and by that in a year (i. e. by 30 and 360) multiply the quotients (rejecting the remainders) by 2 and 3 respectively, and increase the products by 1. Divide the results by 7, and reckoning (the order of the Rulers) from the Sun, the remainders will give the Rulers of the present (terrestrial) month and year respectively.</p>
+<p>t h . town places of</p>
+<p>Mn,liPly the number 0 4 ^ N ^ 4l#p irt« at a given midelapsed terrestrial days by the number of a planet s revolutions (in a Kauaa); divide the product by the number of terrestrial days (in a K alpa) ; and the quotient will be the elapsed revolutions, signs, degrees &amp;c, of the planet.</p>
+<p>Thus the moan place of each of the planets can be found. To fmdth*</p>
+<p>Of the</p>
+<p>In the same way, the mean S'Jghiychchas, apogees and places of the S'fGHROCHCHA and MiSi’.odes of the planets.</p>
+<p>oochcha (apogee) whose direct revo­ lutions (in a Kalpa) are mentioned before, and those of the nodes of the planets can be found. But the places of the nodes, thus found, must be subtracted from twelve signs, because their motions are contrary to the order of the signs.</p>
+<p>55. Multiply the number of elapsed vatsaea.' U' P” Wm S*X~ revolutions of Jupiter by 12; to the product add the number of the signs from the stellar Aries to that occupied by Jupiter; divide the amount by 60, and reckoning the remainder from Vijaya/' you will find the present Samvatsaha. . An easy method for find-</p>
+<p>5C* TUese F « !* ' al&lt;; mentioned ing the menu places of the (from 45th S'tOKA to 54th) in detail, but, planets.</p>
+<p>for convenience’ sake, let (an astrono­ mer) computing the elapsed terrestrial days from the beginning of' the Tret! yuga, find easily the mean places of the planets. 57. At the end of this K rita yoga the mean places of all the planets, except their nodes and apogees, coincide with each other in the first point of stellar Aries.</p>
+<p>(At the same instant) the place of the Moon’s apogeenine signs, her ascending node- six signs, and the places of the other slow moving apogees and nodes, whose revolutions are mentioned before, are not without degrees (i. e. they contain som5 signs and also,degrees).<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">6</a></sup> A S k ■ ’)</p>
+<p>59. Tuo diameter of the EartVoS l i of tho Earth’s and its eiroiunfcr- 1600 Yojanas. Multiply the square enoeof the diameter by 10, the square-root of the product will be the circumference of the Earth.</p>
+<p>The Earth’s tip lied by the sine of co-latitude (of Des'aniaba* correction in tpgi given place) and divided by the radius is the Spbiita or rectified cir­ cumference (i. e. the parallel of latitude) at that place. Multiply the daily motion (in minutes) by the distance of the given place from the Middle 1 a ho of the Earth, and divide the product by the rectified circumference of the Earth.</p>
+<p>Subtract the quotient in minutes from the place of the planet (which is found at the mid-night of Lank!:, as mentioned in SToka 53,) if the given place be</p>
+<p>4he Middle bine, but if it be west, add the quotient to it, and (you will get) the planet’s place at (the mid-night of) the given place.</p>
+<p>(The cities named) Bohitaka, Middle Line of the Earth.</p>
+<p>KirsuKsnMBA &amp;c. Hro afc the line between L anka and the north pole of the Earth, (this line is called the Middle Line of the Earth.)</p>
+<p>63, Cl and 65.</p>
+<p>At the given place To find the terrestrial jf t]ie Moon’s total darkness (in her longitude of a place.</p>
+<p>eclipse) begins or ends after the instant when it begins or ends at the Middle Line of the Earth, then the given place is east of the Middle Line, (but if it begins or ends) before the insf „ut (when it begins or ends at the Middle Line, then) the given place is west/if the Middle Line. Find the difference in Ghatikas between the times (of the beginnings or ends of the Moon’s total darkness at the given place and the mid-night, which difference ia called the Des'Is - taba Geatikas.)<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">7</a></sup> V ^ # ^ t i p l y the rectified circumference of the Earth by Shis ^^-•^flercnce and divide the product by 60. The quotient will be die east or west distance (in Y ojanas) of the given place from the Middle Line.</p>
+<p>Apply the minutes, found by this distance, to the places of the planets (as directed before in S'lokas 60 and 61).</p>
+<p>66. A day of the week begins at To find the instant when a day of the week begins, tllO</p>
+<p>AFTARA Cj HAITKAB a f te r 01* be** fore tin! mid-night at the given place according as it is east or west of the Middle Line.</p>
+<p>(If you want to know the place To find the mean place of a planet at a given time.</p>
+<p>ot a planet at a given time after or before a given mi d-night,) multiply the daily motion of the planet by the given time in (Ihatjka's, divide the product by 60, and add or subtract the quotient, in .minutes, to or from the place of the planet found at the giyon (mid-night,) and you have the place of the planet at the given time after or before the given mid-night. The place of the planet, thus found, is called its TifKXuKA or instantaneous place.</p>
+<p>The Moon’s deflection to the north and south from the end of the declination of her corresponding point at the Ecliptic Is caused by her node.</p>
+<p>The measure of her greatest deflection is equal to the ¥'5th part of the minutes in a circle.</p>
+<p>The measures of the greatest deflections of Jupiter and Mars caused by their nodes are respectively § and J of that of the Moon, and that of Mercury, Venus and Saturn is J of the Moon’s greatest deflection. 70. Thus the mean greatest latitudes of the Moon, Mars, Mercury, Jupiter, Venus and Saturn are declared to be 270, 90, 120, 60, 120 and 120 minutes respectively. End of the 1st chapter of SORYA-sinDni hta called Madbyag.(ti (which treats of the Buies for finding the mean places of the planets.) ^ vrfnr,t!V/ jSJ</p>
+<p>CHAPTER II.</p>
+<p>Called SniCTA-CAXI which treats of the Rules for folding the true places of the planets. Cause of the planetary mo-</p>
+<p>The Deities, invisible (to Llutlon8'</p>
+<p>man sight), named S'Igheookcha, • Masdochcha (Apogees)</p>
+<p>and Pata (Nodes,) consisting of. (continuous and endless) time, being situated at the ecliptic, produce the motions of the planets.</p>
+<p>The Deities, (S'fGHROCHCHAand Majjdocucha) attract the planets (from their uniform course) fastened by the reins of winds borne by the Deities towards themselves to the east or the west, with their right or left hands according as they arc to their right or left.*</p>
+<p>(Besides this) a (great) wind called Pravaha carries the planets (westward) which are also attracted towards their apogees.</p>
+<p>Thus the planets being attracted (at once) to the east and west get the various motions.</p>
+<p>The Deity called IJch iia (apogee) draws the planet to the east or west (from its uniform progress) according as the Deity is east or west of the planet at a distance less than six signs.</p>
+<p>As many degrees &amp;c., as the planets, being attracted by their apogees, move to the east or the west, so many are called additive or subtractive (to or from Choir mean places).</p>
+<p>In the same way, the Deity node named IU htt by its power deflects the planet, such as the Moon, to the north or to the south from (the end of) the declination (of its corresponding<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">8</a></sup></p>
+<p>the ecliptic).</p>
+<p>This deflection is called ViKfiCTSfiS*“ * Xx52l^el^stial latitude).</p>
+<p>The Deity node draws the planet to the north or to the south (from the ecliptic) according as the node is west or east of the planet at a distance less than six signs.</p>
+<p>(But in respect of Mercury and Venus) when their PXtas (or nodes) are in the same direction at the same distance (as mentioned in the preceding Si-oka) from their S'foHHOCHCHAs, they deflect in the same maimer (as mentioned before) by the attractions of their S'foHBOCHCHAS.</p>
+<p>The attraction of the Sun (by its apogee) is very small by reason of the bulkiness of its body, hut that of the Mioon is greater than that of the Sun, on account of the smallness of the Moon’s body.</p>
+<p>As the bodies of the (five) minor planets, Mars, &amp;c. are very small, they are attracted by the Deities 8'Iohboohoha and Mandochcha very violently.</p>
+<p>And for this reason, the additive or Subtractive equation of the minor planets caused by their movement (which is pro­ duced by the attraction by their Uchchas) is very great. Thus, the minor planets, being attracted by their S'faHBOCHOffA and Masdochcita and carried by the wind Pravaha, move in the heavens.</p>
+<p>(And therefore) the motion of ivmos of motion.</p>
+<p>the planets is of eight kinds, l. e.</p>
+<p>VakeX (decreasing retrograde motion).</p>
+<p>Ativakka (increasing retrograde motion). III.</p>
+<p>Y ikala (stationary).</p>
+<p>Maxda (increasing direct motion less than the mean motion).</p>
+<p>Maxbataba (decreasing direct motion less than the mean motion).</p>
+<p>8 amA (mean motion). ,:VIT, S fGHRATARA or Atis'Ighua (increasing direct motion ) greater than the mean motion). ^ ^ ^ f e d . S'fG-nKA (decreasing direct motion greater than *Wu* ^~mean motion).</p>
+<p>Of these kinds, the iivo motions AiisTohra, S'faKKtf, MaxdA, Mandataka' and Sa m are direct and the two motions Vakra and Ativakra are retrograde.</p>
+<p>(Now) I explain carefully the Buies for finding the true places (of the planets) in such a manner that the places found by the Buies coinci.de with those, determined by observation, of the planets which move constantly with various motions. The Bulo for finding the</p>
+<p>The eighth part of the number qu2»nLf?LTC^ k Whose of minutes contained in 'a sign (i. e.</p>
+<p>1800 ) is the first sine.</p>
+<p>Divide the Kudius—-S438. first sine by itself, subtract the quotient from that sine, and add the remainder to that sine: the sum will be the second sine.</p>
+<p>In the same manner, divide successively the sines (found) by the first sine ; subtract (the sum of) the quotients from the divisor and add the remainder to the sine last found and the sum will be the next sine.*</p>
+<p>Thus you will get twenty-<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">9</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">10</a></sup><sup id="fnref:p17-3"><a class="footnote-ref" href="#fn:p17-3">11</a></sup><sup id="fnref:p17-4"><a class="footnote-ref" href="#fn:p17-4">12</a></sup> ^^Sto^innes (in a quadrant of a circle whose radius is 3438). These are as follows.</p>
+<p>17 to 22. 225, 441), 671/890, 1105.</p>
+<p>1315, 1520, 1719, 1910, 2093, 2267, 2431, 2585, 2728, 2859, 2978, 3084, 3177, 3256, -8321, 8372, 3409, 3431, 8438.</p>
+<p>Subtract these sines separately from the Kadius 3-438 in the inverse order, the remainders will bo the .'versed sines (for every 3J°).</p>
+<p>23 to 27.</p>
+<p>There are 7, 20, 66, 1! 7, The versed since.</p>
+<p>182, 261, 854, 460, 579, 710, 853, 1007, 1171, 1345, 1528, 1719, 1918, 2123, 2333, 2548, 2767, 2989, .1213, 8438, versed sines (in a quadrant).</p>
+<p>The sine of the (moan) greatest declination, (of each of the planets)=1807 (the sine of 24°). The Buie for hading the</p>
+<p>Multiply the sine (of the longitude of pknet’B (newt) declination a planet) by the said sine 1807 ; divide im ti its longitude.</p>
+<p>the product by the radius 3488; find the arc whose sine is equal to the quotient.</p>
+<p>This arc is the (mean*) declination (of the planet required).</p>
+<p>Subtract the place of the planet from those of the Max- DOCHCHAf and SfaHKoesrCHA; and the remainders^ are the Kendras.</p>
+<p>From the Kendra determine the quadrant (in which the Kendra ends,) and the sines of the Bhuja and Kopi§ (of the Kendra). 30. The sine of the Botha (of the arc which terminates) in an odd quadrant ( i. e. 1st and 3rd,) is the sine of that part of<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">13</a></sup> ri*riS®qpv0n are which falls in the quadrant where it tenninaSe^"^“ ^ 5!*»£iKesine of the Koyi (of that are) is the sine of that are which it wants to complete the quadrant where the given ai'c ends j and the sine ot the Bhuja (of the arc) which ends in an even quadrant (i. o. 2nd and 4th): is the sine of that are whioh it wants to complete the quadrant where the given arc ends; but the sine of the Koti (of that arc) is the sine of that part of the given arc which falls in that quadrant whore it terminates.</p>
+<p>To find the sine of the</p>
+<p>(Reduce the (riven decrees &amp;o., given degrees &amp;o.</p>
+<p>to minutes.)</p>
+<p>Divide the minutes by 225: and the sine (in SYokas 17—22) corresponding to the quotient is called the gata (the past) sine, (and the next sine is called the oamya to he past sine): multiply (the remainder in the said division) by the difference! between the gata and gamya sine and divide the product by 225.</p>
+<p>82. Add the quotient to the sine past: (the sum will be the sine required). This is the Rule for finding the right sines (of the given degrees Ac.)</p>
+<p>In the same way, the versed sines (of the given degrees Ac.) can be found. Given the sine to find,its</p>
+<p>Subtract, the (next less) sine</p>
+<p>(from the given sine); multiply the re-nminder by 225 and divide the product by the. difference (between the next less and greater sines) : .add the quotient to the product of 22o, and that number (which corresponds to the next less sine) ; the sum will be (the number of minutes contained in) the arc (required). Dimensions of the 1st</p>
+<p>34. There are fourteen degrees (of epicycles of the Sun and Moon in degrees of the dot,ie concentric) m the periphery of the ferent or concentric.</p>
+<p>manda or first epicycle of the Sun, and thirty-two degrees (in the periphery of the 1st epicycle) of the Moon, when these epicycles are described at the end of an even' quadrant (of the concentrio or on the Line of the Apsides.) But when they are described at the end of an odd quadrant (of the concentric, or on the diameter of the concentric per­ pendicular to the Line of the Apsides) the degrees in both an by twenty minutes; (thou the degrees in '•- i :J3pbery of the Sun's epicycle=130 40' and in that of the Moon’s= 3l° 40'.) Dimensions of the 1st epi-</p>
+<p>T1&gt;ere are 75, HO, 33, 12 and cycles of the Mars *#* in 40, (degrees of the concentric in the donees of (he concentric.</p>
+<p>peripheries of the first epicycles of Mars, Mercury', -Jupiter, Venus and Saturn respectively) at the end of m evm quadrant (of the concentric, bnt) at the end of an odd quadrant, there are 72, 28, 32, 11, 48 (degrees of the concentric.) Dimensions of the 2nd</p>
+<p>There are 235, 133, 70, 262 epicycle* of Mars<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">14</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">15</a></sup> AjV3?gntap4d in this arc is the Kmda-phala* (or tho 1st equafbitro*--^ ^''-'ShiElhe planet.) To find Che 2nd edition</p>
+<p>Find the ^'XOTI-FHAIA (from ot the minor planets Mars a planet’s 2nd Kbntea as mentioned before:) it is to bo added to the radius when the Kendra is less than 3 signs or greater than 9 signs, but when the K endba is greater than 3. signs and less than 9, (then the 2ndjKoTl-PHAi,A) is to be subtiacted (from the radius).</p>
+<p>Add the square of the result (just found) to that of the sine of the 2nd B hdja-phala : the square root of the sum is the S'fOBRA-KABNA or 2nd hypothenuso.f</p>
+<p>Find the (2nd) Biuda-fhala of the planet (as mentioned in s'loka 39th;) multiply it by the radius and divide the product by the 2nd hypothenuse (above found).</p>
+<p>Fiad the arc whose sine is equal to the quotient (just found) ; the number of the minutes contained in the arc is called the S'/ghka-phaiaJ (or 2nd equation of the planet.)</p>
+<p>The 2nd equation of Mars &amp;e. is employed in the first and fourth operations (which will bo explained in the sequel). To fine! &lt;£h, true places of</p>
+<p>(I n 0 r d e r to fin d th e tru 0 P la c ea l he Sun, the Moon and other of the Sun and Moon,) a sintdo opeplancta.</p>
+<p>ration called masda (or operation of finding the first equation,) is to be employed (that is to say, when you want to find the true places of the Sun and Moon, find their first equation and apply it, as will be mentioned in 45th S'loka, to their mean places: thus you have the true places of the Sun and Moon). But in respect of Mars &amp;c. 1st S'Ighra operation (or operation of finding the 2nd equation,) 2nd Manda operation, 3rd Makda operation, and 4th S'i'ohra operation, are to be employed successively.<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">16</a></sup></p>
+<p>Find the second equation {from the mean place WtW—i x^iljdS&#36;thL:) apply the half of it to the mean place, and (to the result) apply the half of the first equation (found from that . result; from the amount) find the 1st equation again, and apply the whole of it to the moan place of the planet and (to that rectified mean place)*1 apply the whole of the 2nd equation (found from the rectifie 1 moan place: thus you will find the true place of the planet). Hoy the 1st. and 2nd</p>
+<p>In tIlC S'fOHRA and MAOTA equations of the pkuot» are operations, the (second or first) equa­ te bo applied.</p>
+<p>tion ot a planet in minutes is to he additive when the (second or first) K eshka (of the planet) is less than 0 signs ; hut when it is greater than 6 signs, the (2nd or 1 st) equation is to be subtractive.</p>
+<p>Multiply the diurnal motion _ The BsFfXKxMMt emwo-</p>
+<p>0f a planet by the number of minutes non m uunuie*. contained in the first equation of the Sun, and divide the pro­ duct by the number of minutes contained in a circle or 21600': add or subtract the quotient, in minutes, according ns the Sun’s equation is additive or subtractive, to or from the place of the planet (which is found from the A hakgana at the mean mid-night at L ahka, the result w ill be the place of the planet at the true mid-night at L ankA )</p>
+<p>Subtract the diurnal motion of the Apogee of the Moon from her mean diurnal motion; (the remainder will be tin; Moon’s motion from her apogee;) from this remainder find the 1 st equation of her motion (by the rule which will be explained further on). This equation is to be subtractive or additive to her mean motion (for finding the true motion of the V s S 3 ^ j « /« » tree diurnal</p>
+<p>In the matoA operation, ^ S r £ [U),etlH^ 8 IJ ^ the (firet) e ^ ' 100 0f a Pknet’S ainrnal tii motions of the others.</p>
+<p>motion from the motion itself, in the same way in which the planet's first equation is found.</p>
+<p>(Take the difference between the gata and gamya sines which hiTve been found in finding the sine of tho first Kendra of the planet) ; by the difference between the sines (gata and gamaa) multiply the (planet’s mean) motion (from its apogee) and divide the product by 225.</p>
+<p>The quotient, multiplied by the (rectified) periphery of the first epicycle of the planet and divided by 860° (becomes the first equation of the planet’s motion) in minutes.</p>
+<p>Add this equation (to the mean diurnal motion of-the planet) when the first Kendba is greater than 3 signs and less than 9; but when the first K enkua is greater than 9 signs or less than 3, subtract the equation of the motion from i t : (thus yon* have the true diurnal motions of the Sun and Moon, and the makdasphtjta motions of the others which are equivalent to their heliocentric motions.)</p>
+<p>Subtract tile MAKDA-SPHCpA di­ To find the true diurnal u rI!a l motion 0f a (minor) planet from lu tio n of a minor planet. its s'fGHKocHCHA’s diurnal motion, and multiply the remainder by the difference between the radius* and the 2nd hypothenuse found in the 4th operation for finding the 2nd equation.</p>
+<p>Divide the product by the (said) 2nd hypothenuse, add the quotient (to the matoa-sphuta motion of the planet) when the 2nd hypothenuse is greater than the radius;* but when it is less than the radius subtract the quotient (from the manda-sphuta motion, the result will be the time motion of the planet).</p>
+<p>(But in the latter case), if the "quotient be greater (than the manda-Sphpta motion,) subtract (the manda-sfhctta motion from the quotient); the remainder will bo the retro­ grade motion of the planet.<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">17</a></sup></p>
+<p>theretrogres-</p>
+<p>52, When a planet is at a great of tl». planets.</p>
+<p>distaneo (more, than 3 signs) from its SYghrochcba and (therefore) its body is attracted by tho loose * reins (borno by the SYgubocuoha,) to its left or right, then the planet’s motion becomes retrograde. W hen the planet,s began</p>
+<p>58 a u d 6 4 '</p>
+<p>T b e P k n e t s ?ferS ^ a n d to retrograde and when they others (i. e. Mars, Mercurv, Jupiter, lraye their retrogression.</p>
+<p>Venus and Saturn) get the retrograde motion about the same time when the degrees of (their 2nd) K endras, found in the 4th operation, are equal to 104,144, 130, Jb3 and 115 (respectively) : and when the degrees of (their 2nd) K endras are equal to the, remainders (196, 216, 230, 197 and 213,) found by subtracting the (said) numbers (164, 144, 130, 163 and 115,) from 360° (separately,) the planets leave their retrogression.</p>
+<p>55. Venus and Mars (leave their retrogression about the same time) when (their 2nd K endra) is equal to 7 signs, on account of the greatness (of the rectified dimension) of their 2nd epicycle: so Jupiter and Mercury (leave their retrogression) when (their 2nd K endra)= 8 signs, and Saturn leaves its retro­ gression when (its 2nd Kendra) = 9 signs. To find the htitndc of a</p>
+<p>56. Add or subtract the 2nd equations of Mars, Saturn and Jupiter (found in the 4th operation) to or from their nodes according fts the 2nd equations applied to the (rectified mean) places of the planets: but in respect of Mercury and Venus add or sub­ tract their 1st equations (found in the 3rd operation, to or from their nodes) according as their 1 st equations are subtractive or hdditive respectively (the results are the rectified nodes).</p>
+<p>(For the argument of latitude of each of the planets): Mars, Jupiter and Saturn) taka its rectified node from its true place : but for (the argument of latitude of) Mercury or Venus take its rectified node from its SYghrochcua ; find the sine (of ^^S^ ^i^n m en t of latitude of a planet); multiply it by the '" (greatest) latitude of tho planet (mentioned in S loka 70tli of 1st Chapter) and divide the product by the 2nd hypotheuuse found in the 4th operation; but in respect of the Moon divide • it by the radius : the quotient will be the latitude (of the planet). * To find the true declhm-</p>
+<p>The (mean) declination (of a tion of * planet.</p>
+<p>planet! or the declination found by computation from its corresponding point in the ecliptic) in­ creased or diminished by its latitude, according as they are both of the same or different denominations, becomes the true (declination of the planet).</p>
+<p>But the Bun’s (true declination) is (the same as) his mean declination. To find the length of a</p>
+<p>Multiply the diurnal motion planet s day.</p>
+<p>(in mnmtea) 0f a planet by the number of P rXnas which the sign, in which the planet is, takes in its rising (at a given place;) divide the product by 1800' (the number of minutes which each sign of the ecliptic contains in itself,) add the quotient, in P kXnas, to the number of the Pbanas contained in a (sidereal) day : the sum will be the number of Pbaxas contained in the day and night of that planet (at the given place). Givoo the declination, to</p>
+<p>F in d t}le a lld f i t t e d. find the radius of the diursines of the declination (of a planet): nal circle.</p>
+<p>take the versed sine (just found) from the radius, the remainder will bo the radius of the diurnal circle south or north of the equinoctial.</p>
+<p>(This, radius is called Ih'UJYiC).</p>
+<p>Multiply the sine of declination To find the ascensional difference.</p>
+<p>(above found) by the length (in digits) of the equinoctial shadow,* divide the product by 12, the quotient is the Ktoya :f The Tvujya multiplied by the radius<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">18</a></sup></p>
+<p>tjivided by the I)rwv.{ (above found) becomes the sibarJf 1 '■{. ..tlni f«ccnsiona! difference.</p>
+<p>The arc of that sine (in minutes) is the ascensional difference in Pka'nas. To find the lengths of the</p>
+<p>Arld and Subtract the asceiltloy arul night of a planet sional difference to and from the fourth ttntl a fixed star.</p>
+<p>part of-the length of the clay and night of the planet (as found in bToka 59) Separately, the results will be lengths of the half day and half night respectively of the planet when its declination is north.</p>
+<p>But when the planet's dec!ination is south, the reverse of this takes place (i. e. the results, just found, will bo the lengths of the half night and half day of the planet respec­ tively).</p>
+<p>(In both cases,) twice the results are the lengths of the day and night (respectively).</p>
+<p>In tha same way, the lengths of the day and night of any fixed star can he determined from its declination which is to be found by adding or subtracting its latitude to or from the declination (of its corresponding point in the ecliptic). The Bhooa of a Naesjia-</p>
+<p>The BuA-miooA (or the space of tha and iixhi.</p>
+<p>a JNakshatra or.an Astemm) contains 800' minutes, and the B uoga of a tithi (or the space which the Moon describes from the Bun in tithi or lunar day) contains 720' minutes. To find the Naksuatha</p>
+<p>Tha Place of a planet, reduced to gfamltae.* pknC,fc “ at a mjUttt,cs&gt; divided by the Bhabhooa or</p>
+<p>800', gives the number of those N aksbatra or Asterisma (counted from As winf which are passed by the planetand the remainder is that portion- of the present Kakshatua which is passed by the planet.)</p>
+<p>(This remainder div ided) by the diurnal motion, (of the planet) gives the quotient in the days, cihatika's, Am which the planet has taken to pass that portion of the present N akshatka. To Bud the Voga» at »</p>
+<p>The sum of the places of the</p>
+<p>Sun and Moon (found at a given time,)<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">19</a></sup> b|Jliw |*4ed *° minutes, is to be divided by the BffA-BHOaAkJil-J X ^ a ^ T</p>
+<p>The quotient is the number of the elapsed Yogas (counted from. Vishkarcbtia)</p>
+<p>(The remainder is called the oata of the present Yoga, and the Bha-bhoga (or 800') dimi­ nished by the gata is called the gamya of that yoga.)</p>
+<p>The gat a and gamya of the present yoga multiplied by 60 and divided by the sum of the diurnal motions (of the Sun and .Moon) become the numbers of the past and to be past ailATiiMS (respectively of the present Yoga at the given time.) To find the lunar day afe a</p>
+<p>Take the place of the Sun from given time.</p>
+<p>that of the Moon (found at a given time); divide the remainder, reduced to minutes, by the BnoGA (of a tithi or 720'; the quotient is the number of the elapsed tithis or lunar days.) (The remainder is the oata of the present tithi, and the Bhooa of a tithi diminished by the gata is the gamya of the present tithi.)</p>
+<p>The gata and gamya of the present Tiiar, multiplied by 60 and divided by the difference between the diurnal motions (of the Sun and Moon) become the numbers of the past and to be past cuia| ika'3 (respectively of the present tithi at the given time). Invariable Km^AS.</p>
+<p>67‘ T1,C f0nr ^variable KARANAS called S akumt, N aua, Chatoshoda and K instughka (always appropriate to themselves succes­ sively the halves of the tithis,) from the latter half of the fourteenth tithi of the dark half (of a lunar month to the first half of the first tithi of the light half of the next lunar month inclusive).<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">20</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">21</a></sup> V S ^ 5 ® j / It is to be known that all the K ahanas answer mdcm ^ ■* X''-'5lJ£v&lt;fIy to half of a irrai.</p>
+<p>(0 M aya,) thus I have explained to you the Buies for finding the'true places of the heavenly , bodies, the Sun &amp;e.</p>
+<p>End of the 2nd Chapter of the StJKVA-SiOTMNTA.</p>
+<p>CHAPTEll III. Called the T m p b a s'n a, which beats of the Bides for resolving the questions on Time, the position of places, and directions.</p>
+<p>On the surface of a stone levelled To determine the meridian and east and west lines and with water or Oil the levelled floor of the point* of the Horizon.</p>
+<p>,.h u n a m ,vorl(j describe a circle with a radius of a certain number of digits. 2 and 3.</p>
+<p>Place the vertical Gnomon of 12 digits at its centre and .mark the two points where the shadow (of the Gnomon) before and after noon meets the circumference of the circle : these two points are called the west and the east points (respectively). Then, draw a line through the tiki* formed between the<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">22</a></sup> N ^ ^ ^ ^ K e a st and west points, and it will be the north and south ' line or the Meridian Line.</p>
+<p>And thus, draw a line through the ran formed between the north and south points of the Mex’idian Line; this line will be the east and west line.</p>
+<p>In the same manner, determine the intermediate directions through the tijhs formed between the points of the determined directions (east, south &amp;c.)i</p>
+<p>(In order to find the direction Given the Gtnomome Miadow and iis Bm j ,i , to And of a given shadow of the Gnomon at a the direction of the ifeidow* given time, describe a circle in. the plane of the Horizon with a radius whose length is equal to that of the given shadow and at its circumference determine the points of the Horizon, the Meridian and east and west lines as mentioned before :) Then describe a square about the said circle through the lines drawn from the centre (of the circle to the points of the Horizon, in such a manner that the square shall touch the circle at the cardinal , points) and in this circle (towards the western or eastern part of it .according as the given time is before or after noon), draw n. line (as a sine,) equal to I’huja* (of the given shadow and perpendicular to the east and west line towards the north or south according as the Bhuja is north or south.</p>
+<p>To the end of this perpendicular, draw a line from the centre).</p>
+<p>This (line) will denote the direction of the given shadow (at the given time).</p>
+<p>The line representing the Prime Vertical, the six o’clock line or the equinoctial, passes through the cast and west points of the Horizon.<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">23</a></sup></p>
+<p><em>Scan pages 4–29 of the <a href="https://www.indianculture.gov.in/rare-books/title=Translation_of_the_Surya_Siddhanta/nid=243523">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p5-1">
+<p>It is to be observed here that the signs Aries, Taurus, A ., are reckoned 1 from the star BxvAii (f Eiscium,) and a solar year corresponds to a sidereal I year. B. I). t These two words will be explained in the sequel, B, I), t It i» stated that I&gt;harma stands with four legs in the [Skt.] with three legs in the Trkta, with two legs in the Dwafaba and with one leg in the K aja Therefore the number of the years of the Khjtj, Tbit*, D,varW and Kaii are proportional to,4, 3, 2 and 1 respectively, B. I).&#160;<a class="footnote-backref" href="#fnref:p5-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p6-1">
+<p>The Hindu Astronomers suppose that all the planets move in their orbits with the same velocity. B. I).&#160;<a class="footnote-backref" href="#fnref:p6-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p7-1">
+<p>The revolutions of the Sighroehchas of Mercury and Venus correspond to their revolutions about the Sun.&#160;<a class="footnote-backref" href="#fnref:p7-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-1">
+<p>The revolutions of the Sighrochclias of Mercury and Venus correspond to th nr revolutions about the Sun. B. D. t A terrestrial day is that which the English nail a solar day.&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>That lunar month which ends, when the Sun is in Mesh a (stellar Aries) the first sign of the Zodiac, is called Chaitka, and that which terminates when the Sun is in Yrishabha (Taurus) the second sign of the Zodiac, is called Vats'arha and so on. Thus the lunar months corresponding to the twelve signs Mesha (Aries,) V bishabha (Taurus,&gt; Mithtna (GfiMIKt,) K arka (Cancer,) Sinua (Leo,) K asya (Virgo,) TuiA (Libra,) V ius' ciiika (Scorpio,) D u AVer (Sagittarius,) Makar a (Capricornus,) E ttmuka (Aquarius) and Mina (Pisces,) are Uhaitra, Vajs akua, J yeshtha, Ash aw ha, S Havana, Bhad.iupa.da, AVwina, Kartika, MargasTusha, P ausha, Mag ha and P baxgitna, If two lunar months terminate when the Sun is only in one sign of the Zodiac, the «econd of these is called Adhimasa (an additive or intercalary month.) The 30th part of a lunar month is called Tithi (a lunar day.) B. D. f The proof of the process for finding the Ahargawa stated in the S'xokas from 48th to 51st will be clearly understood from the following statement. In order to find the Ahaeg an a, let the number of the Solar years elapsed be njultiplied by 12 ; and the product is the number of elapsed solar months to the last-mean M esha Sahkranti (i. e. the time when, the mean Sun enters the first stellar sign of the Zodiac called stellar Aries ;) to this let the number of passed lunar months Chaitba, Sec., considering them as solar, be added: the sum is the elapsed solar months up to the time when the Sun outers the stellar sign of the Zodiac corresponding to the present lunar month. To make these solar months lunar, let the elapsed additive months be determined by proportion in the following manner. As the number of solar months in a YtJCU \: the number of addit ive mouths in that period \: : the number of solar months ju st found \: the number of additive months [Skt.] If these additive months with their remainder he added to the solar months elapsed, the sum will be the number of lunar months to the end of the solar m onth; but we require it to the end of the last lunar month. And as the reraaindei’ of the additive months lies between the end of the lunar month and that of its corresponding solar month, lot the whole number of additive months, without the remainder, be added to the solar months elapsed ; and the Sum is the number of the lunar months elapsed to the end. of the last lunar month. This number of lunar months elapsed, multiplied by SO and increased hr the number of the passed lunar days of the present lunar month, is the number of lunar days elapsed. To make these lunar days, terrestrial, the elapsed subtrac­ five days should bo determined by proportion as follows. As the number of lunar days in a ypga \: the number of subtractive days in that period \: ; the number of lunar days just, found \: the number of smb tractive days [Skt.] If these subtractive days be subtracted with their remainder from the lunar days, the difference will be the number of terrestrial days elapsed to the end of the last lunar day 5 but it is required to the present mid*night. As the remainder of the terrestrial days lies between the end of the lunar day and the mid-night, the whole number of the subtractive days, (without the remainder) should be subtracted from the lunar days elapsed, and the difference is, of course, the number of terrestrial days elapsed from the time, when planetary motions commenced, to the present mid-night at L anka, B. D.&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>Astrologers reckon 60 Samvatsap.as, Vijaya &amp;e., which Answer successively to the periods required by mean Jupiter to move from one sign to the next. B. D.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>Ess'antatu is the correction necessary to be applied to the place of a planet in consequence of tiie longitude of a place, reckoned from the Middle I.inc of the Earth or the Meridian of LaskL B. D.&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>The place of a planet rectified by the 1st or 2nd equation is nearer to its higher apsis (Mandochcha or S'igheochcha) in its orbit, than the Dhmet’s ttnreofified place. The cause of this is that the Deities have hands furnished with reins of winds and by them they attract the planet towards themselves. This will explain the meaning of the 2nd S'toka.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>This method is proved thus. Let sin. , A—sin. O «= d x;</p>
+<p>sin. 2 A—sin.</p>
+<p>sin. 3 A—sin. 2 A = «fa; sin. n A—sin. (**-*-!) A = dn j 'sin (&gt; + l) A —sin. u A</p>
+<p>dn -f 1.</p>
+<p>d t—ds rr= 2 vers A. sin Then since</p>
+<p>d2—da cat 2 vers A. sin 2 A -f- It;</p>
+<p>rfa—dA -= 2 vers A. sin 3 A - f K;</p>
+<p>Sic. =s= &amp;c.</p>
+<p>dn —dn -f- , = 2 vers A. sin n A we have by addition&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>vers A</p>
+<p>tj (sin. A -f- sin, 2 A - f ..... + sin. n A) or, d t— d n -f- t —-&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-3">
+<p>vera A sin. A -f- sin. n A—sin. (11 +■ 1) A « — — (sin A -j- sin. 2 A ....... + sin. n A) sin. ( j* +</p>
+<p>.1) A— sin. n A -f- sin, A&#160;<a class="footnote-backref" href="#fnref:p17-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-4">
+<p>vers A .. Here, A «=» 3° 45&gt;</p>
+<p>— ==.PQ-12822 a</p>
+<p>which is roughly given</p>
+<p>233.0 in the text = — «&#160;<a class="footnote-backref" href="#fnref:p17-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>The mean declination of a planet is the declination of its corresponding point in the ecliptic i imt the Sun’s mean declination is the same as his true detain ition. t ManbOchcsha is equivalent to the higher apsis. The Sun’s and Moon’s M ..ndochchas (higher apsides) ore the came os their apogees while tile other planets M aKdocBchas are equivalent to their aphelions.</p>
+<p>13. D. J The first remainder is called the first. K endra which corresponds with the anomaly, and the second, the second Kendra which is equivalent to the com­ mutation added to or subtracted from ISO" as the second K endra is greater or less than 180“. B. D. [Skt.] The B hoja of any given are is that arc, less than 90°, the sine of which is equal to the sine of that given are; and the Kofi of any arc is the comrlcnieat of tbo lin e.ia of that are.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>and oil (degrees of the concentric) in the peripheries ot the Si'oHEA or second epicycles of Mars &amp;o., at the ond of an even quadrant (of the concentric).</p>
+<p>At the end of an odd quadrant (of the concentric,) there are 232, 132, 72, 260,40 degrees of the concentric in the peri­ pheries of the second epicycles of Mars Ac. Given the Xendiu of *</p>
+<p>Take the difference between plaint, to find the dimensions of [Skt.] bactified poriphe*</p>
+<p>[Skt.] of opicyclos of a plsinofi O Of the epicycle.</p>
+<p>at y le end3 0f an even and an odd quadrant; multiply it by the sine of the Bhcja (of the given Ken ora of the planet,) and divide the product by the radius. Add or subtract the quotient to or from the periphery which is at the end of an oven quadrant according as it is less or greater than that which is at the end of an odd quadrant: the result will be the SrHUTA or rectified periphery (of the epicycle of the planet.)</p>
+<p>89‘ Ma,tiPb' tlM sines of the B h u - Given the 1st or 2nd Kesdma of a planet, to find ,ta and Koti (of the given 1st and 2nd the 1st or 2nd Bhtwa-i-ha.. la. anelKoTi-PHALA and the</p>
+<p>Kendra of a planet) by the rectified&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>st aquation of tiia planet,</p>
+<p>periphery (of the 1st and 2nd epicycle of the planet), and divide the products by the degrees in a circle or 860“ (the quotients are called the 1st or 2nd B hujArrrALA and Ko'P-phai.a respectively). Find the arc whose sine is'equal to the 1st Bhuja-phala : the number of the minutes&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>MASUA-rHAM is the game an the equation of the centre of a planet. t The 8'Iquka-kassa or 2nd hypothenuae is equivalent to the distance (in minutes) of the planet from the Earth's centre.</p>
+<p>B. it. J SicmitA-pHALA or 2nd equation is equivalent to the annual parallax of (ho superior planets j and the elongation of the inferior planets.</p>
+<p>B. l.h moon). # The rectified mean place of a planet is called its MaheA [Skt.] place. The Miaoi-srHUTA places of Mars, Jupiter and Saturn correspond with their heliocentric plates. It. D. t The Bntr.T.i.vrMtA correction ia to be applied to the place of a planet found from the Ahaugasa for finding the place of the planet at the true mid-night at arising from that portion of the equation of time which ia due to the unequal motion of the Sun in the Ecliptic,&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>K oteu on fiO ami 51. Some commentators of the StfRYA SidotAnta unilcrstand</p>
+<p>the term radius the cosine of the 2nd equation found iu the 4t)i operat Notes oi. 5(5 a.id 67. I t is evident that the argument of latitude of each of the planets, found here, equals the heliocentric place of the planet diminished by the place of its node, JU. 1).&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Tho equinoctial shadow is the shadow of a vertical gnomon of 12 digits when the Sun is ill the equinoctial at the mid-day at a given place. t Kc jia is the sine of that are of a diurnal circle which is intercepted between the Horizon anti the six o’clock line.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Yooa is a period of lime m which the sum of the places of the fa n and Moon increases by 13° 20' or b00'.</p>
+<p>[Skt.] I). And the seven variable Kara- Variable iyauanas. nas, jBava* &amp;c. afterwards succeed each other regularly, through eight repetitions in a (lunar) month,&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>» iLa ta -&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>B aava.</p>
+<p>3. K apaata. i. Ta ith a.</p>
+<p>5. (Jabaja. 6 Vavi 7. Buadka. B. 1).&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>To draw a lino perpendicular to and bisecting the line joining two given points, it it* usual to describe two arcs from the two given points as centres with a common radius, intersecting each other in two points ; the line passing through the intersecting points is the lino required.</p>
+<p>Ja this construction, the space contained by the intersecting arcs is called TIMI “ a fish,” on account of its form. I t is evident that the line drawn through the tim i formed between two given jo in ts, must be perpendicular to and bisect the line which joins the given points.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>The distance (in iltgils) of the end of (lie shadow of the Gnomon (which Lj n ic e nt the intersecting point of the Meridian and east and west line) is called the Bhuja (of the shadow north or south According as the end of tire shadow is north or south of the east and west line: and the distance of the end of the shadow from t]ie Meridian Line is called the Korl (of the shadow) east or west according as the end of ! Its shadow is east or west of the Meridian Line.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="for-consultation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: FOR CONSULTATION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+FOR CONSULTATION
+</div>
+</div>
+</a>
+<a href="surya-siddhanta.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. Surya-Siddhanta">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. Surya-Siddhanta
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

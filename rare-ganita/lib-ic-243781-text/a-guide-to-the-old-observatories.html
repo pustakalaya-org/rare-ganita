@@ -1,0 +1,755 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-ic-243781-text/a-guide-to-the-old-observatories.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="yantra-raj.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>A Guide to the Old Observatories - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#a-guide-to-the-old-observatories_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+A Guide to the Old Observatories
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Guide to the Old Observatories (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+A Guide to the Old Observatories
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="a-guide-to-the-old-observatories.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+A Guide to the Old Observatories
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#a-guide-to-the-old-observatories_1" class="md-nav__link">
+<span class="md-ellipsis">
+A Guide to the Old Observatories
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="yantra-raj.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Yantra Raj
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="delhi-observatory.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Delhi Observatory
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jaipur-observatory.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Jaipur Observatory
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="observatory.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Observatory
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="european-astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. European Astronomy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#a-guide-to-the-old-observatories_1" class="md-nav__link">
+<span class="md-ellipsis">
+A Guide to the Old Observatories
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="a-guide-to-the-old-observatories">A Guide to the Old Observatories<a class="headerlink" href="#a-guide-to-the-old-observatories" title="Permanent link">&para;</a></h1>
+<h2 id="a-guide-to-the-old-observatories_1">A Guide to the Old Observatories<a class="headerlink" href="#a-guide-to-the-old-observatories_1" title="Permanent link">&para;</a></h2>
+<p>l v at i ° ^ 0 A?'OD' 6 ^ 1 " i oft C°^S A GUIDE<sup id="fnref:p1-1"><a class="footnote-ref" href="#fn:p1-1">1</a></sup> fJMlREE years ago I examined, on behalf of the</p>
+<p>Archaeological Department, the old astronomi­ cal observatories that were founded by Maharaja Jai Singh of Jaipur early in the eighteenth century.</p>
+<p>The results of my investigations were embodied in Volume XL of the new Imperial series of the Archeological Survey of India.</p>
+<p>The present small volume is based upon that larger work, to which reference should be made by those anxious for further details than are now presented.</p>
+<p>G. R. KAYE. Simla, 13th May 1919.<sup id="fnref:p3-1"><a class="footnote-ref" href="#fn:p3-1">2</a></sup></p>
+<p>A GUIDE</p>
+<p>TO THE OLD iNDIAN OBSERVATORIES</p>
+<p>CHAPTER I.</p>
+<p>J a i S in g h o f J a ip u r.</p>
+<p>Maharaja SawaT Jai Singh II of Jaipur was born in A.D. 16861 and succeeded to the Amber territory at the age of thirteen in A.D. 1699, a few years before the death of Aurangzeb.</p>
+<p>He had difficulties in estab­ lishing himself, but in 1708 obtained complete posses­ sion of the province.</p>
+<p>In 1719 he was appointed by Muhammad Shah governor of the province of Agra and soon after to Malwa.</p>
+<p>In 1734 he was again governor of Malwa and in that year, apparently with the cogni­ zance of the Emperor, he resigned the province to the Pesliwa.</p>
+<p>He died in 1743, two hundred years after Copernicus, and “ his wives, concubines, and science James Tod, 1829, Vol. ii, p. 398.1 expired with him on his funeral pyre.” 2<sup id="fnref:p5-1"><a class="footnote-ref" href="#fn:p5-1">3</a></sup><sup id="fnref:p5-2"><a class="footnote-ref" href="#fn:p5-2">4</a></sup></p>
+<p>A GUIDE TO THE OLD OBSERVATORIES</p>
+<p>Jai Singh mixed in most of the trouble and warfare of the long period of anarchy that coincided with his reign ; but he distinguished himself more as a statesman than a soldier and has been termed the Machiavelli of his day.</p>
+<p>He was the founder of a new capital, named after him Jainagar or Jaipur, which in his time became a centre of learning; he erected caravansarais in many of the provinces; and he built astronomical observatories at five of the principal cities of Hindu­ stan.</p>
+<p>He conceived and carried out a scheme of scientific research that is still a notable example; and his influence is still a living one.</p>
+<p>The observa­ tories he erected are, in the words of his historian, “ monuments that irradiate a dark period of Indian History.” 1</p>
+<p>At an early age Jai Singh showed a predilection for astronomical work and, according to his own account, by constant study he obtained a thorough knowledge of its principles and rules.</p>
+<p>He found the astronomical tables in use defective and set himself the task of pre­ paring new ones.</p>
+<p>With this purpose in view Jai Singh took every means to ensure success.</p>
+<p>He attached himself to no particular school but studied Hindu, Muslim and European methods impartially.</p>
+<p>He col­ lected astronomical books and had certain of them trans­ lated ; he organised a regular staff of workers and sent some of them to foreign countries to collect information; he invited certain Europeans and others interested in astronomy to Jaipur; he built a large observatory at Delhi and made careful observations there for seven i Tod, ii, p. 360.</p>
+<p>JAI SINGH years with a view to the preparation of a new star catalogue; and afterwards he built other observatories at Jaipur, Ujjain, Benares and Mathura.</p>
+<p>Such in brief were his astronomical activities which we now proceed to describe in some detail.</p>
+<p>Sources of Jai Singh’s astronomical knowledge.</p>
+<p>Of the works of his predecessors and contemporaries there is evidence that Jai Singh was acquainted with the following : Ptolemy’s Almagest; the astronomical tables of Ulugh Beg ; some treatises on the Astrolabe; La Hire’s Tabulae Aslronomicae; and Flamsteed’s Historia Coelestis Britannica; also certain western mathematical works such as Euclid’s Elements, a treatise on plane and spherical trigonometry and on the construction of logarithms.</p>
+<p>This, of course, cannot be an exhaustive list: his valuable library no longer exists entire,1 and it would be fairly safe to assume that Jai Singh collected and studied all the available astronomical works; indeed it is recorded specifically that he procured from Europe, besides the tables of La Hire, those of earlier dates.</p>
+<p>The book that held sway in Europe for a thousand years after its publication, and among the Arabs for a thousand years after its translation, was Ptolemy’s Syntaxis, commonly known as the Almagest.</p>
+<p>No other text-book that has ever been written has had such a</p>
+<p>It is said that Jaggat Singh gave Jai Singh’s unrivalled library to a courtesan : it was thus despoiled and its treasures distributed am oughor'1 base relatives.”</p>
+<p>This would account for the meagreness of the information now available; but the talc does not altogether bear the impress of truth;</p>
+<p>A G U ID E T O T H E O L D O B S E R V A T O R IE S reputation.</p>
+<p>Jai Singh himself speaks of Ptolemy as one of the greatest astronomers, and one of his most important acts was to order a translation from the Arabic of Ptolemy’s great work.</p>
+<p>This was undertaken by Jai Singh’s chief astronomer Jagannath who, in an introduction to the translation entitled Samrat Siddhanta,1 records some interesting details.</p>
+<p>Jai Singh, Jagannath says, was clever in exhibiting new methods with globes and other instruments ; and that, with the help of certain learned mathematicians and astronomers, he had made observations of the stars. The instruments proper to an observatory are said to be (1) Nadi Yantra (sun-dial), (2) Gola Yantra (sphere), (3) Digamsa Yantra (azimuth instrument), (4) Dakhskino Digbhitt (mural quadrant), (5) Vritta Shashtamsaka (an arc of sixty degrees placed in the meridian) which, he says, “ the Yavanas call shadsafkari,” (G) Samrat Yantra (an equinoctial dial), ‘ the best among the instruments,’ and (7) Jaya Prakas ‘ the crest jewel of all instruments.’</p>
+<p>Then we are told that Jagannath prepared this excellent Siddhdnla Samraj for the delight of Jai Singh; and that it is a rendering into Sanskrit for the benefit of mathematicians of a work in the Arabic language entitled Mijdsti.-</p>
+<p>He also tells us that “ in the Yavana country, the Yavana masters of astronomy, Abarkhas, etc., found the maximum declination to be 23 degrees 51 minutes 19 seconds ; and that in Yunan, 36 degrees north, it was found to be 23 degrees 51 minutes 15<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">5</a></sup></p>
+<p>J A I S IN G H seconds by the observations of Vitlamayus.</p>
+<p>Ulugh Beg found it to be 23 degrees 30 minutes 17 seconds at Samarqand, 39 degrees 17 minutes north.</p>
+<p>By observa­ tion with this instrument we found it to be 23 degrees at Indraprastha in 1651 Salivahana.” 1</p>
+<p>Ulugh Beg’s astronomical tables were completed in A.D. 1436 and became almost as famous as those of Ptolemy, and they formed the basis of most subsequent catalogues,</p>
+<p>Flamsteed used them and so did Jai Singh, who brought them up to date.2</p>
+<p>Jai Singh himself refers to La Hire’s tables and to other European tables, and in the palace library at Jaipur is still a copy of Flamsteed’s great work.</p>
+<p>P. de la Hire was a French scholar of repute who lived from A.D. 1610 to 1718.</p>
+<p>He wrote many mathe­ matical works and in 1702 published his Tabulae Astronomicae of which the first part had appeared in 1687. This work contained, besides the usual tables, a refraction table (which, it is said, Jai Singh copied) and a description of a machine invented by la Hire to show the theory of eclipses.</p>
+<p>Another of la Hire’s works was ‘ La Gnomoniquc, ou Tart de tracer des cadrans ou horologes solaires sur toutes sortes de surfaces, par differentes pratiques, avec les demonstra­ tions geometriques de toutes les operations.’</p>
+<p>This<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">6</a></sup></p>
+<p>A GUIDE TO THE OLD OBSERVATORIES was published in 1682 and would have been useful to Jai Singh.</p>
+<p>John Flamsteed lived from 1616 to 1720.</p>
+<p>His Historia Coelestis Britannica appeared in 1712, in one folio volume, made up of two books, the first containing the catalogue of stars and sextant observations; the second, observations with Sharp’s mural arc. * The complete work, consisting of three folio volumes, was published in 1725.</p>
+<p>Flamsteed himself lived only long enough to finish theseconcl ofthe three volumes.</p>
+<p>The third was edited by his assistants Crossthwaite and Sharp.</p>
+<p>It contains descriptions of the instruments used by Tycho Brahe, Hevelius, Flamsteed himself, etc. ; the star catalogues of Ptolemy, Ulugh Beg, Tycho Brahe, the Landgrave of Hesse and Hevelius, and, finally, the British catalogue of 2,935 stars.</p>
+<p>Undoubtedly Jai Singh possessed other astronomical works, for in the preface to his own catalogue he mentions several other astronomers by name.</p>
+<p>For example, he not only mentions NasIr-al-Dln al-TusI (born A.D. 1201) but also his commentator (Ali b. M.) al-Gurganl. NasIr-al-Dln was one of the greatest Muslim astronomers. He made observations at. the Maragha observatory and</p>
+<p>He wrote published the famous ‘ Ilkhanic Tables.’ numerous works on astronomy and mathematics, including commentaries on the works of Archimedes, Euclid, Ptolemy, etc.</p>
+<p>Coupled with NasIr-al-Dln, Jai Singh mentions also Jamshid Kashi (Jamshid b. Mas ud b. M. Ghyath al-Dln al-Kashl), one of Ulugh Beg s assistants, who wrote several works on astronomy and particularly on the KhaqanI tables.</p>
+<p>Jai Singh also mentions al-Sufi. '</p>
+<p>JAI SINGH</p>
+<p>Hunter1 tells us that he met at Ujjain a grandson of Jai Singh’s principal assistant (? Jagannath). his possession,” he writes, “ I saw the translation into Sanskrit of several European works, executed under the</p>
+<p>Elements orders of Jaisingha, particularly Euclid’s with a treatise on plane and -spherical trigonometry, and on the construction and use of logarithms which was attached to China’s and Commandine’s edition. this translation the inventor is called Don Juan Napier2</p>
+<p>Besides these the Pandit had a table of logarithms and of logarithmic sines and tangents to seven plates of figures, and a treatise on conic sections.”</p>
+<p>We are also told that “ maps and globes of the Feringhees were obtained from Surat.” 3</p>
+<p>Jai Singh did not rely altogether upon information contained in books.</p>
+<p>He sent to Europe “ several skilful persons along with Padre Manuel ” ; Muhammad Sharif4 was sent to some place where “ the southern pole was overhead ” ; and Muhammad Mahdi was sent<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">7</a></sup><sup id="fnref:p11-2"><a class="footnote-ref" href="#fn:p11-2">8</a></sup><sup id="fnref:p11-3"><a class="footnote-ref" href="#fn:p11-3">9</a></sup><sup id="fnref:p11-4"><a class="footnote-ref" href="#fn:p11-4">10</a></sup></p>
+<p>A GUIDE TO THE OLD OBSERVATORIES</p>
+<p>Confirmation of the expedition to Europe is found in the records of the Jesuit missionaries in India. 1728 or 1729, we are told,1 Jai Singh sent Father Figueredo, a Portuguese Jesuit, to Portugal.</p>
+<p>Also the same records relate that on January 6th, 1734, two priests set out from Chandernagore to Jaipur,2 at Jai Singh’s request. The account3 of the astronomical work done by these two priests at Jaipur and on their journey was written, according to M. D ’Anville,4 * by Father Boudier, one of the priests who made the journey. Observations were made at most of the important places through which they passed.</p>
+<p>The observatories at Delhi and Jaipur are mentioned but not those at Benares and Mathura, at both of which places they made astronomical observations; and this seems to imply that the observatories at Benares and Mathura were built after their visit, which took place in the early part of 1734.</p>
+<p>Tiefienthaler, a French Jesuit, who landed in India in 1743, the year in which Jai Singh died, writes:6 “ I have made three or four journeys to Agra and Delhi in order to visit R. P. Andre Strobel, whom<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">11</a></sup><sup id="fnref:p12-2"><a class="footnote-ref" href="#fn:p12-2">12</a></sup><sup id="fnref:p12-3"><a class="footnote-ref" href="#fn:p12-3">13</a></sup><sup id="fnref:p12-4"><a class="footnote-ref" href="#fn:p12-4">14</a></sup></p>
+<p>JAI SINGH Jessing, Raja of Djepour, interested in astronomy, had, with a companion, brought from Germany.”</p>
+<p>The only other European connected with Jai Singh, that we have information about, is a Don Pedro de Sylva, who, according to Hunter,1 was a physician and an astronomer and resided at Jaipur with Jai Singh. Sylva, it appears, died about A.D. 1792.</p>
+<p>Jai Singh’s astronomical tables.</p>
+<p>The Zlj Muhammad Slidlii is a set of astronomical tables prepared under the direction of Jai Singh and named after the Emperor, Muhammad Shah.</p>
+<p>Of this work there is an incomplete Devanagarl manuscript at Jaipur, and at the British museum is a complete Persian manuscript.2</p>
+<p>Also Hunter had access to a Persian manuscript and gave in his paper in the Asiatic Researches (1799) the Persian version of the preface to­ gether with an English translation.</p>
+<p>The latter is repro­ duced below.</p>
+<p>The tables in both the Jaipur and British Museum manuscripts are identical, and the catalogue of stars is not an original one but is Ulugh Beg’s brought up to date.</p>
+<p>The Jaipur manuscript begins as follows :—</p>
+<p>“ Homage to holy Ganesh.</p>
+<p>Catalogue of 48 constel­ lations.</p>
+<p>From the time of Ulugh Beg’s table, A.H. 841, to the present date A.H. 1138, or 297 years, the mean</p>
+<p>In the Zij Muhammad motion is 4 degrees 8 minutes. Shdhi the estimates of declination, etc., are taken from<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">15</a></sup></p>
+<p>A G U ID E TO T H E O L D O B S E R V A T O R IE S the globe.</p>
+<p>Right ascension divided by six is apparent time.”</p>
+<p>The preface to the Zij Muhammad Shahl is, from an historical point of view, perhaps the most interesting part of that work, and is here given in full.1</p>
+<p>“ Praise be to God, such that the minutely discerning genius of the profoundest geometers in uttering the smallest particle of it, may open the mouth in confes­ sion of inability ; and such adoration, that the study and accuracy of astronomers who measure the heavens, on the first step towards expressing it may acknowledge their astonishment and utter insufficiency.</p>
+<p>Let us devote ourselves at the altar of the King of Kings__ hallowed be his name—in the book of the register of whose power the lofty orbs of heaven are only a few leaves; and the stars and that heavenly courser the sun, a small piece of money in the treasury of the empire of the Most High.</p>
+<p>“ If He had not adorned the pages of the table of the climates of the earth with the lines of rivers, and the characters of grasses and trees, no calculator could have constructed the almanac of the various lands of seeds and of fruit which it contains.</p>
+<p>And if He had not enlightened the dark path of the elements with the torches of the fixed stars, the planets and the resplendent sun and moon, how could it have been possible to arrive at the end of our wishes, or to escape from the labyrinth and the precipices of ignorance ?</p>
+<p>“ From inability to comprehend the all encompassing beneficence of His power, Hipparchus is an ignorant<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">16</a></sup></p>
+<p>J A I S IN G H clown, who wings the hands of vexation ; and in the contemplation of His Exalted Majesty, Ptolemy is a bat, who can never arrive at the sun of truth : the demonstrations of Euclid are an imperfect sketch of the forms of his contrivance ; and thousands of Jamshld Kashi,1 or Nasir Tusi,2 in this attempt would labour in vain.</p>
+<p>“ But since the well-wisher of the works of creation and the admiring spectator of the theatre of infinite wisdom and providence, Sawai Jai Singh,3 from the first dawning of reason in his mind and during its pro­ gress towards maturity, was entirely devoted to the study of mathematical science, and the bent of his mind was constantly directed to the solution of its most difficult problems; by the aid of the Supreme Artificer he obtained a thorough knowledge of its principle and rules.</p>
+<p>“ He found that the calculation of the places of the stars as obtained from the tables in common use, such as the new tables of S’aid Gurganl4 and Ivhaqani, and<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">17</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">18</a></sup><sup id="fnref:p15-3"><a class="footnote-ref" href="#fn:p15-3">19</a></sup><sup id="fnref:p15-4"><a class="footnote-ref" href="#fn:p15-4">20</a></sup></p>
+<p>A GUIDE TO THE OLD OBSERVATORIES thG Tasahllat-Mula Chctnd^ Alchav Shalvfi micl flic Hindu books, und i 11o European tables,® in very many cases give them widely different from those determined by observation : especially in the appearance of the new moons, the computation does not agree with obser­ vation.”</p>
+<p>“ Seeing that very important affairs both regarding religion and the administration of empire depend upon these ; and that in the time of the rising and setting of the planets, and the seasons of eclipses of the sun and moon, many considerable disagreements of a similar nature were found— he represented it to his Majesty of dignity and power, the sun of the firmament of felicity and dominion, the splendour of the forehead of imperial magnificence, the unrivalled pearl of the sea of sovereignty, the incomparably brightest star of the heaven of empire, whose standard is the sun, whose retinue the moon, whose lance is Mars and whose pen is<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">21</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">22</a></sup><sup id="fnref:p16-3"><a class="footnote-ref" href="#fn:p16-3">23</a></sup></p>
+<p>JAI SINGH Mercury, with attendants like Venus, whose threshold is the sky, whose signet is Jupiter, whose sentinel is Saturn—the Emperor descended from a long race of kings, an Alexander in dignity, the shadow of God, the victorious king Muhammad Shah1 : May he ever be triumphant in battle.2</p>
+<p>He was pleased to reply, since you, who are learned m the mysteries of science, have a perfect knowledge of this matter, having assembled the astronomers and geometricians of the faith of Islam, and the Brahmans and Pandits, and the astronomers of Europe and having prepared all the apparatus of an observatory, do you so labour for the ascertaining of the point in question, that the disagreement between the calculated times of those phenomena, and the times which they are observed to happen, may be rectified.</p>
+<p>Although this was a mighty task, which during a long period of time none of the powerful Rajas had prosecuted, nor among the tribes of Islam, since the time of the martyr prince, whose sins are forgiven, Mirza Ulugh Beg, to the present, which comprehends a period of more than three hundred years,3 had any one of the kings possessed of power and dignity turned his attention to this object.</p>
+<p>Yet to accomplish the exalted command he had received, he bound the girdle<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">24</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">25</a></sup></p>
+<p>A G U ID E T O TH E O LD O BSE R VA TO R IES here1 several of the instruments of an observatory, such as had been erected at Samarkand,2 agreeable to the Mussalman books, such as Zat al-Balqa? of brass, in diameter three gaz4 of the measure now in use, and Zat al-Sha’batain,5 and Zat al-Zaqatain, and Sads Fakhri and Shamalah.7<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">26</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">27</a></sup><sup id="fnref:p18-3"><a class="footnote-ref" href="#fn:p18-3">28</a></sup><sup id="fnref:p18-4"><a class="footnote-ref" href="#fn:p18-4">29</a></sup><sup id="fnref:p18-5"><a class="footnote-ref" href="#fn:p18-5">30</a></sup><sup id="fnref:p18-6"><a class="footnote-ref" href="#fn:p18-6">31</a></sup><sup id="fnref:p18-7"><a class="footnote-ref" href="#fn:p18-7">32</a></sup><sup id="fnref:p18-8"><a class="footnote-ref" href="#fn:p18-8">33</a></sup><sup id="fnref:p18-9"><a class="footnote-ref" href="#fn:p18-9">34</a></sup><sup id="fnref:p18-10"><a class="footnote-ref" href="#fn:p18-10">35</a></sup></p>
+<p>JAI SINGH into minutes, the shaking and wearing of their axes, the displacement of the centres of the circles, and the shifting of the planes of the instruments, he con­ cluded that the reason why the determinations of the ancients, such as Hipparchus and Ptolemy, proved inaccurate, must have been of this kind.</p>
+<p>“ Therefore he constructed in Dar al-Khalafat Shah Jahanabad,1 which is the seat of empire and prosper­ of his own invention, such as Jai ity, instruments Prakds and Ram Yantra and Samrat Yantra, the semi­ diameter of which is of eighteen cubits and one minute on it is a barley corn and a half2— of stone and lime of perfect stability, with attention to the rules of geometry and adjustment to the meridian and to the latitude of the place, and with care in the measuring and lixing of them, so that the inaccuracies from the shaking of the circles and the wearing of their axes and displacement of their centres and the inequality of the minutes might be corrected.</p>
+<p>Thus an accurate method of constructing an observatory was established and the difference which had existed between the computed and observed places of the fixed stars and planets by means of observing their mean motions and observations was removed.<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">36</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">37</a></sup><sup id="fnref:p19-3"><a class="footnote-ref" href="#fn:p19-3">38</a></sup></p>
+<p>A GUIDE TO THE OLD OBSERVATORIES Sawai Jaipur, Muttra and Benares and Ujjain.1 When he compared these observatories, after allowing for the difference of longitude between the places where they stood, the observations agreed.2</p>
+<p>“ Hence he determined to erect similar observatories m other large cities so that every person who is devoted to these studies, whenever he wished to ascertain the place of a star or the relative situation of one star to another, might by these instruments observe the pheno­ mena.3</p>
+<p>“ But seeing that in many cases it is necessary to de­ termine past or future phenomena; and also that in the instant of their occurrence cloud or rain may prevent the observation— or the power and opportunity of access to an observatory may be wanting—he deemed it neces­ sary that a table be constructed by means of which the daily places of the stars being calculated every year and disposed in a calendar may always be in readiness.</p>
+<p>“ In the same manner as the geometers and astro­ nomers of antiquity bestowed many years on the prac­ tices of observation— thus, for the establishment of a certain method, after having constructed these instru­ ments, the places of the stars were daily observed.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">39</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">40</a></sup></p>
+<p>aS. ■n «a p ,~ .: .AW</p>
+<p>B i i l B K iii jftg|yV w jfc ■ ^i;</p>
+<p>r*^fc fcJBi^iS^^^^BIIHfll^BiMHSI^BiHHIBMKS!</p>
+<p>A STR O LA B E .' Phota-eutf raved &amp; printed :»t tho Office* of the Survey of India, Calcutta, l»iu</p>
+<p>JAI SINGH</p>
+<p>“ After seven years had been spent in this employ­ ment information was received that about this time observatories had been constructed in Europe1 and that the learned of that country were employed in the prosecution of this important work: that the business of the observatory was still carrying on there and that they were constantly labouring to determine with accu­ racy the subtleties of this science.</p>
+<p>“ For this reason, having sent to that country several skilful persons along with Padre Manuel,2 and having procured the new tables which had been constructed there thirty years before and published under the name Lir,3 as well as the Europe tables anterior to those;4 on examining and comparing the calculations of these tables with actual observations it appeared that there was an error in the former in assigning the moon’s place of half a degree.</p>
+<p>Although the error in the other planets was not so great, yet the times of solar and<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">41</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">42</a></sup><sup id="fnref:p22-3"><a class="footnote-ref" href="#fn:p22-3">43</a></sup><sup id="fnref:p22-4"><a class="footnote-ref" href="#fn:p22-4">44</a></sup></p>
+<p>A GUIDE TO THE OLD OBSERVATORIES lunar eclipses he found to come out later or earlier than the truth by the fourth part of a gliaii or fifteen palas.1</p>
+<p>Hence he concluded that, since in Europe astronomical instruments have not been constructed of such a size and so large diameters, the motions which have been observed with them may have devia­ ted a little from the truth.2</p>
+<p>“ Since in this place by the aid of the unerring Artifi­ cer astronomical instruments have been constructed with all the exactness that the heart can desire and the motions of the stars have for a long period been con­ stantly observed with them, agreeable to observations mean motions and equations were established; he found the calculation to agree perfectly with the obser­ vation.</p>
+<p>And although to this day the business of the observatory is carried on, a table under the name of His Majesty, the shadow of God, comprehending the most accurate rules, and most perfect methods of com­ putation was constructed—so that, when the places of the stars and the appearance of the new moons and the eclipses of the sun and moon and the conjunction of the heavenly bodies are computed by it, they may arrive as near as possible at the truth, which, in fact, is every day seen and confirmed at the observatory.<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">45</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">46</a></sup><sup id="fnref:p23-3"><a class="footnote-ref" href="#fn:p23-3">47</a></sup></p>
+<p>JAI SINGH perity of so good a King,1 the safeguard of the earth, and thus obtain for themselves a blessing in both worlds.2 ”<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">48</a></sup></p>
+<p>CHAPTER II.</p>
+<p>T he I nstrum ents.</p>
+<p>1. Metal instruments.</p>
+<p>Jai Singh, himself relates that he first constructed ertain metal instruments * agreeable to the Mussalman books,’ and at Jaipur there is even now a fine collection of such instruments.</p>
+<p>The metal instruments originally at Delhi were possibly removed to Jaipur, but it is also possible that, when Delhi was sacked by Nadir Shah in 1739, some of the portable instruments were either destroyed or carried off.</p>
+<p>There is, indeed, evidence that appears to indicate that the present collection at Jaipur does not preserve all Jai Singh’s metal instru­ ments.</p>
+<p>In 1790 R. Burrow examined an astrolabe “ in the Nagri character, brought by Dr. Mackinon from Jaynagur and recently at Delhi I was shown a small brass sphere made in A.D. 1677 by the designer of the Jaipur Zarqall instrument noted below, and with it three astrolabes.</p>
+<p>Tod tells us of a dial “ on the terrace of the palace at Oodipoor, and various instru­ ments at Kotah and Boondi, especially an armillary sphere at the former, of about five feet in diameter, all in brass, got up under the scholars of Jey Singh.”</p>
+<p>Plate II.</p>
+<p><em>Scan pages 1–25 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Guide_to_the_Old_Observatories_at_Delhi;_Jaip.../nid=243781">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p1-1">
+<p>T O T H E OLD [Skt.] DELHI ; JAIPUR ; [Skt.] ; [Skt.]</p>
+<p>G. R. KAYE,</p>
+<p>f . r .a .s.</p>
+<p>Honorary</p>
+<p>Correspondent</p>
+<p>tile</p>
+<p>Archeological Department of India</p>
+<p>CALCUTTA SUPERINTENDENT GOVERNMENT PRINTING, INDIA</p>
+<p>1920</p>
+<p>“Price Rs, 2 As, 4 or 3s. 6J.&#160;<a class="footnote-backref" href="#fnref:p1-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p3-1">
+<p>[Skt.] Chapter</p>
+<p>Page.</p>
+<p>Jai Singh.</p>
+<p>His</p>
+<p>sources</p>
+<p>astronomical</p>
+<p>knowledge.</p>
+<p>His book work.</p>
+<p>Metal instruments.</p>
+<p>Masonry instruments. III. — The Observatories.</p>
+<p>2. Jaipur — Historical value of Jai Singh's work.</p>
+<p>Hindu,</p>
+<p>Muslim</p>
+<p>and European</p>
+<p>schools</p>
+<p>Evolution of Jai Singh's instruments</p>
+<p>Conclusion.</p>
+<p>(it) Equation (i) Latitudes</p>
+<p>and</p>
+<p>longitudes,</p>
+<p>(iii) Hindu measures. time, [Skt.] Facino Plate page. I.— Astrolabe II.— Yantra Raj III. — Diagram of the Samriifc Yantra. — Plan of the observatory at Delhi V .— View of the observatory at Delhi V I.— Samrat and MiSra Yantras V II.— Plan of the observatory at Jaipur V III.— View of Jaipur observatory I X .— Meridian Circle and Dial X .— Chakra and Krantivritta Yantras X I .— Plan of Ujjain observatory X I I .— Views of Ujjain observatory X I I I. — Plan of Benares observatory X I V. — Drawings of Benares instruments X V .— Views of Benares observatory&#160;<a class="footnote-backref" href="#fnref:p3-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-1">
+<p>The year in which Newton’s Printipia was completed.&#160;<a class="footnote-backref" href="#fnref:p5-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-2">
+<p>Annals and Antiquities of Bajast’han.</p>
+<p>By Lieutenant-Colonel&#160;<a class="footnote-backref" href="#fnref:p5-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-1">
+<p>Another title is Siddhanta Sara Kauitubha.</p>
+<p>See Aufkecht, Cat. Sans. Man. Trim. Coll., Dublin, p. 75.</p>
+<p>a i.e., Ptolemy’s Almagest.&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-1">
+<p>Calcutta MS.</p>
+<p>The names are somewhat puzzling, but Abarkhas ia for Hipparchus, Vitlamayus is for Ptolemseus.</p>
+<p>By Yunan pos­ sibly Bhodes is meant.</p>
+<p>The date 1051 Salivahana is equivalent to A .D . 1729.</p>
+<p>Indraprastha is Delhi.</p>
+<p>a Jai Singh’s version is given in my larger volume (pp. 98-115). See also Mr. E. B. Knobel’s recent edition of Ulugh Beg's Catalogue of Stars, published by the Carnegie Institution of Washington (1917),&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>to the “ further islands.” 5 6&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-2">
+<p>Some account of the Astronomical Labours of Jaya Sinha, Raja of Ambhere, or Jayamgar.</p>
+<p>By W . H unter.</p>
+<p>Asiatic Researches. Vol. V ., 1799, p. 209.&#160;<a class="footnote-backref" href="#fnref:p11-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-3">
+<p>This seems to be the sourco of Tod’s statement that Jai Singh caused “ Don Juan Napier on the construction and use of logarithms to 1 -n translated into Sanskrit.”</p>
+<p>(ii 358.)</p>
+<p>The Jaipur Observatory and</p>
+<p>Garrett and C. Gu l b r i. its Builder, p. 20.</p>
+<p>In the Jaipur museum there is a terrestrial globe attributed to Jai Singh ; and for the transference of Ulugh Beg’s co-ordinates into declination and right ascension a large and fairly accurate celestial globe was used by Jai Singh’s assistants.</p>
+<p>J There is ft treatise on the astrolabe (British Museum Adit manusenpts N °</p>
+<p>7489) by ‘Abdu‘1 Rahim b. Muhammad Sharif</p>
+<p>J he date of the manuscript is A . H . 1105 f = A .D . 17 5 1) al-Sharif. See M oney p. 2.&#160;<a class="footnote-backref" href="#fnref:p11-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-4">
+<p>Garrett p. 20.&#160;<a class="footnote-backref" href="#fnref:p11-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>Lettres edifiantes et curieuses, icrites des Missions ktrangeres NouveUe</p>
+<p>idilion.</p>
+<p>Mimoires des Indes.</p>
+<p>Tome quinziime.</p>
+<p>Tou­ louse, 1810, pp. 269 f.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-2">
+<p>A journey of over a thousand miles.&#160;<a class="footnote-backref" href="#fnref:p12-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-3">
+<p>Observations g&amp;ographiques faites en 1734 par des Peres Jesuiles, pendant leur voyage de Chandernngor d Delhi el a -Jciepour, p. 269.&#160;<a class="footnote-backref" href="#fnref:p12-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-4">
+<p>Bclaircissetnens giographiques sur la Carte de I’Inde.</p>
+<p>Paris 1753, p- 46.</p>
+<p>Father Boudler’s account was not</p>
+<p>published till later, but M. D’Anville obtained the manuscript from M. Dcsprernenil.</p>
+<p>&lt;&gt; Description In stonque el geographique de Thule.</p>
+<p>Ed. by J. Bernouilli, 1786, Preface p. 5.</p>
+<p>Ibis work contains descriptions of the observatories, which are quoted below.&#160;<a class="footnote-backref" href="#fnref:p12-4" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>Asiatic Researches V. 1799, p. 210. s C. RjEtr Catalogue of Oriental [Skt.] « Add, 14373, Foil. 222.”&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>Hunter, As. fies. V. p. 178 f.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Jamshld b. Mos‘ud Ghyath al- Din al-Kashl was one of Ulugh Beg’s astronomers.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>Nasir al-Dln al-jusl was born A.D . 1201.</p>
+<p>Ho worked at the Maragha observatory and published the famous * Tlkhanic Tables.’ He translated Euclid’s Elements and Ptolemy’s Almagest, and wrote many works on astronomy.&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-3">
+<p>Jai Singh writes in the third person.&#160;<a class="footnote-backref" href="#fnref:p15-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-4">
+<p>Possibly ‘ Ali b. M. al-Saijid al-Sarif al-Gurgani, who lived from A.D._ 1339 to 1414 in Shiraz, and wrote a commentary on Nasir al-TusI s Tadlcira (See H. Sutor’s Die Mathematiker und Astronomen der Amber and Ihre Werke, p. 172) ; but Gurganl was a desig­ nation of Ulugh Beg’s family, and Ulugh Beg’s tables were sometimes termed the Gurganl cannon [See L .P .E.A. Sedillot’s Proltgomines des Tables aslronomigu.es d'Oloug Beg. p.c. xix ; also Ain-i-Ahbari, (Hi) 20 and 41 (Jarrett’s edition);</p>
+<p>Akbarnama, (i), 204 (Beveridge’ s edition).]&#160;<a class="footnote-backref" href="#fnref:p15-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>Suter (p. 95) mentions one al-Khaqani, an astronomer and astrologer, who died in A .D . 1038 and who worked at improving the astronomical tables.</p>
+<p>The Khaqani tables were supplementary to the Ilkhanic tables of Nasir a l-ju sl and were prepared and edited by Jamshid al-Kashi.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>“ Maulana Chand, the astrologer, who was possessed of great acuteness and thorough dexterity in the science of the astrolabe m the scrutinising of astronomical tables, the construction of alm a’ nacs and the interpretation of the stars, was deputed to be in atten­ dance at the portals of the cupola of chastity in order that lie might observe the happy time and ascertain exactly the period of birth (of Akbar).</p>
+<p>He reported in writing to the exalted camp that according to altitudes taker, by the Greek Astrolabe and by calculations based</p>
+<p>(Akbarnama, Vol on the Gurgam tables etc.’&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-3">
+<p>70 Beveridge).</p>
+<p>H e also cast the horoscope of Jahangir’ in A .D . 1570 according to the Greek cannon (ib. ii, 506-7.</p>
+<p>See also i, 56 and [Skt.] 18 po8*ihly referring to La Hire’s Tabulae Aslronomicae and Flam steeds Histona Coelestis Britannica.. of resolution about the loins of his soul and constructed&#160;<a class="footnote-backref" href="#fnref:p16-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Muhammad Shah reigned from 1719-1748.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>USt haVe been writfcen before 1739 when Nadir Shall sacked Delhi. j U U fh Beg was assassinated in A.D. 1449 while the Zij Mulammud Shahi » supposed to have been published in 1728, approximately 297 Muslim years after.&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>But finding that brass instruments did not come up to the ideas which he had formed of accuracy, because of the smallness of their size,8 the want of division&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>At Delhi.&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-3">
+<p>We have very little information about tlm observatory at Samarkand.</p>
+<p>Greaves stated that the quadrant used by Ulugh Bog was as high as the summit of St. Sophia at Constantinople, or about 180 feet</p>
+<p>The earlier Muslim astronomers had also devised huge instruments.</p>
+<p>In A.D. 995 Abul Wafa used a quadrant of radius&#160;<a class="footnote-backref" href="#fnref:p18-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-4">
+<p>feet 8 inches; al-Kliojendi used a sextant with radius o / feet&#160;<a class="footnote-backref" href="#fnref:p18-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-5">
+<p>inches. Nasir al-Din set himself the task of perfecting instruments,</p>
+<p>See S^dillot’s ProUgomines des Tables astronomiqucs d Ouloug• etc. Bey, p. cxxix.&#160;<a class="footnote-backref" href="#fnref:p18-5" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-6">
+<p>a ring instrument, armilla, sphrnra armillaris— (Nallino ii. 329).</p>
+<p>i 3 ff02==9 feet ordinarily, bub perhaps horoa&lt;yaz=l [Skt.] feet approximately.&#160;<a class="footnote-backref" href="#fnref:p18-6" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-7">
+<p>An astrolabe with two rings or parts.</p>
+<p>It is the triquetrum or regulae parallaclicae.</p>
+<p>Al-Battani calls it the ‘ long alhidado ’</p>
+<p>In Leiden is a MS De ratione qua ope instru- (Nallino i. 321). menti Zat al-Sho'batain, etc., by the colebrated al-Kindi.</p>
+<p>Muham­ mad bin Tsac b. Abi ‘Abbiid, Abu’l Hasan also wrote on the 8ame instrument (Suter, pp. 25 and 48).&#160;<a class="footnote-backref" href="#fnref:p18-7" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-8">
+<p>This must be the same as the Shashtamia Yanlra, which, according to Jagannath, “ the Yavanas called shudsafkari.”</p>
+<p>Seo pages 4 and 31.</p>
+<p>i The Jai Prakas is called shamlah by Huntor.&#160;<a class="footnote-backref" href="#fnref:p18-8" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-9">
+<p>Cf. Albiriini Chronology of Ancient Nations (p. 11), who writes&#160;<a class="footnote-backref" href="#fnref:p18-9" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-10">
+<p>It is impossible to fix the parts of the greatest circle by means of the parts of the smallest circle.</p>
+<p>I refer to the smallness of the instruments of observation in comparison with the vastness of the bodies which are to be observed.</p>
+<p>On this subject I have enlargod in my book called Kitab-al-islishhad bikhtilaf-al ‘ arsad.'</p>
+<p>L.P.E.A Sedillot [p. cxxix] gives the following interesting quotations: “ Si&#160;<a class="footnote-backref" href="#fnref:p18-10" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>And, in order to confirm the truth of these observa­ tions, he constructed instruments of the same kind in j'avais pu, disait Ebn-Carfa, faire un cercle qui s’appuyat d’un cote sur les Pyramides et de P autre sur le raont Mocattam, je l’aurais, fa it; car plus 1 intrument est grand, plus les operations sent iustes.”&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>i.e., Delhi.&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-3">
+<p>l o make the measurements fit, the cubit used must have been a large cu b it=36 angulas.&#160;<a class="footnote-backref" href="#fnref:p19-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>This implies that the Delhi Observatory was completed before the others were started ; and that all of them were built before the</p>
+<p>a? 7o T written‘</p>
+<p>Thls dafces the Prefaee after 1734 and perhaps aiDCr l /dii</p>
+<p>W e must accept the statements about perfect agreement with some caution.</p>
+<p>W e have very few records of Jai Singh’s actual calculations or observations : his value for precession was 51-6" a year and for the obliquity 23</p>
+<p>28' 0.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>The project of building observatories at other places was never carried out.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Uraniborg (Tycho Brahe’s observatory) in 1576 ; Leiden 1632; Paris 1667 ; Greenwich 1675; Berlin 1705 ; St. Petersburg 1725; Upsala 1730, etc.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>In 1728 or 1729 the Reverend Father Figueredo. a Portuguese Jesuit, went to Europe by the order of Jai Singh.</p>
+<p>Possibly this is</p>
+<p>See Lettres idifiantes et curieuses, xv. 269. the same man.&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-3">
+<p>La Hire’s Tabulae Astrcmomicae was published in 1702.</p>
+<p>Father Boudier, who went to Delhi and Jaipur in 1734, actually refers to this edition. He writes: “ En se servant de la methode de M. de la Hire, Edition de ses tables 1702, page 53. on a trouve que le com­ mencement dc l'eclipse a Delhi lorsqu’il etait a Romo 11 heures 40</p>
+<p>Lettres, etc. xv, 288. minutes 55 seconds du matin, etc.”&#160;<a class="footnote-backref" href="#fnref:p22-3" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-4">
+<p>W e know that, besides La Hire’s tables, Jai (Singh possessed those of Ulugh Beg and Flamsteed.</p>
+<p>The latter’s work contains also the tables of Tycho Brahe, the Landgrave Hesse, and Hovelius. Other possible tables are the Tolelan Table of 1080 : the Alfonsine Tables, 1252 ; Reinhold’s Prussian Tables, 1551 ; Kepler’s Rudolphine Tables 1627 ; Cassini’s tables, 1668 and 1693 ; Halley's tables, 1719; etc.&#160;<a class="footnote-backref" href="#fnref:p22-4" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>It therefore behoveth those who excel in this art, in return for so great a benefit, to offer up their prayers for the long continuance of the power and the pros-&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>60 palas— 1 gfia(l—2± minutes, and 15 pala/s—Q minutes.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-3">
+<p>The instruments used by Flamsteed (1046-1719) were an iron sextant of 6 feet radius ; a throe-foot quadrant; a mural arc of 140 degrees and radius 7 feet, 'divided with hitherto unapproachel accuracy,’ and with which all his most valuable work was oxecutod; two clocks and two telescopes.&#160;<a class="footnote-backref" href="#fnref:p23-3" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Muhammad Shah died in A .D . 1748 five years after the death of Jai Singh.</p>
+<p>s There are some points about the preface that are not quite consistent with each other and knowm facts.</p>
+<p>The tradition is that the Zij Muhammad Shahi was completed in A .D . 1728 and this is, to some extent, confirmed by the Jaipur M S .; the preface was written some time after all the observatories had been built, that is after 1734, and ' more than 300 years ” after (the death of) Ulugh Beg [Ulugh Bog died in A .H . 853, and 3 5 3 + 3 0 0 ^ 1 1 5 3 A .H .= A .D. 1740-1].</p>
+<p>A legitimate conclusion is that the preface was written some considerable time after the tables had been completed.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="yantra-raj.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. Yantra Raj">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. Yantra Raj
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
