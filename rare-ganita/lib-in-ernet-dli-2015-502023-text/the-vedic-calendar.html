@@ -1,0 +1,648 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-in-ernet-dli-2015-502023-text/the-vedic-calendar.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="measurement-of-time-vedic-calendar.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE VEDIC CALENDAR - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-vedic-calendar" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE VEDIC CALENDAR
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Veelic Chronology (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-chronology.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDIC CHRONOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE VEDIC CALENDAR
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-vedic-calendar.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE VEDIC CALENDAR
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-vedic-calendar" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE VEDIC CALENDAR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="measurement-of-time-vedic-calendar.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MEASUREMENT OF TIME (VEDIC CALENDAR)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-year-beginnings.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE YEAR BEGINNINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-krittikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE KRITTIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mrigasniras.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MRIGASNIRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VEDIC TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-interpretation-of-the-vedanga-jyotisha.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-missing-verse-in-the-sankhya-karikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+A MISSING VERSE IN THE SANKHYA KARIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chaldean-and-indian-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+CHALDEAN AND INDIAN VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extracts-from-a-rough-note-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+EXTRACTS FROM A ROUGH NOTE BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-vedic-calendar" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE VEDIC CALENDAR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-vedic-calendar">Chapter 1: THE VEDIC CALENDAR<a class="headerlink" href="#chapter-1-the-vedic-calendar" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-vedic-calendar">1.1 THE VEDIC CALENDAR<a class="headerlink" href="#11-the-vedic-calendar" title="Permanent link">&para;</a></h2>
+<p>closely connected with give iiere in brief, the leading features thereof. Man naturally by means measures time of .the yearly, monthly and 'daily movements of the Sun, the Moon-with her varying phases- and the fixed stars in the blue vault overhishead. Modern astronomy has now most accurately ascertained movements.</p>
+<p>know, the periods these for that the interval between two succesave new instance, moons (or two successive full moons) is 29 days, 12 hours 44 minutes and 2.87 seconds-</p>
+<p>This is called the eal lunar month and is the one generally used in practice. There is, however, another revolution ofthe moon called the Siderial lunar months as it measures the time which elapses between two successive arrivals of the moon at and this is now known to be equal the same fixed star, minutes and 11,5 to 27 days, 7 hours, 45 seconds. other words the Synodical lunar month longer than and 51*37 the</p>
+<p>Siderial by 2 days, 5 hours,</p>
+<p>0 minute, seconds. Like the moon the yearly revolution of the sod is also two-fold. The time which passes between its two successive arrival at the sams fixed star is equal to 365 days, 6 hours, 9 minutes, and 9*6 seconds and is called</p>
+<p>But owing to a dow retiogtador the Siderial Solar year. motion, known as Precession of the equinoxes — which is described in the next Chapter —the Sun arrives at thethe solstitial point every year sooner by equinoctial or 20 minutes and ig.g seconds than above the period. This is termed the</p>
+<p>Solstitial or the Tropical Solar Year, It consists, in consequence, only of 365 days, hours,.</p>
+<p>The difference 48 minutes,</p>
+<p>49^7 seconds.</p>
+<p>appears^</p>
+<p>But</p>
+<p>20 and odd minutes, first sight, to be very small. accumulated for centuries, produce, as will be seen later, serious disturbances in the reckoning of time. Another motion of the Sun, which is of still greater importance regular and to us, is his rising the interval setting, between which we call a Civil is, however, i)oy. found that all days are not of equal length, being longer in summer and shorter in winter.</p>
+<p>By the term day an astronomer therefore understands the average length of the days during a yearand divides this average length</p>
+<p>The periods of the revolutions of them 24 equal hours.</p>
+<p>the moon given sun and above are according to this average standard. When the periods of the solar and of the lunar revolutions thus became definitely known, it was not difficult to perceive that they were incommensurable between themselves ; that is, none of them was contained in the other an exact numberof times. It is, therefore, impossible to frame a Calendar that will, without any the smallest correctio), hold good for all times. The present Christian Calendar attempts to. do this by arbitrarily settling its days and months in total disregard of the moon, and close as possible only to the solstitial solar ^Iweping jear by inserting leap days at certain definite intervals. But even this arrangement is not perfect, since the year, so regulated, is bound to deviate from the true tropical year by about one day in every three thousand years. The is no doubt very small.</p>
+<p>thus needed correction moon But it is and obtained the sacrificing Calendar which the moon dispensed with altogether r is utterly useless for regulation of religious sacrifices, which ceremonies and most depend festivals moon the the the position heavens. The which was</p>
+<p>Calendar adopted</p>
+<p>India ancient times, and which, with some modifications and force lunUSolar additions, is therefore, still the days and the months being determined character, by the moon and the year by the sun.</p>
+<p>It was observed that the moon took about 29^ days complete her synodical while to the revolution, the sun returned same about 366</p>
+<p>But thov^h the fixed star days. period of 29^ days thus constituted the natural measure ^of a month, in practice it was necessary to make the month contain an integral number of days ; and this number being it was necessary to adjust fixed at 30, this month of 30 civil days with the lunar month of 2gi</p>
+<p>This could only be done by a day 'days.</p>
+<p>omitting '^very two months, and the question naturally arose as to 'what that day should be, so that the two halves of each msonth might terminate^ as closely as possible, with the iull and the new moon in that month.</p>
+<p>Nor was this</p>
+<p>The yearly rotation of the only adjustment needed. seasons depends entirely on the position of the sun the heaven, for instance the rains commence and cease,</p>
+<p>And only at a definite period of time in the solar year.</p>
+<p>sacrifices were to be performed required religious also at the proper season, it was necessary to secure the correspondence of the lunar months with the solar year. A year was divided into twelve months.</p>
+<p>But 12 lunar</p>
+<p>(12 X months</p>
+<p>29-}) made 354 while days,</p>
+<p>Civil months (12 X 30) amounted to 360 days only.</p>
+<p>Both of them thus fell short of the Solar year the days,</p>
+<p>; and former by 12 and the latter 6 days in a year this difference had adjusted by inserting additional (intercalary) days or months at the proper</p>
+<p>But time.</p>
+<p>Calendar so regulated, cannot be expected to be perand manent.</p>
+<p>In the first place the periods of the solar revolution, on which it was based, were only the lunar rough approximations, the solar year being too long by minutes and 50.4 seconds and the lunar hours, month being short by too minutes, seconds</p>
+<p>2*87 according to the modern estimates given above.</p>
+<p>From time time corrections were, further therefore, the case of the moon this time could necessary, and not have been very long as the recurrence of the full and the new moon, which could never be mistaken, served as a proper check the</p>
+<p>But not for purpose.</p>
+<p>with the sun.</p>
+<p>It is true that the seasons are regulated by the position of the sun</p>
+<p>But this posiin his yearly course.</p>
+<p>does not recur after an absolutdy fixed number of tion days every has a slow backward motion year. causing, thereby, a retrogression of the seasons which though insignificant each year, amounts to several days in the course of centuries, and it was impossible not this disturbance, when it amounted notice the fact to several days, though the cause of might remain</p>
+<p>Another correction in the calendar was undiscovered. thus needed, in course of time, and the history of these corrections gives us the data necessary for ascertaining the antiquity of the</p>
+<p>Vedic</p>
+<p>This history civilisation. cannot be ascertained from the modem Indian astronomical</p>
+<p>SiddhAntAs, which are not silent on only this many new subject but introduce features the our purpose we must turn to</p>
+<p>For Calendar.</p>
+<p>works which are admittedly older than these</p>
+<p>SiddhAntAs, these works we and examine here brief,</p>
+<p>"^hall referring the the reader, for further details first excellent book on the part of S. B. Diksit’s of Indian Astronomy ” previously referred to. The oldest work on the Vedic Calendar, that we now is a small tract, called the “</p>
+<p>Veddnga Jyotisha possess, two recensions, one belonging to the Rig.-and the other to the Yajur-Veda.</p>
+<p>is due preservation</p>
+<p>Its is included amongst the six appendices the fact that it to the Veda the Vedic which with</p>
+<p>{Ved/bigas)^ along</p>
+<p>The tract works heart by our priests.</p>
+<p>are learnt was known to Sir William</p>
+<p>Jones,</p>
+<p>Colebrooke,</p>
+<p>Davis, of the time and its text and</p>
+<p>Scholars Bentley, other was published so early as 1834</p>
+<p>Jervis at the</p>
+<p>Indian</p>
+<p>Metrology</p>
+<p>But end neither these of his scholars nor Weber, who published the text again in interpret more than a few 1862, was able to verses and in consequence the important astronomical therein statements embodied in these verses did not receive the</p>
+<p>Whitney, they instance^ recognition deserved.</p>
+<p>for considered that the tract was “ filled with unintelligible rubbish " and “ left lurch regards the quite valuable information ” about the nature of adjustments to make the resorted to in the Vedic Calendar lunar and</p>
+<p>But year correspond with each other.</p>
+<p>the solar thanks to the labours of more workers recent the</p>
+<p>Barhaspatya field—especially</p>
+<p>(Lala</p>
+<p>Diksit, Chottelal) and</p>
+<p>Pandit SudhUkar Dwivedi,-the difficulties of interpretation have been nigh completely well and we are now in a position to thoroughly overcome, grasp the scheme of the Vedic</p>
+<p>Calendar forth set ancient book.</p>
+<p>In fact Diksit has already given an this outline of the scheme in his above mentioned work on</p>
+<p>Astronomy. the</p>
+<p>Histoiy of Indian seen will the Ved^nga therefrom</p>
+<p>Jyotisha starts with the that in a period data that five solar years, that 366 X 5 or 1830 civil days the sun makes five complete revolutions of the Zodiac and that the same time lunar (Synodical) and 67 lunar (Siderial) there are 62 months.</p>
+<p>This makes the duration of the Synodical lunar month equal to 2g^ days and that of the</p>
+<p>Siderial lunar month equal to 27^^</p>
+<p>The quinquennial days.</p>
+<p>lunar and time here concurrence of the the solar assumed is only approximately true, not rigidly correct and the moon, on and the daily motions of the sun which the calculations are based, are all mean or average regarded and ^motions, being constant not, each</p>
+<p>But actually the varying day.</p>
+<p>this has case,</p>
+<p>' VecMnga to frame such rough enabled the</p>
+<p>Jyotisha and ready practical rules, as could be easily worked out by a Vedic priest, and having a knowledge ofelementary arithmetic but unacquainted with astronomy, for deterof the moOn and the mining requisite age the</p>
+<p>(tithi)</p>
+<p>of the moon and the sun on a both place</p>
+<p>(Nakshatra)</p>
+<p>years. We particular day in the period (Yuga)</p>
+<p>five might even say that this is the main object of the book and that it does not pretend to be a treatise on astronomy it was then known.</p>
+<p>It introduces at regular two months, one intervals, intercalary lunar in the years and midst and one at the end of a 7uga of five every 62nd lunar day ordains should that</p>
+<p>(tithi) omitted in order to make reckonings the different timQ-Sdvana (Sacrificial</p>
+<p>Chdndra</p>
+<p>(lunar), civil), Ndksatra (Siderial) and Soura (Solar)—correspond with one another.</p>
+<p>stated that the winter expressly solstice in those days occurred when the sun, the moon and the asterism of DhanisthA were together</p>
+<p>; and this Nakshatra as the first point of the therefore taken celestial sphere which is evidently siderial and not, as 'Supposed by</p>
+<p>Bentley, in character.</p>
+<p>Starting tropical from this first point the zodiac is divided into 27 equal named each</p>
+<p>Nakshatra ^arts after the principal meaa.</p>
+<p>But the conatined therein.</p>
+<p>exactly state positions of the sun and the moon these divisional Nakshatr^ it was necessary to sub-divide</p>
+<p>; and consequently we find each of the above divisional Nakshatra into 124 parts to define the position of further divided</p>
+<p>The the moon on each day of the Yuga years. author of the ‘Vedanga Jyotisha,’ whosoever he may be, had no knowledge of the gradual retrograde motion of the solstices or the equinoxes.</p>
+<p>takes therefore, fixed and for finding out the seasons gives rules when of them commenced</p>
+<p>Thus each and ended.</p>
+<p>season commenced with the winter the</p>
+<p>Shiihira was winter and</p>
+<p>Dhanishta followed solstice</p>
+<p>Grishma (summer);</p>
+<p>and Vosanta</p>
+<p>(spring)</p>
+<p>the last summer ending with the sun the solstice; while the other</p>
+<p>Varshd (rains), three seasons, viz. Sharad</p>
+<p>(autumn) and Ilemarit</p>
+<p>(cold) were comprised in from the southern passage the that the sun, summer to the winter</p>
+<p>Considerable skill and solstice. ingenuity is shown in reducing the arithmetical work to a minimum in order to make the rules as simple us possible, and especially in devising such a conventional arrangement the</p>
+<p>Nakshatras that the serial</p>
+<p>Nakshatra in this series may numerical order of the indicate the exact yearly position of the sun in Amshas (sub-divisions) of that Nakshatra at the end of each lunar fortnight. But we need not go into these details. Suffice it to say that the word ritsAi, which occurs in this book and whjch was formerly believed some scholars to denote a zodiacal sign and betraying thereby a foreign influence, is now found to be used not in that sense at all, but only in the sense of “number” or</p>
+<p>“quantity’* in general; and consequently all conjectures about the date of the book based upon this misconception must be set aside as groundless. Such, in brief, is the scheme the Vedic Calendar disclosed by the oldest tract on the subject.</p>
+<p>But as the elements on which it was built up were astronomical and approximations only approximately tine further was not to be were accepted to simplify the rules, expected the scheme would remain in force for that more than two or three generations without any further</p>
+<p>; and modifications corrections out by pointed S. B. Diksit, we do find such modifications introduced</p>
+<p>For instance, we find a new 12 years’ in later times.</p>
+<p>same cycle of Jupiter introduced about the time, doubtlessly secure greater coincidence still of the lunar with the solar time than a five years cycle would do</p>
+<p>; and in the Pitamaha Siddhanta, as epitomised by VarAha rules</p>
+<p>Mihira his</p>
+<p>Pancha-SiddhAntika, omitting</p>
+<p>(tithi-Kshaya) or introducing an for tithi intercalary month are given in a slightly modified and</p>
+<p>But we are not here concerned more correct manner. with these later developments of the Vedic</p>
+<p>Calendar. We have to see what kind of Calendar was used the time of the BrAhmanas and the Vedic</p>
+<p>SanhitAs ; and purpose we may well make the for this Jyoii»ha'* as our Starting point and what elements see</p>
+<p>^stem contained therein are found in the the 'Older Vedic Works. This work has been done by S. B. Diksit in the first part of his work on the history of Indian astronomy,</p>
+<p>He has shown that in the Brahmana referred to above. period of Vedic literature the nature of the</p>
+<p>Calendar we find was the same, substantially the</p>
+<p>Thus the</p>
+<p>NakshatrUs</p>
+<p>./yoiwAffl list given the Taittiriya</p>
+<p>Sanhitft</p>
+<p>Taittiriya Br^hmana (i. 5. 1.</p>
+<p>; and 3. 4. 4-5,) and even</p>
+<p>1. 1-2. in the Atbarva Veda Sanhit^ (19.7)</p>
+<p>is the same as the* Vedinga Jyotisha,’</p>
+<p>with this difference, however,</p>
+<p>* Ved^ga that whereas</p>
+<p>Dhanisthi the in the first Jyotisha’, the series in the Brflhmana and the</p>
+<p>Sanhitds always begins with the Krittikis.</p>
+<p>(incomplete.) SYNOPSIS (PREUJiIIHARY sketch.</p>
+<p>CHAPTERS</p>
+<p>(I to IX)</p>
+<p>CHAPTER</p>
+<p>INTRODUCTION. 1 Importance of the subject. 2 Hindu view — Eternal. Shastric view — Yugarambha.</p>
+<p>(Max</p>
+<p>European view 3 Literary</p>
+<p>Muller,</p>
+<p>Haug, Whitney, Weber). 4 Astronomical —</p>
+<p>() Colebrooke, Bentley, Hastings, Deivis, Jones.</p>
+<p>() Biot (Joumale des Savounts).</p>
+<p>(c) Weber, Whitney, Max Muller.</p>
+<p>(fll) Jacobi, Tilak, Oldenburg,</p>
+<p>Thebaut (Grandness), Whitney, Barth, Bolher</p>
+<p>(Indian Antiquary], Bloomfield.</p>
+<p>Astronomers —</p>
+<p>Bapudev</p>
+<p>(e) Indian</p>
+<p>Shastri*</p>
+<p>Chhatre, Ra^hnatb, Modak,</p>
+<p>Lele,</p>
+<p>Ketkar,</p>
+<p>S. 6. Diksit, Rangacbarya, Narayan Iyengar*</p>
+<p>Tilak, Bombay Calendar Conference, Pandit</p>
+<p>Sudhakar, Krishna Shastri Godbole etc.</p>
+<p>Lagodha published</p>
+<p>Jyotisha inhis {Captain</p>
+<p>Jervis Indian Metrology " in 1834.</p>
+<p>SYNOPSIS OF VBDIC CHRONOLOGY. Asiatic Researches started 1793 (vol. of 1798 astronomyhints only-page 404.) Bailey; 1787^** Taite'de rastronomie</p>
+<p>Indieane Orientale.'* Colebrooke;</p>
+<p>Bentley,</p>
+<p>Davies.</p>
+<p>1823,</p>
+<p>Colebrooke’s. reply to Bentley, 1826. J. B. Biot 1840—(1859).</p>
+<p>Weber</p>
+<p>Burgessi86o-5 i. Whitn^</p>
+<p>Max Muller</p>
+<p>Whitney Lunar i860.</p>
+<p>1862.</p>
+<p>Jacobi andTilak Zodiac</p>
+<p>Diksit</p>
+<p>1896.</p>
+<ol>
+<li>1893.]</li>
+</ol>
+<p>CHAPTER II MEASUREMENT OF TIME</p>
+<p>(VEDIC CALENDAR)</p>
+<p>(astronomical)</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0038.jpg" alt="Page 38 of the scan: a picture, a plate or a page with little text." loading="lazy" width="401" height="630">
+<figcaption><strong>Scan page 38.</strong> Page 38 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0039.jpg" alt="Page 39 of the scan: a picture, a plate or a page with little text." loading="lazy" width="401" height="630">
+<figcaption><strong>Scan page 39.</strong> Page 39 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 28–41 of the <a href="https://archive.org/details/in.ernet.dli.2015.502023">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="measurement-of-time-vedic-calendar.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. MEASUREMENT OF TIME (VEDIC CALENDAR)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. MEASUREMENT OF TIME (VEDIC CALENDAR)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

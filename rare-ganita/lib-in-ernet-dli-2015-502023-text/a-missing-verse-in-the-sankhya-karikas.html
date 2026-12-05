@@ -1,0 +1,748 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-in-ernet-dli-2015-502023-text/a-missing-verse-in-the-sankhya-karikas.html">
+<link rel="prev" href="note-on-the-interpretation-of-the-vedanga-jyotisha.html">
+<link rel="next" href="chaldean-and-indian-vedas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>A MISSING VERSE IN THE SANKHYA KARIKAS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#a-missing-verse-in-the-sankhya-karikas_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+A MISSING VERSE IN THE SANKHYA KARIKAS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Veelic Chronology (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-chronology.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDIC CHRONOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedic-calendar.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE VEDIC CALENDAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="measurement-of-time-vedic-calendar.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MEASUREMENT OF TIME (VEDIC CALENDAR)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-year-beginnings.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE YEAR BEGINNINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-krittikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE KRITTIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mrigasniras.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MRIGASNIRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VEDIC TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-interpretation-of-the-vedanga-jyotisha.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+A MISSING VERSE IN THE SANKHYA KARIKAS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="a-missing-verse-in-the-sankhya-karikas.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+A MISSING VERSE IN THE SANKHYA KARIKAS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#a-missing-verse-in-the-sankhya-karikas_1" class="md-nav__link">
+<span class="md-ellipsis">
+A MISSING VERSE IN THE SANKHYA KARIKAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chaldean-and-indian-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+CHALDEAN AND INDIAN VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extracts-from-a-rough-note-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+EXTRACTS FROM A ROUGH NOTE BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#a-missing-verse-in-the-sankhya-karikas_1" class="md-nav__link">
+<span class="md-ellipsis">
+A MISSING VERSE IN THE SANKHYA KARIKAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="a-missing-verse-in-the-sankhya-karikas">A MISSING VERSE IN THE SANKHYA KARIKAS<a class="headerlink" href="#a-missing-verse-in-the-sankhya-karikas" title="Permanent link">&para;</a></h1>
+<h2 id="a-missing-verse-in-the-sankhya-karikas_1">A MISSING VERSE IN THE SANKHYA KARIKAS<a class="headerlink" href="#a-missing-verse-in-the-sankhya-karikas_1" title="Permanent link">&para;</a></h2>
+<p>THE SANKHYA KARIKA8.</p>
+<p>( 1915)</p>
+<p>MISSING VERSE IN THE SANKHYA-KARIKAS/ The</p>
+<p>SMihja</p>
+<p>Kdrikds by Ishvarakrishna oldest work now available on the opinion,the</p>
+<p>SAnkby?*</p>
+<p>Some regard SMbhyafravachana-^tras tP' philosophy.</p>
+<p>But if we compare some of the older.</p>
+<p>witti the corresponding Kdrikds they will be found to be most the same word for word. Thus, for instance,</p>
+<p>Nmv i. 140-144 exactly correspond to the 17th Kdrihd.</p>
+<p>and the the Ary^ the Si^hds are prose</p>
+<p>Kdrikds metre; and as the prose Sdtras, when read together, cannot be naturally supposed to make an Ar?jdj it is but fair to infer that the Sdtras are obtained by splitting up</p>
+<p>In other wordsW X&amp;Tikd into so many prose sections. Kdrikds are older than.the</p>
+<p>Siltras&gt; As an old work on' Hindu evolutionary philosophy ithe SMkya-KdrU^iU have received considerable attenhands of Western scholars and have been tion the</p>
+<p>German,</p>
+<p>French and trandated</p>
+<p>Latin,</p>
+<p>Englishinto The first English-translation was by Colebrooke</p>
+<p>; and this together with the translation of Gaudapada’s lihdshfp and notes etc. was published at Oxford by H. H. Wilso^ is now out of print.</p>
+<p>But a reprint in 1837.</p>
+<p>edition of the same has been. published by the late Mr, Tukarani Tdty&amp; of the Theosophical Society in Bombay in</p>
+<p>1887*</p>
+<p>^Contributed to the SAJVSKAIT R£S£ARCH</p>
+<p>VcI.</p>
+<p>1, No. 2, pnbUihed October 191i 108 are mord Recent Indian editions of the or less a reproduction of the Oxford edition.</p>
+<p>questionable whether the Bhdih^akdra Grauda* is the same person as the grand preceptor of the</p>
+<p>For, it does not seem probable</p>
+<p>Shahkar&amp;charya, great that an Advaita Ved^ntist would care to write a JShdshya on a Bvaila system of philosophy. We learn from Buddhistic works that Ishvarak^ishna was the literary and opponent of the philosophical preceptor of the great Buddhist scholar Vasubandhu of about the fourth century after Christ ; and the AYiriMs with a commentary thereon were later translated into</p>
+<p>Chinese by</p>
+<p>Paramlirtha, This Chinese translation of the Adrikds with a commentary on it has been now rendered</p>
+<p>French by into Takakusu and the</p>
+<p>VE^coU published</p>
+<p>Bulleiin francaise d'ExtrSme Orien^i Tome iv, 1904, with an able</p>
+<p>An essay by the same scholar on the life introduction. and date of Vasubandhu is also published in the Journal of the Royal Asiatic Society of Great BrUam and Ireland^</p>
+<p>In this essay Dr, Takakusu assigns for 1905 pp. 44-53. to Param&amp;rtha a period from A. D. 499 to and to</p>
+<p>569 Vasubandhu from A. D. 420 to 500.</p>
+<p>Vincent Smith, in his Early History of India^ 3rd edition, appendix N,p.328, back still further by about</p>
+<p>200 years.</p>
+<p>But carries it are here concerned not so much with the dates of these Buddhistic authors as with the text of the Sdnkhyaand looking at the question from this Kdrikds point of view we the commentary that find translated into</p>
+<p>The Chinese is not the same of Gau^ap^a.</p>
+<p>that ^int</p>
+<p>Dr. Takakusu in bis introduction, noticed where be has also given tabular statement of the •difference between the Chinese and Gaudapada's com-</p>
+<p>The general trend of the two commentaries mentary. is of course the same, but the text of each evidently</p>
+<p>The commentary</p>
+<p>Chinese doubt different.</p>
+<p>Sanskrit commentary the translation old</p>
+<p>Sanskrit commentary was, but what KArskCA this the Deccan unsolved question.</p>
+<p>College still Library, there is a Ms. of the SiUhhyonKdrikLU (No.</p>
+<p>197 •of 1B71-72) wherein the commentary is called Mithara-</p>
+<p>This is more complete than Gaudapida’s Bhdshya vritti. and agrees more commentary with the closely trandated into Chinese.</p>
+<p>But on comparing it with the Chiness version in some important places, that find</p>
+<p>There is a thuid, two cannot be taken identical. and I might say a much more recent commentary the the</p>
+<p>Sdiikhjt^taii'OarKauimdi</p>
+<p>A'driAfis viz., V&amp;chaspati mishra, an edition of which with a gloss, has at the Nirnaya been by Pandit Jyeshtharim published S^ar Press in Bombay.</p>
+<p>Now text of the Kdf^kds as repreturning the editions we find sented in these that</p>
+<p>Wilson's edition</p>
+<p>; and in examm&gt; in the Aryi metre contains 72 Kdrikds ing the number and the contents of the Kdrikds^</p>
+<p>I have taken this edition as the standard for comparison. these 72 verses the last three tell us how Kapila taught</p>
+<p>70) and to Asuri the the doctrine</p>
+<p>(verse latter Panchashikha, and how from him through succession of teacher and pupil it was learnt by Ishvarakriyhna (verse *]i who finally condensed it (verse 72) from</p>
+<p>ShashtU^ evidently means into 70 Arydsor verses.</p>
+<p>This tantra that the main or the doctrinal part of the book the concluding three</p>
+<p>Aryds) consisted of70 excluding</p>
+<p>But on the other hand, if we exclude the three verses.</p>
+<p>if we concluding Aryds there remian only</p>
+<p>Again to GaudapAda’s Shdshya we find that it ends with look the 69th verse, and yet GaudapAda at the end expressly states that there are 70 the</p>
+<p>Wilson text,</p>
+<p>A'f&lt;nA-cto</p>
+<p>In his comment on the has noticed this discrepancy. 72nd Aryd he says “we have here in the text reference to seventy stanzas, as comprising the doctrinal part the</p>
+<p>SAhkhya.</p>
+<p>however, there are but sixty-fact,</p>
+<p>It might be contended that the number seventy nine.” may be made up adding the of the three first concluding Afyds the previous</p>
+<p>But, sixty-nine. observes Wilson, that if the first of the last three stanzas containing the notice of Kapila</p>
+<p>(verse 70) were to be it might fairly be asked the enumeration, included in “why should not the next stanza least</p>
+<p>(verse making mention of the reputed author (Ishvarakrishna), it, when there would comprehended also seventy-One verses ? The Scholiasts offer no explanation</p>
+<p>Nor docs Wilson give any. of this difficulty.” In the Chinese translation by</p>
+<p>Paramartha there are 71 KdriUs only. But the sixty- third Kdrihd in Wilson’s is omitted in the Chinese.</p>
+<p>This omission is Edition as observed by Dr.</p>
+<p>Takakusu, evidently an error; for, the verse is found iii, 73, and also in the Bhdskya of GaudapAda. If we supply the omisaoQ, the Chinese version will have the same 72 in Wilson’s edition. Another remarkable fact is that the. KdrikdA are called and are</p>
+<p>AryA-sai^toti</p>
+<p>Sanskrit, -denominated Siivarnffl-sapiofi</p>
+<p>( the gold-seventy )</p>
+<p>in the statement made Chinese.</p>
+<p>This further confirms the above regarding the existence of seventy stanzas in the •doctrinal part of the work.</p>
+<p>The Deccan</p>
+<p>Library manuscript of the</p>
+<p>College MAthara-vritti apparently contains 69 verses only.</p>
+<p>But the verses numbered 57, 58 and 59 in</p>
+<p>Wilson’s edition the body of the Ms. They are, however, -are wanting in written on the margin together with the VfUtif evidently by some one who corrected the manuscript.</p>
+<p>This Mssupposed to contain the same 7a must, therefore, be verses as in Wilson’s edition. The Sdakhya-fdttvarKaumudit a commentary on the KArikAs by VAchaspati-mishra, as printed in the Nirnaya contains the same seventy-</p>
+<p>Bombay, also SAgar Press, two verses. We thus see that there are in all 72 verses all the -copies of the SMkhya-Kdrikds now available.</p>
+<p>The last of succession of three of these give us only the line teacher and pupil or gwa-}farampard as it is called. Thu contains 69 the doctrinal part of the book present verse 72 expressly us that verses only, whereas tells</p>
+<p>No satisfactory solo.</p>
+<p>work. there are 70 verses in the to my knowledge tion of this difficulty has yet been published. Let U5, therefore, see if we find a can clue this,</p>
+<p>The sixty-first KdriH and GaudapAda’s. missing verse. BKdshya upon it in Wilson’s edition run as follows—</p>
+<p>JWT</p>
+<p>5TOT-</p>
+<p>WT I#</p>
+<p>ITS^CT ^</p>
+<p>^ ftBidi;</p>
+<p>J ^ tlMuHi 3Tlf:</p>
+<p>i q?n ftijm: ^mi # sgror</p>
+<p>I 3kq cPn</p>
+<p>^IMTcT: I to: qs^nR^ ( ?</p>
+<p>qqrmwq<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">1</a></sup><sup id="fnref:p125-2"><a class="footnote-ref" href="#fn:p125-2">2</a></sup><sup id="fnref:p125-3"><a class="footnote-ref" href="#fn:p125-3">3</a></sup><sup id="fnref:p125-4"><a class="footnote-ref" href="#fn:p125-4">4</a></sup><sup id="fnref:p125-5"><a class="footnote-ref" href="#fn:p125-5">5</a></sup><sup id="fnref:p125-6"><a class="footnote-ref" href="#fn:p125-6">6</a></sup></p>
+<p>113 meanii^ evidently the PrakriHt that according SAhkhya philosophy PrakHti is the final cause the visible world and that there is no other iineri or subtler</p>
+<p>The comparative degree or ulterior cause.</p>
+<p>writer of the Kdrikda must here used, shows the that have in his mind some other ulterior causes of the world</p>
+<p>What mentioned by other philosophers.</p>
+<p>could these</p>
+<p>There is no stanza text which in the present</p>
+<p>But if we read GaudapAda’s would elucidate this point.</p>
+<p>is cleared up by mentioning Bhdshyat the point four causes advocated by others, namely,</p>
+<p>Ishvara^ subtler</p>
+<p>The Purusha^ Edhi</p>
+<p>( time ) and</p>
+<p>( nature</p>
+<p>S'f^abhdva first two of these being nirgitm cannot be the cause of sagu^ world, and the last two vyaka being</p>
+<p>(visible) cannot precede avyaka the</p>
+<p>( Prakriti the the SAbkhya Bhdshya-kdra conclusion re-iterates that is no of the visible world there finer or subtler cause than the Prakiti</p>
+<p>; and then proceeds to the examination of the next, that the 62nd verse</p>
+<p>Wilson's edition. Now as I was reading this BhAehya^ it struck me that all this discussion about several causes of the ulterior world could not have been the Bhdahya by inserted GaujapAda on his own responsibility.</p>
+<p>On the contrary he introduce it by the phrase,</p>
+<p>(he) now which means, describes or explains (what is</p>
+<p>The meant by)</p>
+<p>personal verb third the</p>
+<p>BhAahya-kAra or commentator. cannot refer the Again the enunciation doctrines different regarding the ulterior cause of the world is introduced such words as epr^oi and the</p>
+<p>5nf^ introduced by the phrase, sri reply</p>
+<p>WJ: I words the extract from the (See the underlined</p>
+<p>These phrases, coming as Bhashya given above.) they do after the phrase ^ look like excerpts, or ^fratikas as they are called in Sanskrit, from the text on which Gaudapada is commenting.</p>
+<p>In other words Gau^apada to have before him a here seems explained why</p>
+<p>Prakfiti was text which verse in the</p>
+<p>It may lo the 61 st stanza.</p>
+<p>noted called that in commenting on the</p>
+<p>27th</p>
+<p>Kdrikd</p>
+<p>GaudapSda while explaining how the variety in the world is produced has the same by 50PT8&gt;JrnT alone, discussed different</p>
+<p>Ishvara^ Svabhdvaj Purusha^ etc. But there causes, viz., Gaudap&amp;da such phrases uses nor is there to be found statement and systematic</p>
+<p>This leads me refutation of different opinions as here* there must to conclude the</p>
+<p>Kdrikdt that original have been a and verse following the</p>
+<p>6ist explaining</p>
+<p>Taking my why Prakfiti was therein called cue from the underlined words above in the therefore, reconstruct and restore duo given would, now misang Aryd as follows:— wouft-sw?!</p>
+<p>TO-q| siqn: w wra: The first half of this Ary4 would thus give the four causes (subtler than Prakfiii) mentioned by others, and the second half would contain their refutation in brief then ^ and</p>
+<p>Gaudap^a's Bha&amp;bya</p>
+<p>It may be noticed would be a fitting introduction to it.</p>
+<p>here mentioned is and the that that f^rfai holds good equally the case reply applies both to ^ and</p>
+<p>"^hile the reply that cannot be the cause of the and mentioned in the half of the hrst proposed Ary4, The peculiarity of the Saiikhya as distinguished from other systems of philosophy is that in their search fora visible world the SAnkhyas never go final cause of the b^ond PrakfiU.</p>
+<p>They recognise neither faAvara nor behind and anything else as standing controlling the</p>
+<p>The Sdnkhya’pra- Prahfiii (Cf. Bhagavad-gita ix. 10 ) vachana-SHtras i, 92 &amp; V, aff.</p>
+<p>clearly state that</p>
+<p>Ishvara the SMhyacannot be proved to be the final cause, and XA-tAda would be incomplete without similar statement,</p>
+<p>But the doctrine the 69 is not contained Kdrikda forming the doctrinal part of the present text. Unless, therefore, we supply a verse like the above, the doctrinal part of the Sdiihjha Kdrikds would be seriously not to mention</p>
+<p>Arya would be defective, that one wanting to complete the number of 70</p>
+<p>Aryds said to be originally comprised in the book.</p>
+<p>KARIKA. I have tried to restore the lost verse from the Bhdslvya it may</p>
+<p>GaudapAda.</p>
+<p>But be asked if the fairly part of the Bhashya relied upon</p>
+<p>For is genuine.</p>
+<p>this purpose we may</p>
+<p>Takakusu’s French refer translation of the Chinese of the KirikAs and version commentary</p>
+<p>The the</p>
+<p>Chinese referred above, commentary more complete the</p>
+<p>6ist verse</p>
+<p>It mentions more than</p>
+<p>GaudapAda’s Bhdshya^ fully than GaudapAda the four causes, viz, hhvata, Kdla ( time ) and S^^abhdva ( nature ), which some believe to be subtler than PrahrUh and refutes them one by one by the same arguments as used by</p>
+<p>GaudapAda.</p>
+<p>judge what exact words were used in very difficult</p>
+<p>Sanskrit commentary the which was rendered into</p>
+<p>French the the adversary's Chinese.</p>
+<p>translation objection is introduced by the words “ On pourra dire ” (one might say, corresponding to the</p>
+<p>GaudapAda's BhAshya and to the refutation are prefixed the words “Respondent a tous nous disons”</p>
+<p>this we (Replying corresponding all say, snr</p>
+<p>It seems clear, there&lt;</p>
+<p>GaudapAdal).</p>
+<p>that the commentary which was rendered fore, into Chinese by ParamArtha in the early part the sixth</p>
+<p>A. D. was</p>
+<p>In substantial agreement with the century Bkdshyaof GaudapAda. I have stated above that the manuscript of MAthaiathe Deccan College Library agrees more with vritti</p>
+<p>Chinese commentary</p>
+<p>Shdskya the than does the</p>
+<p>The Mss. of this GaudapAda.</p>
+<p>very are scarce.</p>
+<p>vritti The Deccan Collie Ms, gives the commentary on the 6i5t verse thus—</p>
+<p>^fJiKtTcr siffir: ^TOr?IT?aR^</p>
+<p>Wlft% sfidt wr 5T^ fwiil i ^51 iRtfilp;</p>
+<p>* ^ic^^spSPTti^r ^</p>
+<p>Jor:</p>
+<p>5311:</p>
+<p>1^ sra</p>
+<p>T^i3'iiT^ijRd^“rr</p>
+<p>5i^t ^*n4t TO</p>
+<p>«I ^fewfisfer si^Mi^cnm^^iRi: ^ TORi TOnftl^</p>
+<p>^KWR clf^TOr</p>
+<p>1 to:</p>
+<p>TOfI ii'aii:</p>
+<p>cRJticTO:</p>
+<p>TO ^ ^to^sffsRcT ORJ^I</p>
+<p>1 1^4 5nTR i|^T TO^R-</p>
+<p>5^^ OT^^[TO?RRT ?T^ ^ fd^ tTOR^I ^RSTOlTOi S&amp; ^ 5ifi^ 5^WTi^R?f&amp;</p>
+<p>I wf ^ iTqjj|j|f-</p>
+<p>I ^TOc</p>
+<p>1 toic^ic^ &lt;i^NTOiift ftn 1X8</p>
+<p>Jifer jjlsjnwr ^i^«i*iln</p>
+<p>5WT</p>
+<p>1 TOt ^</p>
+<p>^F3i?r If we compare this VrUti with</p>
+<p>Bhdshya</p>
+<p>Gaudapada's verse we on the</p>
+<p>6ist both are find that sub&lt;</p>
+<p>shall</p>
+<p>The phrases stantially the same.</p>
+<p>?rsr ^JTR?R5^ ^rfcfrf and occur and even both,</p>
+<p>4&gt;nu i fij[^ etc, of the adverse theories are the quotations support</p>
+<p>Still more important are almost identical the words showing the mipRhi:</p>
+<p>that, passage which opinion of the</p>
+<p>VriiiikArn the follows is explanatory of the statement the vi2 ., first verse, etc. Of course may be supposed to have been, this made either by the text-writer or by the commentator.</p>
+<p>phrase ^ But the precludes the sup* is made by position that</p>
+<p>Here the commentator. we have, however, a new and different explanation of the phrase ^ inasmuch fflrr4^ft interpreted mean</p>
+<p>This explanation is more</p>
+<p>The</p>
+<p>Vedintic.</p>
+<p>SAhkhyas do less not recognise it seems to me that this explanation is an interpolation made'by some one who was anxious the</p>
+<p>Kdrikds with the VedAntic. interpret consistently</p>
+<p>Ishvarakriehna was in my opinion ,a view Of that is, recognising nothing beyond thorough</p>
+<p>But it seems that, later, attempts were and made to explain his Kdnh6s consistently with</p>
+<p>VedAnta, as VijfiAna Bhikshu has done in his SAiikhymdra, Ishvatakri^a commentators the hands these thus became as VedAntist, and then it was, I think, that the verse originally following the 6ist was dropped and the old commentary commentary the thereon, that qofzrfe etc. was tacked on to the 6ist verse. When this change took place it is impossible to exactly must have ascertain ; but taken place the before Kdirikds were rendered into Chinese.</p>
+<p>It is noticeable in this connection that the Sd^khya-iaUva-hmimdi^ a commentary on the by Vachaspati-mishra, does not about the at all notice this lengthy discussion several causes the</p>
+<p>Vachaspati-mishra ulterior world. believed to have lived in the 12th century after Christ. To sum up.</p>
+<p>(i) The are known as</p>
+<p>SdiihhyorKikiktU Aryd-Sc^hti (see</p>
+<p>Sanskrit and verse</p>
+<p>Suvarnor</p>
+<p>(2) But</p>
+<p>Chinese.</p>
+<p>our Saytati present text containsand when verses, the last three are excluded only the there remain only giving</p>
+<p>69 verses</p>
+<p>(3) The Bhdshya of for the dc ctrinal part of the book.</p>
+<p>and the commentary translated Gaudai^da, the</p>
+<p>Chinese and contain lengthy into substantially all similar discussions on verse 61, explaining why that verse si^ is called discussions are words which the there indicate that discussion must have been originally based on a verse in the text, and not an exposition given merely by the commen-</p>
+<p>And characteristic the tators.</p>
+<p>essential Sahkhya will be wanting in the if the doctrine work be supposed to consist in its doctrinal part of only</p>
+<p>If we put all these facts together we are “69 verses.</p>
+<p>led there was infer that one verse between originally the 6ist and the 62nd (in Wilson’s edition)</p>
+<p>and that from what reconstructed look like excerpts from it in the old commentaries it would run thus— I have stated above that it is an essential part of the Sahkhya doctrine any not recognise cause of the ’world subtler than PrahrUi ; neither Za/wara, nor Ptw-twAa, nor Edla (time), nor again Svabhdva</p>
+<p>; and that</p>
+<p>(nature) the subject is noticed twice in the old commentaries on the Karilds, once in explaining the 27th verse and again in the commentary on the 6ist verse.</p>
+<p>is interesting in this connection to note that the Arab writer Alberuni, quoting from a Sinkbya book in the form of a dialogue, dwells upon the same essential doctrine of the Sihkhya philosophy (riifa Alberim's Indiat English trans.</p>
+<p>Vol.</p>
+<p>With pp. 30 and 31, Trubner and Co,).</p>
+<p>indepenthis dent evidence regarding the characteristic doctrine of the SAhkhyas before us, it would certainly be unreason- 'Uble to suppose that the doctrine was not mentioned in</p>
+<p>121 JSMhya-KdrikdSj as we shall have to do if the doctrinal part ofthe text is believed to have originally contained only 6g verses found the of the existii^ editions i, it may bejGnally</p>
+<p>ShvodshvaSara Upanishad vi. KArikas. mentioned,</p>
+<p>Kdla and expressly refers</p>
+<p>Svabhdva^ hhvara as the three possible ulterior causes of the world and naturally declares the last one, viz., fsAiwa, as being</p>
+<p>The SMhyafi reject all these three, and the real cause. from the remabing two,</p>
+<p>Purtisha and reject</p>
+<p>Prafifiii, Fwrusha as it is Ttwryum and fix on PrakrUi alone as the cause of the visible world.</p>
+<p>If the final</p>
+<p>Sfvo^(i8koa£wra is no reason why the refers to there this discussiGn, originally contained a SdfbkhythKdrikds should not have similar discussion of the subject.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0118.jpg" alt="Page 118 of the scan: a picture, a plate or a page with little text." loading="lazy" width="401" height="630">
+<figcaption><strong>Scan page 118.</strong> Page 118 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0119.jpg" alt="Page 119 of the scan: a picture, a plate or a page with little text." loading="lazy" width="401" height="630">
+<figcaption><strong>Scan page 119.</strong> Page 119 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0135.jpg" alt="Page 135 of the scan: a picture, a plate or a page with little text." loading="lazy" width="401" height="630">
+<figcaption><strong>Scan page 135.</strong> Page 135 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 118–135 of the <a href="https://archive.org/details/in.ernet.dli.2015.502023">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p125-1">
+<p>3TOI (?^)&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-2">
+<p>^i^qw TOWf^ aTOqfqqjRot ^ (^). Sf?T?^tsfef</p>
+<p>I dwid si!jiIcK&lt;i 55lq: owid</p>
+<p>^ ^R?*! Hlfif</p>
+<p>ffe ^tm 3</p>
+<p>[Skt.] TOTOTOcftfe&#160;<a class="footnote-backref" href="#fnref:p125-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-3">
+<p>3TtT: 5lf^:'</p>
+<p>TO»W^q[ Here the 6lst verse</p>
+<p>that there</p>
+<p>clearly</p>
+<p>states&#160;<a class="footnote-backref" href="#fnref:p125-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-4">
+<p>subtle nothing more&#160;<a class="footnote-backref" href="#fnref:p125-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-5">
+<p>delicate&#160;<a class="footnote-backref" href="#fnref:p125-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-6">
+<p>(4j^Ktlt) than&#160;<a class="footnote-backref" href="#fnref:p125-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="note-on-the-interpretation-of-the-vedanga-jyotisha.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA
+</div>
+</div>
+</a>
+<a href="chaldean-and-indian-vedas.html" class="md-footer__link md-footer__link--next" aria-label="Next: CHALDEAN AND INDIAN VEDAS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+CHALDEAN AND INDIAN VEDAS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

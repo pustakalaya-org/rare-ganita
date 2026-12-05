@@ -1,0 +1,1436 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita/rare-ganita/lib-in-ernet-dli-2015-502023-text/note-on-the-interpretation-of-the-vedanga-jyotisha.html">
+<link rel="prev" href="appendices.html">
+<link rel="next" href="a-missing-verse-in-the-sankhya-karikas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca6323746d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#note-on-the-interpretation-of-the-vedanga-jyotisha_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Veelic Chronology (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-chronology.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDIC CHRONOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedic-calendar.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE VEDIC CALENDAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="measurement-of-time-vedic-calendar.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MEASUREMENT OF TIME (VEDIC CALENDAR)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-year-beginnings.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE YEAR BEGINNINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-krittikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE KRITTIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mrigasniras.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MRIGASNIRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VEDIC TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="note-on-the-interpretation-of-the-vedanga-jyotisha.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#note-on-the-interpretation-of-the-vedanga-jyotisha_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="a-missing-verse-in-the-sankhya-karikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+A MISSING VERSE IN THE SANKHYA KARIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chaldean-and-indian-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+CHALDEAN AND INDIAN VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extracts-from-a-rough-note-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+EXTRACTS FROM A ROUGH NOTE BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#note-on-the-interpretation-of-the-vedanga-jyotisha_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="note-on-the-interpretation-of-the-vedanga-jyotisha">NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA<a class="headerlink" href="#note-on-the-interpretation-of-the-vedanga-jyotisha" title="Permanent link">&para;</a></h1>
+<h2 id="note-on-the-interpretation-of-the-vedanga-jyotisha_1">NOTE ON THE INTERPRETATION OF THE VEDANGA JYOTISHA<a class="headerlink" href="#note-on-the-interpretation-of-the-vedanga-jyotisha_1" title="Permanent link">&para;</a></h2>
+<p>(CRITICISU AND SUGGESTIONS.) UANDAUy;</p>
+<p>B. Q. TllAk. 15-5-14.</p>
+<p>NOTE</p>
+<p>ON THE INTERPRETATION OF THE VEDANGA JYOTISHA.</p>
+<p>(Criticism and suggestions.)</p>
+<p>it is, the Vedanga Small as</p>
+<p>Jyotisha the oldest tract on Hindu Astronomy, and its importance, from historical point of view, especially of the position of solstjces recorded therein, did not escape the attention of early Sanskrit scholars, like Colebrooke, Sir William</p>
+<p>The tract appears in two recensions, Jones and others. —the Rik. or the one belonging to the Rig-veda, and the was other the</p>
+<p>Yajurveda.</p>
+<p>these the first published by Captain Jervis, at the end</p>
+<p>Indian his back and the late Prof. ¥etrology^ far</p>
+<p>1834, Weber brought out in 187a edition of both critical the recensions, with various readings collected from the</p>
+<p>But the corrupt manuscripts then to him.</p>
+<p>available stateofthetext, aswell as the enigmatical nature of the rules contained therein, made the work —except</p>
+<p>^mple verses ^ quite</p>
+<p>; and some few unintelligible scholars even doubted the antiquity of the astronomical statements embodied in it.</p>
+<p>essay</p>
+<p>Dr. Thibaut, in his on the Vedanga, which appeared in the of the journal</p>
+<p>1877, was the first to</p>
+<p>Bengal Asiatic</p>
+<p>Society decipher a few of the difficult verses,&lt; and among others the name •of the</p>
+<p>Shankar ivho followed him, late ^alkrishna Diksit deserves specially mentioned.' Mr. Dlksit, in bis'important work on The Eietory ojlndiar^ Auronomy, written</p>
+<p>Marathi and published at Poona explained more in 1896, has not only verses of the Vedanga than any of his predecessors, but has given principles and for the first time a lucid account of the the Vedanga, the methods of calculation adopted together with an sketch of the quinquennial outline calendar based upon it.</p>
+<p>Whitney's reproach that the rubbish,” was Vedanga was “filled with unintelligible thus proved to be</p>
+<p>But still about entirely groundless.</p>
+<p>verses remained and unexplained;</p>
+<p>the credit explaining these for the first time, undoubtedly bebngs toLala Chhote illume Barhaspatyah),</p>
+<p>Lal(7io7» ds in N. W. P., who executive engineer publidied his valuable essays on this subject, the</p>
+<p>Bindvatan first -Beviflto in 1906, and subsequently, with certain additions and corrections in a book form in 1907.</p>
+<p>But in a task many with beset difficulties, finality, B&amp;rhaspatyah was himself acknowledges, expected; and we, accordingly, find Mahimahop&amp;dhyaya Sudh^kar Dwivedi, the well known learned Pandit Benares, endeavouring to improve upon Birhaspatyah’s what his own defective explanations, calls (Sudh^kar) Bhltshya on the</p>
+<p>Vedanga, published in a along with Somakara’s Bb&amp;^ya, pamphlet form, igo8, at the Medical Hall</p>
+<p>Press, in Benares.</p>
+<p>B&amp;rhashas attempted his own patyah, in defend reply, interpretation of the text, and the controvert has unfortunately assumed a somewhat personal aspect^ in N. W. P. We are not, however, concerned with this</p>
+<p>Pandit aspect the question.</p>
+<p>true that Sudhakar has not succeeded in giving us a more rational of the Ved^nga except or simple explanation verses, mostly by making ingenious but radical changes the</p>
+<p>But still his work has value traditional text.</p>
+<p>its Own, especially in drawing our attention the weak work</p>
+<p>; and subsequent points in BArhaspatya's critics have to whether defects cannot see these partially, removed any not wholly, without violent is what amendment of the</p>
+<p>This the present text. note attempts to do, especially in the case of the nine mentioned the SudhAkar verses the preface Bhashya, those wherein the</p>
+<p>Pandit considers BArhaspatya’s explanations seriously defective. Not that there are no more points of difference between them.</p>
+<p>But these being of minor importance are not</p>
+<p>To avoid constant repetition of discussed in this note. lull names I have, in the sequel, used the letters B and S</p>
+<p>BArhaspatya and SudhAkar to denote their works mentioned while the</p>
+<p>Rik and above, the</p>
+<p>Yajus recensions oftheVedAnga are indicated by the letters R and Y respectively. The astronomical elements on which the Vedanga bases its calculations are only approximately true;</p>
+<p>and we shall see later on how in the case of the moon, for, when the least, a correction was provided error neglected. We became too obvious might, lays down that the VedAnga say however, generally roles to calculate first the fortnightly, and then from position of the sun and the moon from these the daily mean</p>
+<p>The approximate data.</p>
+<p>positions thus determine the determined are two-fold-</p>
+<p>First and the moon, that position of the sun space, amongst the celestial Nakshatras (o) at the end of each</p>
+<p>But a parvan or a titbi hardly parvan and tithi. ends with a Nakshatra. We have, therefore, secondly to ascertain the time when the the moon sun first</p>
+<p>(a) the parvan-, or (b)</p>
+<p>the enters into tithi-nakshatra.</p>
+<p>other words we have only ascertain not the Nakshatra at the end of a parvan or tithi, but also the time elapsed between the entry of the sun or the moon into that Nakshatra and the end of the required parvan or tithi. The first is done by ascertaining the Nakshatra amthas and the second by determining the daily</p>
+<p>J^ald&#36; in the case of the Moon, and in the Sun’s case the daily amhas or the hour angle amshas as B</p>
+<p>The calls them.</p>
+<p>Of these VedAnga provides rules for all these purposes. the first and the principal one directs us to find the</p>
+<p>Sun and the Moon’s parvan</p>
+<p>Nakshatra position, their amshas, at the end of any given parvan, and is contained in the following verses</p>
+<p>H R* 1 0; Yw s. In the place of reads and adopting this reading B has on the whole correctly interpreted the first halfof the verse, though hisa»va^/t little strained</p>
+<p>; while regards the second his half, interpretation is both laboured and defective.</p>
+<p>tries to improve changing into into ajTO:</p>
+<p>to mean and taking year twelve verse do^ months.</p>
+<p>But with all these changes, the not give us the parvan amshas of both the sun and the moon, the but only while the reading latter, the words the end of the renders</p>
+<p>Jjfci werse cannot, entirely superfluous.</p>
+<p>*S"s interpretation therefore, be considered as satisfactory at any late have, in my an improvement</p>
+<p>Both not ^opinion, unfortunately missed the true meaning in this verse, and that is the main cause of the laboured ^construction adopted by one and the bold emendations proposed by the does not here other, signify ' minus</p>
+<p>' as B takes it, nor is it necessary altered as S has done.</p>
+<p>literally means into</p>
+<p>* less * remaining</p>
+<p>; and when we take out a number its another what remains may xomplete multiples from very well be gjg, not absolutely but called relatively 'to the first number, because it must always be less than means</p>
+<p>Thus, in the tit latter.</p>
+<p>the present case, femainder after one or more dozens are taken out of a given number of Pakshas</p>
+<p>; and in sense this •exactly corresponds with the English word<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">1</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">2</a></sup></p>
+<p>e.g., 93 = 84 + g = T dozens (51^:). many odd, and odd</p>
+<p>(m:); and then</p>
+<p>Nakshatra.</p>
+<p>calculates amshas first for the dozens and then for the remaining^</p>
+<p>One them.</p>
+<p>operation is or the ?2»ia.pakshas as it calls thus split into two subordinate parts order to cut</p>
+<p>For, short the labour of arithmetical calculation. the amshas at the end of a dozen pakshas are found to be always equal to 8 or the corresponding multiples that number, (if we omit the complete Nakshatras, that amshas from the total), it is the multiples of 124 the amshas at the end of any obviously easier to get multiplying the dozens by 8, dozen pakshas than by ii the total number represented by the multiplying</p>
+<p>But said dozens.</p>
+<p>case is necessary to say this how the amshas for the pakshas in excess of a dozen, i, e., the tlTw-pakshas are to be counted otherwise the rule would remain incomplete, that is, inapplicable to any given number of pakshas in</p>
+<p>Taking general.</p>
+<p>all consideration and changing these things into would, therefore, read the verse W'to follows and without any anvaya strained translate the^ (parvan) Nakshatra am^s should be made by C that is, counted) groups of eight, (each) arising out ctf (each) dozen pakshas, and</p>
+<p>(adding it) the excess remaining eleven^fold of the and again (( add )</p>
+<p>( the nakshatra-amshas i. e. 62 )</p>
+<p>the half if the moon’s case of the bright</p>
+<p>(paksha), aoishas</p>
+<p>The three lines of the .(therein are required),"</p>
+<p>first verse give a general rule, which is applicable both the Sun and the Moon, while the last line states, way of an exception, the change necessary to be made ‘^therein if the Moon’s amshas, of a the end bright fortnight, are alone</p>
+<p>For example, required.</p>
+<p>suppose, we have to</p>
+<p>Nakshatra-amshas at the find the end of '93rd parvan. Here 93=7 dozens and 9 odd (alna). Thereto 7X8+9X11 = 56+99 fore the amshas equal are = 155, or, deducting 124 therefrom, 31 only.</p>
+<p>These are the parvan-amshas in general.</p>
+<p>But g3rd is a bright paksba ; and if the</p>
+<p>Moon's amshas alone are required, we must add 62 to the above result; for then the Moon to the</p>
+<p>Sun, that is, 13^</p>
+<p>Nakshatras is in opposition -apart, or if we compare the</p>
+<p>Nakshatra-amshas only,</p>
+<p>A complete she has 62 more amshas the than</p>
+<p>Sun. ‘table of the parvan-amshas for all the 124 pakshas a Yuga can thus very simply constructed the short and simple rule contained this single verse. It is unnecessary to give here the reasons on which this based they are explained ^elegent rule for fully both by B and jS, and also by</p>
+<p>Mr. Diksit before them. There is no difierence of opinion as to the main object</p>
+<p>What is the meaning of how to and the rule.</p>
+<p>the verse so as to give us a plain rule are the interpret ^only points in dispute ; and the course I have indicated^ be found objectionable than any 'Will, I believe, less</p>
+<p>The traditional text is only slightly hitherto proposed. altered, while the rule is made not complete but only as comprehensive possible without straining also the ordinary meaning or the construction of the wordsin the text. The parvan amshas of the Sun and the Moon being thus determined, the VedAnga makes them the basis finding the rest of the lunar and solar calculations for</p>
+<p>Thus the next verse in thepositions mentioned above.</p>
+<p>tells us how from Rik.</p>
+<p>recension thecalculate, parvan-amshas so ascertained, the time in haJds of the- Moon’s entry the parvan Nakshatras.</p>
+<p>Theinto last</p>
+<p>The method followed is the same as in the last verse.</p>
+<p>time at the end of a dozen pakshas required kaJ68 is first determined and then we to make are directed additions in order to find the required certain thereto kal68 at the end of any remaining odd f2?ia&lt;paksha. The verse is as follows</p>
+<p>II R. U; V. The word refers to the process clearly of calculating the bhamshas given in the previous verse and, thus interpreted, the first half of the verse plainly</p>
+<p>** to substitute ig kal6a in the place of a groupdirects us eight Kakshatra-amshas. ”</p>
+<p>The word further shows that we are here dealing with the case of the^ Moon and since, stated the previous verse, a. group of eight Nakshatra-amshas, is to be taken for eachi dozen pakshas, the first half of the verse practically lays down the rule that “ to find the time kal^)</p>
+<p>of the Moon’s entry into the last parvan Nakshatra at the end of a dozen pakshas^ one has only to substitute I9 kalds^ the place of every group of eight Nakshatra-amshas which correspond to the required dozen pakshas," has rightly interpreted this of the part verse, after making the necessary correction of altering shown i^to has that the rule also derived from or based on a sound mathematical reason-</p>
+<p>At the rate of i8og Nakshatras in 124 pakshas ing. a Yuga</p>
+<p>Moon the traverses</p>
+<p>Nakshatras</p>
+<p>175 a dozen paksha</p>
+<p>; and since she takes one day and seven kalds to move through a Nakshatra (R. 18</p>
+<p>Y. 39), will be found to complete that</p>
+<p>Nakshatras she</p>
+<p>175 days and of the 17 8th day. requires</p>
+<p>177 other words the time of the Moon’s entry into the 176th parvan Nakshatra the end of a the last dozen pakshas isigAaMs of the corresponding parvan of pakshas be two day; and similarly if the number would bezxig the number dozen, kalds and</p>
+<p>But having once missed the true meaning follow up this has unfortunately failed ofgsif the second half of the present course interpreting verse ; and S is led the whole verse to radically alter</p>
+<p>He cannot make his guess about its contents.</p>
+<p>suit anything out of the verse except by artificially interpretinto^ to mean 4, and changing gi4#Rn ing in the latter case being taken to mean ly the word</p>
+<p>When the number one must such resort artifices to make a verse intelligible, one may, I think, very well suspect that.he has missed its right meaning.</p>
+<p>by S The so many changes, does rule obtained after not again give us the time</p>
+<p>Moon's of the entry into parv^n</p>
+<p>Nakshatra; but the only enables last</p>
+<p>Nakshatraramshas' convert the into halds thereof,</p>
+<p>In my which besides the purpose in view.</p>
+<p>quit e opinion the second half of the verse supplementary first; and stating the rule for that after conto the of a do^en bhamshas the end into kalds verting theVedii^ga to deal with the case proceeds pakshas, of pakshas in excess thereof—the pakshas as it calls</p>
+<p>How the second half of the verse them.</p>
+<p>should this view, will be seen from interpreted according what follows the the</p>
+<p>Rik.</p>
+<p>recension second half this verse is thus given and I</p>
+<p>The Yajus text think is the correct reading.</p>
+<p>both 5 and 5 consider has and,; adopting qualifying isgr: or^ as a Numeral adjective understood, though eventually they widely differ interpretations.</p>
+<p>the first sight this seems to their be the proper construction of the verse;</p>
+<p>for, according tn Sanskrit grammar, numerals like are declined in the singular number, even when they are apposi-</p>
+<p>The same grammar, howto a plural noun. ticMi numerals used teaches us that these are also 'ever, and numbers, that the plural to denote independent necessary when form the not only correct, but</p>
+<p>“ many or several groups” \: speaker wishes indicate if we want to denote ” several</p>
+<p>For instance, thereof.</p>
+<p>the proper form \:groups of twenty ”,</p>
+<p>Without supplying as understood, used. .1 would, therefore, take independent '.numeral in accusative plural, governed by the verb and qualified by the adjective here not used •in the nominative,</p>
+<p>This but in the accusative case.</p>
+<p>at once construction simple and natural. mecessary further to note contrast with that verse, we have, ill the first half of the the second evidently meaning that here •are not to be substituUd for to some-</p>
+<p>\:), but added</p>
+<p>Thus the line means that “one should raise thing else.</p>
+<p>by (as up, that is, increase (the figure) in the place of many) seventy-two's (as are) equal in measure to the ^ (number), ”</p>
+<p>For example suppose we wish to ascertain time (in Kal6a) of the</p>
+<p>Moon's entry into the last Nakshatra at the end of i8 pakshas.</p>
+<p>Here i8 is equal to One dozen plM</p>
+<p>The</p>
+<p>Kajde pakshas.</p>
+<p>six tthe end of one dozen pakshas, are equal to 19 according remains half of the</p>
+<p>^^hat first verse.</p>
+<p>is to find &lt;out the number of kai4»^ required to be added the above result on account of the six additional</p>
+<p>Veditnga now</p>
+<p>For this purpose pakshas.</p>
+<p>the directsraise up the ^ Number, here equal to us to</p>
+<p>6, by as many 72’s as are equal to the ^ Number itself, that</p>
+<p>6 X 72 the present thus get case.</p>
+<p>But 6+6 X 72=6 (i + 72) = 6 X 73 6+6X72. generally n + 7271= 7371.</p>
+<p>Therefore the rule practito mean that comes number should be cally the</p>
+<p>The result, be it multiplied by 73.</p>
+<p>remembered, does not us the number give of the required Kalds,</p>
+<p>It is only the first, or the preliminary step in the calculation be made</p>
+<p>The Moon required for that purpose. traverses 1809</p>
+<p>Nakshatras pakshas, that</p>
+<p>124</p>
+<p>Or one may</p>
+<p>Nakshatras during one paksha. r4j7|^ say that over and above complete Nakshatras she traverses a fraction of a Nakshatra equal to 73 amsbas given number per paksha.</p>
+<p>Therefore, pakshas, this fractional part of a Nakshatra or the it may</p>
+<p>Moon, of the be fitly termed, would, in amshas, be equal to 73 multiplied by the said number of</p>
+<p>This is exactly the rule contained in the the pakshas,</p>
+<p>The half verse under consideration.</p>
+<p>next step the Moon's from required derive holds this result, But before we pass on to it, it is necessary to examine a little more thus the the closely, nature ascertained. The moon passes from one Nakshatra into another in</p>
+<p>Therefore the time of her entry succession.</p>
+<p>into particular Nakshatra is the same the time of her arrival at the end of the previous Nakshatra, Thus, in a single paksha the Moon traverses 14 complete Nakshatras and a fraction of the 15th,</p>
+<p>73 amshas;</p>
+<p>and so equal to the time of her entry into the in this case the last or Z5th Nakshatra, is the same as that of her arrival the end of the previous 14</p>
+<p>But though</p>
+<p>Nakshatras.</p>
+<p>Nakshatras may thus the fractional part in excess of 14 be n^lected in this case, yet the case of the second and must the subsequent pakshas taken into account, the accumulated then for fraction gives^</p>
+<p>For example^ complete Nakshatras. rise to additional the Moon</p>
+<p>Nakshatras and traverses or 28 in two</p>
+<p>Here 146 amshas amshas pakshas.</p>
+<p>146 are* equal</p>
+<p>Nakshatra and 22 amshas.</p>
+<p>Therefore the the Moon Nakshatras completely traversed by during two pakshas is not 2X 14 or 28, but 29. So the time of her entry into the last Nakshatra the end of the second paksha is equal to the time of her anival at the end of 2gth and not the</p>
+<p>28th</p>
+<p>Nakshatra and short, we must the case of succeeding pakshas. multiply 73 by the number how many of pakshas, see complete Nakshatras are contained therein and add the find out latter to the corresponding multiple the complete Nakshatras traversed by the Moon at the end of a given number of</p>
+<p>This the main pakshas.</p>
+<p>Or we of^ect which the calculated.</p>
+<p>for may obtain the same result in a way,</p>
+<p>73 is.</p>
+<p>different equal to 62 + 11</p>
+<p>; and 62 amshas to half a are equal</p>
+<p>Therefore we may in addition to Nakshatra.</p>
+<p>say that traverses i Nakshatra + it the Moon 14 Naksbatras ^shas in the first paksha.</p>
+<p>For the second paksba this doubled, that will be equal excess will</p>
+<p>Nakshatra + 22 amshas</p>
+<p>; for the third tripled or Nakshatra + 33 amshas and so on.</p>
+<p>These results are embodied</p>
+<p>As the number of the following table*.</p>
+<p>is always less than a do^en, the table need 2272(i.paksha5 not be calculated for more than ii pakshas. The figures in first part of column 3, that is in column 3 (a), show the number of additional Nakshatras, arising</p>
+<p>Thus out of the in each case.</p>
+<p>for the first paksha does not amount the to a complete</p>
+<p>Nakshatra for the second it gives rise to one complete Nakshatra</p>
+<p>(omitting one complete Nakthe to 2 for fifth half)</p>
+<p>Or, generally speaking, we may say shatras and so on. that the number of complete Nakshatras out of arising is equal to the integral part of halfthe number of the pakshas e.g. for the fifth pakshas, it is equal to 2, the integral part of 2i ; and so on.</p>
+<p>There however,</p>
+<p>If the amshas given in important exception to this rule.</p>
+<p>half a column exceed 62</p>
+<p>Nakshatra, these amshas,when added to half the Nakshatra in column 3 (a) may increase the number of the complete Nakshatras.</p>
+<p>Here half of 7 is For example take the 7th paksha. and this is the figure entered in column 3(a)oppositeto the 7th paksha. But the number of amshas given in column half a Nakshatra plus 15 amshas.</p>
+<p>There-<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">3</a></sup></p>
+<p>TABLE half when half in 3^ added the will fore this make one</p>
+<p>Nakshatra; and the total comcomplete plete Nakshatras arising out of the this case not 3 but therefore,</p>
+<p>Similarly the case of are, the gth and the xith paksha the number of additional arising out of the Nakshatras and respectively and not 4 and 5i</p>
+<p>So far as the ^na pakshas alone are concerned these exceptional Nakshatras arise in the case of the yth, the gth and the iitb out of the i2wa paksha only.</p>
+<p>But as observed in the remark column, we have to add to the amshas in column 3 (a) the amshas at the end of the previous dozen pakshas ; and then the said exceptional cases may occur often er.</p>
+<p>For example dozen plw take the 17th paksha.</p>
+<p>Here .we have one five ^ pakshas, and though live Una amshas for the pakshas are 55 only, yet when S amshas of the previous dozen are added to it we have 83 amshas, or half a Nakshatra, and one amsha.</p>
+<p>This of a</p>
+<p>Nakslmtra half when added</p>
+<p>2^ Nakshatras column makes three complete</p>
+<p>Nakshatras</p>
+<p>Therefore all. although the complete Nakshatras arising out of the for hve pakshas is 2 (one half in 2i being omitted), yet Icr 17 pakshas the number of completed Nakshatias is 3 stated, we may and not</p>
+<p>(i)the</p>
+<p>Briefly say that number of complete Nakshatras, arising out of the is generally equal to the the integral part half number</p>
+<p>But i2«a-pakshas.</p>
+<p>increase number may the complete</p>
+<p>Nakshatra take place when the number of amshas the for</p>
+<p>(Jt^o-paksha per paksha) either by themselves* or &lt;at the rate of ii together with the amshas of the previous dozens (at the dozen)</p>
+<p>exceed of 8 per</p>
+<p>This increase i:ate generally never greater than one Nakshatra but in rare it may be in the iigth equal to 2 pakshai •caseS} e, g. Nakshatias. W e can now see why the VedAnga has rule for calculating the moon's given a separate The figures given in column 3 (a) and 3 (b) are practically the same as would be obtained by the application of the of the Moon general rule for counting the at the end of a given paksha, laid down in the verse viru; w: etc.</p>
+<p>; Y. 15) discussed the beginning of this note* {R. 10 In column 3 (b) we multiples of n, or have successive other words</p>
+<p>Nakshatra, which requires to be added in the of a case bright paksha etc,,) will be found to be so added in the case of aJl uneven pakshas in column 3</p>
+<p>(a). For the Unor pakshas commence after a dozen and so all the uneven ^bitt-pakshas are bright. But there is an important differ* ence between these two results. The verse etc,, gives us only such amshas are excess the completed</p>
+<p>Nakshatras; while by calculating according etc., we to the rule get the whole that is, the complete</p>
+<p>Nakshatras arising out of it,</p>
+<p>And •as well as the amshas in excess thereof.</p>
+<p>as both these are required to be known for the purpose in hand, it was necessary to give a separate rule for calculating the entire ¥{^ of the Moon. Let us now see how the VedSnga derives the number ofthe required Kalds from this^rfli^.</p>
+<p>Immediately after the above verse, the Rik recension has the following;—</p>
+<p>‘inf^ ii R- &gt; 2; Y.27this order of the verses is not, however, preserved in the Yajus text ; and both B and S have, consequence, been led to interpret this verse independently.</p>
+<p>In their gives us a rule for finding the number ofdays, opinion it (B, Lunar</p>
+<p>; S. civil) required by the Sun to traverse one complete Nakshatra ; and that the word means the</p>
+<p>The word in the first half of the 14th day thereof. verse literally means “having a third possessed of a expressed, third addition’* algebraically not three fourths as B »+i/3 o, and interprets saw the difficulty and got over it by into altering mean</p>
+<p>Both have again STO.</p>
+<p>interpret the remainder and not of a day^ the second line S it naturally means.</p>
+<p>for that ^ and B changes it radically thinks is the locative of ^ which believed by him, means a nycthemeron in the Vedinga,</p>
+<p>But this meaning off| is so unnatural that without a special definition that effect, it cannot, in my opinion, be as a accepted, even convention.</p>
+<p>Besides it is not necessary to strain the in this way meaning and where seems necessary I would adopt the reading ^ instead, as Biksit and others have done in Y. 31, 37 and 38, Finally the rule obtained after using all these art! Ikes and emendations and both incomplete superfluous.</p>
+<p>Incomplete because it admittedly involves an error of about kaW if and 13^ daily amshas if interpretation</p>
+<p>Superfluous because another place accepted.</p>
+<p>; Y 39) the Ved&amp;nga tells us that the Sun takes (R. 18 i3| days to traverse a Nakshatra, and when we exactly thus have the exact rule, there is no necessity of giving the same rule in an incomplete form. Both B and S have their own way. tried to answer this question</p>
+<p>But the reasons adduced are so lame, that one is led to think, both 5 and 5 have put forward therefrom, that these interpretations, because nothing better suggested itself even has lurking suspicion that his to them. interpretation may be open to improvement. But if we follow the cue suggested by the order ofthese verses in the interpret the present verse as Kik. recension, and containing the second part of the rule for finding the Moon's the first part contained in continuation of in the</p>
+<p>®tc., above discussed, we meet with to mean “ one and one no such difficulties. Taking</p>
+<p>*’ and making it qualify both and third first half of the verse translate the I would, therefore, and</p>
+<p>Four-thirds {lit, one and one-third) of thus the end) ofthef^qiaiqpfnn(w*11^2equaltotheftfl7^«</p>
+<p>What is meant by ^ being kept the fractions of the</p>
+<p>14th</p>
+<p>(paksha), neglected)." aside (that is,</p>
+<p>The meaning of as well already explained. as the reason of the whole be seen from the rule will following explanation. W e have shown above that at the end of a given number of «ina-pakshas, the Moon will have traversed (i) complete the number Nakshatras equal to 14 times of pakshas /ihis (2) Nakshatras equal to the integral part of half the number of dno-pakshas, and {3)</p>
+<p>under certain condi. tion there is a chance of having one or rarely two more</p>
+<p>The</p>
+<p>Nakshatras.</p>
+<p>first half of the present additional verse deals with the first two cases and the second half with the third of them</p>
+<p>The Moon, according to the Ved^ga ( R. 18</p>
+<p>; Y. 39^ takes one day jjIus y kalda^</p>
+<p>Nakshatra and</p>
+<p>14 days pla this rate, 14 X 7 = 98 kalds are comrequired traverse</p>
+<p>But since we have here to find the</p>
+<p>Nakshatras. plete only, we expired time on the lasL day omit the completed days from the above result and take into account only the fractional 98 kalus^ or the fractional parts of a day</p>
+<p>Thus, so the first in that far of three result.</p>
+<p>concerned, we may above-noted cases say that at the end of each of the given dna-paksha, the number of will be = 14 X 7</p>
+<p>01-98 Moon’s</p>
+<p>But the kalds only.</p>
+<p>i^iksha is=73; and73 + JX73 at the end of a is = 97^ less than or Only</p>
+<p>Therefore</p>
+<p>'ai. tion</p>
+<p>' icond instead of beginning a operation the for finding question, we derive the same fiom can the kalds in previously ascertained, by adding its third to it.</p>
+<p>&gt;f of a hald per pak^ha ; but This involves an erro. this small fraction m neglected for the sake</p>
+<p>The ease and with its third convenience. ^r, in other words, the four-thirds of the thus represents the number of AcbMs at the end of the given Unacompleted Nakshatras far as the ipakshas, the 'rate of 14 per paksha are concerned.</p>
+<p>But out of the complete Nakshtras equd other there also arise to the integral part of half the number of pakshas; and must these computed.</p>
+<p>This 'th^kalda for also done by taking four-thirds of the each of for 'the said Nakshatras.</p>
+<p>with reference to the Moon means the seven the fractional daily required by her to move parts in excess of a day through one complete Nakshatra.</p>
+<p>Thus, if there be one additional Nakshatra arising out of the ^q^the fractional part in excess of a day would be 7 haUs only, and so on proportion</p>
+<p>; and, properly speaking, this fractional part of a day must added the result pre-alone viously obtained. But the Vedanga asks us to take four-with thirds of 7 or, omitting fractions, 9 instead, a view to compensate the error introduced in our for 'Operation taking for the case.</p>
+<p>first we have thus to take nine and not seven Practically kalds. Some may prefer to interpret in itself as</p>
+<p>9 amshas per tithi. ‘meaning nine, as the Sun traverses However, since we are speaking hereof the Moon, I pre-and thus make it equal to take, 54^')“ with fer rule, we</p>
+<p>Combining these two of the to nine.</p>
+<p>parts -can easily calculate the time of the</p>
+<p>Moon's entry inhk the last panran Nakshatra the end of any paksha^ when no further additional Nakshatras arise out of theif the given number of pakshas be 14, we</p>
+<p>Thus ^Ut it into one dozen and two ^na.</p>
+<p>For the dozen we</p>
+<p>2 X 73. have 19</p>
+<p>For the two kald9.</p>
+<p>the a«r46, four-thirds of which is = 194 (the fractional part</p>
+<p>In addition to this we must being omitted).</p>
+<p>fake four-half of two (tlnos) is one^ thirds of there is only one</p>
+<p>Nakshatra, and additional consequence only one the four-thirds of which is 9 total number of (omittii^ fractions).</p>
+<p>Therefore the kalda at the end of the 14 paksbas is = 19 + 194 + 9= for the i6th paksha we take</p>
+<p>Similarly 222.</p>
+<p>kalda the dozen and proceed for the 4 for tl7ia&gt;pakshas</p>
+<p>The v(i^ for 4 ilnet-pakshas is 5=4 x 73 = 29^5; follows. and its four-thirds = 389.</p>
+<p>In addition to this we must of the take ot in the present four-thirds case 9X2.</p>
+<p>total number of kalaa</p>
+<p>Therefore the</p>
+<p>-1- 18 = 426, i6th paksha 13=19 + 389 the end of the And so on for other similar pakshas.</p>
+<p>The case of But the matter does not end here.</p>
+<p>extra</p>
+<p>Nakshatras further arising under certain circumstances, that is, the</p>
+<p>3rd the above noted cases, is yet to be provided for ; and this is done by the</p>
+<p>The traditional reading of this second half of the verse. half verse is The last line is obviously a, little corrupt</p>
+<p>I, therefore, and Tead for for case we may the read the latter also as % with ^ the same in either meaning being case has the same sense as to know.</p>
+<p>Thus read the</p>
+<p>And when the next amsha amounts verse meanshalf a Nakshatra or more the two (united) is said to be one, and should be counted [Ut, known) by a group of nine [haWy A reference to the Table II, given before, will clearly show, what is meant by the the rule.</p>
+<p>table we column 3 (a) of have the number of that Nakshatms arising out of the the next part of the same column, that is, in 3 (b) we have the</p>
+<p>The word amshas the excess thereof.</p>
+<p>these amshas</p>
+<p>; which, verse previously refers stated, may also calculated by the general rule</p>
+<p>So long as</p>
+<p>®te-. (K- 10 : Y. these amshas are less than 62 is no chance there their affecting the number of Nakshatras in column 3 (a) of the table, whether that number be an integer, or an plus one half. But such is not the case when the integer amshas are equal to or exceed 62. We are, therefore, told that when these amshas are equal to or exceed 62, th^ must be united with the previous Nakshatm number after thus blending the two into one and the kalda should be calculated at 9 per each of the complete</p>
+<p>Nakshatras so obtained. For instance let the number of pakshas be</p>
+<p>Here we take 19 xg, or one dozen kalSt for plus 7. the dozen ; and proceed to calculate the holds for theseven Unas as follows :—The seven</p>
+<p>Unas for = 7 X 73 = 51 1, the which four thirds =511+ 170=681 (omitting fractions)*</p>
+<p>The number of'</p>
+<p>is -J x 7 = 3i</p>
+<p>; and additional Nakshatras according to the general one would get only additional rule</p>
+<p>But the amshas complete Nakshatras.</p>
+<p>corresponding to the 7th</p>
+<p>Nakshatra plus are 77, half Therefore, combining this half a</p>
+<p>Nakshatra with the previous 3^ we get 4 complete</p>
+<p>This</p>
+<p>Nakshatras.</p>
+<p>us g x 4 — 36</p>
+<p>The the rate of g holds gives holds. total number of holds at the end of 19th paksha is thus = 19 + 681 + 36 = 736; or deducting 603 holds of a complete day = 133.</p>
+<p>state the the result fully time of the Moon's entry into the last parvan Nakshatra at the end of ig pakshas is 133 holds of the parvan day. Another example the of the application rule where the amshas of the UjMhpaksha, are by themselves less than halfa Nakshatra but exceed it when combined with the amshas at the end of the previous dozen</p>
+<p>For example, suppose the number of pakshas pakshas.</p>
+<p>or one dozen plus five dm.</p>
+<p>Here for the dozen</p>
+<p>For take ig holds.</p>
+<p>ihm the the five<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">4</a></sup><sup id="fnref:p81-2"><a class="footnote-ref" href="#fn:p81-2">5</a></sup></p>
+<p>But the amshas, at the end of previous in this case.</p>
+<p>are = 8 one</p>
+<p>; and added dozen pakshas, makes 63, or one amsha more than half a</p>
+<p>Naksbatra. Therefore adding this one half to 2^ we get 3 complete of 9 kaW per Nakshatras, which, each, at the rate give us 27 kalds ; and the total number hcbl6s for ig + 486 + 27=532. Or suppose the 17th paksha are that we require the time of the Moon’s entry the into last parvan Nakshatra at the end of 92 pakshas. Here 92 is equal to 7 dozens + 8</p>
+<p>The for 7 dozens are = 7 X ig = 133.</p>
+<p>is 73 X 8</p>
+<p>The for 8 dnoa the four-thirds of which is 584 + 194 = 778. a= 584, The</p>
+<p>Nakshatras ordinarily be completed extra will the amshas for the one</p>
+<p>Una pakshas or</p>
+<p>But half are = 88, with 8 X 7 = 56 for the 8th ihia previous the two added together become equal dozens ; and 144 amshas or I Nakshatra and 20 amshas. Therefore we must here completed</p>
+<p>Nakshatras and take their halS» would be 5X9=45. Thus the total number of hald^ is= 133+778+45=956, or deducting 603, equal to 353</p>
+<p>Therefore the Moon in this case will enter the only.</p>
+<p>halds of the parvan last parvan Nakshatra, after</p>
+<p>353 day have elapsed. I have discussed at some length the meaning of the last two verses, because their right significance, according to my view, has not, as out yet, been pointed any one.</p>
+<p>But though the explanation be lengthy, yet examples above the rule+tself, as will be seen from the worked out, is quite simple.</p>
+<p>first count the kal(i» dozens of 19 per dozen and then of the the rate proceed to deal with excess (um)</p>
+<p>The pakshas.</p>
+<p>rule latter purpose may for the generalized as follows.</p>
+<p>number</p>
+<p>Urn</p>
+<p>X be the pakshas let</p>
+<p>Then 73a: will equal part integral</p>
+<p>(73®) +9® will represent and 4/3 the the kalda the ^ paksba end of the given tmo-paksha, provided the that when the amshas corresponding or combined with the amshas either by themselves, for the previous dozen, are equal to or exceed half a Nakshatra, the value of a will receive a corresponding increase. We have noticed above the VedAnga artihce of taking fourthirds of 73 instead of 98, and compensating for the error by taking four-thirds of 7, that the ICalds from the instead calculate</p>
+<p>The following previously determined.</p>
+<p>table will show to what extent the result so obtained deviates from the one calculated according the accurate strictly</p>
+<p>In column i VedAnga elements.</p>
+<p>given the value of X or the number of the Una pakshas;</p>
+<p>column the value of a, as well as the increase under it receives</p>
+<p>Column circumstance noted above. the gives and</p>
+<p>3(b) of ga;</p>
+<p>and or 73a:, the value column 3(c).</p>
+<p>Column given in their total is gives if we take 98 instead</p>
+<p>4/3 X 73 the number of hal^ and; instead 9, or calculate according the formula 982 + 7a and the column shows the last error sign + or « respectively the showing introduced, greater or less than the that the calculated result the number following that sign. actual the pakshas.</p>
+<p>ofx value The for the</p>
+<p>^Ina-pakshas only calculated table and to get the actual results, the amshas as well as the of the previous dozen pakshas end kald8 at the will'-</p>
+<p>But the</p>
+<p>Table. have to be added to the figures affect the error, except when thedoes not the latter in which case the error value 0 is increased thereby,</p>
+<p>For example, this will happenwould increase by when the number of the total pakshas is 17</p>
+<p>; because in that case 8 amshas of the previous dozen when added to^ 55 of the five Hyya give rise to an additional Nakshatra, the value of a by</p>
+<p>If wethus increasing thereby from the seen except these cases, will error, the above Table, never exceeds 4 haJds^ being actually</p>
+<p>But three taking the worst or the zero cases.</p>
+<p>error may, at best, in exceptional case noted above, the a few cases, be interpretation equal haJdi. of the above verses, cannot, therefore, be objected to, on the ground of this error, the only alterespecially, involve a native interpretations hitherto suggested, much and give superfluous larger error, rule further be noted that the error should addition. in the number of HW grows to 4 in the gth and iifch becomes a dna pakshas the compensating term for little too much in these cases.</p>
+<p>But soon after, that end of the 12th paksha, we make a new start the with the IcaW pakshas, which of the next dozen areaffxted by</p>
+<p>In other words, the error not this error. is thus corrected at the end of every dozen pakshas soon as it grows to 4 kaUi, The next verse in the Rik, recension closes this subject in the following manner The half of the verse does not occur in the Yajus first recension and the second reproduced only partially</p>
+<p>The preceding verse in y.</p>
+<p>etc., gave us a rule for finding the time of the Moon's entry into the</p>
+<p>Nakshatra</p>
+<p>14th pakshas and the end last of the be made recorded the changes therein certain</p>
+<p>Now the present verse informs us exceptional cases. that “ from the 15th paksha and onwards one should that (which as the indicate calculated)</p>
+<p>{halds) elapsed (at the time of the Moon’s entry the into last parvan other words complete</p>
+<p>Nakshatra)".</p>
+<p>the be applied to all the pakshas after the 14th. rule The rule and its application being thus fully stated, the second half of the verse briefly states rates of inthe crease involved in these operations, evidently a mistake for and making correction this I thus translate the second line:—“Nine the increment in amshas, and additional two, that is, ii is the</p>
+<p>Here we may increment for the take</p>
+<p>(pakshas),”</p>
+<p>referring to the increase in solar amshas per day, or better still to “ the group of nine " mentioned in the</p>
+<p>But the Una eleven obviously previous verse</p>
+<p>19); and it</p>
+<p>Rik refers not fair in my opinion to twist the meaning of and make it seven instead of eleven.</p>
+<p>is true that i6 we have dna is seven-in Y.</p>
+<p>the</p>
+<p>But there fold.</p>
+<p>it refers matter different altoto the calculation of the Moon's position gether, viz., in time and gives the odd (gpf)</p>
+<p>the increment for in excess of 15 tithis or a paksha (R. 21 tithis, The Rik and the Yajus verses undoubtedly refer to the same</p>
+<p>But ffeiural subject, viz., increments.</p>
+<p>they need not be identical on that account. The Yajus omits to mention the increment the of the case iina the Rik paksbas, while does not give the tlna amshas</p>
+<p>That the</p>
+<p>Moon’s case.</p>
+<p>the difference be, we</p>
+<p>; and whatever its cause may between the two without should leave It as labouring seek of the two by correspondence distorting the ordinary meaning of words.</p>
+<p>For, not only in this, bat other the two Vedknga respects texts, if tahen singly, also,</p>
+<p>I am also of opinion are found to be incomplete.</p>
+<p>that in Y.</p>
+<p>the reading preferable as S would have</p>
+<p>Naksbatra the increment half a refers to of a bright or the uneven paksha after the in the case of the Moon. heliacal setting verse now under the Rik interpretation of Y. 16 and highly doubt, consideration etc,, consistent with</p>
+<p>But unfortunately it is not ingenious.</p>
+<p>meaning and of the verses construction the natural while the idea of rejecting quarters of the whole circle of 124 daily amshas, seems to me to be more imaginary</p>
+<p>Nor can I accept S's emendation than real.</p>
+<p>have had</p>
+<p>Both again give the into natural meaning words of the</p>
+<p>But there were is nothing strange in these make&lt;shifts ; for such to make the verses intelligible so long as it was needed not perceived, that Rik io-i3 inclusive) formed</p>
+<p>(both connected verses, and that though the Yajus set text did not show it, the original order of the verses was happily preserved for us in the Rik text. To ascertain the time of the Moon’s entry into the last parvan Nakshatra at the end of any given number of pak^as when the said number is not exactly divisible complex twelve, operation and, rather therefore, the subject could not be single finished</p>
+<p>But not so with other cases.</p>
+<p>After determining verse. the time</p>
+<p>(in EaMs)</p>
+<p>the Moon’s entry into the last parvan Nakshatra, the next step is to ascertain the time successive Nakshatras on her the the entry into</p>
+<p>The</p>
+<p>This is a simple operation. successive tithi days. Moon takes one day</p>
+<p>Jcalda to do a Nakshatra.</p>
+<p>and 7 Therefore if the time of her entry into the last parvan Nakshatra is known, we have simply to add 7 kaUs to it to find the time of her entry into the next Nakshatra, day, and so on.</p>
+<p>This rule is given the next tithi in the following verse</p>
+<p>11 R* 2</p>
+<p>;v.2 1.</p>
+<p>by B and also by The interpreted verse correctly</p>
+<p>S tries to improve on this, Mr. Diksit before him.</p>
+<p>but in my his refinements are, opinion, uncalled for. quote the verse here, not for the purpose of discussing its meaning; but more the words point out that the beginning verse distinctly this presuppose a rule for finding the kal^ of the</p>
+<p>Moon’s entry into the last parvan Nakshatra, and that no such rule is to be found the Vedanga, unless the verse</p>
+<p>(R. 12 interpreted the way proposed by me above. Hitherto we have discussed the verses giving rules for</p>
+<p>(i) her parvan ascertaining three lunar positions, viz, position in space, (2) the time of her entry the into last parvan Nakshatra, and (3) that of her entry into the tithi Nakshatra. Her tithi position space, now words, her tithi Nakshatra has other</p>
+<p>The verse which gives a role for the ascertained. purpose is contained not in the Rik but only the</p>
+<p>It runs as follows Yajus text.</p>
+<p>V- 20. 'Grammatically there is no flaw in the verse, and read it means.—" One should indicate the straight off, tithi Nakshatra by multiplying the tithi by ii, adding (to it) the Nakshatra amshas of the parvan, and dividing</p>
+<p>(the sum) by the total number of the</p>
+<p>Nakshatras</p>
+<p>(that</p>
+<p>B seems to have translated it correctly.</p>
+<p>But his explanation shows that he has misunderstood the rule as</p>
+<p>S was, therefore, justified in looking as its reason. for another explanation; but, as usual, he tries to improve only by ingeniously changing into and even then he is unable to show that the verse gives us the exact number of amshas of the tithi Nakshatra m falls short by 9/15 of an amsha for his result .question, has also to interpret as meaning per tithi. 124 instead of 27 as it naturally means.</p>
+<p>If we, however, disabuse our mind, ofthe idea that the rule gives us the amshas of the</p>
+<p>Nakshatra and not tithi merely the Nakshatra itself, all these difficulties at once disappear. The Yed^nga divides a</p>
+<p>Nakshatra kalda of into -610 civil day, or 593^ 'Which the Moon traverses 603 in a</p>
+<p>Leaving the deficiency tithi.</p>
+<p>separately •collected, the Moon, we might safely say, changes her the number Nakshatra on every day for, as tithi 4;ithis does not exceed, error would never amount to a full Nakshatra in such a calculation rough as be known, we parvan</p>
+<p>Nakshatra the</p>
+<p>Moon's have, therefore, simply to take the next Nakshatra for the next</p>
+<p>The</p>
+<p>But and so simple enough.</p>
+<p>rule tithi to be derived from has the simple or otherwise, according to the method, parvan amshas, generally followed in the Vedanga ; and this is what the present</p>
+<p>The J^vMi list of Nakshatras in verse directs us to do.</p>
+<p>framed the Vedanga is secure constant equivalence between the amshas and the Nakshatras</p>
+<p>If the parvan the end of each parvan (R. 15 they directly indicate tbn amshas than are less parvan Naksbatra the while if the</p>
+<p>JavAdi order, amshas are greater the remainder than left after dividing them by 27, will indicate the parvan Nakshatra</p>
+<p>Now according to the</p>
+<p>JAvAdi necessary list.</p>
+<p>in Naming result of the principle adopted the</p>
+<p>JAvAdi tist, the Nakshatras taken their natural order are</p>
+<p>Thus Aswini separated by 11 places in the jAvAdi list. ts in the first place in the</p>
+<p>Bharani the</p>
+<p>JAvAdi list, i2th, the KrittikAs in the 23rd, Rohini in the</p>
+<p>34th, place; and deducting the</p>
+<p>7th</p>
+<p>This explains the reason of the present rule.</p>
+<p>For the parvan</p>
+<p>(Y. 15) and amshas, according</p>
+<p>R. 10 calculated divided by 27, when they exceed that number, indicate the Moon’s parvan Nakshatra according to the</p>
+<p>JAvAdi</p>
+<p>Bat on the next tithi day the zMoon is in the next list. Nakshatra and so</p>
+<p>; and succession successive Nakshatras are represented the</p>
+<p>JAvAdi list</p>
+<p>27 when divided by successive multiples of the</p>
+<p>Therefore, if we add ii per multiple is greater than it. tithi in succession to the parvan amshas, the sum both divided by 27, when that number, exceeds will represent the successive tithi Nakshatra the Moon. It is needless to say that the VedAnga generally indicates the Nakshatras by a reference list, and the</p>
+<p>JAvAdi when such is not the case some express word is used mark the exception, as in the next verse here-in-after discussed. So far we have examined the verses containing rules ibr determining the Moon’s</p>
+<p>Let various positions. now seehow the VedAnga determines similar positions of the Sun.</p>
+<p>Rik. lO (Y. 15), explained in the beginning of this note, enables ns to determine the parvan position Or the bhdmshas of the Sun at the end of a given parva us how and the following</p>
+<p>Yajus verse find, tells therefrom, the HtU position of the Sun</p>
+<p>II Y- 25*</p>
+<p>^ilTRT ** Multiply the (number of the parvans by ii elapsed)</p>
+<p>the ( current ) tithi by 9. What is obtained by their and</p>
+<p>( number of) parvans, would be sum, together with the</p>
+<p>Nakshatra</p>
+<p>(from current solar</p>
+<p>(natviral)</p>
+<p>order</p>
+<p>The ShravishthA ). "</p>
+<p>Shankar late</p>
+<p>Bilkrishna</p>
+<p>Diksit was the first to</p>
+<p>But not explain this verse.</p>
+<p>being previously acquainted with Mr. Diksit’s book, tried</p>
+<p>Upon give a different explanation.</p>
+<p>following this, of 5*s out the defective character Diksit, pointed has now aclcnowledged explanation and the latter There remains, said therefore, this little jB, in my opinion, justly objects connection</p>
+<p>; except that</p>
+<p>Diksit’s) explanation of jS’s (or rather the numeral, may zfJT, used second half of the verse. mean 2 or 4, but not 124</p>
+<p>; nor is necessary twist the meaning in this way, when the ordinary sense the context very one “addition"</p>
+<p>well.</p>
+<p>suits need tell us that in dealing with the Nakshatra^amshas, one must rqect complete Nakshalras, or in other words, any multiples of 124, when the total amshas exceed that number.</p>
+<p>But if a VedAnga authority is needed for the purpose it will be found in Y. 12, as will be shown later of the words ^ on. Another fact to be noted, as expressly observed by S, and is the propriety</p>
+<p>It is not the amshas (divided by 27 if necessary), that here indicate</p>
+<p>Nakshatra the according the Jivadi list, as in the the number case of the previous</p>
+<p>But verse. parvans increased by the number of complete Nakshatras now arising out of the amshas, that the indicates Nakshatra, and that too, not the jAvAdi but in the order beginning with ShraviathA.</p>
+<p>the Sun natural</p>
+<p>13^ days, we have in changes his Nakshatra once change case calculate the the Nakshatra this</p>
+<p>The amshas for determining the daily only.</p>
+<p>rule time-amsbas at the end of a tithi, or in other words, for finding the time of the day when a tithi ends, is given is no in R. 20 (Y. 22).</p>
+<p>But, as there dispute about its meaning, it is not necessary to discuss the verse in this place. The next question out the time elapsed is to find between the Sun's entry into the last Nakshatra and the</p>
+<p>According to the usual method end of a parvan or tithi. of the VedAnga we expect find two verses dealing with the subject—one for the parvan and the other for the tithi calculation.</p>
+<p>But in the present case one rule</p>
+<p>The Sun is sufficient for both these takes purposes.</p>
+<p>days to traverse a Nakshatra of amshas;</p>
+<p>124 or, in other words, the Sun moves through 9 Nakshatra-amshas a single tUM (R.</p>
+<p>24, Y. 42). Therdbre the 'Naksbatra-amshas of the sun divided by 9 will at once give the tithi-periods elapsed since his entry into first the</p>
+<p>Nakshatra.</p>
+<p>words said use the tithi-periods</p>
+<p>For a generally b^in with advisedly.</p>
+<p>tithi does not</p>
+<p>; and all that we are the Sun's entry into a Nakshatra 'entitled to say is that the quotient obtained by dividing the solar amshas by 9, represents periods of time, each of which is equal</p>
+<p>But length nOt titki. convenient to measure time, such this case, tithi-periods. We have convert them into days.</p>
+<p>as follows;—We know from This can be done the "Vedanga that whereas day amshas, contains</p>
+<p>124</p>
+<p>122 one tithi contains only that tithi one equal day minus amshas.</p>
+<p>dally Therefore, the above mentioned will be periods tithi equal to as many days minus amshas daily equal double the number of the said tithi-periods.</p>
+<p>Expressed if n be the number of amshas traversed by algebraically, the number the Sun at a particular then n/g is time, of the tithi periods elapsed between the Sun’s entiy into</p>
+<p>Nakshatra and the time</p>
+<p>; and that n/9 in question the are = n/g</p>
+<p>For days -271/9</p>
+<p>( daily )</p>
+<p>amshas. tithis example, the Sun’s Nakshatra amshas at the end of the nth time elapsed parvan are</p>
+<p>121</p>
+<p>; therefore the and</p>
+<p>Nakshatra between his entry into the last parvan is = 12 1/9 = the end of the said parvan tithi-</p>
+<p>( daily ) amdiaa, civil days minus 26* periods or 'Or we may proceed to calculate difibrent slightly</p>
+<p>We know that the Sun traverses 124 amshas (one way.</p>
+<p>Therefore, by a simple rute Nakshatra)</p>
+<p>days.</p>
+<p>three we can obtain the time, directly in days,,</p>
+<p>The the Sun</p>
+<p>121 traverse amshas. required</p>
+<p>B and S both result is the same in either case.</p>
+<p>agree in one form another, this rule is contained in. that, the following verse</p>
+<p>W Y- 2 6- But differ widely they their detailed explanations. B takes ^ mean the whole quotient including the the word remainder, though denotes the ordinarily has complicated remainder only.</p>
+<p>further the</p>
+<p>He thinks that the by making it too general. problem Ved&amp;nga here gives us a rule for finding the elapsed at the end of a parvan or tithi but generally time not at any time during any</p>
+<p>His day.</p>
+<p>interpretation tithi once simple is, however, and reason-</p>
+<p>5 proceeds understands able.</p>
+<p>differently.</p>
+<p>rightly to mean the not the whole remainder and result as B does.</p>
+<p>his own</p>
+<p>But, supplying a lot of words, he mean ;—“ Divide the interprets verse the solar amshas by 9, double (the whole including the remainder), the difference (1^) (after subtracting the latter, amshas, from the former as days) is the time in days</p>
+<p>Here we have not only elapsed.”</p>
+<p>supply the all in a somewhat artificial manner, words bracketed, but, if the verse be so interpreted, the second half of the Mne becomes perfectly redundant, as the interpretation the whole gives us, at</p>
+<p>Mice, formula, days viz.,</p>
+<p>S tries to get over this difficulty minus</p>
+<p>2?i/g amshas.</p>
+<p>the reading of the second half and showing altering that this part of the verse refers us to some other rule finding out the time previous to the Sun’s entry into for the</p>
+<p>Nakshatra under consideration.</p>
+<p>This, opinion, cannot be regarded as satisfactory. We naturaletc, made a part and parcel ly expect to find of the rule for ascertaining the time of the</p>
+<p>Sun’s entry</p>
+<p>Nakshatra;</p>
+<p>and the given expectation into this half of the verse is made to yield defeated if the first</p>
+<p>The course the whole formula as H has done.</p>
+<p>adopted by S is certainly more preferable to this.</p>
+<p>But, as shown free from defects. above, explanation not also Under these circumstances 1 would si^est the follow-</p>
+<p>I would the ing modification thereof.</p>
+<p>restrict first</p>
+<p>TheVedanga scope of the rule.</p>
+<p>the</p>
+<p>Sun's calculates amshas only in two particular cases</p>
+<p>(i) at the en-l a parvan lo, Y. 15)</p>
+<p>and (2) at the end of titM (Y, 25)' There is, therefore, no reason to suppose that the word the not present verse refers iJi either of these two cases, but to a still more general one. The next to ascertain the meaning of the word step its synonym in the second line,</p>
+<p>In my in the third.</p>
+<p>opinion does not here mean</p>
+<p>“the total time elapsed ” as it, nor interprets do I understand how 7J translates it as “ the total of the motion</p>
+<p>(in the equinoctial circle) per lunar day,’* Sun’s •(Perhaps, he means “ the total motion calculated at much</p>
+<p>The word appears to me to be* per lunar day ”). here used in a somewhat technical sense.</p>
+<p>The relation between and a civil day is usually expressed in.</p>
+<p>tithi</p>
+<p>Vedanga the not the form of a fraction as we should now do</p>
+<p>; but by mentioning along with the tithi the two (daily) amshas not covered by it-</p>
+<p>In other words, these two amshas belong not to the tithi, but</p>
+<p>; and may properly be termed the day on that tithi the is the day enjoyed, or day covered parts)</p>
+<p>(that or with reference</p>
+<p>Thus the tuhi question.</p>
+<p>have amshas and tithis daily the Vedanga stating the relation of 15 tithis to 15 days simply mentions side by side with the this number of days, it being understood that subtracted from the days, to find the exact correspondseems to me</p>
+<p>Such, at any ing time in question.</p>
+<p>rate, the method in the present verse; and followed would in the third line, taking for inter-</p>
+<p>The first line is quite simple. pret the verse as follows. It asks us to “divide the solar Nakshatra amshas by g.” The integral quotient at once gives us the number of</p>
+<p>But tithis or rather the the</p>
+<p>Sun’s tithi-periods. Nakshatra-amshas are not always completely divisible by 9, there will generally be left some and remainder;</p>
+<p>of a tithi is not generally spoken of as as a fraction tithi ’ it is necessary to say how the remainder to be</p>
+<p>The second line tells us what to do in such dealt with.</p>
+<p>“ Multiply the remainder</p>
+<p>’ will a case.</p>
+<p>by two and be the not itself alone says the* but, with the of the tithi third line, together The</p>
+<p>' does not here mean the current tithi word</p>
+<p>‘ tithi</p>
+<p>It means the “ tithi (periods) of the day.</p>
+<p>represented by the</p>
+<p>; and as the of a integral quotient tithi (in daily amshas) is equal to double the tithi (num-</p>
+<p>Ved^nga the here practically asks us to double ber), both the integral quotient and the remainder.</p>
+<p>But it is a w^y done such to elucidate the reason of the rule along with it. The word qjRs:</p>
+<p>in the third line may or it may be construed with be taken with total number of days the fourth denote the line</p>
+<p>The meaning of the whole not elapsed, verse thereby. We have thus obtained the altered integral and</p>
+<p>But of the the tithi periods.</p>
+<p>fractional number of days without knowing the corresponding</p>
+<p>The last line of the verse, the answer is incomplete.</p>
+<p>tells us how to find the total number of days therefore,</p>
+<p>It says that “ the sum corresponding to this given number of in amshas the (that is, amshas )</p>
+<p>{ in days ) solar the time since</p>
+<p>(the S«n*s entry into</p>
+<p>) the Nakshatra, the rate of eleven (amshas)</p>
+<p>per day”.</p>
+<p>has correctly explained the reason of this procedure. The is equal to twice the number of tithis</p>
+<p>; and the solar Nakshatra amshas same</p>
+<p>The are times the number, equal nine sum only) when of the two (considered as numbers dmded by ii</p>
+<p>(2+9), will, therefore, give us the number of tithis (fractions included), which is the same as the number of days</p>
+<p>; and, taken along with the previously ascertained, we get a complete answer to our</p>
+<p>This is practically equivalent to saying question.</p>
+<p>that the whole quotient (including the fractional remainder) represents the total number of days corresponding to the Vedinga seems to have followed the the indirect method in order to keep the uninterrupted</p>
+<p>The continuity of the arithmetical operation.</p>
+<p>final the same result obtained thus as that obtained by S or Jj.</p>
+<p>the interpretation here proposed fact only a modification of JJ's.</p>
+<p>But, in ray opinion, it enables us belter to keep by the natural and construction the</p>
+<p>Whether meaning of the words in the text.</p>
+<p>it actually does so or not, is for others to decide. There is a verse in the of the VedAnga</p>
+<p>Yajus text (Y. 12), which has been interpreted nearly in the same way both by</p>
+<p>Jj and it among does not include the nine verses mentioned by him in the preface his interpreted by while on Bhashya, as wrongly the other hand</p>
+<p>/; has observed that S, in putting forward a of this verse, has simply sought different interpretation “ to draw a distinction without a difference”.</p>
+<p>But as I have to propose a new interpretation altogether, necessary to examine,</p>
+<p>Z/'s as well in this place, as S*s</p>
+<p>The interpretation thereof.</p>
+<p>traditional text of the verse is as follows Both B and S read in the last line.</p>
+<p>for But this is not absolutely necessary even without the words will have the same this correction sense if we can construe</p>
+<p>(jTm) ?!ira; (frf^) The real difficulty does not lie in the but last line, the first word of the first line.</p>
+<p>The rest of the verse off may enon.i^h and -read simple straight thus</p>
+<p>A pSda is translated if a parvan is at a pada. thirty and one</p>
+<p>One should the</p>
+<p>(amshas).</p>
+<p>indicate the amshas by the excess, if any, after dividing</p>
+<p>(all) bhagas (amshas) themselves." Here we naturally expect us what one should grammar^ ^ to tell do “ if a parvan at a pada."</p>
+<p>the terminology appears to be depending on the consequential clause is no such verbal form as there or even therefore, nothing can in Sanskrit</p>
+<p>; and,</p>
+<p>‘ milked’ out of it so long as the word stands does. ^ suggests the idea something neuter tiiat is here “ abandoned</p>
+<p>But gender omitted." what of I</p>
+<p>Some suppose that the prefixed is never the parvan itself is to be abandoned.</p>
+<p>But such we may say that the case in practice. In case of jjpj or two parvans are abandoned, that is, not included parvan is never so in the usual reckoning; but a single</p>
+<p>B skillfully tries to get out of the difficulty by omitted.</p>
+<p>and supposing, that the amshas changing into</p>
+<p>(parvan) Nakshatra-amshas, here spoken of are not the as the context plainly suggests, but the parts (amshas) of a day, he thus construes the verse</p>
+<p>9Tf^ follows:—“If the himself translates</p>
+<p>(hour angle of the) parvan is not less than quarter</p>
+<p>(of the equinoctial circle), the (latter) must be deducted from the former and should the parvan exceed quarter</p>
+<p>A quarter containsthe remaining amslias be adopted.</p>
+<p>Now in the thirty one parts (bhagAs or amshas).”</p>
+<p>first it means is an unusual word ; and secondly place than" as B “difficult to be abandoned" and not “less gf^ is again ungrammatical. understands But these are not the only defects construction of the verse.</p>
+<p>His anvaya is extremely far-fetched and order we</p>
+<p>If the verse is read in its natural laboured.</p>
+<p>with and expect and</p>
+<p>?nuiOTT</p>
+<p>But B changes with and tells all this to take with understood with (as if the author could not have said instead</p>
+<p>The meaning of and gjqTH with the verse, obtained after BO much not also labour,</p>
+<p>We are told the satisfactory.</p>
+<p>the days that VedAnga a nycthemeron (day and night) of 124 amshas was of 31 amshas each, and divided into</p>
+<p>4 quarters what is still more of the important, the reckoning daily time stopped and recommenced at every quarter of 31 amshas, somewhat as we now'do at 12 noon and I2-</p>
+<p>Therefore, the present verse of the VedAnga midnight.</p>
+<p>amshas when the asks U3 to deduct quarter it and name amshas of a day exceed the only excess. Thus if an event happens after midday we are not at 40 or 50 amshas of the day say that it occured but</p>
+<p>50 - 31 = 19 40 - 31 = amshas</p>
+<p>9 or only.</p>
+<p>This that one may meaning seems be so of place out very well ask if there be an exam pie of it inthe Vedlinga. Yes, answers B ; and interpretation of points Y. 16. But 5's interpretation ofY. 16 is unfortunately as</p>
+<p>So, at best, we far-fetched as that the present verse.</p>
+<p>supported by an have a doubtful rule, equally doubtful</p>
+<p>One example.</p>
+<p>may, however, say, that if the fairly not otherwise there verse intelligible, tio alternative, but to accept j5’s meaning strained though it may be.</p>
+<p>This seems to be the view taken by St who only practically follows proposing read first because perceiving the instead of B’s right it was meaning of</p>
+<p>^hat not the suitable word and secondly because he might have that felt some authority was needed express hold that the amshas, mentioned in the verse, were the amshas of a</p>
+<p>B in reply day and not of a</p>
+<p>Nakshatra.</p>
+<p>calls this a specious emendation at once '‘artificial and unnecessary;”</p>
+<p>if 5’s and so it might be, though think otherwise, is on the whole to be interpretation accepted.</p>
+<p>But taking a hint therefrom, proposed read for the meaningless and impossible interpret the the whole entirely different way.</p>
+<p>The verse verse thus read will stand as follows</p>
+<p>M i* 1 1(^*1 And taking the amshas to mean, as the context shows,</p>
+<p>Nakshatraramshas of a parvan, I thus explain the the verse:—“A day, a nycthemerong should be abandoned or omitted.” When?</p>
+<p>“If a parvan is at (that is, ends in) a pada. ” What is a pAda</p>
+<p>“A pAda is thirty and one</p>
+<p>How are the (pirvan) (amshas), " says the second line.</p>
+<p>“ One amshas to be counted indicate the should the amshas by</p>
+<p>) the excess, if any, after dividing</p>
+<p>( all</p>
+<p>The</p>
+<p>124). ” bbagas (amshas)</p>
+<p>themselves is, by</p>
+<p>(that anmi/n of the whole thus becomes verse quite simple and natural; and an important rule is obtained therefrom. The second part of the rule little explan ition.</p>
+<p>requires One need not go in search for an example to illustrate</p>
+<p>It is the actual procedure followed calculating parvan according</p>
+<p>Vedangn, the aniihas to the we multiply the number of</p>
+<p>R. 10 directed</p>
+<p>(Y. 15: parvans by ii, and then diid:ng the result by 124 (the total number of amshas in a Xaksliatra)</p>
+<p>take the excess (without omitting quarters) to represent the Nakshatra-amshas at the end of a parvan. The rule had, however, to begiven somewhere in the Vedanga, and the second</p>
+<p>When half of the verse gives it to us words.</p>
+<p>in plain the parvan amshas so calculated are equal to 31,—and this happens only once in a</p>
+<p>Yuija^ viz, at the end of the 93rd parvan,—a civil day (a nycthemeron) is to be abandoned omitted from is an our reckoning.</p>
+<p>short, intercalary</p>
+<p>This is extra or leap day.</p>
+<p>the plain meaning of the verse; and the following explanation will and the importance disclose the necessity this</p>
+<p>The</p>
+<p>Ved^nga correction the calendar.</p>
+<p>idea a new device of the Vedanga omitting a day not</p>
+<p>As shown by me elsewhere, it is the basis of Jyotisha.</p>
+<p>VisaTgimm oyawaw, the and is expressly mentioned in the Taittiriya Sanhit^ VII.5. 7.</p>
+<p>In the case of yearly nsAMvaf sacrificial 9attrci^ like the the ffardtn or the central day was also always omitted in counting the 360 days of the sacrificial year. The astronomical elements on which the Vedanga the menw are only rules based, represent motions of the Sun and the</p>
+<p>Moon.</p>
+<p>But the</p>
+<p>Sun’s the</p>
+<p>Moon's the celestial actual position mean, but a few degrees in sphere is not generally the advance or behind</p>
+<p>Vedanga mean</p>
+<p>Besides this the motions themselves are again not exact but only</p>
+<p>The Sun does not complete approximately correct.</p>
+<p>Yuga exactly five revolutions in a of 1830 days; nor is the number of lunar pakshas therein exactly equal 124, as the VedAnga assumes to be.</p>
+<p>the rate</p>
+<p>Yuga five revolutions per five years, solar year becomes, according siderial the</p>
+<p>Vedanga, exactly equal</p>
+<p>366 whereas according days, modem more accurate observations the same contains</p>
+<p>This roughly</p>
+<p>365!) days.</p>
+<p>yearly 3l55‘25636 error would amount to about one lunar month in 39,7, round numbers, 40 tff, in years the</p>
+<p>Sun's altering position amongst the fixed stars by a month in advance. It is impossible that this could not have been noticed; and the late Mr.</p>
+<p>KrishnashAstri Godbole thought the error was corrected by omitting one interprobably calary month in 40 years, that is, once in 8 while Mr. Diksit believed that 35, instead</p>
+<p>38, intercalary months were inserted in 95 years, that is, in rg</p>
+<p>But whatever the method adopted might be, it Yuffas. was not necessary to speak of it a book, professedly devoted only to the preparation of a five years calendar (R. 32;. Y. 5).</p>
+<p>other words, it did not fall within the scope of the VedAnga</p>
+<p>Jyotisha and there is if VedAnga nothing surprising us no rule on the gives</p>
+<p>Not so with</p>
+<p>Moon.</p>
+<p>The VedAnga the lunar point. month two lunar pakshas )</p>
+<p>contains 29.5161290.., days; whereas the average length thereof, is = 29.5305887 according to modem research, days. The</p>
+<p>VedAnga month the more thus than shorter accurate modern mean by *0144597. ...of a day, which is minutes, = 8.719—</p>
+<p>( VedAnga ) equal to 20.82 halds or= 1.793...amsAoj of a day, (a day being made of 124 amshas as in the Vedanga).</p>
+<p>The error for a parvan or a paksha would be half of this; and at this rate it would amount to a day after 138 pakshas (69 lunar months), or about 53.8 (or in round numbers 54)</p>
+<p>ghatis</p>
+<p>(nAdikas) in</p>
+<p>Vedanga</p>
+<p>Yuga pakshas.</p>
+<p>calendar</p>
+<p>124 prepared according to the Vedanga rules, the calculated full and new Moons would, therefore, behind the fell actual nearly by a day towards the end of a Yuga; and for whom the VedAnga the</p>
+<p>Yajnikas, rules were failed to mark it as they must tended, could not have ^ave carefully watched the full and the new Moon, as celestial phenomena, owing to their sacrificial actual</p>
+<p>Here was an error which the VedAnga importance. ^calendar was bound to all the notice;</p>
+<p>for otherwise calculated full Moons for the rest of the Yiiga would go wrong, thus rendering thecalendar entirely useless.</p>
+<p>All of the VedAnga 'the students are, therefore, of opinion been somehow must have or other that this error though they have provided not been able for,</p>
+<p>As the discover the specific way.</p>
+<p>amounts to error about 54 ghat is, that is, six gbatis than a day, per less that one more Yuga KrishnashAstri</p>
+<p>Godbole thought intercalary month day was added to the second of a Yurja^ and that this correction was omitted at the end of every tenth Yuga to compensate for the excess ghatis included therein, (See page his pamphlet</p>
+<p>He went even so on The Antiqmty of the Vedoa^</p>
+<p>1882).</p>
+<p>predict that suggestion about far his these corrections “ would be found to be the careful true study of the Vaidik and the post-Vaidik works would</p>
+<p>The late advance</p>
+<p>Shankar</p>
+<p>BAlkrishna Diksit, on the same subject, in</p>
+<p>Hietorg of Indian writing his ABtronomy (p. 92), has further observed that though the Vedinga Yuga was made to consist only of 1830 days for facility of arithmetical calculation, yet the full Moon must have been determined by actual observation^ or in other VtOtdSj the Yuga i&gt;ractically instead of of 18St^ consisted italics are mme).</p>
+<p>The interpretation ISSO days,</p>
+<p>(the me above-, of the present verse, proposed is thus the anticipations and observations of full accord with the previous students of the Vedinga. The necessity of intercalating a day in a being thus established, the next question regards theexact time when the should made.</p>
+<p>intercalation Krishnash&amp;stri thought a day was added probably the second intercalary month.</p>
+<p>But alittleconsideration would show that this could not have been the case. was not a question merely of a day or more in a less Ynrfa, SO that the extra day might be any inserted</p>
+<p>The intercalation was needed time.</p>
+<p>to set aright the full Moon night</p>
+<p>; and the proper time for intercalating when would soon after the just calculated mean full Moon was observed to fdl back a day earlier than the real i&gt;av/rnimd^ which must have been watched</p>
+<p>Here we must, thereb rc, as an actual phenomenon.</p>
+<p>the Ved^ga mean full Moon compare with the one the</p>
+<p>This cannot actually observed time.</p>
+<p>are no such accurately done, there records observations; and it is doubtful if the best modern lunar tables would enable us to correctly exact ascertain the moment of the commencement of the actual phenCK menon of the full Moon which occurred three thousand years ago, more the exact date especially the- Ved&amp;nga Jyotisha still remains</p>
+<p>But a good uncertain. approximation can be made by comparing the Vedanga mean full Moon with the same, calculated according to the more accurate mean motion determined by modem</p>
+<p>According to the Vedanga a paksha contains research. 14 days (Nycthemera) and 94 amshas(one day being= to modem research the 124 arashas); while according average length of a paksha is 14.7652943days, which converted, for comparison’s sake, intoam«fta5« is equal to day = 124 14 days and</p>
+<p>94.896 amhas</p>
+<p>(one amshas). Thus the VedAnga mean</p>
+<p>' paksha shorter than the real mean paksha by .896 of a day ; and the end of each VedAnga parvan would occur earlier than the real mean by. 8g6 amshas of a day or by nearly 10 minutes stated previously.</p>
+<p>This kalds^ difference the number accumulates pakshas increases and calculated Vedinga course time the full Moon must fall back in proprtion.</p>
+<p>This shown</p>
+<p>As the full Moon paksha is always the following table.* represented by an uneven number in the VedAnga, these alone are noted in the table.</p>
+<p>not necessary to consider the pakshas previous to 81, as the difference between the two results does not aflect the number of the full Moon nights therein-</p>
+<p>The 8ist is a bright paksha</p>
+<p>; and the pakshas, as well as the full Moon period thereof, end according to the Vedinga, when 1195 days and 50 amshas of the 1196th day from</p>
+<p>The iig5th beginning of the are the night is, therefore, the mean M Moon night according elapsed.</p>
+<p>according to the modem mean, the Vedanga.</p>
+<p>But, the 8ist paksha ends when 1195 days and amshas</p>
+<p>122 fractions) of the 1196th day are elapsed, that (omitting * See Table No. IV, p. 96.</p>
+<p>TABLE IV</p>
+<p>Days and amshas at</p>
+<p>The same according to the end Serial No. of thereof the modern mean rate.</p>
+<p>accordirg to the the pakshas.</p>
+<p>Vedanga.</p>
+<p>Amshas</p>
+<p>Days.</p>
+<p>Amshas.</p>
+<p>Days.<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">6</a></sup> 'is, only last 2 amshas of the Iig5th night are covered by the mean full Moon.</p>
+<p>In other words, the calculated Vedinga mean full Moon now falls back not exactly one 'night but 2 amshas less; and as yet there was, therefore,</p>
+<p>The B3rd no necessity of intercalating a day.</p>
+<p>paksha, • or the next mean full Moon night ends, according to Ved^nga, after 1224 days and 114 amshas of the 1225th day are elapsed; that is, the Vedanga mean full Moon lasts</p>
+<p>The till 52, { 114-62 ), amshas the</p>
+<p>1225th night. real mean full Moon, on the other hand, lasts till 64-2 -amshas of the 1226th day, and therefore it begins at 2 amshas of the 1225th night.</p>
+<p>Practically the Vedanga mean and real mean full Moon may, therefore, be said the same night occur the</p>
+<p>1225th</p>
+<p>; and the</p>
+<p>The same is the case with the 87th and gist paksha.</p>
+<p>the two mean full Moons causes, for the first error time, a change of one full night at the end of the 85th but we may case also, out of our -paksha leave this consideration, since the actual place of the Moon in the not exactly the mean one, but differs from it heaven by a few degrees on</p>
+<p>There thus remain either side. two of the</p>
+<p>89th and the g3rd cases, paksha, viz., to our mean wherein, according calculations, the real full Moon falls on the night next to the VedAnga calcuof 89th paksha, the lated</p>
+<p>Thus, the case one. Vedanga mem full Moon falls on the</p>
+<p>1313th night, the real mean full Moon begins 13 amshas later, while</p>
+<p>; and same 50 that it falls on the 1314th is the night</p>
+<p>The VedUUiga mean full the 93rd with paksha. -case Moon faQs on the 1372nd night and ends by the eveningso that not a falls on the of 1373rd day, trace</p>
+<p>VedAnga, 1373rd night according the while the real mean full Moon occurs entirely on that night.</p>
+<p>the VedAnga has selected the latter these two cases for intercalation, either because it was a</p>
+<p>FwAwvoi day, it was an old practice to omit it in counting the and or, what days of the yearly seems</p>
+<p>Sattras sacrificial it was at the more days because these probable, end of the 93rd palcsha the was, that error actual too great to be any longer neglected, observation^ found a fact which our calculations of the mean full moons</p>
+<p>; or it may be that no not disclose likely correction was made full moon one until was, as a matter of fact, actually observed to go wrong by a day.</p>
+<p>the mean the above In any case calculation, full Moon though it is, sufficiently accounts for the sdect/on of the g3rd paksha for end intercalating a day of the</p>
+<p>According to the VedAnga in a calendar, the full Moon day of KArtika in the fourth {anuvatsara), or what may now be called the leap of a year,</p>
+<p>Yuja.</p>
+<p>the table of parvan amshas given in Mr.</p>
+<p>glance show—or it may book will Diksit's determined otherwise—that of 124 pakshasofa out is, the g3rd—ends Yufja only One—that</p>
+<p>31 amshas.</p>
+<p>therefore, no ambiguity caused by the parvan There is, being defined by mentioning its general amshas only, as the VedAnga here does.</p>
+<p>has been alieady pointed out that it was necessary to omit this correction every fifth Yuga,</p>
+<p>But as this part of the did not rule fall within the scope of five years’ calendar, the like solar corrections above mentioned, might not have been included in the VedAnga, calendar may But though the ostracise day, thus assigning no tithi or Nakshatra to it, the has priest perform some even on this outcast day</p>
+<p>; and sacrifice one naturally asked what Nakshatra should be assigned purposes, especially as the this day, for sacrificial</p>
+<p>There tithi (lunar) Nakshatra changed from day to day. are two courses open either treat this case, day as a part of the preceding parvan, or (2) this extra the Moon may which to assign to it the Nakshatra in</p>
+<p>These two actually observed to be on this day. courses are, in my opinion, described in Y. 14 by way of a preceding verse as interpreted corollary the</p>
+<p>The verse runs as follows by me. adopt the manuscript reading for Somakar and deleting the anuswdr in take as one word or read</p>
+<p>Thus corrected, the instead.</p>
+<p>\:—" After the verse means</p>
+<p>(last) pada (of the previous paivan), the first, the second and the third</p>
+<p>(piLdas)</p>
+<p>TripadyA would, the</p>
+<p>(the jiratijpad)</p>
+<p>for sacrificial same the purposes, the position</p>
+<p>(actual) Nakshatra of the Moon (on that day).</p>
+<p>Others, however, xoo (think) that the five (pAdas—the last of the parvan and* four of the TripadyA) should be included in thethe all</p>
+<p>B has the time for correctly pointed parvan.’* first the meaning of TripadyA, as well as the practice out of YAgniks, “to regard the last pi&gt;art*ir of the parvan and three quarim of the as forming the the first</p>
+<p>These are exactly the four Yagahdla (sacrifice time)."</p>
+<p>mentioned pddas in the first half of the present verse. But £ takes the verse to any as referring pralipad adopting the general and, reading for divides the pratipad into 8 praharas or pAdArdhas and assigns 3 to the pratipad and includes the remaining fail to see how the</p>
+<p>But I 5 in the parvan.</p>
+<p>remaining five pAdArdhas of the pratipad can, in this case, be said to be included in the parvan, parvan unless taken of the next fortnight. We have to mean the whole to change cfir: into spr; make govern also the accusative case instead of the genetive as do, and finally suppose that a rule should naturally laid down in express terms only for the Moon's conjunction (^i ^nr^-as B interprets it) is to be extended also</p>
+<p>S follows B but to the full-Moon parvan.</p>
+<p>general, makes some changes the and further half first to mean which quite interprets</p>
+<p>These difficulties are avoided if we take the natural. verse as referring to the pratipadj at the time of interany</p>
+<p>But and not calation, pratipad generally. everything depends upon how we interpret Y.</p>
+<p>xox The last of the nine verses wherein S seriously differs from B in the Rik recension.</p>
+<p>contained only</p>
+<p>It is as follows</p>
+<p>R. 19. There not much of opinion about the difference meaning of the second half of and the verse. Diksit before him, have interpreted it to mean—'* Solar months multiplied by six should be known as many</p>
+<p>But is, as pointed out by lunar the statement</p>
+<p>Titus.*' Mr. Diksit, only approximately true ; for, according to the Ved^nga, there are 67 lunar (siderial) months (Y. 30)</p>
+<p>67X6 and not 60X6 and consequently lunar</p>
+<p>Tiius in 60 solar months changes of a</p>
+<p>Yuga.</p>
+<p>therefore, and interprets the line thus:—“The into lunar ritus are six times the (number ofj lunar siderial months.”</p>
+<p>makes</p>
+<p>This pure without definition instituting any comparison between the lunar ritus and solar months</p>
+<p>; and the objection, noted by</p>
+<p>Diksit,</p>
+<p>But this is not of much consequence. no longer exists. The about the meaning of the first half real dispute the words and of the verse and especially of literally means</p>
+<p>“ attachtherein. ed, or affixed to the east,” and used as a numeral, ordinarily denotes'3, jcif^p^H^thus meaning “multiplied</p>
+<p>But B to mean three.”</p>
+<p>takes</p>
+<p>8 in this place,</p>
+<p>“ heaped over each other and</p>
+<p>” or, in to signify 102 other words, “added to each other." With the help of these distortions he thus translates the first half versCi —“the</p>
+<p>8th</p>
+<p>(group of stars) from ShravishthA should designated the the equatorial</p>
+<p>(lit east-affixed)</p>
+<p>The eighth Nakshatra."</p>
+<p>Nakshatra from ShravishthA is the KrittikAs, and 5 , in support of his interpretation, quotes the now well-known passage from the Shatapatha</p>
+<p>“ The BrAhmana which</p>
+<p>2. 1-3 states that KrittikAs never deviate from the East"</p>
+<p>But fail to</p>
+<p>Whether the relevency the the see quotation. KrittikAs were or were not then regarded as the eastern stars is not the point at issue. W e have, here, see whether the supposed reference to the eastern position of the KrittikAs in the VedAnga follows from the natural</p>
+<p>; and interpretation of the present verse question this cannot, in my opinion, be answered in the affirmative. S was, therefore, right in seeking for another explanaltion him but proposed the alternative not less</p>
+<p>Taking the word in sntesTO* objectionable.</p>
+<p>- 55?t^ technical sense viz., and as denoting the part of the zodiac contact with horizon celestial eastern</p>
+<p>Verse particular time, the interprets from to give rule for finding the</p>
+<p>555^ may then be which the determined.</p>
+<p>subsequently But one may ascertainment ask that if the fairly ^ be the real why subject of the only verse,</p>
+<p>Besides, S has subsidiary and not the main rule given.</p>
+<p>taking ^ understood to change ijoy and then into before^ eventually to interpret to mean again to be understood in the sense of “the rising of ShravishtliA.” Of course, 6' has given us a mathedemonstration of the rule which he thus derives matical from the verse. But a mathematical howsoever proof, it may if the meaning rigorous value is of little proposed does not follow from the naturally verse. Mr. Diksit has not translated the first half of the verse. But in several places his book he has thrown out which certain regarding meaning, suggestions its</p>
+<p>He has shown deserve to be noticed.</p>
+<p>that before the introduction of BdsHs and along with the twelve LagmSf the number of Lagnas was nine, each consisting of three Nakshatras, (pp, and so, one</p>
+<p>97, 99</p>
+<p>519). may the verse as meaning that “one interpret should indicate the lagms by the (successive) multiples of three (counted)from Shravishtha,” without straining the meaning of any word therein- But even this meaning is merely</p>
+<p>; and in the absence of any further accurate conjectural information about the number and meaning of lagmt in the pre-Rashi period of Hindu astronomy,</p>
+<p>Diksit was right in leaving this part of the verse unexplained. The Vedinga rules were ordinary priests intended for and assume they were not reasonable to that originally expressed in any simplest language but the and in the simplest manner, consistent with the nature</p>
+<p>True that the Ved^nga has long been a of the subject. conundrum to us.</p>
+<p>But this was due partly to its present fragmentary character, partly to the corrupt state the text and nature and to our technical partly its ignorance of the ancient astronomical methods. Thanks-</p>
+<p>B^rhaspatya and the labours of Thibaut, Diksit, difficulties have others^ these been almost overcome.</p>
+<p>in the Vedanga still, if a verse any But, fails to yield intelligible meaning, except by violating the natural of the words used, we may construction and meaning be sure to have missed its true import; and the safest our course to follow in such case simply to record verse to be finally suggestions, if any, and to leave the rather than deciphered by future workers in the field, try to give, by hook or crook, to our work a semblance of completeness it has not really</p>
+<p>For, inspite attained* of the great progress already made, the last word on the Ved^nga is, in my opinion, yet to be uttered.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0056.jpg" alt="Page 56 of the scan: a picture, a plate or a page with little text." loading="lazy" width="401" height="630">
+<figcaption><strong>Scan page 56.</strong> Page 56 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0057.jpg" alt="Page 57 of the scan: a picture, a plate or a page with little text." loading="lazy" width="401" height="630">
+<figcaption><strong>Scan page 57.</strong> Page 57 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0072.jpg" alt="Page 72 of the scan: a picture, a plate or a page with little text." loading="lazy" width="401" height="630">
+<figcaption><strong>Scan page 72.</strong> Page 72 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0084.jpg" alt="Page 84 of the scan: a picture, a plate or a page with little text." loading="lazy" width="401" height="630">
+<figcaption><strong>Scan page 84.</strong> Page 84 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 56–117 of the <a href="https://archive.org/details/in.ernet.dli.2015.502023">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p62-1">
+<p>odd’, in the&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>a thousand and odd’.</p>
+<p>The Vedanga divides a phrase ;^iven number of Faksbas into so many dozens and&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>(b) is 77, or</p>
+<p>Vide Ikble II p. 59,&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>^ 73 = 365,</p>
+<p>which</p>
+<p>the</p>
+<p>four-thirds 365+ 121 = 486 (omitting fractions). The</p>
+<p>Nakshatras arising out of the</p>
+<p>are one half of five</p>
+<p>dnas^ or</p>
+<p>amshas Only</p>
+<p>; and the</p>
+<p>corresponding</p>
+<p>are</p>
+<p>five</p>
+<p>One may thus-&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-2">
+<p>only, [See Table II</p>
+<p>column 3 suppose that there are only two completed Nakshatras&#160;<a class="footnote-backref" href="#fnref:p81-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>n95</p>
+<p>122.616</p>
+<p>1195</p>
+<p>1224</p>
+<p>114</p>
+<p>1225</p>
+<p>64.409</p>
+<p>1254</p>
+<p>1255</p>
+<p>6.202</p>
+<p>118</p>
+<p>1284</p>
+<p>1283</p>
+<p>7i '995</p>
+<p>1313</p>
+<p>1314</p>
+<p>13.788</p>
+<p>122</p>
+<p>1342</p>
+<p>1343</p>
+<p>79.581</p>
+<p>1372</p>
+<p>1373</p>
+<p>21.374&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendices.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDICES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDICES
+</div>
+</div>
+</a>
+<a href="a-missing-verse-in-the-sankhya-karikas.html" class="md-footer__link md-footer__link--next" aria-label="Next: A MISSING VERSE IN THE SANKHYA KARIKAS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+A MISSING VERSE IN THE SANKHYA KARIKAS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
